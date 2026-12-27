@@ -31,7 +31,7 @@
           "root": "ث ن ي",
           "wordForm": "Sıra sayısı, müfred ve marife",
           "role": "الْبَابُ kelimesinin sıfatı",
-          "irab": "Zamme ile merfû"
+          "irab": "Menkus isim olduğu için son yâ üzerinde takdir edilen zamme ile merfûdur."
         }
       }
     },
@@ -157,7 +157,7 @@
           "root": "ع ل م",
           "pattern": "فَعَالَة",
           "wordForm": "Müfred, muzaf ve merfû",
-          "pronoun": "هُ: ikinci babına döner.",
+          "pronoun": "هُ: ikinci baba döner.",
           "meaning": "Babı diğer bablardan ayıran lafzî özellik"
         }
       }
@@ -429,7 +429,7 @@
           "root": "ب ن ي",
           "derivedFrom": "بَنَى يَبْنِي",
           "pattern": "فِعَال",
-          "pronoun": "هُ: ikinci babına döner.",
+          "pronoun": "هُ: ikinci baba döner.",
           "irab": "Zamme ile merfû"
         }
       }

@@ -346,7 +346,7 @@
           "root": "أ خ ر",
           "wordForm": "Müfred, nekre",
           "role": "حَرْفٍ kelimesinin sıfatı",
-          "irab": "Fetha ile mansub (gayrimunsarıf olduğundan kesra yerine fetha almıştır)"
+          "irab": "Gayr-i munsarıf sıfat olduğu için kesra yerine fetha ile mecrûrdur."
         }
       }
     },
@@ -467,9 +467,9 @@
           "root": "ل ز م",
           "derivedFrom": "لَزِمَ يَلْزَمُ",
           "pattern": "فَاعِل",
-          "morphology": "İsm-i fâil",
-          "role": "Muzafun ileyh",
-          "irab": "Kesra ile mecrûr"
+          "role": "لِ harf-i cerriyle mecrûr olan isim. Câr-mecrûr grubu haberdir.",
+          "irab": "Kesra ile mecrûr",
+          "wordForm": "Müfred, marife"
         }
       }
     },

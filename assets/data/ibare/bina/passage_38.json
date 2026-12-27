@@ -274,7 +274,7 @@
         "fields": {
           "root": "م ض ي",
           "wordForm": "Müfred, müzekker, muzaf",
-          "pronoun": "هُ: üçüncü baba döner.",
+          "pronoun": "هِ: üçüncü baba döner.",
           "role": "يَكُونَ fiilinin ismi",
           "irab": "Takdiren merfû"
         }
@@ -338,7 +338,7 @@
           "root": "ز ي د",
           "derivedFrom": "زَادَ يَزِيدُ",
           "pattern": "فِعَالَة",
-          "wordForm": "Müfred, nekre, muzaf",
+          "wordForm": "Müfred, muzaf",
           "role": "Mecrûr isim",
           "irab": "Kesra ile mecrûr"
         }
@@ -498,7 +498,6 @@
         "fields": {
           "role": "Fâil",
           "wordForm": "Müfred, müzekker, marife",
-          "syntax": "Fâil",
           "irab": "Zamme ile merfû"
         }
       }
@@ -514,7 +513,6 @@
           "role": "Mef‘ûlün bih",
           "root": "ق ر أ",
           "wordForm": "Müfred, müzekker, marife",
-          "syntax": "Mef‘ûlün bih",
           "irab": "Fetha ile mansub"
         }
       }

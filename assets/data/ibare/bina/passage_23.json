@@ -399,7 +399,7 @@
           "root": "ن ح و",
           "meaning": "Şunun gibi",
           "irab": "Zamme ile merfû",
-          "role": "Haber veya muzaf",
+          "role": "Takdir edilen mübtedânın haberi",
           "construction": "Muzaf"
         }
       }
@@ -416,7 +416,7 @@
           "root": "ك س ر",
           "pattern": "فَعَلَ",
           "transitivity": "Müteaddi",
-          "pronoun": "تُ",
+          "pronoun": "تُ birinci tekil şahıs zamiridir. Fâil olarak mahallen merfûdur.",
           "referent": "Mütekellim (konuşan kişi)"
         }
       }

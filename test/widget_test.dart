@@ -175,6 +175,7 @@ void main() {
               token.arabic != 'وَقَى' &&
               token.arabic != 'وَجِلَ' &&
               token.arabic != 'وَرِثَ' &&
+              token.arabic != 'وَسَطِهَا' &&
               token.arabic != 'وَجْهِ',
         );
 

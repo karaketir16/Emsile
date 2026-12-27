@@ -81,7 +81,11 @@
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Bu vezne oturan örnek fiil",
           "pronoun": "هُ: 3. şahıs, müzekker, tekil",
-          "referent": "Birinci baba döner."
+          "referent": "Birinci baba döner.",
+          "role": "Mübtedâ",
+          "wordForm": "Müfred ve muzaf",
+          "irab": "Zamme ile merfû",
+          "construction": "هُ zamiri muzafun ileyhtir."
         }
       }
     },
@@ -130,9 +134,12 @@
         "fields": {
           "root": "ع ل م",
           "pattern": "فَعَالَة",
-          "wordForm": "Müfred, muzaf ve merfû",
+          "wordForm": "Müfred ve muzaf",
           "pronoun": "هُ: birinci baba döner.",
-          "meaning": "Babı diğer bablardan ayıran lafzî özellik"
+          "meaning": "Babı diğer bablardan ayıran lafzî özellik",
+          "role": "Mübtedâ",
+          "irab": "Zamme ile merfû",
+          "construction": "هُ zamiri muzafun ileyhtir."
         },
         "details": [
           {
@@ -171,7 +178,7 @@
         "fields": {
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil",
-          "nasb": "أَنْ sebebiyle mansub",
+          "nasb": "أَنْ sebebiyle fetha ile mansub",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ"
@@ -212,8 +219,9 @@
           "root": "ف ع ل",
           "pattern": "فِعْل",
           "role": "Muzafun ileyh",
-          "pronoun": "هُ: vezne giren fiile döner.",
-          "irab": "Kesra ile mecrûr"
+          "pronoun": "هِ fiile döner ve muzafun ileyh olarak mahallen mecrûrdur.",
+          "irab": "Kesra ile mecrûr",
+          "construction": "فِعْلِ kendisine bitişen zamire muzaf olur."
         }
       }
     },
@@ -257,7 +265,7 @@
           "morphology": "الْمَاضِي: ism-i fâil",
           "pattern": "فَاعِل",
           "meaning": "Fiil-i mâzi",
-          "irab": "Kesra takdir edilerek mecrûr"
+          "irab": "Sonundaki yâ üzerinde kesra takdir edilerek mecrûr olur."
         }
       }
     },

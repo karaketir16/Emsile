@@ -207,7 +207,7 @@
       "analysis": {
         "kind": "Bağlaç + harf adı + zamir",
         "fields": {
-          "structure": "عَيْن ismi ile هِ zamirinin birleşimidir.",
+          "structure": "وَ atıf harfidir. عَيْن ismi ile هِ zamirinin birleşimidir.",
           "pronoun": "هِ: 3. şahıs, müzekker, tekil",
           "referent": "Fiil",
           "role": "فَائِهِ kelimesine atfedilmiştir.",
@@ -224,7 +224,7 @@
       "analysis": {
         "kind": "Bağlaç + harf adı + zamir",
         "fields": {
-          "structure": "لَام ismi ile هِ zamirinin birleşimidir.",
+          "structure": "وَ atıf harfidir. لَام ismi ile هِ zamirinin birleşimidir.",
           "pronoun": "هِ: 3. şahıs, müzekker, tekil",
           "referent": "Fiil",
           "role": "فَائِهِ kelimesine atfedilmiştir.",
@@ -566,7 +566,7 @@
       "analysis": {
         "kind": "Bağlaç + harf adı + zamir",
         "fields": {
-          "structure": "عَيْن ismi ile هِ zamirinin birleşimidir.",
+          "structure": "وَ atıf harfidir. عَيْن ismi ile هِ zamirinin birleşimidir.",
           "pronoun": "هِ: 3. şahıs, müzekker, tekil",
           "referent": "Fiil",
           "role": "فَائِهِ kelimesine atfedilmiştir.",
@@ -583,7 +583,7 @@
       "analysis": {
         "kind": "Bağlaç + harf adı + zamir",
         "fields": {
-          "structure": "لَام ismi ile هِ zamirinin birleşimidir.",
+          "structure": "وَ atıf harfidir. لَام ismi ile هِ zamirinin birleşimidir.",
           "pronoun": "هِ: 3. şahıs, müzekker, tekil",
           "referent": "Fiil",
           "role": "فَائِهِ kelimesine atfedilmiştir.",

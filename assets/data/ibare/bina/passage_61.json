@@ -1064,7 +1064,7 @@
       "analysis": {
         "kind": "Bağlaç + isim + zamir",
         "fields": {
-          "structure": "رَسُول ismi ile هُ zamirinin birleşimidir.",
+          "structure": "وَ atıf harfidir. رَسُول ismi ile هُ zamirinin birleşimidir.",
           "root": "ر س ل",
           "pattern": "فَعُول",
           "wordForm": "Müfred, muzaf, merfû",

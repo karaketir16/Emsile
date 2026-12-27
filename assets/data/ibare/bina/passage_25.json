@@ -360,7 +360,7 @@
         "kind": "Sıfat",
         "fields": {
           "role": "حَرْفٍ kelimesinin sıfatı",
-          "irab": "Kesra ile mecrûr",
+          "irab": "Gayr-i munsarıf sıfat olduğu için kesra yerine fetha ile mecrûrdur.",
           "wordForm": "Müfred ve nekre"
         }
       }
@@ -594,7 +594,7 @@
           "root": "ن ح و",
           "meaning": "Şunun gibi",
           "irab": "Zamme ile merfû",
-          "role": "Haber veya muzaf",
+          "role": "Mübtedânın haberi",
           "construction": "Muzaf"
         }
       }
@@ -679,7 +679,7 @@
           "root": "ن ح و",
           "meaning": "Şunun gibi",
           "irab": "Zamme ile merfû",
-          "role": "Haber veya muzaf",
+          "role": "Mübtedânın haberi",
           "construction": "Muzaf"
         }
       }

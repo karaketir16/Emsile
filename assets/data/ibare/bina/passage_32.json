@@ -396,7 +396,7 @@
         "kind": "Sıfat",
         "fields": {
           "role": "حَرْفٍ kelimesinin sıfatı",
-          "irab": "Gayr-i munsarıf olup fetha ile mecrûr"
+          "irab": "Gayr-i munsarıf sıfat olduğu için kesra yerine fetha ile mecrûrdur."
         }
       }
     },
@@ -622,7 +622,7 @@
         "kind": "Bab adı",
         "fields": {
           "root": "ف ع ل",
-          "meaning": "İf‘ilâl babı (dokuzuncu bab)",
+          "meaning": "İf‘ilâl babı. Binâ’nın 35 bablık sıralamasında 12. babdır.",
           "role": "Muzafun ileyh",
           "irab": "Kesra ile mecrûr"
         }

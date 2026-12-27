@@ -645,8 +645,7 @@ input[type="search"] {
     overflow-wrap: anywhere;
   }
 }
-.meaning [lang="ar"],
-.analysis [lang="ar"] {
+.meaning [lang="ar"] {
   font-size: 37px;
   min-width: 100px;
   text-align: center;
@@ -815,24 +814,12 @@ input[type="search"] {
   top: 14px;
   overflow-wrap: anywhere;
 }
-.analysis [lang="ar"] {
-  display: block;
-  text-align: left;
-  margin: 12px 0;
-}
-.analysis dl div {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 10px;
-  padding: 12px 0;
-  border-top: 1px solid var(--edge);
-}
-.analysis dl {
-  margin-top: 16px;
-}
-.analysis dt {
-  font-size: 14px;
-  color: var(--muted);
+.inlineArabic[lang="ar"] {
+  display: inline;
+  unicode-bidi: isolate;
+  font-size: calc(1.4em * var(--studyScale, 1));
+  line-height: 1.55;
+  letter-spacing: normal;
 }
 .setup,
 .quiz {

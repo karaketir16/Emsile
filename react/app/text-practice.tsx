@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowRight, BookOpen, Check, Delete } from "lucide-react";
 import { passages } from "./data";
 import { savedWords } from "./notebook";
+import { StudyText } from "./study-text";
 import { currentToken } from "./ibare";
 import { useStudy } from "./progress";
 import {
@@ -373,7 +374,7 @@ function Exercise({
         <>
           {wrong && (
             <p className={styles.hint} role="status">
-              Tekrar dene. {hint(word, mode, wrong)}
+              Tekrar dene. <StudyText>{hint(word, mode, wrong)}</StudyText>
             </p>
           )}
           {vowels ? (

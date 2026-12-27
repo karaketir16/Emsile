@@ -331,7 +331,13 @@
           "meaning": "İki vâvın eklenmesi",
           "role": "Harf-i cerle mecrûr",
           "irab": "Yâ ile mecrûr"
-        }
+        },
+        "details": [
+          {
+            "label": "Nüsha farkı",
+            "value": "Baskının 8. sayfasında لواوين yazılıdır. Başka bir okuyuşta وَالْوَاوَيْنِ sözü وَ ile الْهَمْزَةِ kelimesine bağlanır. İki vâvın eklendiği anlatılır."
+          }
+        ]
       }
     },
     {

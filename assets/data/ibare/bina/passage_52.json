@@ -346,9 +346,8 @@
       "analysis": {
         "kind": "Harf-i cer",
         "fields": {
-          "meaning": "Mekân zarfı",
-          "wordForm": "Müfred, muzaf",
-          "irab": "Fetha ile mansub"
+          "meaning": "Yer bildirir (-de, -da).",
+          "effect": "Ardından gelen آخِرِهِ kelimesini mecrûr yapar."
         }
       }
     },
@@ -1070,7 +1069,7 @@
       "id": "p52_t67",
       "arabic": "وَسَطِهَا",
       "printedArabic": "وسطها",
-      "gloss": "Ve ortasında",
+      "gloss": "Ortasında",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -1078,7 +1077,8 @@
           "wordForm": "Müfred, muzaf",
           "pronoun": "هَا: kelimeye döner.",
           "role": "فِي ile mecrûr",
-          "irab": "Kesra ile mecrûr"
+          "irab": "Kesra ile mecrûr",
+          "structure": "Baştaki و, وَسَط kelimesinin ilk kök harfidir. هَا zamiri bu isme bitişir."
         }
       }
     },
@@ -1147,8 +1147,9 @@
         "kind": "Harf + zamir",
         "fields": {
           "referent": "İlhâk hükmü",
-          "wordForm": "Harf-i cer + zamir",
-          "irab": "Zamir mahallen mecrûrdur."
+          "irab": "Zamir mahallen mecrûrdur.",
+          "pronoun": "هِ bitişik zamirdir.",
+          "structure": "بِ harf-i cer, هِ onunla mecrûr olan zamirdir."
         }
       }
     },

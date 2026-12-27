@@ -89,7 +89,8 @@
           "bab": "Müfâ‘ale babı",
           "pattern": "فِعَال",
           "morphology": "Alternatif masdar ölçüsü",
-          "irab": "Fetha ile mansub"
+          "irab": "Fetha ile mansub",
+          "role": "مُفَاعَلَةً kelimesine atfedilmiştir."
         }
       }
     },
@@ -103,7 +104,8 @@
           "bab": "Müfâ‘ale babı",
           "pattern": "فِيعَال",
           "morphology": "Alternatif masdar ölçüsü",
-          "irab": "Fetha ile mansub"
+          "irab": "Fetha ile mansub",
+          "role": "مُفَاعَلَةً kelimesine atfedilmiştir."
         }
       }
     },
@@ -120,7 +122,11 @@
           "pattern": "مَفْعُول",
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Bu vezne oturan örnek fiil",
-          "pronoun": "هُ: müfâ‘ale babına döner."
+          "pronoun": "هُ: müfâ‘ale babına döner.",
+          "role": "Mübtedâ",
+          "wordForm": "Müfred ve muzaf",
+          "irab": "Zamme ile merfû",
+          "construction": "هُ zamiri muzafun ileyhtir."
         }
       }
     },
@@ -185,7 +191,8 @@
           "pattern": "فِعَال",
           "morphology": "Alternatif masdar",
           "irab": "Fetha ile mansub",
-          "bab": "Sülâsî mezîd, müfâ‘ale babı"
+          "bab": "Sülâsî mezîd, müfâ‘ale babı",
+          "role": "مُقَاتَلَةً kelimesine atfedilmiştir."
         }
       }
     },
@@ -193,7 +200,7 @@
       "id": "p20_t13",
       "arabic": "وَقِيتَالًا",
       "punctuation": "،",
-      "gloss": "Ve qîtâlen",
+      "gloss": "Ve kîtâlen",
       "analysis": {
         "kind": "Bağlaç + masdar",
         "fields": {
@@ -201,7 +208,8 @@
           "pattern": "فِيعَال",
           "morphology": "Alternatif masdar",
           "irab": "Fetha ile mansub",
-          "bab": "Sülâsî mezîd, müfâ‘ale babı"
+          "bab": "Sülâsî mezîd, müfâ‘ale babı",
+          "role": "مُقَاتَلَةً kelimesine atfedilmiştir."
         }
       }
     },
@@ -215,9 +223,12 @@
         "fields": {
           "root": "ع ل م",
           "pattern": "فَعَالَة",
-          "wordForm": "Müfred, muzaf ve merfû",
+          "wordForm": "Müfred ve muzaf",
           "pronoun": "هُ: müfâ‘ale babına döner.",
-          "meaning": "Babı diğer bablardan ayıran lafzî özellik"
+          "meaning": "Babı diğer bablardan ayıran lafzî özellik",
+          "role": "Mübtedâ",
+          "irab": "Zamme ile merfû",
+          "construction": "هُ zamiri muzafun ileyhtir."
         }
       }
     },
@@ -250,7 +261,7 @@
         "fields": {
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil",
-          "nasb": "أَنْ sebebiyle mansub",
+          "nasb": "أَنْ sebebiyle fetha ile mansub",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ"
         },
@@ -273,8 +284,9 @@
           "root": "م ض ي",
           "morphology": "Fiil-i mâzi adı",
           "role": "يَكُونَ fiilinin ismi",
-          "pronoun": "هُ: bu baba giren fiile döner.",
-          "irab": "Zamme takdir edilerek merfû"
+          "pronoun": "هِ: bu baba giren fiile döner.",
+          "irab": "Zamme takdir edilerek merfû",
+          "construction": "İsim muzaf, bitişik zamir muzafun ileyhtir."
         }
       }
     },
@@ -300,10 +312,10 @@
         "kind": "Sayı",
         "fields": {
           "numberType": "Aded",
-          "role": "أَحْرُفٍ kelimesinin sayı unsuru",
+          "role": "عَلَى ile mecrûr olan sayı",
           "irab": "Kesra ile mecrûr",
           "root": "ر ب ع",
-          "wordForm": "Müfred, müzekker ve muzaf"
+          "wordForm": "Müfred, müennes ve muzaf"
         }
       }
     },
@@ -316,10 +328,10 @@
         "kind": "İsim",
         "fields": {
           "singular": "حَرْف",
-          "role": "Sayılan unsur",
+          "role": "Muzafun ileyh (sayılan isim)",
           "irab": "Kesra ile mecrûr",
           "root": "ح ر ف",
-          "wordForm": "Cemi, nekire"
+          "wordForm": "Cem-i mükesser ve nekre"
         }
       }
     },
@@ -334,8 +346,9 @@
           "root": "ز ي د",
           "pattern": "فِعَالَة",
           "morphology": "Masdar",
-          "meaning": "Asıl harflere eklenen harf",
-          "irab": "Kesra ile mecrûr"
+          "meaning": "Harf ekleme",
+          "irab": "Kesra ile mecrûr",
+          "construction": "زِيَادَةِ kelimesi sonraki isme muzaftır."
         }
       }
     },
@@ -364,7 +377,8 @@
         "fields": {
           "meaning": "İki şeyin arası",
           "irab": "Fetha ile mansub zarf",
-          "root": "ب ي ن"
+          "root": "ب ي ن",
+          "construction": "Ardından gelen isme muzaftır."
         }
       }
     },
@@ -377,7 +391,7 @@
         "kind": "Harf adı",
         "fields": {
           "term": "Fâü’l-fiil: kökün birinci harfi",
-          "role": "بَيْنَ zarfına bağlı unsur",
+          "role": "بَيْنَ kelimesinin muzafun ileyhi",
           "irab": "Kesra ile mecrûr",
           "root": "ف أ و",
           "wordForm": "Müfred ve marife"

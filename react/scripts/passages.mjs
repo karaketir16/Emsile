@@ -7,9 +7,26 @@ const book = JSON.parse(
 await mkdir("public/passages", { recursive: true });
 await copyFile("../docs/البناء والأساس.pdf", "public/passages/bina.pdf");
 const index = [];
+const parts = JSON.parse(await readFile("content/word-parts.json", "utf8"));
+const unused = new Set(Object.keys(parts));
 for (const section of book.sections) {
   for (const file of section.passages) {
-    const { tokens } = JSON.parse(await readFile("../" + file, "utf8"));
+    const passage = JSON.parse(await readFile("../" + file, "utf8"));
+    const { tokens } = passage;
+    for (const token of tokens) {
+      const chunks = parts[token.id];
+      if (!chunks) continue;
+      if (
+        chunks.length < 2 ||
+        chunks
+          .map((p) => p.arabic)
+          .join("")
+          .normalize() !== token.arabic.normalize()
+      )
+        throw Error("Kelime ve parçaları eşleşmiyor " + token.id);
+      token.parts = chunks;
+      unused.delete(token.id);
+    }
     index.push(
       tokens.map(({ id, arabic, gloss, analysis }) => ({
         id,
@@ -20,9 +37,13 @@ for (const section of book.sections) {
         kind: analysis.kind,
       })),
     );
-    await copyFile("../" + file, "public/passages/" + basename(file));
+    await writeFile(
+      "public/passages/" + basename(file),
+      JSON.stringify(passage),
+    );
   }
 }
+if (unused.size) throw Error("Bilinmeyen kelimeler " + [...unused].join(", "));
 await writeFile("public/passages/words.json", JSON.stringify(index));
 await cp("../web/icons", "public/icons", { recursive: true });
 await copyFile("../web/favicon.png", "public/favicon.png");

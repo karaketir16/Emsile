@@ -286,7 +286,7 @@
         "fields": {
           "root": "م ض ي",
           "wordForm": "Müfred, müzekker, muzaf",
-          "pronoun": "هُ: beşinci baba döner.",
+          "pronoun": "هِ: beşinci baba döner.",
           "role": "يَكُونَ fiilinin ismi",
           "irab": "Takdiren merfû"
         }
@@ -410,7 +410,7 @@
         "kind": "İsim",
         "fields": {
           "root": "ج ن س",
-          "wordForm": "Müfred, nekre, muzaf",
+          "wordForm": "Müfred, muzaf",
           "role": "Mecrûr isim",
           "irab": "Kesra ile mecrûr"
         }
@@ -441,7 +441,7 @@
         "fields": {
           "root": "ف ع ل",
           "wordForm": "Müfred, müzekker, muzaf",
-          "pronoun": "هُ: fiile döner.",
+          "pronoun": "هِ: fiile döner.",
           "role": "Muzafun ileyh",
           "irab": "Kesra ile mecrûr"
         }
@@ -472,7 +472,7 @@
           "role": "فِي harfiyle mecrûr",
           "root": "أ خ ر",
           "wordForm": "Müfred, müzekker, muzaf",
-          "pronoun": "هُ: fiile döner.",
+          "pronoun": "هِ: fiile döner.",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -579,7 +579,6 @@
         "fields": {
           "role": "Fâil",
           "wordForm": "Müfred, müzekker, marife",
-          "syntax": "Fâil",
           "irab": "Zamme ile merfû"
         }
       }
@@ -626,7 +625,6 @@
           "role": "Mef‘ûlün bih",
           "root": "ج ل ب",
           "wordForm": "Müfred, müzekker, marife",
-          "syntax": "Mef‘ûlün bih",
           "irab": "Fetha ile mansub"
         }
       }

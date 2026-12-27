@@ -8,13 +8,13 @@
       "id": "p15_t1",
       "arabic": "وَاثْنَا",
       "printedArabic": "واثنا",
-      "gloss": "Ve on iki",
+      "gloss": "Ve iki",
       "analysis": {
         "kind": "Bağlaç + sayı",
         "fields": {
-          "numberType": "Aded",
+          "numberType": "On iki sayısının ilk parçası",
           "wordForm": "Müzekker ve merfû",
-          "role": "Mübteda",
+          "role": "عَشَرَ ile birlikte mübteda",
           "irab": "Elif ile merfûdur."
         }
       }
@@ -27,9 +27,9 @@
       "analysis": {
         "kind": "Sayı",
         "fields": {
-          "numberType": "Aded",
+          "numberType": "On iki sayısının ikinci parçası",
           "wordForm": "Fetha üzere mebni",
-          "role": "Mürekkep sayı kısmı"
+          "role": "Önceki اثْنَا ile birlikte on iki anlamını verir."
         }
       }
     },
@@ -44,7 +44,7 @@
           "singular": "بَاب",
           "root": "ب و ب",
           "wordForm": "Müfred, nekire ve mansub",
-          "role": "Tamyiz",
+          "role": "Sayı temyizi",
           "irab": "Fetha ile mansubdur."
         }
       }
@@ -59,7 +59,7 @@
         "fields": {
           "referent": "Otuz beş bab",
           "structure": "مِنْ harf-i cer, هَا ise muttasıl zamirdir.",
-          "irab": "Mahallen mecrûrdur."
+          "irab": "هَا zamiri mahallen mecrûrdur."
         }
       }
     },
@@ -73,7 +73,8 @@
         "fields": {
           "meaning": "Aitlik bildirir",
           "structure": "لِ harf-i cer, مَا ise ism-i mevsûldür.",
-          "role": "Haberin müteallakı"
+          "role": "Haberin müteallakı",
+          "irab": "مَا mahallen mecrûrdur."
         }
       }
     },
@@ -131,7 +132,8 @@
         "fields": {
           "referent": "Ziyadeli sülâsî",
           "structure": "وَ atıf, هُوَ ise munfasıl zamirdir.",
-          "role": "Mübteda"
+          "role": "Mübteda",
+          "irab": "هُوَ zamiri mahallen merfûdur."
         }
       }
     },
@@ -148,7 +150,13 @@
           "wordForm": "Müfred, müennes ve muzaf",
           "role": "Haber",
           "irab": "Zamme ile merfûdur."
-        }
+        },
+        "details": [
+          {
+            "label": "Sayı uyumu",
+            "value": "نَوْع müzekker olduğu için üç sayısı ثَلَاثَةُ biçiminde gelir."
+          }
+        ]
       }
     },
     {
@@ -287,7 +295,8 @@
         "fields": {
           "referent": "Bir harfli mezîd",
           "structure": "وَ atıf, هُوَ ise munfasıl zamirdir.",
-          "role": "Mübteda"
+          "role": "Mübteda",
+          "irab": "هُوَ zamiri mahallen merfûdur."
         }
       }
     },
@@ -334,8 +343,9 @@
         "kind": "Harf + zamir",
         "fields": {
           "referent": "Fiil",
-          "structure": "فِي harf-i cer, هِ ise muttasıl zamirdir.",
-          "irab": "Mahallen mecrûrdur."
+          "structure": "فِي harf-i cerdir.",
+          "irab": "Zamir mahallen mecrûrdur.",
+          "pronoun": "هِ bitişik zamirdir."
         }
       }
     },
@@ -409,7 +419,8 @@
         "fields": {
           "referent": "Bu çeşit",
           "structure": "وَ atıf, هُوَ ise munfasıl zamirdir.",
-          "role": "Mübteda"
+          "role": "Mübteda",
+          "irab": "هُوَ zamiri mahallen merfûdur."
         }
       }
     },
@@ -423,10 +434,16 @@
         "fields": {
           "numberType": "Aded",
           "root": "ث ل ث",
-          "wordForm": "Müfred, müzekker ve muzaf",
+          "wordForm": "Müfred, müennes ve muzaf",
           "role": "Haber",
           "irab": "Zamme ile merfûdur."
-        }
+        },
+        "details": [
+          {
+            "label": "Sayı uyumu",
+            "value": "بَاب müzekker olduğu için üç sayısı ثَلَاثَةُ biçiminde gelir."
+          }
+        ]
       }
     },
     {

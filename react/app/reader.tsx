@@ -4,12 +4,21 @@ import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
+  Maximize2,
+  Minimize2,
   Check,
   X,
   Minus,
   Plus,
 } from "lucide-react";
-import { book, fields, passages } from "./data";
+import { book, passages } from "./data";
+import { StudyText } from "./study-text";
+import {
+  Parts,
+  WordFields,
+  type WordPart,
+  type Analysis,
+} from "./word-analysis";
 import { sourcePage, wordLinks, type Phrase } from "./ibare";
 import { BookmarkButton, Complete, Heading } from "./ui";
 import { useStudy } from "./progress";
@@ -63,11 +72,8 @@ type Passage = {
     printedArabic?: string;
     punctuation?: string;
     gloss: string;
-    analysis: {
-      kind: string;
-      fields?: Record<string, string>;
-      details?: { label: string; value: string }[];
-    };
+    analysis: Analysis;
+    parts?: WordPart[];
   }[];
 };
 
@@ -225,6 +231,7 @@ function Text({
   const [selected, select] = useState(0);
   const [layer, setLayer] = useState<number | null>(null);
   const [open, setOpen] = useState(false);
+  const [expanded, setExpanded] = useState(false);
   const panel = useRef<HTMLElement>(null);
   const detailsBox = useRef<HTMLDivElement>(null);
   const activeWord = useRef<HTMLButtonElement>(null);
@@ -234,6 +241,7 @@ function Text({
     setOpen(true);
   }
   function closePanel() {
+    setExpanded(false);
     setLayer(null);
     setOpen(false);
     activeWord.current?.focus({ preventScroll: true });
@@ -246,8 +254,10 @@ function Text({
     setOpen(match >= 0);
   }, [content, tokenId]);
   useEffect(() => {
-    if (!open) return;
     if (detailsBox.current) detailsBox.current.scrollTop = 0;
+  }, [selected]);
+  useEffect(() => {
+    if (!open) return;
     const active = activeWord.current;
     const analysisPanel = panel.current;
     if (!active || !analysisPanel) return;
@@ -265,10 +275,11 @@ function Text({
         );
       }
     }
+    if (expanded) return;
     revealWord();
     document.fonts.addEventListener("loadingdone", revealWord);
     return () => document.fonts.removeEventListener("loadingdone", revealWord);
-  }, [open, selected, scale, vowels, gloss]);
+  }, [open, selected, scale, vowels, gloss, expanded]);
   const [error, setError] = useState(false);
   const [retry, refresh] = useState(0);
   useEffect(() => {
@@ -316,11 +327,22 @@ function Text({
   }
   const details = (
     <>
-      <span lang="ar" dir="rtl">
-        {studySpelling(token.arabic)}
-      </span>
-      <h3>{token.gloss}</h3>
-      <p>{analysis.kind}</p>
+      <div className={styles.word}>
+        <div>
+          <h3>
+            <StudyText>{token.gloss}</StudyText>
+          </h3>
+          <p>
+            <StudyText>{analysis.kind}</StudyText>
+          </p>
+        </div>
+        <span lang="ar" dir="rtl">
+          {studySpelling(token.arabic)}
+        </span>
+      </div>
+      {!!token.parts?.length && (
+        <Parts key={"parts-" + token.id} parts={token.parts} />
+      )}
       <WordTools
         key={token.id}
         book={notebook}
@@ -333,20 +355,7 @@ function Text({
         }}
         inReader
       />
-      <dl>
-        {Object.entries(analysis.fields ?? {}).map(([key, value]) => (
-          <div key={key}>
-            <dt>{fields[key as keyof typeof fields] ?? key}</dt>
-            <dd dir="auto">{value}</dd>
-          </div>
-        ))}
-        {analysis.details?.map((d, i) => (
-          <div key={i}>
-            <dt>{d.label}</dt>
-            <dd dir="auto">{d.value}</dd>
-          </div>
-        ))}
-      </dl>
+      <WordFields analysis={analysis} />
       {links && (
         <div className="flex gap-3 flex-wrap items-center">
           {links.table && (
@@ -365,6 +374,7 @@ function Text({
     <>
       <div
         className={`reader ${styles.reader} ${open ? styles.open : ""}`}
+        style={{ "--studyScale": scale } as CSSProperties}
         onKeyDown={(e) => {
           if (e.key === "Escape" && open) closePanel();
         }}
@@ -422,10 +432,17 @@ function Text({
               </button>
             ))}
           </div>
-          {translation && <p className="translation">{content.translation}</p>}
+          {translation && (
+            <p className="translation" dir="ltr">
+              <StudyText>{content.translation}</StudyText>
+            </p>
+          )}
           {content.notes?.map((n) => (
             <p key={n.label}>
-              <strong>{n.label}</strong> {n.text}
+              <strong>
+                <StudyText>{n.label}</StudyText>
+              </strong>{" "}
+              <StudyText>{n.text}</StudyText>
             </p>
           ))}
           {content.editorialCorrection && (
@@ -461,6 +478,7 @@ function Text({
           className={`card analysis ${styles.panel}`}
           id="word-analysis"
           ref={panel}
+          data-expanded={expanded}
           aria-label="Kelime tahlili"
         >
           <div className={styles.toolbar}>
@@ -486,6 +504,14 @@ function Text({
                 <ChevronLeft size={20} />
               </button>
             </div>
+            <button
+              className={styles.expand}
+              aria-label={expanded ? "Paneli küçült" : "Paneli büyüt"}
+              aria-expanded={expanded}
+              onClick={() => setExpanded(!expanded)}
+            >
+              {expanded ? <Minimize2 size={17} /> : <Maximize2 size={17} />}
+            </button>
             <button
               className={styles.close}
               aria-label="Kapat"
@@ -540,8 +566,12 @@ function Text({
                       </span>
                     ))}
                 </div>
-                <strong>{phrase.meaning}</strong>
-                <p>{phrase.explanation}</p>
+                <strong>
+                  <StudyText>{phrase.meaning}</StudyText>
+                </strong>
+                <p>
+                  <StudyText>{phrase.explanation}</StudyText>
+                </p>
               </section>
             ) : (
               details

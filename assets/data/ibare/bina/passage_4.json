@@ -17,7 +17,10 @@
           "pattern": "فِعَال",
           "meaning": "Babın hangi işlev için kullanıldığı",
           "pronoun": "هُ: birinci baba döner.",
-          "irab": "Merfû"
+          "irab": "Zamme ile merfû",
+          "role": "Mübtedâ",
+          "wordForm": "Müfred ve muzaf",
+          "construction": "هُ zamiri muzafun ileyhtir."
         },
         "details": [
           {
@@ -69,16 +72,10 @@
       "gloss": "Ve bazen",
       "analysis": {
         "kind": "Bağlaç + harf",
-        "details": [
-          {
-            "label": "وَ",
-            "value": "Atıf harfi: “ve”"
-          },
-          {
-            "label": "قَدْ",
-            "value": "Muzâri fiille burada ihtimal ve bazen manası verir."
-          }
-        ]
+        "fields": {
+          "structure": "وَ atıf harfidir. قَدْ burada muzâri fiille “bazen” anlamı verir.",
+          "effect": "Muzâri fiilin i‘rabını değiştirmez."
+        }
       }
     },
     {
@@ -126,7 +123,8 @@
         "fields": {
           "root": "م ث ل",
           "wordForm": "Müfred ve muzaf",
-          "irab": "Zamme ile merfû"
+          "irab": "Zamme ile merfû",
+          "role": "Mübtedâ"
         }
       }
     },
@@ -142,7 +140,7 @@
           "derivedFrom": "تَعَدَّى يَتَعَدَّى",
           "pattern": "مُتَفَعِّل",
           "role": "Muzafun ileyh",
-          "irab": "الْمُتَعَدِّي kesra takdir edilerek mecrûr"
+          "irab": "Sonundaki yâ üzerinde kesra takdir edilerek mecrûr olur."
         }
       }
     },
@@ -217,7 +215,8 @@
         "fields": {
           "root": "م ث ل",
           "wordForm": "Müfred ve muzaf",
-          "irab": "Zamme ile merfû"
+          "irab": "Zamme ile merfû",
+          "role": "Mübtedâ"
         },
         "details": [
           {

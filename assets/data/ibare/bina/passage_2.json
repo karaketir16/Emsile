@@ -83,7 +83,7 @@
           "numberType": "Birler basamağı",
           "tamyiz": "بَابًا",
           "role": "أَنَّ edatının haberinin ilk parçası",
-          "irab": "Merfû"
+          "irab": "Zamme ile merfû"
         }
       }
     },
@@ -147,7 +147,7 @@
         "fields": {
           "pronoun": "هَا: 3. şahıs, müennes, tekil",
           "referent": "Otuz beş baba döner.",
-          "irab": "هَا zamiri mahallen mecrurdur."
+          "irab": "هَا zamiri mahallen mecrûrdur."
         },
         "details": [
           {
@@ -168,7 +168,8 @@
           "root": "ث ل ث",
           "meaning": "Sülâsî: üç harfli",
           "wordForm": "Nisbet ismi, müfred ve marife",
-          "irab": "Mecrûr"
+          "irab": "Kesra ile mecrûr",
+          "role": "Câr-mecrûr grubu سِتَّةٌ kelimesinin haberidir."
         },
         "details": [
           {
@@ -193,7 +194,7 @@
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Ziyade harflerden soyulmuş kök fiil",
           "role": "الثُّلَاثِيِّ kelimesinin sıfatı",
-          "irab": "Mecrûr"
+          "irab": "Kesra ile mecrûr"
         }
       }
     }

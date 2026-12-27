@@ -113,7 +113,7 @@
       "analysis": {
         "kind": "Bağlaç + harf adı + zamir",
         "fields": {
-          "structure": "لَام ismi ile هُ zamirinin birleşimidir.",
+          "structure": "وَ atıf harfidir. لَام ismi ile هُ zamirinin birleşimidir.",
           "pronoun": "هُ: 3. şahıs, müzekker, tekil",
           "referent": "Fiil",
           "role": "عَيْنُهُ kelimesine atfedilmiştir.",
@@ -326,7 +326,8 @@
           "hiddenPronoun": "هِيَ",
           "root": "د غ م",
           "pattern": "أُفْعِلَتْ",
-          "term": "İdğam"
+          "term": "İdğam",
+          "referent": "İlk dâla dönen هِيَ zamiri, meçhul fiilin nâib-i fâilidir."
         }
       }
     },

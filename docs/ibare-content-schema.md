@@ -44,6 +44,22 @@ tokenlarını ve en az bir ek tokenı kapsamalıdır. Çocuk ve üst terkip ayn�
 toplu anlamı taşıyamaz; her katman anlam veya cümle işlevindeki büyümeyi
 göstermelidir. Doğrudan iç içe JSON nesnesi kullanılmaz.
 
+## Web okuyucusunda kelime parçaları
+
+`react/content/word-parts.json` dosyası her birleşik kelimenin kimliğini,
+okuma sırasındaki parçaların listesine bağlar. `react/scripts/passages.mjs`
+derlemede bu listeyi ilgili kelimenin `parts` alanına ekler. Her parçanın
+`arabic` alanı kelimedeki yazımını, `label` dil bilgisi görevini,
+`explanation` ise o bağlamdaki açıklamasını içerir.
+
+Parçalar boşluksuz birleşince kelimenin harekeli biçimini vermelidir.
+Örneğin `p1_t1` için بِ ve سْمِ parçaları بِسْمِ olur. İsim ayrı
+okunduğunda görülen elif açıklamada belirtilir. Kökün ilk harfi olan
+vâv ile bağlaç olan vâvı metnin anlamına göre ayırın.
+
+Türkçe açıklamalardaki Arapça ifadeler web okuyucusunda kendi okuma
+yönleriyle gösterilir. İçerik dosyalarında sözcükleri doğal sırayla yazın.
+
 ## Standart Tahlil Alanları
 
 Alanlar JSON'da sabit anahtarlarla yazılır; Türkçe etiketleri uygulama üretir.

@@ -398,11 +398,16 @@
         "kind": "İsim",
         "fields": {
           "root": "ب و ب",
-          "wordForm": "Müfred, nekre, muzaf",
-          "singular": "بَابٌ",
+          "wordForm": "Müfred, nekre",
           "role": "Haber",
           "irab": "Zamme ile merfû"
-        }
+        },
+        "details": [
+          {
+            "label": "Sıfatı",
+            "value": "وَاحِدٌ kelimesi بَابٌ ismini niteler. İsim tenvinini korur."
+          }
+        ]
       }
     },
     {

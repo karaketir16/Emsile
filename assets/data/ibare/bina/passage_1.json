@@ -12,12 +12,18 @@
       "analysis": {
         "kind": "Harf-i cer + isim",
         "fields": {
-          "structure": "بِ harf-i cerri, اِسْمِ ise mecrûr isimdir.",
-          "noun": "اِسْمٌ: müfred, muzaf",
-          "irab": "Kesra ile mecrurdur.",
-          "role": "Muzaf",
-          "ellipsis": "Başında gizli أَبْدَأُ “başlarım” fiili vardır."
-        }
+          "structure": "بِ harf-i cerdir.",
+          "noun": "اِسْمِ müfred bir isimdir.",
+          "irab": "Cer alâmeti, mîm harfinin altındaki kesradır.",
+          "role": "Muzaf olduğu için tenvin almaz.",
+          "ellipsis": "أَبْدَأُ “başlarım” fiili takdir edilebilir."
+        },
+        "details": [
+          {
+            "label": "Muzafun ileyh",
+            "value": "اللّٰهِ"
+          }
+        ]
       }
     },
     {
@@ -30,7 +36,7 @@
         "fields": {
           "wordForm": "Müfred ve marife",
           "role": "Muzafun ileyh",
-          "irab": "Kesra ile mecrurdur."
+          "irab": "İzafet sebebiyle kesra ile mecrûrdur."
         }
       }
     },
@@ -46,7 +52,7 @@
           "pattern": "فَعْلَان",
           "wordForm": "Müfred, müzekker ve marife",
           "role": "Allah lafzının birinci sıfatı",
-          "irab": "Mecrurdur; mevsufuna uyar."
+          "irab": "Nitelediği Allah lafzına uyar, kesra ile mecrûrdur."
         }
       }
     },
@@ -62,7 +68,7 @@
           "pattern": "فَعِيل",
           "wordForm": "Müfred, müzekker ve marife",
           "role": "Allah lafzının ikinci sıfatı",
-          "irab": "Mecrurdur; mevsufuna uyar."
+          "irab": "Nitelediği Allah lafzına uyar, kesra ile mecrûrdur."
         }
       }
     }
@@ -78,7 +84,7 @@
       ],
       "type": "Fiil cümlesi (takdirî)",
       "meaning": "Rahmân ve Rahîm olan Allah’ın adıyla başlarım.",
-      "explanation": "Başlama fiili sözde geçmez. بِسْمِ ifadesi, anlamdan çıkarılan أَبْدَأُ fiiline bağlanır."
+      "explanation": "Besmelede fiil açıkça söylenmez. Burada بِسْمِ ifadesi, “başlarım” anlamındaki أَبْدَأُ fiiline bağlanabilir."
     },
     {
       "id": "p1_g1_2",
@@ -88,7 +94,7 @@
       ],
       "type": "Câr-mecrûr ve izafet",
       "meaning": "Allah’ın adıyla",
-      "explanation": "بِ harfi اِسْم kelimesini mecrûr yapar. İsim, Allah lafzına izafe edilmiştir. Türkçede tamlayanı önce söyleriz.",
+      "explanation": "بِ harfi ismi mecrûr yapar. Tam besmelede اِسْمِ kelimesinin başındaki elif yazılmaz. Türkçede önce “Allah’ın”, sonra “adıyla” deriz.",
       "parentId": "p1_g1_4"
     },
     {

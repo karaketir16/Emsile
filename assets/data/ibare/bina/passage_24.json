@@ -31,7 +31,7 @@
           "root": "ث ن ي",
           "wordForm": "Sıra sayısı, müfred ve marife",
           "role": "الْبَابُ kelimesinin sıfatı",
-          "irab": "Zamme ile merfû"
+          "irab": "Menkus isim olduğu için son yâ üzerinde takdir edilen zamme ile merfûdur."
         }
       }
     },
@@ -454,7 +454,7 @@
           "root": "ن ح و",
           "meaning": "Şunun gibi",
           "irab": "Zamme ile merfû",
-          "role": "Haber veya muzaf",
+          "role": "Takdir edilen mübtedânın haberi",
           "construction": "Muzaf"
         }
       }
@@ -471,7 +471,7 @@
           "root": "ج م ع",
           "pattern": "فَعَلَ",
           "transitivity": "Müteaddi",
-          "pronoun": "تُ",
+          "pronoun": "تُ birinci tekil şahıs zamiridir. Fâil olarak mahallen merfûdur.",
           "referent": "Mütekellim"
         }
       }

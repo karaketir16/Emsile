@@ -88,7 +88,7 @@
           "bab": "Mülhak rubâî 6. bab",
           "pattern": "يُفَعْلِي",
           "person": "3. şahıs, müzekker, tekil",
-          "irab": "Zamme ile merfû"
+          "irab": "Son yâ üzerinde takdir edilen zamme ile merfûdur."
         }
       }
     },
@@ -179,7 +179,7 @@
           "bab": "Mülhak rubâî 6. bab",
           "conjugation": "Fiil-i muzâri, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "irab": "Zamme ile merfû",
+          "irab": "Son yâ üzerinde takdir edilen zamme ile merfûdur.",
           "baseForm": "سَلْقَى يُسَلْقِي"
         }
       }
@@ -287,7 +287,7 @@
         "fields": {
           "root": "م ض ي",
           "wordForm": "Müfred, müzekker, muzaf",
-          "pronoun": "هُ: altıncı baba döner.",
+          "pronoun": "هِ: altıncı baba döner.",
           "role": "يَكُونَ fiilinin ismi",
           "irab": "Takdiren merfû"
         }
@@ -351,7 +351,7 @@
           "root": "ز ي د",
           "derivedFrom": "زَادَ يَزِيدُ",
           "pattern": "فِعَالَة",
-          "wordForm": "Müfred, nekre, muzaf",
+          "wordForm": "Müfred, muzaf",
           "role": "Mecrûr isim",
           "irab": "Kesra ile mecrûr"
         }
@@ -396,7 +396,7 @@
           "role": "فِي harfiyle mecrûr",
           "root": "أ خ ر",
           "wordForm": "Müfred, müzekker, muzaf",
-          "pronoun": "هُ: fiile döner.",
+          "pronoun": "هِ: fiile döner.",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -498,7 +498,6 @@
         "fields": {
           "role": "Fâil",
           "wordForm": "Müfred, müzekker, marife",
-          "syntax": "Fâil",
           "irab": "Zamme ile merfû"
         }
       }
@@ -697,7 +696,7 @@
           "meaning": "Aynı hükümde birleşme",
           "derivedFrom": "اِتَّحَدَ يَتَّحِدُ",
           "pattern": "اِفْتِعَال",
-          "wordForm": "Müfred, nekre, muzaf",
+          "wordForm": "Müfred, muzaf",
           "role": "Haber",
           "irab": "Zamme ile merfû"
         }

@@ -157,7 +157,7 @@
           "root": "ع ل م",
           "pattern": "فَعَالَة",
           "wordForm": "Müfred, muzaf ve merfû",
-          "pronoun": "هُ: birinci babına döner.",
+          "pronoun": "هُ: birinci baba döner.",
           "meaning": "Babı diğer bablardan ayıran lafzî özellik"
         }
       }
@@ -406,7 +406,7 @@
         "fields": {
           "role": "حَرْفٍ kelimesinin sıfatı",
           "wordForm": "Müfred, gayri munsarıf sıfat",
-          "irab": "Fetha ile mecrûr"
+          "irab": "Gayr-i munsarıf sıfat olduğu için kesra yerine fetha ile mecrûrdur."
         }
       }
     },
@@ -511,7 +511,7 @@
           "root": "ب ن ي",
           "derivedFrom": "بَنَى يَبْنِي",
           "pattern": "فِعَال",
-          "pronoun": "هُ: birinci babına döner.",
+          "pronoun": "هُ: birinci baba döner.",
           "irab": "Zamme ile merfû"
         }
       }

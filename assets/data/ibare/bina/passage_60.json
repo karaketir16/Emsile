@@ -662,9 +662,9 @@
           "hiddenPronoun": "هُوَ",
           "root": "م د د",
           "bab": "Sülâsî mücerred 1. bab",
-          "pattern": "يَفْعُلُ (aslı يَمْدُدْ)",
+          "pattern": "يَفْعُلْ (idğamdan önce يَمْدُدْ)",
           "transitivity": "Müteaddi",
-          "irab": "Cezm alameti fetha ile geçiştir (idğamlı)."
+          "irab": "لَمْ ile meczûmdur. Cezm alâmeti takdir edilen sükûndur. Son dâl iki sâkin yan yana gelmesin diye burada fetha ile okunur."
         }
       }
     },
@@ -1031,10 +1031,10 @@
       "analysis": {
         "kind": "Masdar + zamir",
         "fields": {
-          "structure": "سُكُون ismi ile هَا zamirinin birleşimidir.",
+          "structure": "سُكُونِ ismi ile هَا zamirinin birleşimidir.",
           "pronoun": "هَا: 3. şahıs, müennes, tekil",
           "referent": "الدَّال",
-          "role": "كَوْنِ kelimesinin ismi (muzafun ileyhi)",
+          "role": "كَوْنِ masdarına muzafun ileyh, هَا zamirine muzaftır.",
           "irab": "Kesra ile mecrurdur."
         }
       }
@@ -1114,7 +1114,7 @@
         "fields": {
           "wordForm": "Sıra sayısı, müennes, marife",
           "role": "الدَّالُ kelimesinin sıfatı",
-          "irab": "Zamme ile merfû"
+          "irab": "Elif-i maksûre üzerinde takdir edilen zamme ile merfûdur."
         }
       }
     },
@@ -1175,9 +1175,9 @@
           "hiddenPronoun": "هُوَ",
           "root": "م د د",
           "bab": "Sülâsî mücerred 1. bab",
-          "pattern": "يَفْعُلُ",
+          "pattern": "يَفْعُلْ (idğamdan önce يَمْدُدْ)",
           "transitivity": "Müteaddi",
-          "irab": "Cezm alameti fetha ile geçiştir."
+          "irab": "لَمْ ile meczûmdur. Cezm alâmeti takdir edilen sükûndur. Son dâl iki sâkin yan yana gelmesin diye burada fetha ile okunur."
         }
       }
     },

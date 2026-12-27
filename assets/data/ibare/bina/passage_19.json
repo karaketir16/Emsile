@@ -24,7 +24,10 @@
           "pattern": "فِعَال",
           "pronoun": "هُ: tef‘îl babına döner.",
           "irab": "Zamme ile merfû",
-          "meaning": "Babın hangi işlev için kullanıldığı"
+          "meaning": "Babın hangi işlev için kullanıldığı",
+          "role": "Mübtedâ",
+          "wordForm": "Müfred ve muzaf",
+          "construction": "هُ zamiri muzafun ileyhtir."
         }
       }
     },
@@ -56,7 +59,8 @@
         "fields": {
           "pronoun": "هُوَ: o (teksir)",
           "role": "Mübteda",
-          "structure": "وَ atıf, هُوَ ise munfasıl zamirdir."
+          "structure": "وَ atıf, هُوَ ise munfasıl zamirdir.",
+          "irab": "هُوَ zamiri mahallen merfûdur."
         }
       }
     },
@@ -85,7 +89,8 @@
           "person": "3. şahıs, müzekker, tekil",
           "hiddenPronoun": "هُوَ",
           "root": "ك و ن",
-          "baseForm": "كَانَ يَكُونُ"
+          "baseForm": "كَانَ يَكُونُ",
+          "irab": "Zamme ile merfû"
         }
       }
     },
@@ -193,16 +198,9 @@
       "gloss": "Ve bazen",
       "analysis": {
         "kind": "Bağlaç + harf",
-        "details": [
-          {
-            "label": "قَدْ",
-            "value": "Burada söz konusu kullanımın bazen görüldüğünü bildirir."
-          }
-        ],
         "fields": {
-          "structure": "وَ atıf harfidir. قَدْ burada muzâri fiille “bazen” anlamı verir (taklîl).",
-          "meaning": "Ve bazen, bazen de",
-          "effect": "Muzâri fiilin i‘râbını değiştirmez."
+          "structure": "وَ atıf harfidir. قَدْ burada muzâri fiille “bazen” anlamı verir.",
+          "effect": "Muzâri fiilin i‘rabını değiştirmez."
         }
       }
     },
@@ -218,7 +216,8 @@
           "person": "3. şahıs, müzekker, tekil",
           "hiddenPronoun": "هُوَ",
           "root": "ك و ن",
-          "baseForm": "كَانَ يَكُونُ"
+          "baseForm": "كَانَ يَكُونُ",
+          "irab": "Zamme ile merfû"
         }
       }
     },
@@ -317,16 +316,9 @@
       "gloss": "Ve bazen",
       "analysis": {
         "kind": "Bağlaç + harf",
-        "details": [
-          {
-            "label": "قَدْ",
-            "value": "Burada söz konusu kullanımın bazen görüldüğünü bildirir."
-          }
-        ],
         "fields": {
-          "structure": "وَ atıf harfidir. قَدْ burada muzâri fiille “bazen” anlamı verir (taklîl).",
-          "meaning": "Ve bazen, bazen de",
-          "effect": "Muzâri fiilin i‘râbını değiştirmez."
+          "structure": "وَ atıf harfidir. قَدْ burada muzâri fiille “bazen” anlamı verir.",
+          "effect": "Muzâri fiilin i‘rabını değiştirmez."
         }
       }
     },
@@ -342,7 +334,8 @@
           "person": "3. şahıs, müzekker, tekil",
           "root": "ك و ن",
           "hiddenPronoun": "هُوَ",
-          "baseForm": "كَانَ يَكُونُ"
+          "baseForm": "كَانَ يَكُونُ",
+          "irab": "Zamme ile merfû"
         }
       }
     },

@@ -91,7 +91,11 @@
           "pattern": "مَفْعُول",
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Bu vezne oturan örnek fiil",
-          "pronoun": "هُ: mezîd bir harfli birinci baba döner."
+          "pronoun": "هُ: mezîd bir harfli birinci baba döner.",
+          "role": "Mübtedâ",
+          "wordForm": "Müfred ve muzaf",
+          "irab": "Zamme ile merfû",
+          "construction": "هُ zamiri muzafun ileyhtir."
         }
       }
     },
@@ -155,9 +159,12 @@
         "fields": {
           "root": "ع ل م",
           "pattern": "فَعَالَة",
-          "wordForm": "Müfred, muzaf ve merfû",
+          "wordForm": "Müfred ve muzaf",
           "pronoun": "هُ: if‘âl babına döner.",
-          "meaning": "Babı diğer bablardan ayıran lafzî özellik"
+          "meaning": "Babı diğer bablardan ayıran lafzî özellik",
+          "role": "Mübtedâ",
+          "irab": "Zamme ile merfû",
+          "construction": "هُ zamiri muzafun ileyhtir."
         }
       }
     },
@@ -190,7 +197,7 @@
         "fields": {
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil",
-          "nasb": "أَنْ sebebiyle mansub",
+          "nasb": "أَنْ sebebiyle fetha ile mansub",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ"
         },
@@ -213,8 +220,9 @@
           "root": "م ض ي",
           "morphology": "Fiil-i mâzi adı",
           "role": "يَكُونَ fiilinin ismi",
-          "pronoun": "هُ: bu baba giren fiile döner.",
-          "irab": "Zamme takdir edilerek merfû"
+          "pronoun": "هِ: bu baba giren fiile döner.",
+          "irab": "Zamme takdir edilerek merfû",
+          "construction": "İsim muzaf, bitişik zamir muzafun ileyhtir."
         }
       }
     },
@@ -240,10 +248,10 @@
         "kind": "Sayı",
         "fields": {
           "numberType": "Aded",
-          "role": "أَحْرُفٍ kelimesinin sayı unsuru",
+          "role": "عَلَى ile mecrûr olan sayı",
           "irab": "Kesra ile mecrûr",
           "root": "ر ب ع",
-          "wordForm": "Müfred, müzekker ve muzaf"
+          "wordForm": "Müfred, müennes ve muzaf"
         }
       }
     },
@@ -256,10 +264,10 @@
         "kind": "İsim",
         "fields": {
           "singular": "حَرْف",
-          "role": "Sayılan unsur",
+          "role": "Muzafun ileyh (sayılan isim)",
           "irab": "Kesra ile mecrûr",
           "root": "ح ر ف",
-          "wordForm": "Cemi, nekire"
+          "wordForm": "Cem-i mükesser ve nekre"
         }
       }
     },
@@ -274,8 +282,9 @@
           "root": "ز ي د",
           "pattern": "فِعَالَة",
           "morphology": "Masdar",
-          "meaning": "Asıl harflere eklenen harf",
-          "irab": "Kesra ile mecrûr"
+          "meaning": "Harf ekleme",
+          "irab": "Kesra ile mecrûr",
+          "construction": "زِيَادَةِ kelimesi sonraki isme muzaftır."
         }
       }
     },
@@ -317,8 +326,9 @@
         "fields": {
           "root": "أ و ل",
           "role": "فِي harfiyle mecrûr",
-          "pronoun": "هُ: mâzi fiile döner.",
-          "irab": "Kesra ile mecrûr"
+          "pronoun": "هِ: mâzi fiile döner.",
+          "irab": "Kesra ile mecrûr",
+          "construction": "İsim muzaf, bitişik zamir muzafun ileyhtir."
         }
       }
     }

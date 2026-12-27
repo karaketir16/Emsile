@@ -69,10 +69,10 @@
         "fields": {
           "numberType": "Aded",
           "root": "س د س",
-          "wordForm": "Müfred, müzekker (lafzen müennes), nekre",
+          "wordForm": "Müfred, lafzen müennes, nekre",
           "role": "Mübtedâ",
           "irab": "Zamme ile merfû",
-          "meaning": "Altı adet"
+          "meaning": "Altı bab. Sayılan بَابٌ müzekker olduğu için sayı müennes biçimde gelir."
         }
       }
     },
@@ -104,7 +104,7 @@
           "derivedFrom": "أَلْحَقَ يُلْحِقُ",
           "pattern": "مُفْعَل",
           "morphology": "İsm-i mef‘ûl",
-          "wordForm": "Müfred, nekre, muzaf",
+          "wordForm": "Müfred, muzaf",
           "role": "Mecrûr isim",
           "irab": "Kesra ile mecrûr"
         }

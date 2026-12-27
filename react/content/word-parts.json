@@ -1,0 +1,6972 @@
+{
+  "p1_t1": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Ardından gelen ismi mecrûr yapar."
+    },
+    {
+      "arabic": "سْمِ",
+      "label": "İsim",
+      "explanation": "Bu isme ayrı başlarken اِسْمِ okunur. Bâya bağlanınca baştaki hemze okunmaz. Besmelede elif yazılmaz. İsim mecrûrdur ve muzaf olduğu için tenvin almaz."
+    }
+  ],
+  "p2_t6": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "ثَلَاثُونَ",
+      "label": "Sayı",
+      "explanation": "Otuz demektir. Önceki beş ile birlikte otuz beşi bildirir."
+    }
+  ],
+  "p2_t9": [
+    {
+      "arabic": "مِنْ",
+      "label": "Harf-i cer",
+      "explanation": "“İçinden” anlamı verir."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "“Onlardan” denilen grubu gösterir. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p2_t10": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لثُّلَاثِيِّ",
+      "label": "Nisbet ismi",
+      "explanation": "Üç kök harfi bulunan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p3_t5": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p3_t8": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p3_t12": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p3_t15": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مَضْمُومًا",
+      "label": "İsm-i mef‘ûl",
+      "explanation": "Dammeli demektir. Önceki mansub habere atfedilir."
+    }
+  ],
+  "p4_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p4_t2": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p4_t4": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p4_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p5_t5": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p5_t8": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p5_t12": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p5_t15": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مَكْسُورًا",
+      "label": "İsm-i mef‘ûl",
+      "explanation": "Kesreli demektir. Önceki mansub habere atfedilir."
+    }
+  ],
+  "p6_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p6_t3": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p6_t5": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p6_t13": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p7_t5": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p7_t8": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p7_t12": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p7_t16": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْمُضَارِعِ",
+      "label": "İsim",
+      "explanation": "Muzâriyi bildirir. Önceki mecrûr isme atfedildiği için sonu kesrelidir."
+    }
+  ],
+  "p7_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "شَرْطِ",
+      "label": "İsim",
+      "explanation": "“Şart” demektir. Ardından hangi şartın arandığı açıklanır."
+    }
+  ],
+  "p7_t21": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p7_t23": [
+    {
+      "arabic": "لَامُ",
+      "label": "Muzaf",
+      "explanation": "Lâm, fiilin üçüncü kök harfini temsil eder."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p7_t28": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هِيَ",
+      "label": "Ayrı zamir",
+      "explanation": "Müennes tekil zamir burada harfler topluluğuna döner. Türkçede “onlar” denir."
+    }
+  ],
+  "p7_t31": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْخَاءُ",
+      "label": "Harf adı",
+      "explanation": "خ harfinin adıdır. Bu konumda merfûdur."
+    }
+  ],
+  "p7_t32": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنُ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda merfûdur."
+    }
+  ],
+  "p7_t33": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْغَيْنُ",
+      "label": "Harf adı",
+      "explanation": "غ harfinin adıdır. Bu konumda merfûdur."
+    }
+  ],
+  "p7_t34": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْهَاءُ",
+      "label": "Harf adı",
+      "explanation": "ه harfinin adıdır. Bu konumda merfûdur."
+    }
+  ],
+  "p7_t35": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْهَمْزَةُ",
+      "label": "Harf adı",
+      "explanation": "ء harfinin adıdır. Bu konumda merfûdur."
+    }
+  ],
+  "p8_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p8_t3": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p8_t5": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p8_t13": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p9_t5": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p9_t8": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p9_t12": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p9_t16": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مَفْتُوحًا",
+      "label": "İsm-i mef‘ûl",
+      "explanation": "Fethalı demektir. Önceki mansub habere atfedilir."
+    }
+  ],
+  "p10_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p10_t3": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p10_t5": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p10_t14": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p11_t5": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p11_t8": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p11_t12": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p11_t16": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْمُضَارِعِ",
+      "label": "İsim",
+      "explanation": "Muzâriyi bildirir. Önceki mecrûr isme atfedildiği için sonu kesrelidir."
+    }
+  ],
+  "p11_t17": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p13_t5": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p13_t8": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p13_t12": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p13_t16": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْمُضَارِعِ",
+      "label": "İsim",
+      "explanation": "Muzâriyi bildirir. Önceki mecrûr isme atfedildiği için sonu kesrelidir."
+    }
+  ],
+  "p14_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p14_t3": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p14_t5": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p14_t15": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p15_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اثْنَا",
+      "label": "Sayı",
+      "explanation": "İkiyi bildirir. Sonraki عَشَرَ ile birlikte “on iki” diye okunur."
+    }
+  ],
+  "p15_t4": [
+    {
+      "arabic": "مِنْ",
+      "label": "Harf-i cer",
+      "explanation": "“İçinden” anlamı verir."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "“Onlardan” denilen grubu gösterir. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p15_t5": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مَا",
+      "label": "İsm-i mevsûl",
+      "explanation": "Ardından gelen cümle “hangi şey” kastedildiğini açıklar. Burada mahallen mecrûrdur."
+    }
+  ],
+  "p15_t9": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p15_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "حَرْفٍ",
+      "label": "İsim",
+      "explanation": "“Bir harf” anlamındadır. Sonundaki iki kesreye dikkat et."
+    }
+  ],
+  "p15_t19": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p15_t22": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "“İçinde” anlamı verir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p15_t27": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p16_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p16_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p16_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p16_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p16_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p17_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p17_t2": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p17_t4": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p17_t13": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p18_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p18_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p18_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p18_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p18_t22": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنِ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p18_t26": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p19_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p19_t2": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّكْثِيرِ",
+      "label": "Masdar",
+      "explanation": "Eylem, fâil veya nesne bakımından çokluk bildirir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p19_t3": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p19_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p19_t19": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p20_t6": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "فِعَالًا",
+      "label": "Masdar vezni",
+      "explanation": "Aynı babın bir başka masdar kalıbıdır. Başındaki vâv kalıba dahil edilmez."
+    }
+  ],
+  "p20_t7": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "فِيعَالًا",
+      "label": "Masdar vezni",
+      "explanation": "Aynı babın bir başka masdar kalıbıdır. Başındaki vâv kalıba dahil edilmez."
+    }
+  ],
+  "p20_t8": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p20_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قِتَالًا",
+      "label": "Masdar",
+      "explanation": "قَاتَلَ fiilinin masdarlarından biridir. Vâv bu masdarı önceki masdara bağlar."
+    }
+  ],
+  "p20_t13": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قِيتَالًا",
+      "label": "Masdar",
+      "explanation": "قَاتَلَ fiilinin masdarlarından biridir. Vâv bu masdarı önceki masdara bağlar."
+    }
+  ],
+  "p20_t14": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p20_t17": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p20_t21": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p20_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنِ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p21_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p21_t2": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لْمُشَارَكَةِ",
+      "label": "Masdar",
+      "explanation": "Bir işe birden fazla kişinin katıldığını bildirir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p21_t6": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p21_t8": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لْوَاحِدِ",
+      "label": "İsim",
+      "explanation": "Burada bir kişinin yaptığı işi anlatır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p21_t17": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p21_t20": [
+    {
+      "arabic": "قَاتَلَ",
+      "label": "Mâzi fiil",
+      "explanation": "Bu cümlede beddua anlamı taşır. Fâil sonra gelen Allah lafzıdır."
+    },
+    {
+      "arabic": "هُمُ",
+      "label": "Mef‘ûl zamiri",
+      "explanation": "“Onları” anlamı taşır. هُمْ zamirinin mîmi sonraki kelimeye bağlanırken damme ile okunur."
+    }
+  ],
+  "p22_t3": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p22_t6": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "“İçinde” anlamı verir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p22_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p23_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p23_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p23_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p23_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p23_t19": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "النُّونِ",
+      "label": "Harf adı",
+      "explanation": "ن harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p23_t21": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p23_t22": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p23_t23": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لْمُطَاوَعَةِ",
+      "label": "Masdar",
+      "explanation": "Önceki eylemin etkisinin nesnede ortaya çıkmasını anlatır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p23_t25": [
+    {
+      "arabic": "كَسَرْ",
+      "label": "Mâzi fiil",
+      "explanation": "كَسَرَ “kırdı” demektir. Fâil zamiri eklenince fiilin son harfi sâkin olur."
+    },
+    {
+      "arabic": "تُ",
+      "label": "Fâil zamiri",
+      "explanation": "Fiili yapan kişi konuşandır. “Ben” anlamındaki bitişik zamir mahallen merfûdur."
+    }
+  ],
+  "p23_t27": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Sonraki olayın ilk olayın ardından gerçekleştiğini bildirir."
+    },
+    {
+      "arabic": "انْكَسَرَ",
+      "label": "Mâzi fiil",
+      "explanation": "Kırıldı. Önceki kırma işinin camdaki sonucunu bildirir."
+    }
+  ],
+  "p23_t30": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Önceki örneğin gerekçesini açıklamaya geçer."
+    },
+    {
+      "arabic": "إِنَّ",
+      "label": "Nâsih harf",
+      "explanation": "Anlamı pekiştirir. İsmini nasb, haberini ref eder."
+    }
+  ],
+  "p24_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p24_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p24_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p24_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p24_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p24_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "التَّاءِ",
+      "label": "Harf adı",
+      "explanation": "ت harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p24_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنِ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p24_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p24_t26": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لْمُطَاوَعَةِ",
+      "label": "Masdar",
+      "explanation": "Önceki eylemin etkisinin nesnede ortaya çıkmasını anlatır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p24_t29": [
+    {
+      "arabic": "جَمَعْ",
+      "label": "Mâzi fiil",
+      "explanation": "جَمَعَ “topladı” demektir. Fâil zamiri eklenince fiilin son harfi sâkin olur."
+    },
+    {
+      "arabic": "تُ",
+      "label": "Fâil zamiri",
+      "explanation": "Fiili yapan kişi konuşandır. “Ben” anlamındaki bitişik zamir mahallen merfûdur."
+    }
+  ],
+  "p24_t31": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Sonraki olayın ilk olayın ardından gerçekleştiğini bildirir."
+    },
+    {
+      "arabic": "اجْتَمَعَ",
+      "label": "Mâzi fiil",
+      "explanation": "Toplandı. Önceki toplama işinin sonucunu bildirir."
+    }
+  ],
+  "p25_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p25_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p25_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p25_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p25_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p25_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "حَرْفٍ",
+      "label": "İsim",
+      "explanation": "Bir harf demektir. Önceki mecrûr isme atfedilir."
+    }
+  ],
+  "p25_t26": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p25_t28": [
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” demektir. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimine gönderme yapar. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p25_t29": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p25_t30": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مُبَالَغَةِ",
+      "label": "Masdar",
+      "explanation": "Anlamı kuvvetlendirmeyi bildirir. Ardındaki kelimeye muzaftır."
+    }
+  ],
+  "p25_t32": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قِيلَ",
+      "label": "Meçhul mâzi",
+      "explanation": "“Denildi” anlamına gelir. Başka bir görüşü aktarır."
+    }
+  ],
+  "p25_t33": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لْأَلْوَانِ",
+      "label": "Çoğul isim",
+      "explanation": "“Renkler” demektir. Tekili لَوْنٌ kelimesidir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p25_t34": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعُيُوبِ",
+      "label": "İsim",
+      "explanation": "Kusurlar demektir. Önceki renkler kelimesine atfedildiği için mecrûrdur."
+    }
+  ],
+  "p25_t40": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p26_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p26_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p26_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p26_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p26_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p26_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "حَرْفٍ",
+      "label": "İsim",
+      "explanation": "Bir harf demektir. Önceki mecrûr isme atfedilir."
+    }
+  ],
+  "p26_t26": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p26_t29": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنِ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p26_t30": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p26_t31": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّكَلُّفِ",
+      "label": "Masdar",
+      "explanation": "Burada istenen şeyi adım adım elde etmeyi ifade eder. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p26_t33": [
+    {
+      "arabic": "تَعَلَّمْ",
+      "label": "Mâzi fiil",
+      "explanation": "تَعَلَّمَ “öğrendi” demektir. Fâil zamiri eklenince fiilin son harfi sâkin olur."
+    },
+    {
+      "arabic": "تُ",
+      "label": "Fâil zamiri",
+      "explanation": "Fiili yapan kişi konuşandır. “Ben” anlamındaki bitişik zamir mahallen merfûdur."
+    }
+  ],
+  "p27_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p27_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p27_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p27_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p27_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p27_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْأَلِفِ",
+      "label": "Harf adı",
+      "explanation": "ا harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p27_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنِ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p27_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p27_t26": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لْمُشَارَكَةِ",
+      "label": "Masdar",
+      "explanation": "Bir işe birden fazla kişinin katıldığını bildirir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p27_t29": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Sayıdan sonra artışı bildiren sözü bağlar."
+    },
+    {
+      "arabic": "صَاعِدًا",
+      "label": "İsm-i fâil",
+      "explanation": "“Yukarı doğru” anlamındadır. Önceki sayıyla birlikte “ve daha fazla” diye çevrilir."
+    }
+  ],
+  "p27_t39": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p27_t43": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Sayıdan sonra artışı bildiren sözü bağlar."
+    },
+    {
+      "arabic": "صَاعِدًا",
+      "label": "İsm-i fâil",
+      "explanation": "“Yukarı doğru” anlamındadır. Önceki sayıyla birlikte “ve daha fazla” diye çevrilir."
+    }
+  ],
+  "p28_t3": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p28_t6": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "“İçinde” anlamı verir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p28_t11": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p29_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p29_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p29_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p29_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p29_t19": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "السِّينِ",
+      "label": "Harf adı",
+      "explanation": "س harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p29_t20": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "التَّاءِ",
+      "label": "Harf adı",
+      "explanation": "ت harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p29_t22": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p29_t23": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p29_t24": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p29_t26": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p29_t35": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p29_t40": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قِيلَ",
+      "label": "Meçhul mâzi",
+      "explanation": "“Denildi” anlamına gelir. Başka bir görüşü aktarır."
+    }
+  ],
+  "p29_t41": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "طَلَبِ",
+      "label": "Masdar",
+      "explanation": "“İsteme” anlamındadır. Ardından gelen isim neyin istendiğini belirtir."
+    }
+  ],
+  "p30_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p30_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p30_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p30_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p30_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p30_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "حَرْفٍ",
+      "label": "İsim",
+      "explanation": "Bir harf demektir. Önceki mecrûr isme atfedilir."
+    }
+  ],
+  "p30_t26": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p30_t27": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْوَاوِ",
+      "label": "Harf adı",
+      "explanation": "و harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p30_t30": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّامِ",
+      "label": "Harf adı",
+      "explanation": "ل harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p30_t31": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p30_t32": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مُبَالَغَةِ",
+      "label": "Masdar",
+      "explanation": "Anlamı kuvvetlendirmeyi bildirir. Ardındaki kelimeye muzaftır."
+    }
+  ],
+  "p30_t34": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Gerekçe bildirir. Sonraki yapıyla birlikte “çünkü” anlamı verir."
+    },
+    {
+      "arabic": "أَنَّ",
+      "label": "Nâsih harf",
+      "explanation": "İsmini nasb, haberini ref eder."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Burada أَنَّ harfinin ismidir. Mahallen mansubdur."
+    }
+  ],
+  "p30_t45": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p31_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p31_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p31_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p31_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p31_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p31_t21": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Bu okuyuşta ikil ismi cer eder."
+    },
+    {
+      "arabic": "وَاوَيْنِ",
+      "label": "İkil isim",
+      "explanation": "İki vâv harfini gösterir. İkil olduğu için yâ ile mecrûrdur."
+    }
+  ],
+  "p31_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّامِ",
+      "label": "Harf adı",
+      "explanation": "ل harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p31_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p31_t27": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مُبَالَغَةِ",
+      "label": "Masdar",
+      "explanation": "Anlamı kuvvetlendirmeyi bildirir. Ardındaki kelimeye muzaftır."
+    }
+  ],
+  "p31_t29": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Gerekçe bildirir. Sonraki yapıyla birlikte “çünkü” anlamı verir."
+    },
+    {
+      "arabic": "أَنَّ",
+      "label": "Nâsih harf",
+      "explanation": "İsmini nasb, haberini ref eder."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Burada أَنَّ harfinin ismidir. Mahallen mansubdur."
+    }
+  ],
+  "p31_t36": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "سُرْعَةٍ",
+      "label": "İsim",
+      "explanation": "“Hız” demektir. Bâ ile birlikte “hızla” anlamını verir."
+    }
+  ],
+  "p31_t37": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p31_t43": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p32_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p32_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p32_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p32_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p32_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p32_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْأَلِفِ",
+      "label": "Harf adı",
+      "explanation": "ا harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p32_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّامِ",
+      "label": "Harf adı",
+      "explanation": "ل harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p32_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "حَرْفٍ",
+      "label": "İsim",
+      "explanation": "Bir harf demektir. Önceki mecrûr isme atfedilir."
+    }
+  ],
+  "p32_t30": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p32_t32": [
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” demektir. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimine gönderme yapar. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p32_t33": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p32_t34": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مُبَالَغَةِ",
+      "label": "Masdar",
+      "explanation": "Anlamı kuvvetlendirmeyi bildirir. Ardındaki kelimeye muzaftır."
+    }
+  ],
+  "p32_t36": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "لَكِنَّ",
+      "label": "Nâsih harf",
+      "explanation": "“Ancak” anlamı taşır. İsmini nasb, haberini ref eder."
+    }
+  ],
+  "p32_t43": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Gerekçe bildirir. Sonraki yapıyla birlikte “çünkü” anlamı verir."
+    },
+    {
+      "arabic": "أَنَّ",
+      "label": "Nâsih harf",
+      "explanation": "İsmini nasb, haberini ref eder."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Burada أَنَّ harfinin ismidir. Mahallen mansubdur."
+    }
+  ],
+  "p32_t49": [
+    {
+      "arabic": "لَ",
+      "label": "Harf-i cer",
+      "explanation": "Burada sahiplik bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zeyd’e döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p32_t53": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p32_t60": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p32_t65": [
+    {
+      "arabic": "لَ",
+      "label": "Harf-i cer",
+      "explanation": "Burada sahiplik bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zeyd’e döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p33_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "وَاحِدٌ",
+      "label": "Sayı",
+      "explanation": "Bir demektir. İlk vâv bağlaç, bu kelimedeki vâv ise kök harfidir."
+    }
+  ],
+  "p33_t2": [
+    {
+      "arabic": "مِنْ",
+      "label": "Harf-i cer",
+      "explanation": "“İçinden” anlamı verir."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "“Onlardan” denilen grubu gösterir. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p33_t3": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لرُّبَاعِيِّ",
+      "label": "Nisbet ismi",
+      "explanation": "Dört kök harfi bulunan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p33_t5": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p34_t7": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "فِعْلَالًا",
+      "label": "Masdar vezni",
+      "explanation": "Aynı babın bir başka masdar kalıbıdır. Başındaki vâv kalıba dahil edilmez."
+    }
+  ],
+  "p34_t8": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p34_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "دِحْرَاجًا",
+      "label": "Masdar",
+      "explanation": "دَحْرَجَ fiilinin masdarlarından biridir. Vâv bu masdarı önceki masdara bağlar."
+    }
+  ],
+  "p34_t13": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p34_t16": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p34_t20": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "Ardından gelen masdar anlamındaki yapıyı cer eder."
+    },
+    {
+      "arabic": "أَنْ",
+      "label": "Masdar harfi",
+      "explanation": "Sonraki muzâri fiili nasb eder ve fiille birlikte masdar anlamı verir."
+    }
+  ],
+  "p34_t23": [
+    {
+      "arabic": "حُرُوفِ",
+      "label": "Muzaf",
+      "explanation": "“Harfler” demektir. Tekili حَرْفٌ kelimesidir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Harflerin ait olduğu fiili gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p34_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p34_t26": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p34_t28": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَدْ",
+      "label": "Edat",
+      "explanation": "Burada muzâri fiilden önce gelir. “Bazen” anlamı katar."
+    }
+  ],
+  "p34_t37": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مِثَالُ",
+      "label": "İsim",
+      "explanation": "“Örnek” anlamındadır. Ardından gelen isimle izafet kurar."
+    }
+  ],
+  "p35_t4": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "سِتَّةٌ",
+      "label": "Sayı",
+      "explanation": "Altı demektir. Rubâîye mülhak babların sayısını gösterir."
+    }
+  ],
+  "p35_t5": [
+    {
+      "arabic": "مِنْ",
+      "label": "Harf-i cer",
+      "explanation": "“İçinden” anlamı verir."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "“Onlardan” denilen grubu gösterir. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p35_t6": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مُلْحَقِ",
+      "label": "İsm-i mef‘ûl",
+      "explanation": "Başka bir kalıba uydurulan fiili belirtir."
+    }
+  ],
+  "p35_t8": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p35_t9": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Burada “-e, -a” anlamı verir."
+    },
+    {
+      "arabic": "هَذِهِ",
+      "label": "İşaret ismi",
+      "explanation": "“Bu” anlamındadır. İşaret edilen grup ardından söylenir. Mahallen mecrûrdur."
+    }
+  ],
+  "p36_t6": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "فِيعَالًا",
+      "label": "Masdar vezni",
+      "explanation": "Aynı babın bir başka masdar kalıbıdır. Başındaki vâv kalıba dahil edilmez."
+    }
+  ],
+  "p36_t7": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p36_t11": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "حِيقَالًا",
+      "label": "Masdar",
+      "explanation": "حَوْقَلَ fiilinin masdarlarından biridir. Vâv bu masdarı önceki masdara bağlar."
+    }
+  ],
+  "p36_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p36_t15": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p36_t19": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p36_t23": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنِ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p36_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p36_t25": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لَّازِمِ",
+      "label": "İsm-i fâil",
+      "explanation": "Doğrudan nesne almayan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p37_t6": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "فِيعَالًا",
+      "label": "Masdar vezni",
+      "explanation": "Aynı babın bir başka masdar kalıbıdır. Başındaki vâv kalıba dahil edilmez."
+    }
+  ],
+  "p37_t7": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p37_t11": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِيطَارًا",
+      "label": "Masdar",
+      "explanation": "بَيْطَرَ fiilinin masdarlarından biridir. Vâv bu masdarı önceki masdara bağlar."
+    }
+  ],
+  "p37_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p37_t15": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p37_t19": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p37_t23": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنِ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p37_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p37_t25": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p37_t32": [
+    {
+      "arabic": "شَقَّ",
+      "label": "Mâzi fiil",
+      "explanation": "“Yardı” demektir. Yaran kişi önceki cümledeki Zeyd’dir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Mef‘ûl zamiri",
+      "explanation": "“Onu” anlamındadır. Kaleme döner ve mahallen mansubdur."
+    }
+  ],
+  "p38_t6": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "فِعْوَالًا",
+      "label": "Masdar vezni",
+      "explanation": "Aynı babın bir başka masdar kalıbıdır. Başındaki vâv kalıba dahil edilmez."
+    }
+  ],
+  "p38_t7": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p38_t11": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "جِهْوَارًا",
+      "label": "Masdar",
+      "explanation": "جَهْوَرَ fiilinin masdarlarından biridir. Vâv bu masdarı önceki masdara bağlar."
+    }
+  ],
+  "p38_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p38_t15": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p38_t19": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p38_t23": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّامِ",
+      "label": "Harf adı",
+      "explanation": "ل harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p38_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p38_t26": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p39_t6": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "فِعْيَالًا",
+      "label": "Masdar vezni",
+      "explanation": "Aynı babın bir başka masdar kalıbıdır. Başındaki vâv kalıba dahil edilmez."
+    }
+  ],
+  "p39_t7": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p39_t11": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عِثْيَارًا",
+      "label": "Masdar",
+      "explanation": "عَثْيَرَ fiilinin masdarlarından biridir. Vâv bu masdarı önceki masdara bağlar."
+    }
+  ],
+  "p39_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p39_t15": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p39_t19": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p39_t23": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّامِ",
+      "label": "Harf adı",
+      "explanation": "ل harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p39_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p39_t25": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لَّازِمِ",
+      "label": "İsm-i fâil",
+      "explanation": "Doğrudan nesne almayan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p40_t6": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "فِعْلَالًا",
+      "label": "Masdar vezni",
+      "explanation": "Aynı babın bir başka masdar kalıbıdır. Başındaki vâv kalıba dahil edilmez."
+    }
+  ],
+  "p40_t7": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p40_t11": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "جِلْبَابًا",
+      "label": "Masdar",
+      "explanation": "جَلْبَبَ fiilinin masdarlarından biridir. Vâv bu masdarı önceki masdara bağlar."
+    }
+  ],
+  "p40_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p40_t15": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p40_t19": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p40_t25": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p40_t27": [
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” demektir. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimine gönderme yapar. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p40_t28": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p40_t29": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لتَّعْدِيَةِ",
+      "label": "Masdar",
+      "explanation": "Geçişlilik anlamındadır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p41_t6": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "فَعْلَاءً",
+      "label": "Masdar vezni",
+      "explanation": "Aynı babın bir başka masdar kalıbıdır. Başındaki vâv kalıba dahil edilmez."
+    }
+  ],
+  "p41_t7": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p41_t11": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "سَلْقَاءً",
+      "label": "Masdar",
+      "explanation": "سَلْقَى fiilinin masdarlarından biridir. Vâv bu masdarı önceki masdara bağlar."
+    }
+  ],
+  "p41_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p41_t15": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p41_t19": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p41_t22": [
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” demektir. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimine gönderme yapar. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p41_t23": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p41_t24": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لَّازِمِ",
+      "label": "İsm-i fâil",
+      "explanation": "Doğrudan nesne almayan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p41_t32": [
+    {
+      "arabic": "قَفَا",
+      "label": "Muzaf",
+      "explanation": "“Ense” demektir. عَلَى ile birlikte sırtüstü yatış biçimini anlatır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zeyd’e döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p41_t33": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p41_t34": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Burada “-e, -a” anlamı verir."
+    },
+    {
+      "arabic": "هَذِهِ",
+      "label": "İşaret ismi",
+      "explanation": "“Bu” anlamındadır. İşaret edilen grup ardından söylenir. Mahallen mecrûrdur."
+    }
+  ],
+  "p41_t37": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "İsmi önceki söze bağlar ve mecrûr yapar."
+    },
+    {
+      "arabic": "الرُّبَاعِيِّ",
+      "label": "Nisbet ismi",
+      "explanation": "İlhâkta örnek alınan dört harfli grubu belirtir."
+    }
+  ],
+  "p41_t38": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "مَعْنَى",
+      "label": "İsim",
+      "explanation": "“Anlam” demektir. Sonraki isimle “ilhâkın anlamı” tamlamasını kurar."
+    }
+  ],
+  "p41_t44": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "Sonraki zamiri cer eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Önceki sözle bağlantı kurar. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p42_t4": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "ثَلَاثَةٌ",
+      "label": "Sayı",
+      "explanation": "Üç demektir. Rubâî mezîd babların sayısını gösterir."
+    }
+  ],
+  "p42_t5": [
+    {
+      "arabic": "مِنْ",
+      "label": "Harf-i cer",
+      "explanation": "“İçinden” anlamı verir."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "“Onlardan” denilen grubu gösterir. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p42_t6": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مَا",
+      "label": "İsm-i mevsûl",
+      "explanation": "Ardından gelen cümle “hangi şey” kastedildiğini açıklar. Burada mahallen mecrûrdur."
+    }
+  ],
+  "p42_t11": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p42_t16": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p42_t19": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "“İçinde” anlamı verir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p42_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p43_t2a": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "وَزْنُ",
+      "label": "Muzaf",
+      "explanation": "Vezin, fiilin kalıbını bildirir. İkinci vâv kökün ilk harfidir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Önceki pasajda sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p43_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p43_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p43_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p43_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p43_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p43_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p43_t22": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لْمُطَاوَعَةِ",
+      "label": "Masdar",
+      "explanation": "Önceki eylemin etkisinin nesnede ortaya çıkmasını anlatır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p43_t24": [
+    {
+      "arabic": "دَحْرَجْ",
+      "label": "Mâzi fiil",
+      "explanation": "دَحْرَجَ “yuvarladı” demektir. Fâil zamiri eklenince fiilin son harfi sâkin olur."
+    },
+    {
+      "arabic": "تُ",
+      "label": "Fâil zamiri",
+      "explanation": "Fiili yapan kişi konuşandır. “Ben” anlamındaki bitişik zamir mahallen merfûdur."
+    }
+  ],
+  "p43_t26": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Sonraki olayın ilk olayın ardından gerçekleştiğini bildirir."
+    },
+    {
+      "arabic": "تَدَحْرَجَ",
+      "label": "Mâzi fiil",
+      "explanation": "Yuvarlandı. Önceki yuvarlama işinin taştaki sonucunu bildirir."
+    }
+  ],
+  "p44_t3": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p44_t6": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "“İçinde” anlamı verir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p44_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p45_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p45_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p45_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p45_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p45_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p45_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "النُّونِ",
+      "label": "Harf adı",
+      "explanation": "ن harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p45_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّامِ",
+      "label": "Harf adı",
+      "explanation": "ل harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p45_t26": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p45_t27": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لْمُطَاوَعَةِ",
+      "label": "Masdar",
+      "explanation": "Önceki eylemin etkisinin nesnede ortaya çıkmasını anlatır. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p45_t30": [
+    {
+      "arabic": "حَرْجَمْ",
+      "label": "Mâzi fiil",
+      "explanation": "حَرْجَمَ “bir araya getirdi” demektir. Fâil zamiri eklenince fiilin son harfi sâkin olur."
+    },
+    {
+      "arabic": "تُ",
+      "label": "Fâil zamiri",
+      "explanation": "Fiili yapan kişi konuşandır. “Ben” anlamındaki bitişik zamir mahallen merfûdur."
+    }
+  ],
+  "p45_t32": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Sonraki olayın ilk olayın ardından gerçekleştiğini bildirir."
+    },
+    {
+      "arabic": "احْرَنْجَمَ",
+      "label": "Mâzi fiil",
+      "explanation": "Bir araya toplandı. Önceki toplama işinin sonucunu bildirir."
+    }
+  ],
+  "p46_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p46_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p46_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p46_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p46_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p46_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "حَرْفٍ",
+      "label": "İsim",
+      "explanation": "Bir harf demektir. Önceki mecrûr isme atfedilir."
+    }
+  ],
+  "p46_t28": [
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” demektir. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimine gönderme yapar. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p46_t29": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p46_t30": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مُبَالَغَةِ",
+      "label": "Masdar",
+      "explanation": "Anlamı kuvvetlendirmeyi bildirir. Ardındaki kelimeye muzaftır."
+    }
+  ],
+  "p46_t32": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Gerekçe bildirir. Sonraki yapıyla birlikte “çünkü” anlamı verir."
+    },
+    {
+      "arabic": "أَنَّ",
+      "label": "Nâsih harf",
+      "explanation": "İsmini nasb, haberini ref eder."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Burada أَنَّ harfinin ismidir. Mahallen mansubdur."
+    }
+  ],
+  "p46_t40": [
+    {
+      "arabic": "جِلْدِ",
+      "label": "Muzaf",
+      "explanation": "“Deri” anlamındadır. Burada üzerinde tüylerin bulunduğu teni anlatır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen adama döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p46_t43": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p46_t50": [
+    {
+      "arabic": "جِلْدِ",
+      "label": "Muzaf",
+      "explanation": "“Deri” anlamındadır. Burada üzerinde tüylerin bulunduğu teni anlatır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen adama döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p47_t4": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "خَمْسَةٌ",
+      "label": "Sayı",
+      "explanation": "Beş demektir. تَدَحْرَجَ kalıbına bağlanan babların sayısını gösterir."
+    }
+  ],
+  "p47_t5": [
+    {
+      "arabic": "مِنْ",
+      "label": "Harf-i cer",
+      "explanation": "“İçinden” anlamı verir."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "“Onlardan” denilen grubu gösterir. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p47_t6": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مُلْحَقِ",
+      "label": "İsm-i mef‘ûl",
+      "explanation": "Başka bir kalıba uydurulan fiili belirtir."
+    }
+  ],
+  "p48_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p48_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p48_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p48_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p48_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p48_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "حَرْفٍ",
+      "label": "İsim",
+      "explanation": "Bir harf demektir. Önceki mecrûr isme atfedilir."
+    }
+  ],
+  "p48_t26": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p48_t28": [
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” demektir. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimine gönderme yapar. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p48_t29": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p48_t30": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لَّازِمِ",
+      "label": "İsm-i fâil",
+      "explanation": "Doğrudan nesne almayan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p49_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p49_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p49_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p49_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p49_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p49_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْوَاوِ",
+      "label": "Harf adı",
+      "explanation": "و harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p49_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنِ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p49_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p49_t26": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لَّازِمِ",
+      "label": "İsm-i fâil",
+      "explanation": "Doğrudan nesne almayan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p50_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p50_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p50_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p50_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p50_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p50_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْيَاءِ",
+      "label": "Harf adı",
+      "explanation": "ي harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p50_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْعَيْنِ",
+      "label": "Harf adı",
+      "explanation": "ع harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p50_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p50_t26": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لَّازِمِ",
+      "label": "İsm-i fâil",
+      "explanation": "Doğrudan nesne almayan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p51_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p51_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p51_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p51_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p51_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p51_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْوَاوِ",
+      "label": "Harf adı",
+      "explanation": "و harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p51_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّامِ",
+      "label": "Harf adı",
+      "explanation": "ل harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p51_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p51_t26": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لَّازِمِ",
+      "label": "İsm-i fâil",
+      "explanation": "Doğrudan nesne almayan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p52_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p52_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p52_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p52_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p52_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p52_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْيَاءِ",
+      "label": "Harf adı",
+      "explanation": "ي harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p52_t23": [
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” demektir. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimine gönderme yapar. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p52_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p52_t25": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لَّازِمِ",
+      "label": "İsm-i fâil",
+      "explanation": "Doğrudan nesne almayan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p52_t32": [
+    {
+      "arabic": "قَفَا",
+      "label": "Muzaf",
+      "explanation": "“Ense” demektir. عَلَى ile birlikte sırtüstü yatış biçimini anlatır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zeyd’e döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p52_t40b": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p52_t47": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "تَكْرَارِ",
+      "label": "Masdar",
+      "explanation": "Bir harfin tekrarlanmasını ifade eder."
+    }
+  ],
+  "p52_t49": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "التَّاءُ",
+      "label": "Harf adı",
+      "explanation": "ت harfinin adıdır. Bu konumda merfûdur."
+    }
+  ],
+  "p52_t51": [
+    {
+      "arabic": "دَخَلَ",
+      "label": "Mâzi fiil",
+      "explanation": "“Girdi” demektir. Burada tâ harfinin fiile eklenmesini anlatır."
+    },
+    {
+      "arabic": "تْ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Bu tâ, fiilin müennes çekimini gösterir. Fâil zamiri görevi yoktur."
+    }
+  ],
+  "p52_t52": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مَعْنَى",
+      "label": "İsim",
+      "explanation": "“Anlam” demektir. Ardındaki masdar ile izafet kurar."
+    }
+  ],
+  "p52_t55": [
+    {
+      "arabic": "كَانَ",
+      "label": "Nâkıs fiil",
+      "explanation": "“Oldu” anlamı verir. Burada zamir tâ harfine döner."
+    },
+    {
+      "arabic": "تْ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Bu tâ, fiilin müennes çekimini gösterir. Fâil zamiri görevi yoktur."
+    }
+  ],
+  "p52_t58": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Gerekçe bildirir. Sonraki yapıyla birlikte “çünkü” anlamı verir."
+    },
+    {
+      "arabic": "أَنَّ",
+      "label": "Nâsih harf",
+      "explanation": "İsmini nasb, haberini ref eder."
+    }
+  ],
+  "p52_t67": [
+    {
+      "arabic": "وَسَطِ",
+      "label": "Muzaf",
+      "explanation": "“Orta” demektir. Baştaki vâv وَسَط kelimesinin kök harfidir."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "Önceki kelime ismine döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p52_t68": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” anlamındadır. Önceki “orta” kelimesine atfedilir."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "Önceki kelime ismine döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p52_t72": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "Sonraki zamiri cer eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Önceki sözle bağlantı kurar. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p53_t5": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اثْنَانِ",
+      "label": "Sayı",
+      "explanation": "İki demektir. Merfû olduğu için elifle yazılır."
+    }
+  ],
+  "p53_t6": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مُلْحَقِ",
+      "label": "İsm-i mef‘ûl",
+      "explanation": "Başka bir kalıba uydurulan fiili belirtir."
+    }
+  ],
+  "p54_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p54_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p54_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p54_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p54_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p54_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "النُّونِ",
+      "label": "Harf adı",
+      "explanation": "ن harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p54_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّامِ",
+      "label": "Harf adı",
+      "explanation": "ل harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p54_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "حَرْفٍ",
+      "label": "İsim",
+      "explanation": "Bir harf demektir. Önceki mecrûr isme atfedilir."
+    }
+  ],
+  "p54_t30": [
+    {
+      "arabic": "فِعْلِ",
+      "label": "Muzaf",
+      "explanation": "“Fiil” anlamındadır. İzafette kendisinden sonraki zamire bağlanır."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiilin kastedildiğini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p54_t32": [
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” demektir. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimine gönderme yapar. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p54_t33": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p54_t34": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "مُبَالَغَةِ",
+      "label": "Masdar",
+      "explanation": "Anlamı kuvvetlendirmeyi bildirir. Ardındaki kelimeye muzaftır."
+    }
+  ],
+  "p54_t36": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Gerekçe bildirir. Sonraki yapıyla birlikte “çünkü” anlamı verir."
+    },
+    {
+      "arabic": "أَنَّ",
+      "label": "Nâsih harf",
+      "explanation": "İsmini nasb, haberini ref eder."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Burada أَنَّ harfinin ismidir. Mahallen mansubdur."
+    }
+  ],
+  "p54_t42": [
+    {
+      "arabic": "صَدْرُ",
+      "label": "Muzaf",
+      "explanation": "“Göğüs” demektir. Fâil olduğu için merfûdur."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Örnekteki adama döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p54_t45": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p54_t50": [
+    {
+      "arabic": "صَدْرُ",
+      "label": "Muzaf",
+      "explanation": "“Göğüs” demektir. Fâil olduğu için merfûdur."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Örnekteki adama döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p54_t51": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "دَخَلَ",
+      "label": "Mâzi fiil",
+      "explanation": "Girdi. Burada sırtın içeri girmesini anlatır."
+    }
+  ],
+  "p54_t52": [
+    {
+      "arabic": "ظَهْرُ",
+      "label": "Muzaf",
+      "explanation": "“Sırt” demektir. Fâil olduğu için merfûdur."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Örnekteki adama döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p55_t6": [
+    {
+      "arabic": "مَوْزُونُ",
+      "label": "Muzaf",
+      "explanation": "Mevzûn, kalıba uyan örnektir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Zamir önceki vezne işaret eder. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p55_t10": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَلَامَتُ",
+      "label": "Muzaf",
+      "explanation": "Alâmet, babı ayırt eden özelliktir. Zamir gelince ة harfi ت biçiminde yazılır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili babın alâmetini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p55_t13": [
+    {
+      "arabic": "مَاضِي",
+      "label": "Muzaf",
+      "explanation": "Fiilin geçmiş zaman biçimidir. Sonunda yâ olduğu için ref alâmeti takdir edilir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p55_t17": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "زِيَادَةِ",
+      "label": "Masdar",
+      "explanation": "“Ekleme” demektir. Ardındaki isim eklenen harfi veya harfleri gösterir."
+    }
+  ],
+  "p55_t20": [
+    {
+      "arabic": "أَوَّلِ",
+      "label": "Muzaf",
+      "explanation": "“Baş, ilk kısım” anlamındadır. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimini gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p55_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "النُّونِ",
+      "label": "Harf adı",
+      "explanation": "ن harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p55_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّامِ",
+      "label": "Harf adı",
+      "explanation": "ل harfinin adıdır. Bu konumda mecrûrdur."
+    }
+  ],
+  "p55_t27": [
+    {
+      "arabic": "آخِرِ",
+      "label": "Muzaf",
+      "explanation": "“Son” demektir. Önündeki فِي sebebiyle mecrûrdur."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Fiilin mâzi biçimine gönderme yapar. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p55_t28": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "بِنَاؤُ",
+      "label": "Muzaf",
+      "explanation": "Binâ, burada babın hangi amaçla kullanıldığını bildirir."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen baba döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p55_t29": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "“İçin” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "لَّازِمِ",
+      "label": "İsm-i fâil",
+      "explanation": "Doğrudan nesne almayan fiili belirtir. Lâm gelince belirli takının elifi yazılmaz."
+    }
+  ],
+  "p56_t15": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p56_t22": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p56_t28": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p56_t31": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "“İçinde” anlamı verir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p56_t36": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p56_t42": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p56_t48": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "زَلْزَلَ",
+      "label": "Mâzi fiil",
+      "explanation": "Sarstı. Dört harfli fiilde zây ve lâm tekrarlanır."
+    }
+  ],
+  "p56_t49": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p56_t52": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "“İçinde” anlamı verir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p56_t56": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p56_t59": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "“İçinde” anlamı verir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p56_t64": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p56_t65": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Burada “-e, -a” anlamı verir."
+    },
+    {
+      "arabic": "هَذِهِ",
+      "label": "İşaret ismi",
+      "explanation": "“Bu” anlamındadır. İşaret edilen grup ardından söylenir. Mahallen mecrûrdur."
+    }
+  ],
+  "p57_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اعْلَمْ",
+      "label": "Emir fiili",
+      "explanation": "“Bil” emridir. Birlikte okurken vasıl hemzesi söylenmez."
+    }
+  ],
+  "p57_t7": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p57_t12": [
+    {
+      "arabic": "فَائِ",
+      "label": "Muzaf",
+      "explanation": "Fâ, kökün ilk harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p57_t13": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَيْنِ",
+      "label": "Muzaf",
+      "explanation": "Ayn, kökün ikinci harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p57_t14": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "لَامِ",
+      "label": "Muzaf",
+      "explanation": "Lâm, kökün üçüncü harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p57_t19": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هِيَ",
+      "label": "Ayrı zamir",
+      "explanation": "Müennes tekil zamir burada harfler topluluğuna döner. Türkçede “onlar” denir."
+    }
+  ],
+  "p57_t21": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْيَاءُ",
+      "label": "Harf adı",
+      "explanation": "ي harfinin adıdır. Bu konumda merfûdur."
+    }
+  ],
+  "p57_t22": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْأَلِفُ",
+      "label": "Harf adı",
+      "explanation": "ا harfinin adıdır. Bu konumda merfûdur."
+    }
+  ],
+  "p57_t23": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْهَمْزَةُ",
+      "label": "Harf adı",
+      "explanation": "ء harfinin adıdır. Bu konumda merfûdur."
+    }
+  ],
+  "p57_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "التَّضْعِيفُ",
+      "label": "Masdar",
+      "explanation": "Bir harfin tekrarlanmasını anlatır. Kökü ض ع ف şeklindedir."
+    }
+  ],
+  "p57_t27": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p57_t29": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p57_t34": [
+    {
+      "arabic": "فَائِ",
+      "label": "Muzaf",
+      "explanation": "Fâ, kökün ilk harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p57_t35": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "عَيْنِ",
+      "label": "Muzaf",
+      "explanation": "Ayn, kökün ikinci harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p57_t36": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "لَامِ",
+      "label": "Muzaf",
+      "explanation": "Lâm, kökün üçüncü harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p57_t43": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَالَ",
+      "label": "Mâzi fiil",
+      "explanation": "Dedi. Ortadaki elifin aslı vâvdır."
+    }
+  ],
+  "p57_t44": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "طَغَى",
+      "label": "Mâzi fiil",
+      "explanation": "Haddi aştı. İllet harfi sondadır."
+    }
+  ],
+  "p58_t5": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p58_t10": [
+    {
+      "arabic": "فَائِ",
+      "label": "Muzaf",
+      "explanation": "Fâ, kökün ilk harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p58_t17": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يَسَرَ",
+      "label": "Mâzi fiil",
+      "explanation": "Kolay oldu. Buradaki yâ, kökün ilk harfidir."
+    }
+  ],
+  "p58_t18": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p58_t20": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p58_t25": [
+    {
+      "arabic": "عَيْنِ",
+      "label": "Muzaf",
+      "explanation": "Ayn, kökün ikinci harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p58_t32": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "كَالَ",
+      "label": "Mâzi fiil",
+      "explanation": "Ölçtü. Ortadaki elifin aslı yâdır."
+    }
+  ],
+  "p58_t33": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p58_t35": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p58_t40": [
+    {
+      "arabic": "لَامِ",
+      "label": "Muzaf",
+      "explanation": "Lâm, kökün üçüncü harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p58_t47": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "رَمَى",
+      "label": "Mâzi fiil",
+      "explanation": "Attı. Sonunda elif-i maksûre bulunur."
+    }
+  ],
+  "p58_t48": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p58_t50": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p58_t53": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "“İçinde” anlamı verir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "İlgili fiile döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p58_t58": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p58_t64": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p58_t69": [
+    {
+      "arabic": "عَيْنِ",
+      "label": "Muzaf",
+      "explanation": "Ayn, kökün ikinci harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p58_t70": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "لَامِ",
+      "label": "Muzaf",
+      "explanation": "Lâm, kökün üçüncü harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p58_t77": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الثَّانِي",
+      "label": "Sıra sayısı",
+      "explanation": "“İkinci” anlamı taşır. Burada ilkinden sonra geleni gösterir."
+    }
+  ],
+  "p58_t80": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p58_t85": [
+    {
+      "arabic": "فَائِ",
+      "label": "Muzaf",
+      "explanation": "Fâ, kökün ilk harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p58_t86": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "لَامِ",
+      "label": "Muzaf",
+      "explanation": "Lâm, kökün üçüncü harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p59_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p59_t3": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p59_t6": [
+    {
+      "arabic": "عَيْنُ",
+      "label": "Muzaf",
+      "explanation": "Ayn, kökün ikinci harfini temsil eder."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p59_t7": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "لَامُ",
+      "label": "Muzaf",
+      "explanation": "Lâm, kökün üçüncü harfini temsil eder."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p59_t13": [
+    {
+      "arabic": "أَصْلُ",
+      "label": "Muzaf",
+      "explanation": "“Asıl” anlamındadır. İdğamdan önceki biçimi tanıtır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Önceki fiilin aslı kastedilir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p59_t15": [
+    {
+      "arabic": "حُذِفَ",
+      "label": "Meçhul mâzi",
+      "explanation": "“Kaldırıldı” demektir. Kaldırılan şey ilk dâlın harekesidir."
+    },
+    {
+      "arabic": "تْ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Bu tâ, fiilin müennes çekimini gösterir. Fâil zamiri görevi yoktur."
+    }
+  ],
+  "p59_t20": [
+    {
+      "arabic": "أُدْغِمَ",
+      "label": "Meçhul mâzi",
+      "explanation": "“İdğam edildi” demektir. İlk dâl ikinci dâla katılır."
+    },
+    {
+      "arabic": "تْ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Bu tâ, fiilin müennes çekimini gösterir. Fâil zamiri görevi yoktur."
+    }
+  ],
+  "p59_t24": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْإِدْغَامُ",
+      "label": "Masdar",
+      "explanation": "İki harfi kaynaştırmayı ifade eder. Ardından tanımı gelir."
+    }
+  ],
+  "p59_t30": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p60_t4": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p60_t15": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْحَرْفُ",
+      "label": "İsim",
+      "explanation": "“Harf” demektir. Ardından gelen sıra sayısı hangi harfin kastedildiğini gösterir."
+    }
+  ],
+  "p60_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p60_t31": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الْحَرْفُ",
+      "label": "İsim",
+      "explanation": "“Harf” demektir. Ardından gelen sıra sayısı hangi harfin kastedildiğini gösterir."
+    }
+  ],
+  "p60_t34": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "سُكُونٍ",
+      "label": "Masdar",
+      "explanation": "Harekesiz olma durumunu gösterir."
+    }
+  ],
+  "p60_t38a": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "حَرَكَاتِ",
+      "label": "Çoğul isim",
+      "explanation": "Harekeleri gösterir. Ardındaki dâl harfine muzaftır."
+    }
+  ],
+  "p60_t39": [
+    {
+      "arabic": "أَصْلُ",
+      "label": "Muzaf",
+      "explanation": "“Asıl” anlamındadır. İdğamdan önceki biçimi tanıtır."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Önceki fiilin aslı kastedilir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p60_t41a": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Sonraki olayın ilk olayın ardından gerçekleştiğini bildirir."
+    },
+    {
+      "arabic": "نُقِلَ",
+      "label": "Meçhul mâzi",
+      "explanation": "“Taşındı” demektir. İlk dâlın harekesi mîme aktarılır."
+    },
+    {
+      "arabic": "تْ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Bu tâ, fiilin müennes çekimini gösterir. Fâil zamiri görevi yoktur."
+    }
+  ],
+  "p60_t41h": [
+    {
+      "arabic": "حُرِّكَ",
+      "label": "Meçhul mâzi",
+      "explanation": "“Harekelendi” demektir. İkinci dâla hareke verilir."
+    },
+    {
+      "arabic": "تِ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Aslı تْ biçimindedir. İki sâkin harfin yan yana gelmesini önlemek için bağlayarak okurken kesre alır."
+    }
+  ],
+  "p60_t41l": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "الْفَتْحِ",
+      "label": "Masdar",
+      "explanation": "Harf üzerine fetha koymayı ifade eder."
+    }
+  ],
+  "p60_t41n": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "الضَّمِّ",
+      "label": "Masdar",
+      "explanation": "Harf üzerine damme koymayı ifade eder."
+    }
+  ],
+  "p60_t41p": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "الْكَسْرِ",
+      "label": "Masdar",
+      "explanation": "Harf altına kesre koymayı ifade eder."
+    }
+  ],
+  "p60_t41q": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Sebep bildirir. Sonraki masdarı cer eder."
+    },
+    {
+      "arabic": "كَوْنِ",
+      "label": "Masdar",
+      "explanation": "“Olma” anlamındadır. Ardından gelen ifadeyle gerekçe bildirir."
+    }
+  ],
+  "p60_t41r": [
+    {
+      "arabic": "سُكُونِ",
+      "label": "Muzaf",
+      "explanation": "“Sükûn” demektir. Son harfin harekesizliğini ifade eder."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "İkinci dâl harfine döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p60_t41u": [
+    {
+      "arabic": "أُدْغِمَ",
+      "label": "Meçhul mâzi",
+      "explanation": "“İdğam edildi” demektir. İlk dâl ikinci dâla katılır."
+    },
+    {
+      "arabic": "تِ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Aslı تْ biçimindedir. İki sâkin harfin yan yana gelmesini önlemek için bağlayarak okurken kesre alır."
+    }
+  ],
+  "p60_t41x": [
+    {
+      "arabic": "فِي",
+      "label": "Harf-i cer",
+      "explanation": "İçine katılmayı anlatır."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Bitişik zamir",
+      "explanation": "İkinci dâla döner. Harf-i cerden sonra mahallen mecrûrdur."
+    }
+  ],
+  "p60_t42": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Sonraki olayın ilk olayın ardından gerçekleştiğini bildirir."
+    },
+    {
+      "arabic": "صَارَ",
+      "label": "Mâzi fiil",
+      "explanation": "Oldu. Değişiklikten sonra ortaya çıkan biçimi belirtir."
+    }
+  ],
+  "p60_t45": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "الْإِدْغَامِ",
+      "label": "Masdar",
+      "explanation": "İki harfin birleştirilmesini bildirir."
+    }
+  ],
+  "p60_t46": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يَجُوزُ",
+      "label": "Muzâri fiil",
+      "explanation": "“Câiz olur” demektir. Yâ muzâri harfidir."
+    }
+  ],
+  "p60_t49": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "الْفَكِّ",
+      "label": "Masdar",
+      "explanation": "İki harfin ayrı okunmasını bildirir."
+    }
+  ],
+  "p60_t53": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p60_t58": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "الثَّانِي",
+      "label": "Sıra sayısı",
+      "explanation": "“İkinci” anlamı taşır. Burada ilkinden sonra geleni gösterir."
+    }
+  ],
+  "p60_t60": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "“İle” anlamı verir. Sonraki ismi mecrûr yapar."
+    },
+    {
+      "arabic": "سُكُونٍ",
+      "label": "Masdar",
+      "explanation": "Harekesiz olma durumunu gösterir."
+    }
+  ],
+  "p60_t63": [
+    {
+      "arabic": "مَدَدْ",
+      "label": "Mâzi fiil",
+      "explanation": "مَدَّ “uzattı” demektir. Fâil zamiri eklenince iki dâl ayrı okunur."
+    },
+    {
+      "arabic": "تُ",
+      "label": "Fâil zamiri",
+      "explanation": "Fiili yapan kişi konuşandır. “Ben” anlamındaki bitişik zamir mahallen merfûdur."
+    }
+  ],
+  "p60_t65": [
+    {
+      "arabic": "مَدَدْ",
+      "label": "Mâzi fiil",
+      "explanation": "مَدَّ “uzattı” demektir. Nûn eklenince iki dâl ayrı okunur."
+    },
+    {
+      "arabic": "نَ",
+      "label": "Fâil zamiri",
+      "explanation": "Nûnü’n-nisve, üçüncü şahıs çoğul müennes zamiridir. Fâil olarak mahallen merfûdur."
+    }
+  ],
+  "p61_t1": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِمَّا",
+      "label": "Taksim edatı",
+      "explanation": "“Ya da” anlamıyla yeni bir türü sıralamaya ekler."
+    }
+  ],
+  "p61_t3": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "هُوَ",
+      "label": "Ayrı zamir",
+      "explanation": "“O” anlamında üçüncü tekil müzekker zamirdir. Önceki söze gönderme yapar."
+    }
+  ],
+  "p61_t7": [
+    {
+      "arabic": "حُرُوفِ",
+      "label": "Muzaf",
+      "explanation": "“Harfler” demektir. Tekili حَرْفٌ kelimesidir."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Harflerin ait olduğu fiili gösterir. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p61_t12": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "سَأَلَ",
+      "label": "Mâzi fiil",
+      "explanation": "Sordu. Hemze kökün ikinci harfidir."
+    }
+  ],
+  "p61_t13": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "قَرَأَ",
+      "label": "Mâzi fiil",
+      "explanation": "Okudu. Hemze kökün üçüncü harfidir."
+    }
+  ],
+  "p61_t14": [
+    {
+      "arabic": "فَ",
+      "label": "Bağlaç",
+      "explanation": "Genel tanımdan sonra ilk durumu açıklamaya geçer."
+    },
+    {
+      "arabic": "إِنْ",
+      "label": "Şart edatı",
+      "explanation": "“Eğer” anlamı taşır. Ardından şart cümlesi gelir."
+    }
+  ],
+  "p61_t15": [
+    {
+      "arabic": "كَانَ",
+      "label": "Nâkıs fiil",
+      "explanation": "Şart cümlesinde “olursa” anlamı taşır. Ardından gelen hemze kelimesi bu fiilin ismidir."
+    },
+    {
+      "arabic": "تِ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Aslı تْ biçimindedir. İki sâkin harfin yan yana gelmesini önlemek için bağlayarak okurken kesre alır."
+    }
+  ],
+  "p61_t19": [
+    {
+      "arabic": "فَائِ",
+      "label": "Muzaf",
+      "explanation": "Fâ, kökün ilk harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p61_t25": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِنْ",
+      "label": "Şart edatı",
+      "explanation": "“Eğer” anlamıyla yeni bir şart bildirir."
+    }
+  ],
+  "p61_t26": [
+    {
+      "arabic": "كَانَ",
+      "label": "Nâkıs fiil",
+      "explanation": "Şart cümlesinde “olursa” anlamı taşır. Ardından gelen hemze kelimesi bu fiilin ismidir."
+    },
+    {
+      "arabic": "تِ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Aslı تْ biçimindedir. İki sâkin harfin yan yana gelmesini önlemek için bağlayarak okurken kesre alır."
+    }
+  ],
+  "p61_t30": [
+    {
+      "arabic": "عَيْنِ",
+      "label": "Muzaf",
+      "explanation": "Ayn, kökün ikinci harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p61_t36": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "إِنْ",
+      "label": "Şart edatı",
+      "explanation": "“Eğer” anlamıyla yeni bir şart bildirir."
+    }
+  ],
+  "p61_t37": [
+    {
+      "arabic": "كَانَ",
+      "label": "Nâkıs fiil",
+      "explanation": "Şart cümlesinde “olursa” anlamı taşır. Ardından gelen hemze kelimesi bu fiilin ismidir."
+    },
+    {
+      "arabic": "تِ",
+      "label": "Müenneslik tâsı",
+      "explanation": "Aslı تْ biçimindedir. İki sâkin harfin yan yana gelmesini önlemek için bağlayarak okurken kesre alır."
+    }
+  ],
+  "p61_t41": [
+    {
+      "arabic": "لَامِ",
+      "label": "Muzaf",
+      "explanation": "Lâm, kökün üçüncü harfini temsil eder."
+    },
+    {
+      "arabic": "هِ",
+      "label": "Bitişik zamir",
+      "explanation": "Sözü edilen fiile döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p61_t47": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "يُقَالُ",
+      "label": "Meçhul muzâri",
+      "explanation": "“Denir” anlamındadır. Başta damme bulunur."
+    }
+  ],
+  "p61_t48": [
+    {
+      "arabic": "لِ",
+      "label": "Harf-i cer",
+      "explanation": "Burada “-e, -a” anlamı verir."
+    },
+    {
+      "arabic": "هَذِهِ",
+      "label": "İşaret ismi",
+      "explanation": "“Bu” anlamındadır. İşaret edilen grup ardından söylenir. Mahallen mecrûrdur."
+    }
+  ],
+  "p61_t51": [
+    {
+      "arabic": "يَجْمَعُ",
+      "label": "Muzâri fiil",
+      "explanation": "“Bir araya getirir” demektir. İşin öznesi sonraki “bu beyit” ifadesidir."
+    },
+    {
+      "arabic": "هَا",
+      "label": "Mef‘ûl zamiri",
+      "explanation": "“Onları” anlamındadır. Yedi kısma döner ve mahallen mansubdur."
+    }
+  ],
+  "p61_t63": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "اللَّهُ",
+      "label": "Lafza-i celâl",
+      "explanation": "Son cümlenin mübtedasıdır. Merfû olduğu için sonu dammelidir."
+    }
+  ],
+  "p61_t64": [
+    {
+      "arabic": "وَ",
+      "label": "Bağlaç",
+      "explanation": "“Ve” anlamı verir. Sonraki sözü önceki ifadeye bağlar."
+    },
+    {
+      "arabic": "رَسُولُ",
+      "label": "Muzaf",
+      "explanation": "“Elçi” anlamındadır. Allah lafzına atfedildiği için merfûdur."
+    },
+    {
+      "arabic": "هُ",
+      "label": "Bitişik zamir",
+      "explanation": "Allah’a döner. Muzafun ileyh olarak mahallen mecrûrdur."
+    }
+  ],
+  "p61_t66": [
+    {
+      "arabic": "بِ",
+      "label": "Harf-i cer",
+      "explanation": "İsmi önceki söze bağlar ve mecrûr yapar."
+    },
+    {
+      "arabic": "الصَّوَابِ",
+      "label": "İsim",
+      "explanation": "Doğru olan şey anlamındadır."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+public/passages/
+test-results/
+playwright-report/

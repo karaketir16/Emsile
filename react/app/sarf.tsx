@@ -1,0 +1,367 @@
+import { ChevronRight, CheckCircle2, ArrowRight } from "lucide-react";
+import {
+  categories,
+  categoryById,
+  group,
+  labelVoice,
+  notes,
+  pronouns,
+  rules,
+  entries,
+  type Form,
+} from "./data";
+import { Heading, Segments, Complete, BookmarkButton } from "./ui";
+import { useStudy } from "./progress";
+
+export function Lessons({ id }: { id?: string }) {
+  const {
+    progress: { lessons },
+  } = useStudy();
+  if (!id)
+    return (
+      <>
+        <Heading title="Dersler" />
+        <a href="#dersler/muhtelife" className="card feature">
+          <div>
+            <h2>Emsile-i Muhtelife</h2>
+            <p>24 sîga ve Türkçe anlamları</p>
+          </div>
+          {lessons.includes("muhtelife") ? <CheckCircle2 /> : <ArrowRight />}
+        </a>
+        <h2 className="sectionTitle">Emsile-i Muttaride</h2>
+        <div className="lessonList">
+          {categories.map((c, i) => (
+            <a key={c.id} className="card" href={"#dersler/" + c.id}>
+              <span lang="ar" dir="rtl">
+                {entries[i].arabic}
+              </span>
+              <strong>{c.title}</strong>
+              {lessons.includes(c.id) ? <CheckCircle2 /> : <ChevronRight />}
+            </a>
+          ))}
+        </div>
+        <div className="actions">
+          <a className="outline" href="#cekimler/zamirler">
+            Şahıs zamirleri
+          </a>
+          <a className="outline" href="#ibare">
+            İbare çalışması
+          </a>
+        </div>
+      </>
+    );
+  const muhtelife = id === "muhtelife";
+  const category = categoryById(id);
+  const i = categories.indexOf(category);
+  const next = categories[muhtelife ? 0 : i + 1];
+  return (
+    <>
+      <Heading
+        title={muhtelife ? "Emsile-i Muhtelife" : category.title}
+        back="dersler"
+        label="Dersler"
+      >
+        <BookmarkButton place={"dersler/" + id} />
+      </Heading>
+      {muhtelife ? (
+        <>
+          <div className="card rows">
+            {entries.map((entry, j) => (
+              <a
+                className="muRow"
+                key={entry.type}
+                href={"#dersler/" + categories[j].id}
+              >
+                <span lang="ar" dir="rtl">
+                  {entry.arabic}
+                </span>
+                <div className="flex-1">
+                  <strong>{entry.label}</strong>
+                  <p>{entry.meaning}</p>
+                </div>
+                <ChevronRight size={17} />
+              </a>
+            ))}
+          </div>
+          <details className="card">
+            <summary>Ders notları</summary>
+            {notes.map((n) => (
+              <p key={n}>{n}</p>
+            ))}
+          </details>
+          <a className="outline" href="#pratik/eslestir">
+            Eşleştirme yap
+          </a>
+        </>
+      ) : (
+        <>
+          <article className="card reading">
+            <p>{rules[category.id].text}</p>
+            {rules[category.id].passive && (
+              <>
+                <h3>Meçhul</h3>
+                <p>{rules[category.id].passive}</p>
+              </>
+            )}
+          </article>
+          <div className="actions">
+            <a className="outline" href={"#cekimler/" + category.id}>
+              Çekim tablosunu aç
+            </a>
+            <a className="outline" href={"#pratik/secim/" + category.id}>
+              Pratik yap
+            </a>
+          </div>
+        </>
+      )}
+      <div className="actions">
+        <Complete lesson={muhtelife ? id : category.id} />
+        {next && (
+          <a className="nextLink" href={"#dersler/" + next.id}>
+            {next.title}
+            <ArrowRight size={18} />
+          </a>
+        )}
+      </div>
+    </>
+  );
+}
+
+export function Filter({
+  category,
+  voice,
+  onChange,
+}: {
+  category: string;
+  voice?: string;
+  onChange: (id: string, v?: string) => void;
+}) {
+  const { voices, chosen } = group(category, voice);
+  return (
+    <div className="filters">
+      <select
+        aria-label="Çekim grubu"
+        value={category}
+        onChange={(e) => onChange(e.target.value)}
+      >
+        {categories.map((c) => (
+          <option key={c.id} value={c.id}>
+            {c.title}
+          </option>
+        ))}
+      </select>
+      {voices.length > 1 && (
+        <Segments
+          options={voices.map((v) => [v, labelVoice(v)])}
+          value={chosen}
+          onChange={(v) => onChange(category, v)}
+        />
+      )}
+    </div>
+  );
+}
+
+type Slot = {
+  number: string;
+  person: string;
+  gender: string;
+  broken?: boolean;
+};
+const persons = [
+  ["third", "masculine", "3. müzekker"],
+  ["third", "feminine", "3. müennes"],
+  ["second", "masculine", "2. müzekker"],
+  ["second", "feminine", "2. müennes"],
+  ["first", "common", "1. ortak"],
+];
+const genders = [
+  ["none", "masculine", "Müzekker"],
+  ["none", "feminine", "Müennes"],
+  ["none", "common", "Ortak"],
+];
+export function Grid<T extends Slot>({
+  items,
+  render,
+  noun = false,
+}: {
+  items: T[];
+  render: (f: T) => React.ReactNode;
+  noun?: boolean;
+}) {
+  const broken = items.filter((f) => f.broken);
+  return (
+    <>
+      <table className="gridTable">
+        <thead>
+          <tr>
+            <th>Çoğul</th>
+            <th>İkil</th>
+            <th>Tekil</th>
+            <th>{noun ? "Cinsiyet" : "Şahıs"}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {(noun ? genders : persons).map(([person, gender, title]) => {
+            const row = items.filter(
+              (f) =>
+                !f.broken &&
+                (noun || f.person === person) &&
+                f.gender === gender,
+            );
+            if (!row.length) return null;
+            return (
+              <tr key={title}>
+                {(person === "first"
+                  ? ["plural", "singular"]
+                  : ["plural", "dual", "singular"]
+                ).map((n) => {
+                  const cell = row.find((f) => f.number === n);
+                  return (
+                    <td
+                      key={n}
+                      colSpan={person === "first" && n === "plural" ? 2 : 1}
+                    >
+                      {cell ? render(cell) : "—"}
+                    </td>
+                  );
+                })}
+                <th>{title}</th>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      {broken.length > 0 && (
+        <>
+          <h3 className="my-4">Kırık çoğullar</h3>
+          <div className="broken">
+            {broken.map((f, i) => (
+              <div key={i}>{render(f)}</div>
+            ))}
+          </div>
+        </>
+      )}
+    </>
+  );
+}
+
+export function Tables({
+  id,
+  voice,
+  cell,
+}: {
+  id?: string;
+  voice?: string;
+  cell: number;
+}) {
+  const zamir = id === "zamirler";
+  const category = categoryById(id);
+  const { items, chosen } = group(category.id, voice);
+  const kind = voice === "attached" ? "attached" : "independent";
+  const data = pronouns.filter(
+    (p) => p.kind === kind && !(p.person === "first" && p.number === "dual"),
+  );
+  const selected = zamir ? (data[cell] ?? data[0]) : (items[cell] ?? items[0]);
+  const base =
+    "cekimler/" + (zamir ? "zamirler/" + kind : category.id + "/" + chosen);
+  function button(f: Form | (typeof data)[number]) {
+    const pos = "labelTr" in f ? data.indexOf(f) : items.indexOf(f);
+    return (
+      <a
+        aria-current={selected === f ? "true" : undefined}
+        href={"#" + base + "/" + pos}
+      >
+        <span lang="ar" dir="rtl">
+          {f.arabic}
+        </span>
+        <small>{"labelTr" in f ? f.labelTr : f.label}</small>
+      </a>
+    );
+  }
+  return (
+    <>
+      <Heading title="Çekimler">
+        <BookmarkButton
+          place={base + "/" + (Number.isInteger(cell) ? cell : 0)}
+        />
+      </Heading>
+      <div className="actions">
+        <Segments
+          options={[
+            ["sarf", "Fiil ve isimler"],
+            ["zamirler", "Şahıs zamirleri"],
+          ]}
+          value={zamir ? "zamirler" : "sarf"}
+          onChange={(v) =>
+            (location.hash =
+              v === "sarf" ? "cekimler/mazi" : "cekimler/zamirler")
+          }
+        />
+      </div>
+      {zamir ? (
+        <Segments
+          options={[
+            ["independent", "Ayrı"],
+            ["attached", "Bitişik"],
+          ]}
+          value={kind}
+          onChange={(v) => (location.hash = "cekimler/zamirler/" + v)}
+        />
+      ) : (
+        <Filter
+          category={category.id}
+          voice={chosen}
+          onChange={(c, v) => {
+            const next = group(c, v ?? chosen);
+            const pos = next.items.findIndex(
+              (f) =>
+                f.person === selected.person &&
+                f.gender === selected.gender &&
+                f.number === selected.number,
+            );
+            location.hash =
+              "cekimler/" + c + "/" + next.chosen + "/" + Math.max(0, pos);
+          }}
+        />
+      )}
+      <section className="card meaning" aria-live="polite">
+        <span lang="ar" dir="rtl">
+          {selected.arabic}
+        </span>
+        <div>
+          <strong>
+            {"labelTr" in selected
+              ? selected.labelTr
+              : selected.label + " · " + category.title}
+          </strong>
+          <p>{selected.meaning}</p>
+        </div>
+      </section>
+      {zamir ? (
+        <Grid items={data} render={button} />
+      ) : (
+        <Grid items={items} render={button} noun={category.noun} />
+      )}
+      {zamir ? (
+        <p className="mt-5">
+          {kind === "attached"
+            ? "Bitişik zamirler kelimenin sonuna eklenir. Yerine göre iyelik veya mef‘ûl anlamı taşır."
+            : "Ayrı zamirler tek başına kullanılabilir ve fiilin hangi şahsa ait olduğunu gösterir."}
+        </p>
+      ) : (
+        <div className="actions">
+          <a className="outline" href={"#dersler/" + category.id}>
+            Ders anlatımı
+          </a>
+          <a
+            className="primary"
+            href={"#pratik/tablo/" + category.id + "/" + chosen}
+          >
+            Tabloyu doldur
+            <ArrowRight size={17} />
+          </a>
+        </div>
+      )}
+    </>
+  );
+}

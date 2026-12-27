@@ -1,0 +1,132 @@
+{
+  "notes": [
+    "Emr-i Hâzır formunun başındaki hemze vasıl hemzesidir; kelimeye geçişte okunmaz.",
+    "Emr-i Hâzır formunun aslı, emir lâmı ile kurulan “li-tensur” yapısıdır.",
+    "İsm-i Zaman, İsm-i Mekân ve Masdar-ı Mîmî “mef‘al” kalıbındandır; “mef‘il” kalıbı da kullanılabilir.",
+    "İsm-i Âlet için “mif‘al” yanında “mif‘âl” ve “mif‘ale” kalıpları da kullanılabilir.",
+    "İsm-i Mensub, Masdar-ı Gayr-ı Mîmî’den yapılır.",
+    "Fiil-i Taaccüb kalıplarının sonundaki zamir ismin yerini tutar; yerine açık bir isim getirilebilir."
+  ],
+  "rules": {
+    "mazi": {
+      "summary": "Geçmiş zamanda gerçekleşen işleri bildiren fiil çekimi",
+      "text": "Fiil-i Mâzi geçmişte gerçekleşen işi bildirir.",
+      "passive": "• Sondan bir önceki harf kesralı yapılır.\n• Bu harften önceki harekeli harfler dammeli yapılır.\n• Cezimli harflerin harekesi değiştirilmez."
+    },
+    "muzari": {
+      "summary": "Şimdiki, geniş ve gelecek zamandaki işleri bildiren fiil çekimi",
+      "text": "Fiil-i Muzâri, mâzi fiilin başına şahsa göre أ، ت، ي، ن harflerinden biri getirilerek yapılır. Bunlara muzaraat harfleri denir.",
+      "passive": "• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+    },
+    "masdar": {
+      "summary": "Fiilin şahıs ve zamandan bağımsız isim hali",
+      "text": "Masdar-ı Gayr-ı Mîmî, fiilin şahıs ve zamana bağlı olmayan isim hâlidir. Tekil, ikil ve çoğul biçimleri bulunur.",
+      "passive": null
+    },
+    "ismFail": {
+      "summary": "Eylemi yapan etken özneyi bildiren sıfat kalıbı",
+      "text": "İsm-i Fâil, işi yapanı bildirir.\n\n• Semâî olarak kullanılan on kuralsız kırık çoğul kalıbı vardır.\n• Tabloda bu kırık çoğulların yalnız kullanılan örnekleri gösterilir.",
+      "passive": null
+    },
+    "ismMeful": {
+      "summary": "Eylemden etkilenen edilgen nesneyi bildiren isim kalıbı",
+      "text": "İsm-i Mef‘ûl, işten etkileneni bildirir.\n\n• Kırık çoğulu Emsile kitaplarında مَنَاصِرُ şeklinde geçer.\n• Kullanımda مَنَاصِيرُ şekline de rastlanır.",
+      "passive": null
+    },
+    "cahdMutlak": {
+      "summary": "Geçmiş zamanda kesin olumsuzluk çekimi",
+      "text": "لَمْ, geçmişte hükmü sona ermiş bir işi olumsuz yapmak için kullanılır. Muzâri fiilin anlamını geçmiş zamana çevirir.\n\n• Müennes çoğul nûnu dışında ikil, müzekker çoğul ve müennes tekil muhatap nûnlarını düşürür.\n• Sonu sahih harf olan müfred fiili cezm eder; sonu illetli ise son harfi düşürür.\n• Allah Teâlâ hakkında kullanıldığında geçici bir zaman sınırlaması bildirmez.",
+      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+    },
+    "cahdMustagrak": {
+      "summary": "Konuşma anına kadar süren olumsuzluk çekimi",
+      "text": "لَمَّا, işin konuşma anına kadar yapılmadığını; sonrasında yapılmasının mümkün veya beklendiğini bildirir.\n\n• Muzâri fiili olumsuz yapar ve anlamını geçmiş zamana çevirir.\n• Müennes çoğul nûnu dışında ikil, müzekker çoğul ve müennes tekil muhatap nûnlarını düşürür.\n• Sonu sahih harf olan müfred fiili cezm eder; sonu illetli ise son harfi düşürür.",
+      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+    },
+    "nefyHal": {
+      "summary": "Şimdiki zamanın olumsuz çekimi",
+      "text": "مَا, muzâri fiili şimdiki zamana tahsis ederek olumsuz yapar.\n\n• Fiilin lafzında ve harekelerinde değişiklik yapmaz.",
+      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+    },
+    "nefyIstikbal": {
+      "summary": "Gelecek zamanın olumsuz çekimi",
+      "text": "لَا, muzâri fiili gelecek zamana tahsis ederek olumsuz yapar.\n\n• Fiilin lafzında ve harekelerinde değişiklik yapmaz.",
+      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+    },
+    "tekidNefyIstikbal": {
+      "summary": "Gelecek zamanın kesin olumsuzluk çekimi",
+      "text": "لَنْ, gelecek zamanı kuvvetli biçimde olumsuz yapar.\n\n• Müennes çoğul nûnu dışında ikil, müzekker çoğul ve müennes tekil muhatap nûnlarını düşürür.\n• Müfred fiillerin sonunu nasb eder.",
+      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+    },
+    "emrGaib": {
+      "summary": "Üçüncü şahıslara yapılan emir çekimi",
+      "text": "Emr-i Gâib, hazır olmayan şahsa bir işin yapılmasını emretmektir. Muzârinin gâib ve gâibe biçimlerinin başına emir lâmı لِ getirilir.\n\n• Malûm çekimde yalnız gâib ve gâibe biçimleri kullanılır.\n• Müennes çoğul nûnu dışında ikil ve müzekker çoğul nûnları düşer.\n• Sonu sahih harf olan müfred fiil cezm edilir; sonu illetli ise son harfi düşer.\n• Anlam haber kipinden emir kipine ve gelecek zamana döner.",
+      "passive": "• Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır.\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir."
+    },
+    "nehyGaib": {
+      "summary": "Üçüncü şahıslara yapılan yasaklama çekimi",
+      "text": "Nehy-i Gâib, hazır olmayan şahsın bir işi yapmasını yasaklamaktır. Muzârinin gâib ve gâibe biçimlerinin başına nehiy lâsı لَا getirilir.\n\n• Malûm çekimde yalnız gâib ve gâibe biçimleri kullanılır.\n• Müennes çoğul nûnu dışında ikil ve müzekker çoğul nûnları düşer.\n• Sonu sahih harf olan müfred fiil cezm edilir; sonu illetli ise son harfi düşer.\n• Fiil olumsuzlaşır; anlam haber kipinden yasaklama kipine ve gelecek zamana döner.",
+      "passive": "• Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır.\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir."
+    },
+    "emrHazir": {
+      "summary": "Karşımızdaki muhataba doğrudan yapılan emir çekimi",
+      "text": "Emr-i Hâzır, karşımızda bulunan şahsa emir vermektir. Malûm çekimde yalnız muhatap ve muhataba biçimleri kullanılır.\n\n• Önce muzâri fiil cezm edilir, ardından muzaraat harfi kaldırılır.\n• Kalan ilk harf cezimli ise başına vasıl hemzesi getirilir.\n• Sondan bir önceki harf dammeli ise vasıl hemzesi dammeli, değilse kesralı okunur.\n• Müennes çoğul nûnu dışında ikil, müennes tekil ve müzekker çoğul nûnları düşer.\n• Sonu illetli müfred fiillerde son harf düşer.",
+      "passive": "• Meçhul çekimde emir lâmı kullanılır.\n• Fiil-i Muzârinin meçhule dönüşüm kuralları uygulanır.\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir."
+    },
+    "nehyHazir": {
+      "summary": "Karşımızdaki muhataba yapılan yasaklama çekimi",
+      "text": "Nehy-i Hâzır, karşımızda bulunan şahsın bir işi yapmasını yasaklamaktır. Muhatap ve muhataba muzâri biçimlerinin başına لَا getirilir.\n\n• Malûm çekimde yalnız muhatap ve muhataba biçimleri kullanılır.\n• Müennes çoğul nûnu dışında ikil, müennes tekil ve müzekker çoğul nûnları düşer.\n• Sonu sahih harf olan müfred fiil cezm edilir; sonu illetli ise son harfi düşer.\n• Fiil olumsuzlaşır ve anlam yasaklama kipine döner.",
+      "passive": "• Meçhul çekim, Nehy-i Gâibin meçhule dönüşümü gibi yapılır.\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir."
+    },
+    "ismZamanMekan": {
+      "summary": "Eylemin yapıldığı zaman, mekân veya mimli mastar hali",
+      "text": "İsm-i Zaman, İsm-i Mekân ve Masdar-ı Mîmî مَفْعَلٌ kalıbındandır; مَفْعِلٌ kalıbı da kullanılabilir.\n\n• Yapılma zamanını, yapılma yerini veya fiilin mîmli masdarını bildirir.",
+      "passive": null
+    },
+    "ismAlet": {
+      "summary": "Eylemin yapıldığı aracı/aleti bildiren isim kalıbı",
+      "text": "İsm-i Âlet, işin yapıldığı aracı bildirir.\n\n• مِفْعَلٌ kalıbından yapılır.\n• مِفْعَالٌ ve مِفْعَلَةٌ kalıpları da kullanılabilir.",
+      "passive": null
+    },
+    "masdarMerre": {
+      "summary": "Eylemin kaç defa yapıldığını bildiren mastar",
+      "text": "Kemmiyete, yani bir işin kaç defa yapıldığına delâlet eden masdardır.",
+      "passive": null
+    },
+    "masdarNev": {
+      "summary": "Eylemin yapılış tarzını ve çeşidini bildiren mastar",
+      "text": "Keyfiyete, yani bir işin yapılış biçimine veya çeşidine delâlet eden masdardır.\n\n• Kullanımda daha çok tekil biçimi tercih edilir.",
+      "passive": null
+    },
+    "ismTasgir": {
+      "summary": "Küçültme, sevgi veya azlık bildiren isim kalıbı",
+      "text": "İsm-i Tasğir küçültme veya azlık anlamı verir.\n\n• Üç harfli isimlerde فُعَيْلٌ vezni kullanılır.\n• Dört harfli isimlerde فُعَيْعِلٌ vezni kullanılır.\n• Beş harfli isimlerde فُعَيْعِيلٌ vezni kullanılır.\n• Emsile kitabında müennes çekimleri yer almaz.",
+      "passive": null
+    },
+    "ismMensub": {
+      "summary": "Nispet, aitlik veya mensubiyet bildiren isim kalıbı",
+      "text": "İsm-i Mensub, bir işe, yere veya şeye mensubiyet ve alâka bildirir. Türkçedeki “-sal/-sel” ve yerine göre “-lı/-li” eklerine yaklaşır.\n\n• Mimsiz masdarın sonuna şeddeli يّ eklenir; önceki son harf kesralı yapılır.\n• Şahıs isminden yapılırsa münasebet bildirir: مُحَمَّدِيٌّ.\n• Yer isminden yapılırsa mahal bildirir: إِسْتَانْبُولِيٌّ.\n• Diğer isimlerden yapılırsa hâl bildirir: رَحْمِيٌّ.",
+      "passive": null
+    },
+    "mubalagaIsmFail": {
+      "summary": "Eylemin çokça yapıldığını bildiren abartılı sıfat kalıbı",
+      "text": "Mübalağa İsm-i Fâil, işi çokça yapanı bildirir.\n\n• Modern Arapçada alet ismi olarak da kullanılır.\n• Örnek: بَرَّادٌ “buzdolabı”, غَسَّالَةٌ “çamaşır makinesi”.",
+      "passive": null
+    },
+    "ismTafdil": {
+      "summary": "En veya daha üstünlük bildiren karşılaştırma kalıbı",
+      "text": "İsm-i Tafdil, iki şey arasında üstünlük veya en üstünlük bildirir. Türkçede “daha” ve “en” anlamlarını verir.\n\n• Müzekker ve müennes biçimleri ile kurallı ve kırık çoğulları bulunur.",
+      "passive": null
+    },
+    "fiilTaaccubEvvel": {
+      "summary": "Hayret, şaşırma veya beğeni bildiren taaccüb kalıpları",
+      "text": "Hayret ve şaşırma bildirir. Çekimi fiilin kendisiyle değil bitişik zamirlerle yapılır.\n\n• Malûmdan olup meçhulü gelmez.\n• Sonundaki zamir ismin yerini tutar; yerine açık bir isim getirilebilir.",
+      "passive": null
+    },
+    "fiilTaaccubSani": {
+      "summary": "Hayret, şaşırma veya beğeni bildiren taaccüb kalıpları",
+      "text": "Hayret ve şaşırma bildirir. Çekimi fiilin kendisiyle değil bitişik zamirlerle yapılır.\n\n• Malûmdan olup meçhulü gelmez.\n• Sonundaki zamir ismin yerini tutar; yerine açık bir isim getirilebilir.\n• هُ, هُمَا, هُمْ ve هُنَّ zamirlerindeki ه, öncesinde kesra veya sakin ي varsa kesralı okunur.",
+      "passive": null
+    }
+  }
+}

@@ -57,7 +57,8 @@ test("ibare, tahlil ve tercüme", async ({ page }, info) => {
   await page.getByText("1. pasaj", { exact: true }).click();
   await page.locator(".passage button").nth(1).click();
   await expect(page.locator(".analysis:visible")).toContainText("Özel isim");
-  if (info.project.name === "phone") await page.getByLabel("Kapat").click();
+  if (info.project.name === "phone")
+    await page.locator(".analysis").getByLabel("Kapat").click();
   await page.getByText("Harekeler").click();
   await expect(page.locator(".passage button").first()).toHaveText("بسم");
   await page.getByText("Kırık mana").click();
@@ -76,7 +77,8 @@ test("ibare, tahlil ve tercüme", async ({ page }, info) => {
   await expect(page.locator(".analysis:visible")).toContainText("ن ص ر");
   await fits(page);
   await capture(page, info.outputPath("reader.png"));
-  if (info.project.name === "phone") await page.getByLabel("Kapat").click();
+  if (info.project.name === "phone")
+    await page.locator(".analysis").getByLabel("Kapat").click();
   await page.getByText("Okudum").click();
   await page.reload();
   await expect(page.getByText("Tamamlandı")).toBeVisible();

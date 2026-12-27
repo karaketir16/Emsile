@@ -4,6 +4,8 @@ export default defineConfig({
   workers: 1,
   testDir: "./tests",
   use: {
+    // Only the offline suite needs to install a complete local copy of the book.
+    serviceWorkers: "block",
     baseURL: "http://127.0.0.1:4174/Emsile/",
     channel: process.env.CI ? undefined : "chrome",
     locale: "tr-TR",

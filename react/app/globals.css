@@ -1,5 +1,13 @@
 @import "tailwindcss";
 :root {
+  --surface: #fffefa;
+  --tint: #e7f0e7;
+  --sand: #f6efdf;
+  --bronze: #825716;
+  --panel: #efefe6;
+  --active: #d8ecde;
+  --highlight: #f7e9c6;
+  --button: #0a4b3d;
   --paper: #f8f7f1;
   --green: #0a4b3d;
   --ink: #183a32;
@@ -8,6 +16,37 @@
   --gold: #eecb8d;
   --serif: "Source Serif 4 Variable", Georgia, serif;
   --arabic: "Noto Naskh Arabic Variable", serif;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #101916;
+  --surface: #192520;
+  --ink: #eef2e8;
+  --muted: #bdc9c3;
+  --edge: #374941;
+  --green: #99dec2;
+  --button: #16644e;
+  --bronze: #f2cf8e;
+  --sand: #342e22;
+  --tint: #203b31;
+  --panel: #23312c;
+  --active: #245841;
+  --highlight: #684d21;
+}
+html[data-theme="sepia"] {
+  --paper: #eee3ca;
+  --surface: #fbf0d7;
+  --ink: #412d1d;
+  --muted: #67563e;
+  --edge: #d6c5a0;
+  --button: #584128;
+  --green: #574324;
+  --bronze: #71491b;
+  --sand: #f4e3c2;
+  --tint: #f3e6ca;
+  --panel: #ebdcbc;
+  --active: #e2cea4;
+  --highlight: #edcd8c;
 }
 body {
   background: var(--paper);
@@ -70,7 +109,7 @@ svg {
   margin-inline: auto;
 }
 header {
-  background: #fffef9;
+  background: var(--surface);
   border-bottom: 1px solid var(--edge);
 }
 .top,
@@ -95,10 +134,10 @@ nav a,
 .brand {
   gap: 11px;
   font-size: 32px;
-  color: #073f32;
+  color: var(--ink);
 }
 .emblem {
-  background: var(--green);
+  background: var(--button);
   color: #f6db9f;
   width: 38px;
   height: 40px;
@@ -125,7 +164,7 @@ nav a {
   height: 100%;
   position: relative;
   gap: 8px;
-  color: #52665d;
+  color: var(--muted);
   font-weight: 540;
   font-size: 15px;
 }
@@ -140,7 +179,7 @@ nav a[aria-current]:after {
   bottom: 0;
   height: 3px;
   width: 100%;
-  background: var(--green);
+  background: var(--button);
   border-radius: 4px 4px 0 0;
 }
 .iconBtn {
@@ -150,7 +189,7 @@ nav a[aria-current]:after {
 }
 .iconBtn:hover,
 .iconBtn[aria-pressed="true"] {
-  background: #e7eee6;
+  background: var(--tint);
 }
 main.shell {
   padding-block: 32px 64px;
@@ -183,7 +222,7 @@ main.shell {
   font-weight: 720;
   text-transform: uppercase;
   letter-spacing: 0.145em;
-  color: #8e6021;
+  color: var(--bronze);
 }
 .hero .eyebrow {
   color: var(--gold);
@@ -218,15 +257,15 @@ main.shell {
   gap: 16px;
   padding: 16px 22px;
   color: var(--green);
-  background: #e7efe6;
-  border: 1px solid #d4e2d5;
+  background: var(--tint);
+  border: 1px solid var(--edge);
   border-radius: 14px;
 }
 .studyShortcuts a:last-child,
 .courseLinks a:last-child {
-  background: #f6eddd;
-  border-color: #e7dbbf;
-  color: #754d1e;
+  background: var(--sand);
+  border-color: var(--edge);
+  color: var(--bronze);
 }
 .studyShortcuts a:hover {
   border-color: currentColor;
@@ -347,7 +386,7 @@ main.shell {
 }
 .card,
 .gridTable {
-  background: #fffefa;
+  background: var(--surface);
   border: 1px solid var(--edge);
   border-radius: 16px;
   box-shadow: 0 2px 3px #28383103;
@@ -415,8 +454,8 @@ a.card:hover,
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  background: #f5efdf;
-  border-color: #e7dec8;
+  background: var(--sand);
+  border-color: var(--edge);
 }
 .daily h3 {
   margin: 12px 0 5px;
@@ -435,25 +474,25 @@ a.card:hover,
 }
 .primary {
   color: white;
-  background: var(--green);
+  background: var(--button);
 }
 .primary:hover {
   background: #146551;
 }
 .primary:disabled {
-  background: #deeee5;
+  background: var(--tint);
   color: var(--green);
 }
 .outline,
 .segments,
 select,
 input[type="search"] {
-  background: #fffefb;
-  border: 1px solid #d7ded5;
+  background: var(--surface);
+  border: 1px solid var(--edge);
 }
 .outline:hover:not(:disabled),
 .outline[aria-pressed="true"] {
-  background: #e1efe5;
+  background: var(--tint);
   border-color: #447b64;
   color: var(--green);
 }
@@ -493,7 +532,7 @@ input[type="search"] {
 }
 .feature {
   padding: 26px;
-  background: #e7f0e7;
+  background: var(--tint);
 }
 .feature p,
 .reading p + *,
@@ -524,7 +563,7 @@ details.card,
 details p {
   white-space: pre-line;
   line-height: 1.9;
-  color: #355047;
+  color: var(--ink);
   font-size: 18px;
 }
 .reading h3,
@@ -559,7 +598,7 @@ details.card,
   font-size: 15px;
 }
 .segments [aria-pressed="true"] {
-  background: var(--green);
+  background: var(--button);
   color: white;
 }
 select,
@@ -572,7 +611,7 @@ input[type="search"] {
 .meaning {
   padding: 18px 26px;
   justify-content: flex-start;
-  background: #e6f0e7;
+  background: var(--tint);
 }
 .babLink {
   display: flex;
@@ -622,7 +661,7 @@ input[type="search"] {
   overflow-wrap: anywhere;
 }
 .gridTable th {
-  background: #f1f0e7;
+  background: var(--panel);
   font-size: 14px;
   font-weight: 600;
   padding: 12px 4px;
@@ -654,19 +693,19 @@ input[type="search"] {
 .broken a[aria-current],
 .gridTable button:disabled,
 .broken button:disabled {
-  background: #d8ecde;
-  color: #073f32;
+  background: var(--active);
+  color: var(--ink);
 }
 .gridTable a:hover,
 .gridTable button:enabled:hover,
 .broken :is(a, button):hover {
-  background: #ebf4ec;
+  background: var(--tint);
 }
 .broken {
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
 }
 .broken div {
-  background: white;
+  background: var(--surface);
   border-radius: 10px;
   border: 1px solid var(--edge);
   overflow: hidden;
@@ -691,17 +730,17 @@ input[type="search"] {
   max-width: 100%;
 }
 .passage button:hover {
-  background: #f6f3e7;
+  background: var(--sand);
 }
 .passage button[aria-pressed="true"] {
-  background: #f7e9c6;
+  background: var(--highlight);
 }
 .passage [lang="ar"] {
   font-size: 33px;
   line-height: 1.9;
 }
 .passage small {
-  color: #485d54;
+  color: var(--ink);
   width: min-content;
   min-width: 94px;
 }
@@ -843,7 +882,7 @@ progress {
     height: auto;
     padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
     gap: 0;
-    background: #fffefa;
+    background: var(--surface);
     border-top: 1px solid var(--edge);
     justify-content: space-around;
   }
@@ -1093,14 +1132,14 @@ progress {
   display: flex;
   align-items: center;
   gap: 12px;
-  background: #f5ecd8;
-  color: #714c19;
-  border: 1px solid #e4d4b1;
+  background: var(--sand);
+  color: var(--bronze);
+  border: 1px solid var(--edge);
   padding: 14px 20px;
   border-radius: 14px;
 }
 .reviewLink:hover {
-  background: #f4e4c2;
+  background: var(--sand);
 }
 .metrics {
   display: grid;
@@ -1119,13 +1158,13 @@ progress {
   overflow: hidden;
   margin-top: 8px;
   border: 0;
-  background: #e7ebe2;
+  background: var(--panel);
 }
 .metrics progress::-webkit-progress-bar {
-  background: #e7ebe2;
+  background: var(--panel);
 }
 .metrics progress::-webkit-progress-value {
-  background: var(--green);
+  background: var(--button);
 }
 .metrics a:hover p,
 .nextStudy:hover {
@@ -1139,15 +1178,15 @@ progress {
 }
 .searchTabs button {
   font-weight: 600;
-  color: #53665e;
+  color: var(--muted);
   padding: 9px 15px;
   border-radius: 9px;
 }
 .searchTabs button:hover {
-  background: #e8ece5;
+  background: var(--tint);
 }
 .searchTabs button[aria-pressed="true"] {
-  background: var(--green);
+  background: var(--button);
   color: white;
 }
 .rows a [lang="ar"] {
@@ -1178,5 +1217,80 @@ progress {
   }
   .rows a [lang="ar"] {
     font-size: 23px;
+  }
+}
+.preferences {
+  margin: auto;
+  width: min(400px, 94vw);
+  color: var(--ink);
+  padding: 0;
+}
+.preferences::backdrop {
+  background: #10261e70;
+}
+.themes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.themes button {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 14px 4px;
+  border-radius: 12px;
+  border: 1px solid #989c8a;
+  background: #fffefa;
+  color: #163e32;
+  font-size: 14px;
+  font-weight: 600;
+}
+.themes button[data-preview="dark"] {
+  background: #182822;
+  color: #edfff6;
+}
+.themes button[data-preview="sepia"] {
+  background: #f3e6ca;
+  color: #513d23;
+}
+.themes button[aria-pressed="true"] {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.themes button svg + svg {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+}
+html[data-theme="dark"] .text-amber-900 {
+  color: #f7cd8e;
+}
+html[data-theme="dark"] .text-red-800 {
+  color: #ffbca7;
+}
+html[data-theme="dark"] .bg-emerald-50 {
+  background: var(--tint);
+  color: var(--ink);
+}
+@media (min-width: 821px) and (max-width: 950px) {
+  .top nav {
+    gap: 13px;
+  }
+  .top nav svg {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  .tools {
+    gap: 0;
+  }
+  .tools .iconBtn {
+    width: 37px;
+  }
+  .brand {
+    font-size: 24px;
+    gap: 6px;
   }
 }

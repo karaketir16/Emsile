@@ -2,6 +2,7 @@ import { useState } from "react";
 import {
   ArrowRight,
   CalendarClock,
+  BookOpenText,
   Check,
   ChevronRight,
   ListChecks,
@@ -195,6 +196,14 @@ export function Practice({
     return (
       <>
         <Heading title="Pratik" />
+        <a className="card feature mb-5" href="#metin">
+          <BookOpenText size={26} />
+          <div className="flex-1">
+            <h3>İbare alıştırmaları</h3>
+            <p>Harekeleme, kök, vezin ve anlam soruları</p>
+          </div>
+          <ChevronRight size={18} />
+        </a>
         <div className="card rows">
           {modes.map(({ id, name, desc }, i) => {
             const Icon = icons[i];

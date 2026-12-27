@@ -1,0 +1,80 @@
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--edge);
+}
+.controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding-inline: 10px;
+  min-height: 42px;
+  font-size: 14px;
+  font-weight: 640;
+  color: var(--green);
+  border-radius: 10px;
+}
+.controls button:hover,
+.controls button[aria-pressed="true"] {
+  background: var(--paper);
+}
+.progress {
+  max-width: 160px;
+  margin-right: auto;
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.progress progress {
+  height: 6px;
+  margin-top: 4px;
+}
+.message,
+.title {
+  flex-basis: 100%;
+  order: 1;
+  font-size: 14px;
+  color: var(--muted);
+}
+.title {
+  color: var(--ink);
+  text-align: center;
+}
+.focused > :global(header),
+.focused
+  :global(main)
+  > :not(:global(.reader), :global(.actions), [role="alert"]),
+.focused :global(main) :global(.reader) > :global(.analysis) {
+  display: none;
+}
+.focused :global(main.shell) {
+  max-width: 860px;
+  padding-block: 8px calc(12px + env(safe-area-inset-bottom));
+}
+.focused :global(main) :global(.reader) {
+  display: block;
+  padding-bottom: 0;
+}
+.focused .controls {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  background: var(--surface);
+}
+@media (max-width: 480px) {
+  .controls {
+    gap: 4px;
+  }
+  .controls button {
+    padding-inline: 5px;
+    font-size: 13px;
+  }
+  .progress {
+    font-size: 12px;
+  }
+}

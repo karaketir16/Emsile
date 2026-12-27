@@ -15,6 +15,8 @@ for (const section of book.sections) {
         arabic,
         gloss,
         root: analysis.fields?.root,
+        pattern: analysis.fields?.pattern,
+        kind: analysis.kind,
       })),
     );
     await copyFile("../" + file, "public/passages/" + basename(file));

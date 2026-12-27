@@ -13,6 +13,7 @@ import {
   ListRestart,
   CalendarCheck,
   Layers,
+  NotebookPen,
   ChartNoAxesColumn,
   ScrollText,
 } from "lucide-react";
@@ -34,6 +35,9 @@ import { Library } from "./library";
 import { Lessons, Tables } from "./sarf";
 import { Reader } from "./reader";
 import { Practice, finished } from "./practice";
+import { Preferences } from "./preferences";
+import { Notebook } from "./notebook";
+import { TextPractice, dueWordCount } from "./text-practice";
 
 const areas = [
   {
@@ -145,6 +149,7 @@ function Home() {
     };
   }, []);
   const due = dueIds(p.schedule).length;
+  const wordsDue = day ? dueWordCount() : 0;
   const scheduled = nextReviewDate(p.schedule);
   const i = day % entries.length;
   const word = entries[i];
@@ -201,6 +206,14 @@ function Home() {
           <ArrowRight size={17} />
         </a>
       </div>
+      {wordsDue > 0 && (
+        <a className="reviewLink" href="#metin/tekrar">
+          <NotebookPen size={20} />
+          <strong>Kelime tekrarı</strong>
+          <span>{wordsDue} kelime</span>
+          <ArrowRight className="ml-auto" size={17} />
+        </a>
+      )}
       {p.review.length > 0 && (
         <a className="reviewLink" href="#pratik/tekrar">
           <ListRestart size={22} />
@@ -310,7 +323,11 @@ export default function Page() {
               <a
                 key={id}
                 aria-current={
-                  (page === "bablar" ? "dersler" : page) === id
+                  (page === "bablar"
+                    ? "dersler"
+                    : page === "metin"
+                      ? "pratik"
+                      : page) === id
                     ? "page"
                     : undefined
                 }
@@ -321,13 +338,22 @@ export default function Page() {
               </a>
             ))}
           </nav>
-          <div className="flex gap-1">
+          <div className="flex gap-1 tools">
             <a className="iconBtn" href="#ara" aria-label="Ara">
               <Search size={21} />
             </a>
             <a className="iconBtn" href="#kayit" aria-label="Kaydedilenler">
               <Bookmark size={20} />
             </a>
+            <a
+              className="iconBtn"
+              href="#defter"
+              aria-label="Kelime defterim"
+              title="Kelime defterim"
+            >
+              <NotebookPen size={21} />
+            </a>
+            <Preferences />
           </div>
         </div>
       </header>
@@ -338,7 +364,11 @@ export default function Page() {
             saklanacak.
           </p>
         )}
-        {page === "bablar" ? (
+        {page === "defter" ? (
+          <Notebook />
+        ) : page === "metin" ? (
+          <TextPractice key={id} source={id} />
+        ) : page === "bablar" ? (
           <Babs id={id} />
         ) : page === "dersler" ? (
           <Lessons id={id} />

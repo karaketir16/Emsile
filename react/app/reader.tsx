@@ -12,6 +12,9 @@ import {
 import { book, fields, passages, verbs, group, tableRoute } from "./data";
 import { BookmarkButton, Complete, Heading } from "./ui";
 import { useStudy } from "./progress";
+import { WordTools, PassageNote, useNotebook } from "./notebook";
+import { ReadingControls } from "./reading-controls";
+import notebookStyles from "./notebook.module.css";
 import styles from "./reader.module.css";
 
 const settingsKey = "emsile:reader:1";
@@ -213,6 +216,7 @@ function Text({
   settings: typeof defaults;
 }) {
   const { vowels, gloss, translation, scale } = settings;
+  const notebook = useNotebook();
   const [content, setContent] = useState<Passage>();
   const [selected, select] = useState(0);
   const [open, setOpen] = useState(false);
@@ -311,6 +315,18 @@ function Text({
       </span>
       <h3>{token.gloss}</h3>
       <p>{analysis.kind}</p>
+      <WordTools
+        key={token.id}
+        book={notebook}
+        word={{
+          passage: index + 1,
+          id: token.id,
+          arabic: token.arabic,
+          gloss: token.gloss,
+          root: analysis.fields?.root,
+        }}
+        inReader
+      />
       <dl>
         {Object.entries(analysis.fields ?? {}).map(([key, value]) => (
           <div key={key}>
@@ -348,6 +364,12 @@ function Text({
         <article className="card reading">
           {content.title && <h3>{content.title}</h3>}
           {content.subtitle && <p>{content.subtitle}</p>}
+          <ReadingControls
+            index={index}
+            text={content.tokens
+              .map((t) => t.arabic + (t.punctuation ?? ""))
+              .join(" ")}
+          />
           <div
             className={`passage ${styles.passage}`}
             dir="rtl"
@@ -356,6 +378,13 @@ function Text({
             {content.tokens.map((t, i) => (
               <button
                 key={t.id}
+                className={
+                  notebook.words.some(
+                    (w) => w.passage === index + 1 && w.id === t.id,
+                  )
+                    ? notebookStyles.saved
+                    : undefined
+                }
                 ref={i === selected ? activeWord : undefined}
                 aria-pressed={i === selected}
                 aria-controls="word-analysis"
@@ -391,6 +420,8 @@ function Text({
             </p>
           ))}
           {content.editorialCorrection && <p>{content.editorialCorrection}</p>}
+          <PassageNote number={index + 1} book={notebook} />
+          {notebook.error && <p role="alert">{notebook.error}</p>}
         </article>
         <aside
           className={`card analysis ${styles.panel}`}
@@ -432,8 +463,11 @@ function Text({
           </div>
         </aside>
       </div>
-      <div className="mt-5">
+      <div className="actions">
         <Complete passage={index + 1} />
+        <a className="outline" href={"#metin/" + (index + 1)}>
+          Bu pasajı çalış <ArrowRight size={16} />
+        </a>
       </div>
     </>
   );

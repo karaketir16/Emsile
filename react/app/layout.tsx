@@ -15,7 +15,14 @@ export const viewport = { themeColor: "#0a4b3d" };
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (
-    <html lang="tr">
+    <html lang="tr" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{const theme=localStorage.getItem("emsile:theme");if(theme==="dark"||theme==="sepia")document.documentElement.dataset.theme=theme}catch{}`,
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );

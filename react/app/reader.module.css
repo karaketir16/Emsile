@@ -29,7 +29,7 @@
 .sizing,
 .nav {
   border: 1px solid var(--edge);
-  background: #fffefb;
+  background: var(--surface);
   border-radius: 10px;
   color: var(--green);
   font-size: 14px;
@@ -54,7 +54,7 @@
 
 .sizing button:enabled:hover,
 .toolbar button:enabled:hover {
-  background: #e7eee6;
+  background: var(--tint);
 }
 .sizing button:disabled,
 .toolbar button:disabled {

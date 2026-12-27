@@ -27,7 +27,7 @@
   text-align: left;
 }
 .row:first-child {
-  background: #eeefe7;
+  background: var(--panel);
   font-weight: 650;
   font-size: 14px;
 }
@@ -35,7 +35,7 @@
   border-top: 1px solid var(--edge);
 }
 .row:hover:not(:first-child) {
-  background: #edf4ed;
+  background: var(--tint);
 }
 .row:focus-visible {
   outline-offset: -3px;
@@ -73,7 +73,7 @@
   gap: 14px;
 }
 .contrast {
-  background: #eef4ea;
+  background: var(--tint);
 }
 .contrast a,
 .example a {
@@ -113,7 +113,7 @@
   color: var(--muted);
 }
 .pair > div + div {
-  border-left: 1px solid #cbdacd;
+  border-left: 1px solid var(--edge);
 }
 .pair [lang="ar"] {
   display: block;

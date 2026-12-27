@@ -4,7 +4,7 @@
   "scripts": {
     "prepare-data": "node scripts/passages.mjs",
     "dev": "npm run prepare-data && next dev --webpack",
-    "build": "npm run prepare-data && next build --webpack",
+    "build": "npm run prepare-data && next build --webpack && node scripts/offline.mjs",
     "preview": "node scripts/serve.mjs",
     "test": "playwright test"
   },

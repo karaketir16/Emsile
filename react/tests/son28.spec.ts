@@ -84,6 +84,6 @@ test("Gayr-i munsarıf sıfatın cerri ve takdirî harekeler", () => {
     expect(fields(id).irab).toContain("takdir edilen zamme");
   for (const id of ["p60_t38", "p60_t44"]) {
     expect(fields(id).irab).toContain("takdir edilen sükûn");
-    expect(fields(id).pattern).toContain("يَمْدُدْ");
+    expect(fields(id).pattern).toBe("يَفْعُلْ");
   }
 });

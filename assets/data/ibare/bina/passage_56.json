@@ -2,7 +2,7 @@
   "id": "passage_56",
   "order": 56,
   "orijinal_metin": "ثم اعلم أن الفعل المنحصر في هذه الأبواب: إما ثلاثي مجرد سالم نحو: كَرُمَ، وإما ثلاثي مجرد غير سالم نحو: وَعَدَ، وإما ثلاثي مزيد سالم نحو: أَكْرَمَ وإما ثلاثي مزيد فيه غير سالم نحو: أَوْعَدَ، وإما رباعي مجرد سالم نحو: دَحْرَجَ وإما رباعي غير سالم نحو: وَسْوَسَ وَزَلْزَلَ، وإما رباعي مزيد فيه سالم نحو: تَدَحْرَجَ وإما رباعي مزيد فيه غير سالم نحو: تَوَسْوَسَ ويقال لهذه الأقسام الأقسام الثمانية",
-  "translation": "Bu bablarda toplanan fiil ya sülâsî mücerred sâlimdir, örneği كَرُمَ; ya sülâsî mücerred gayr-i sâlimdir, örneği وَعَدَ. Ya sülâsî mezîd sâlimdir, örneği أَكْرَمَ; ya sülâsî mezîd gayr-i sâlimdir, örneği أَوْعَدَ. Ya rubâî mücerred sâlimdir, örneği دَحْرَجَ; ya rubâî gayr-i sâlimdir, örneği وَسْوَسَ ve زَلْزَلَ. Ya rubâî mezîd sâlimdir, örneği تَدَحْرَجَ; ya rubâî mezîd gayr-i sâlimdir, örneği تَوَسْوَسَ. Bunlara sekiz kısım denir.",
+  "translation": "Sonra bil ki bu bablarda toplanan fiil ya sülâsî mücerred sâlimdir, örneği كَرُمَ; ya sülâsî mücerred gayr-i sâlimdir, örneği وَعَدَ. Ya sülâsî mezîd sâlimdir, örneği أَكْرَمَ; ya sülâsî mezîd gayr-i sâlimdir, örneği أَوْعَدَ. Ya rubâî mücerred sâlimdir, örneği دَحْرَجَ; ya rubâî mücerred gayr-i sâlimdir, örneği وَسْوَسَ ve زَلْزَلَ. Ya rubâî mezîd sâlimdir, örneği تَدَحْرَجَ; ya rubâî mezîd gayr-i sâlimdir, örneği تَوَسْوَسَ. Bunlara sekiz kısım denir.",
   "tokens": [
     {
       "id": "p56_t1",
@@ -76,7 +76,7 @@
         "kind": "Sıfat",
         "fields": {
           "root": "ح ص ر",
-          "pattern": "مُفْتَعِل",
+          "pattern": "مُنْفَعِل",
           "derivedFrom": "اِنْحَصَرَ يَنْحَصِرُ",
           "bab": "İnfiâl babı",
           "wordForm": "İsm-i fâil, müfred, müzekker ve marife",
@@ -193,8 +193,14 @@
           "wordForm": "İsm-i fâil, müfred, müzekker, nekre",
           "role": "ثُلَاثِيٌّ kelimesinin ikinci sıfatı",
           "irab": "Zamme ile merfû",
-          "term": "İllet, hemze veya idğam arızası bulunmayan"
-        }
+          "term": "Sâlim fiilin aslî harfleri arasında illet harfi ve hemze bulunmaz. Kökü de muzâaf değildir."
+        },
+        "details": [
+          {
+            "label": "Örnek",
+            "value": "أَكْرَمَ fiilindeki hemze ektir. زَلْزَلَ fiilinde ise iki harflik dizi tekrarlandığı için kök rubâî muzâaftır."
+          }
+        ]
       }
     },
     {
@@ -237,7 +243,7 @@
       "id": "p56_t15",
       "arabic": "وَإِمَّا",
       "printedArabic": "وإما",
-      "gloss": "Ve ya",
+      "gloss": "Ya da",
       "analysis": {
         "kind": "Bağlaç + taksim edatı",
         "fields": {
@@ -333,7 +339,7 @@
       "id": "p56_t21",
       "arabic": "وَعَدَ",
       "punctuation": "،",
-      "gloss": "Vaad etti",
+      "gloss": "Vaat etti, söz verdi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -352,7 +358,7 @@
       "id": "p56_t22",
       "arabic": "وَإِمَّا",
       "printedArabic": "وإما",
-      "gloss": "Ve ya",
+      "gloss": "Ya da",
       "analysis": {
         "kind": "Bağlaç + taksim edatı",
         "fields": {
@@ -449,7 +455,7 @@
       "id": "p56_t28",
       "arabic": "وَإِمَّا",
       "printedArabic": "وإما",
-      "gloss": "Ve ya",
+      "gloss": "Ya da",
       "analysis": {
         "kind": "Bağlaç + taksim edatı",
         "fields": {
@@ -558,7 +564,7 @@
       "id": "p56_t35",
       "arabic": "أَوْعَدَ",
       "punctuation": "،",
-      "gloss": "Tehdit etti, vaadde bulundu",
+      "gloss": "Tehdit etti, gözdağı verdi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -569,7 +575,8 @@
           "bab": "Sülâsî mezîd, İf‘âl babı",
           "pattern": "أَفْعَلَ",
           "transitivity": "Müteaddi",
-          "term": "Sülâsî mezîd gayr-i sâlim"
+          "term": "Sülâsî mezîd gayr-i sâlim",
+          "meaning": "İyilik açıkça belirtilirse “vaat etti” anlamına da gelebilir."
         }
       }
     },
@@ -577,7 +584,7 @@
       "id": "p56_t36",
       "arabic": "وَإِمَّا",
       "printedArabic": "وإما",
-      "gloss": "Ve ya",
+      "gloss": "Ya da",
       "analysis": {
         "kind": "Bağlaç + taksim edatı",
         "fields": {
@@ -676,7 +683,7 @@
       "id": "p56_t42",
       "arabic": "وَإِمَّا",
       "printedArabic": "وإما",
-      "gloss": "Ve ya",
+      "gloss": "Ya da",
       "analysis": {
         "kind": "Bağlaç + taksim edatı",
         "fields": {
@@ -766,7 +773,7 @@
           "bab": "Rubâî mücerred",
           "pattern": "فَعْلَلَ",
           "transitivity": "Lâzım",
-          "term": "Rubâî gayr-i sâlim"
+          "term": "Rubâî mücerred gayr-i sâlim"
         }
       }
     },
@@ -786,7 +793,7 @@
           "bab": "Rubâî mücerred",
           "pattern": "فَعْلَلَ",
           "transitivity": "Müteaddi",
-          "term": "Rubâî gayr-i sâlim",
+          "term": "Rubâî mücerred gayr-i sâlim",
           "syntax": "Atıf + fiil"
         }
       }
@@ -795,7 +802,7 @@
       "id": "p56_t49",
       "arabic": "وَإِمَّا",
       "printedArabic": "وإما",
-      "gloss": "Ve ya",
+      "gloss": "Ya da",
       "analysis": {
         "kind": "Bağlaç + taksim edatı",
         "fields": {
@@ -906,7 +913,7 @@
       "id": "p56_t56",
       "arabic": "وَإِمَّا",
       "printedArabic": "وإما",
-      "gloss": "Ve ya",
+      "gloss": "Ya da",
       "analysis": {
         "kind": "Bağlaç + taksim edatı",
         "fields": {
@@ -1111,7 +1118,7 @@
       "analysis": {
         "kind": "Sayı",
         "fields": {
-          "wordForm": "Sıra sayısı, marife",
+          "wordForm": "Asıl sayı, marife",
           "role": "الْأَقْسَامُ kelimesinin sıfatı",
           "irab": "Zamme ile merfû",
           "numberType": "Asıl sayı"
@@ -1160,7 +1167,7 @@
         "p56_t21"
       ],
       "type": "Örnek",
-      "meaning": "örneği vaade",
+      "meaning": "örneği va‘ade",
       "explanation": "İlk harf olan vâv sebebiyle fiil misâldir.",
       "parentId": "p56_g15_21"
     },
@@ -1441,8 +1448,8 @@
         "p56_t48"
       ],
       "type": "Taksim",
-      "meaning": "Fiil rubâî gayr-i sâlim olabilir.",
-      "explanation": "İmmâ, bölümleri tek tek sıralar. Birinci ve üçüncü, ikinci ve dördüncü harfler aynıdır."
+      "meaning": "Altıncı kısım rubâî mücerred gayr-i sâlimdir.",
+      "explanation": "Metinde mücerred sözü geçmez. وَسْوَسَ ve زَلْزَلَ ziyade harf almamıştır. Sekizinci kısımdaki تَوَسْوَسَ ise başına tâ eklenmiş mezîd örnektir."
     },
     {
       "id": "p56_g49_55",
@@ -1471,9 +1478,9 @@
         "p56_t7",
         "p56_t8"
       ],
-      "type": "Emir cümlesi",
-      "meaning": "Bu bablarda yer alan fiili tanı.",
-      "explanation": "İ‘lem emirdir. Enne ile başlayan bilgi, ardından sıralanan sekiz bölümle tamamlanır."
+      "type": "Emir cümlesinin başlangıcı",
+      "meaning": "Sonra bil ki bu bablarda toplanan fiil…",
+      "explanation": "اِعْلَمْ emir fiilidir. الْفِعْلَ, أَنَّ harfinin ismidir. Haberi, إِمَّا ile başlayan sekiz kısmın sıralanmasıyla tamamlanır."
     },
     {
       "id": "p56_g28_35",

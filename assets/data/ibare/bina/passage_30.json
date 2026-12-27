@@ -226,7 +226,7 @@
       "analysis": {
         "kind": "Harf-i cer",
         "fields": {
-          "meaning": "“-in üzere”",
+          "meaning": "Üzere. عَلَى سِتَّةِ أَحْرُفٍ ifadesi “altı harfli” demektir.",
           "effect": "Sonrasındaki ismi mecrûr yapar."
         }
       }
@@ -271,7 +271,7 @@
         "kind": "Harf-i cer + masdar",
         "fields": {
           "root": "ز ي د",
-          "meaning": "Asıl harflere eklenen harf",
+          "meaning": "Ekleme. Ardından gelen harf adları neyin eklendiğini gösterir.",
           "role": "Harf-i cerle mecrûr",
           "irab": "Kesra ile mecrûr"
         }
@@ -382,7 +382,7 @@
         "kind": "Harf adı",
         "fields": {
           "term": "Aynü’l-fiil",
-          "role": "Muzafun ileyh",
+          "role": "جِنْسِ kelimesinin muzafun ileyhi ve فِعْلِهِ kelimesinin muzafı",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -578,7 +578,7 @@
       "id": "p30_t39",
       "arabic": "نَبَتَ",
       "printedArabic": "نبت",
-      "gloss": "Bitti",
+      "gloss": "Filizlendi, yeşerdi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -748,7 +748,7 @@
         "kind": "İsim",
         "fields": {
           "root": "و ج ه",
-          "role": "Muzaf",
+          "role": "نَبَاتُ kelimesinin muzafun ileyhi ve الْأَرْضِ kelimesinin muzafı",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -1084,7 +1084,7 @@
       ],
       "type": "Zaman cümlesi",
       "meaning": "Yeryüzünde genel olarak ot bittiğinde",
-      "explanation": "إِذَا bu sözün hangi durumda söylendiğini açıklar. نَبَتَ bitkinin ortaya çıkmasını bildirir.",
+      "explanation": "إِذَا bu sözün hangi durumda söylendiğini açıklar. Filizlenenin ot olduğu bağlamdan anlaşılır.",
       "parentId": "p30_g34_44"
     },
     {

@@ -79,18 +79,18 @@
           "pattern": "مَفْعُول",
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Bu vezne oturan örnek fiil",
-          "pronoun": "هُ: altıncı baba döner.",
+          "pronoun": "هُ bu babın az önce verilen veznine işaret eder.",
           "role": "Mübtedâ",
           "irab": "Zamme ile merfû",
           "wordForm": "Müfred ve muzaf",
-          "construction": "هُ zamiri muzafun ileyhtir."
+          "construction": "هُ zamiri muzafun ileyh olarak mahallen mecrûrdur."
         }
       }
     },
     {
       "id": "p13_t6",
       "arabic": "حَسِبَ",
-      "gloss": "Zannetti, saydı",
+      "gloss": "Zannetti, öyle kabul etti",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -108,7 +108,7 @@
       "id": "p13_t7",
       "arabic": "يَحْسِبُ",
       "punctuation": "،",
-      "gloss": "Zanneder, sayar",
+      "gloss": "Zanneder, öyle kabul eder",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -204,16 +204,16 @@
       "id": "p13_t12",
       "arabic": "فِعْلِهِ",
       "printedArabic": "فعله",
-      "gloss": "Fiilinin",
+      "gloss": "Bu babın fiilinin",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
           "root": "ف ع ل",
           "pattern": "فِعْل",
           "role": "Muzafun ileyh",
-          "pronoun": "هِ fiile döner ve muzafun ileyh olarak mahallen mecrûrdur.",
+          "pronoun": "هِ bu baba döner ve muzafun ileyh olarak mahallen mecrûrdur.",
           "irab": "Kesra ile mecrûr",
-          "construction": "فِعْلِ kendisine bitişen zamire muzaf olur."
+          "construction": "فِعْلِ önceki عَيْن kelimesinin muzafun ileyhi, هِ zamirinin ise muzafıdır."
         }
       }
     },

@@ -3,7 +3,7 @@ enum FormCategory {
   muzari('Fiil-i Muzâri', FormCategoryType.verb),
   masdar('Masdar-ı Gayr-ı Mîmî', FormCategoryType.noun),
   ismFail('İsm-i Fâil', FormCategoryType.noun),
-  ismMeful('İsm-i Mef’ul', FormCategoryType.noun),
+  ismMeful('İsm-i Mef‘ûl', FormCategoryType.noun),
   cahdMutlak('Cahd-ı Mutlak', FormCategoryType.verb),
   cahdMustagrak('Cahd-ı Mustağrak', FormCategoryType.verb),
   nefyHal('Nefy-i Hâl', FormCategoryType.verb),
@@ -13,7 +13,7 @@ enum FormCategory {
   nehyGaib('Nehy-i Gâib', FormCategoryType.verb),
   emrHazir('Emr-i Hâzır', FormCategoryType.verb),
   nehyHazir('Nehy-i Hâzır', FormCategoryType.verb),
-  ismZamanMekan('İsm-i Zaman / Mekân', FormCategoryType.noun),
+  ismZamanMekan('İsm-i Zaman / İsm-i Mekân / Masdar-ı Mîmî', FormCategoryType.noun),
   ismAlet('İsm-i Âlet', FormCategoryType.noun),
   masdarMerre('Masdar Bina-i Merre', FormCategoryType.noun),
   masdarNev('Masdar Bina-i Nev’', FormCategoryType.noun),
@@ -21,8 +21,8 @@ enum FormCategory {
   ismMensub('İsm-i Mensub', FormCategoryType.noun),
   mubalagaIsmFail('Mübalağa İsm-i Fâil', FormCategoryType.noun),
   ismTafdil('İsm-i Tafdil', FormCategoryType.noun),
-  fiilTaaccubEvvel('Fiil-i Taaccübü Evvel', FormCategoryType.verb),
-  fiilTaaccubSani('Fiil-i Taaccübü Sânî', FormCategoryType.verb);
+  fiilTaaccubEvvel('Fiil-i Taaccüb-i Evvel', FormCategoryType.verb),
+  fiilTaaccubSani('Fiil-i Taaccüb-i Sânî', FormCategoryType.verb);
 
   const FormCategory(this.label, this.type);
 

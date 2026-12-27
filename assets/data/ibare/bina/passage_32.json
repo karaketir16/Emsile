@@ -225,7 +225,7 @@
       "analysis": {
         "kind": "Harf-i cer",
         "fields": {
-          "meaning": "“-in üzere”",
+          "meaning": "Üzere. عَلَى سِتَّةِ أَحْرُفٍ ifadesi “altı harfli” demektir.",
           "effect": "Sonrasındaki ismi mecrûr yapar."
         }
       }
@@ -270,7 +270,7 @@
         "kind": "Harf-i cer + masdar",
         "fields": {
           "root": "ز ي د",
-          "meaning": "Asıl harflere eklenen harf",
+          "meaning": "Ekleme. Ardından gelen harf adları neyin eklendiğini gösterir.",
           "role": "Harf-i cerle mecrûr",
           "irab": "Kesra ile mecrûr"
         }
@@ -436,7 +436,7 @@
         "kind": "Harf adı",
         "fields": {
           "term": "Lâmü’l-fiil",
-          "role": "Muzafun ileyh",
+          "role": "جِنْسِ kelimesinin muzafun ileyhi ve فِعْلِهِ kelimesinin muzafı",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -615,7 +615,7 @@
     },
     {
       "id": "p32_t42",
-      "arabic": "الْإِفْعِلَالِ",
+      "arabic": "الِافْعِلَالِ",
       "printedArabic": "الإفعلال",
       "gloss": "İf‘ilâl",
       "analysis": {
@@ -625,7 +625,13 @@
           "meaning": "İf‘ilâl babı. Binâ’nın 35 bablık sıralamasında 12. babdır.",
           "role": "Muzafun ileyh",
           "irab": "Kesra ile mecrûr"
-        }
+        },
+        "details": [
+          {
+            "label": "Okuyuş",
+            "value": "Baskıda الإفعلال yazılıdır. Masdar tek başına اِفْعِلَالٌ şeklindedir. Başındaki vasıl hemzesi bağlantılı okuyuşta düşer ve artikelin lâmı kesra alır."
+          }
+        ]
       }
     },
     {
@@ -1176,7 +1182,7 @@
       ],
       "type": "Zaman cümlesi",
       "meaning": "Kızarıklık belirginleştiğinde",
-      "explanation": "Bu okuyuşta humraten mansub haberdir.",
+      "explanation": "Bu okuyuşta كَانَ fiilinin gizli ismi Zeyd’e döner. حُمْرَةً mansub haberdir. Zeyd sanki kırmızılığın kendisiymiş gibi anlatılmış olabilir.",
       "parentId": "p32_g53_59"
     },
     {
@@ -1371,7 +1377,7 @@
         "p32_t32"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin altı harfli oluşundan tanırız.",
+      "meaning": "Mâzi altı harflidir. Başta hemze, ikinci ve üçüncü kök harfleri arasında elif vardır. Sonda üçüncü kök harfi tekrarlanır.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

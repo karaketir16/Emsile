@@ -27,7 +27,7 @@ const lessons = [
     patternMasdars: ["تَفْعِيلًا"],
     group: "Sülâsî mezîd · Bir harf",
     description:
-      "Ortadaki kök harfi şeddelidir. Tef‘îl babı bir işin çok yapıldığını, işi yapanların veya işten etkilenenlerin çokluğunu anlatabilir.",
+      "Ortadaki kök harfi şeddelidir. فَرَّحَ “sevindirdi” demektir. Tek başına tekrar bildirmez. Binâ, tef‘îl babının çokluk anlamını Kâbe’yi defalarca tavaf etme örneğiyle gösterir.",
   },
   {
     number: 9,
@@ -144,7 +144,7 @@ const lessons = [
   {
     number: 17,
     passage: 31,
-    meaning: "Hızla yürümek",
+    meaning: "Daha hızlı yürümek",
     past: "اِجْلَوَّذَ",
     present: "يَجْلَوِّذُ",
     patternPast: "اِفْعَوَّلَ",
@@ -214,7 +214,7 @@ const lessons = [
   {
     number: 22,
     passage: 38,
-    meaning: "Açıktan okumak",
+    meaning: "Sesli okumak",
     past: "جَهْوَرَ",
     present: "يُجَهْوِرُ",
     patternPast: "فَعْوَلَ",
@@ -242,7 +242,7 @@ const lessons = [
   {
     number: 24,
     passage: 40,
-    meaning: "Cilbâb giydirmek",
+    meaning: "Cilbâbı giymek",
     past: "جَلْبَبَ",
     present: "يُجَلْبِبُ",
     patternPast: "فَعْلَلَ",
@@ -251,7 +251,7 @@ const lessons = [
     patternMasdars: ["فَعْلَلَةً", "فِعْلَالًا"],
     group: "Mülhak rubâî",
     description:
-      "Son kök harfi tekrarlanır. Vezin 19. babla aynıdır. Burada son bâ, üç harfli kökü dört harfli kalıba uydurur. Fiil geçişlidir.",
+      "Son kök harfi tekrarlanır. Vezin 19. babla aynıdır. Binâ, جَلْبَبَ fiilini geçişli sayar. 40. pasajda Zeyd kendi cilbâbını giyer.",
   },
   {
     number: 25,
@@ -321,7 +321,7 @@ const lessons = [
     patternMasdars: ["تَفَعْلُلًا"],
     group: "Tedahrece’ye mülhak",
     description:
-      "ج ل ب kökünün son harfi olan bâ tekrarlanır. Başa tâ gelir. 24. babdaki giydirme ile buradaki giyme anlamını karşılaştır.",
+      "ج ل ب kökünün son harfi olan bâ tekrarlanır. Başa tâ gelir. تَجَلْبَبَ “cilbâb giydi” anlamında geçişsizdir. 24. babdaki جَلْبَبَ ile baştaki tâ bakımından karşılaştır.",
   },
   {
     number: 30,
@@ -368,7 +368,7 @@ const lessons = [
   {
     number: 33,
     passage: 52,
-    meaning: "Sırt üstü yatmak",
+    meaning: "Sırtüstü yatmak",
     past: "تَسَلْقَى",
     present: "يَتَسَلْقَى",
     patternPast: "تَفَعْلَى",
@@ -396,7 +396,7 @@ const lessons = [
   {
     number: 35,
     passage: 55,
-    meaning: "Sırt üstü yatmak",
+    meaning: "Sırtüstü yatmak",
     past: "اِسْلَنْقَى",
     present: "يَسْلَنْقِي",
     patternPast: "اِفْعَنْلَى",
@@ -405,7 +405,7 @@ const lessons = [
     patternMasdars: ["اِفْعِنْلَاءً"],
     group: "İhranceme’ye mülhak",
     description:
-      "س ل ق kökünün başına hemze, ikinci ve üçüncü harfleri arasına nûn, sonuna yâ eklenir. Baskıda sondaki yâ eksik bırakılmıştır. 55. pasajdaki tashih notunu inceleyebilirsin.",
+      "س ل ق kökünün başına hemze, ikinci ve üçüncü harfleri arasına nûn, sonuna yâ eklenir. 55. pasajda ziyade harfler sayılırken baskıda وَالْيَاءِ ifadesi eksik kalmıştır. Muzâri يَسْلَنْقِي şeklindedir.",
   },
 ];
 export const binaLessons = lessons.map((lesson) => ({

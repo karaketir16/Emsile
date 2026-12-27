@@ -100,7 +100,7 @@
     {
       "id": "p55_t7",
       "arabic": "اِسْلَنْقَى",
-      "gloss": "Sırt üstü yattı",
+      "gloss": "Sırtüstü yattı",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -117,7 +117,7 @@
     {
       "id": "p55_t8",
       "arabic": "يَسْلَنْقِي",
-      "gloss": "Sırt üstü yatar",
+      "gloss": "Sırtüstü yatar",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -134,7 +134,7 @@
       "id": "p55_t9",
       "arabic": "اِسْلِنْقَاءً",
       "punctuation": "،",
-      "gloss": "Sırt üstü yatmak",
+      "gloss": "Sırtüstü yatmak",
       "analysis": {
         "kind": "Masdar",
         "fields": {
@@ -470,7 +470,7 @@
     {
       "id": "p55_t31",
       "arabic": "اِسْلَنْقَى",
-      "gloss": "Sırt üstü yattı",
+      "gloss": "Sırtüstü yattı",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -566,7 +566,7 @@
         "p55_t29"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu örnek geçişsiz kullanılır.",
+      "meaning": "Bu bab geçişsiz fiiller için kullanılır.",
       "explanation": "Binâühû mübtedadır. Lâm ve ardından gelen isim haber görevindedir."
     },
     {
@@ -730,7 +730,7 @@
         "p55_t27"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin altı harfli oluşundan tanırız.",
+      "meaning": "Bu babın alâmeti, mâzisinin başına hemze, ikinci ve üçüncü kök harfleri arasına nûn, sonuna yâ eklenerek altı harfli olmasıdır.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

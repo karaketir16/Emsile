@@ -7,6 +7,10 @@
     {
       "label": "İlhâk ve kök",
       "text": "Binâ’da جَلْبَبَ, ج ل ب kökünün son bâsı tekrarlanarak dört harfli kalıba uyar. Tekrarlanan bâ ilhâk harfidir."
+    },
+    {
+      "label": "Giymek ve giydirmek",
+      "text": "Metindeki لَبِسَ الْجِلْبَابَ açıklamasına göre cilbâbı Zeyd giyer. “Giymek” de nesne alır. Sözlükte جَلْبَبَ الشَّخْصَ kullanımında ise fâil, başka birine cilbâb giydirir."
     }
   ],
   "tokens": [
@@ -145,7 +149,7 @@
     {
       "id": "p40_t8",
       "arabic": "جَلْبَبَ",
-      "gloss": "Cilbâb giydirdi",
+      "gloss": "Cilbâb giydi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -156,7 +160,7 @@
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "presentForm": "يُجَلْبِبُ",
-          "syntax": "Fiil ve haber"
+          "syntax": "Mâzi fiil. مَوْزُونُهُ kelimesinin haberi, bu fiille başlayan örnek dizisinin tamamıdır."
         },
         "details": [
           {
@@ -169,7 +173,7 @@
     {
       "id": "p40_t9",
       "arabic": "يُجَلْبِبُ",
-      "gloss": "Cilbâb giydirir",
+      "gloss": "Cilbâb giyer",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -186,7 +190,7 @@
     {
       "id": "p40_t10",
       "arabic": "جَلْبَبَةً",
-      "gloss": "Cilbâb giydirmek",
+      "gloss": "Cilbâb giymek",
       "analysis": {
         "kind": "Masdar",
         "fields": {
@@ -202,7 +206,7 @@
       "id": "p40_t11",
       "arabic": "وَجِلْبَابًا",
       "punctuation": "،",
-      "gloss": "Ve cilbâb giydirmek",
+      "gloss": "Ve cilbâb giymek",
       "analysis": {
         "kind": "Bağlaç + masdar",
         "fields": {
@@ -425,8 +429,8 @@
         "kind": "Harf adı",
         "fields": {
           "term": "Lâmü’l-fiil",
-          "wordForm": "Müfred, marife",
-          "role": "Muzafun ileyh",
+          "wordForm": "Müfred, marife, muzaf",
+          "role": "لَامِ, جِنْسِ kelimesinin muzafun ileyhi ve فِعْلِهِ kelimesinin muzafıdır.",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -672,7 +676,7 @@
       ],
       "type": "Fiil cümlesi",
       "meaning": "Zeyd cilbâb giydi.",
-      "explanation": "Baskının örneğinde nesne sonraki açıklamada söylenir.",
+      "explanation": "Bu baskıda جَلْبَبَ زَيْدٌ cümlesinde açık nesne yoktur. الْجِلْبَابَ yalnızca açıklamadaki لَبِسَ fiilinin nesnesidir.",
       "parentId": "p40_g32_34"
     },
     {
@@ -718,7 +722,7 @@
       ],
       "type": "Zaman cümlesi",
       "meaning": "Cilbâbı giydiği zaman",
-      "explanation": "İzâ zamanı gösterir. Libise fiilinin nesnesi el-cilbâbdır."
+      "explanation": "إِذَا zamanı bildirir. Lebise (لَبِسَ) fiilinin nesnesi الْجِلْبَابَ kelimesidir."
     },
     {
       "id": "p40_g4_7",
@@ -837,7 +841,7 @@
         "p40_t27"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "meaning": "Bu babın mâzisi dört harflidir. Son kök harfi tekrarlanır.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

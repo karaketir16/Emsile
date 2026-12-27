@@ -2,7 +2,7 @@
   "id": "passage_31",
   "order": 31,
   "orijinal_metin": "الباب الثالث: اِفْعَوَّلَ يَفْعَوِّلُ اِفْعِوَّالًا موزونه: اِجْلَوَّذَ يَجْلَوِّذُ اِجْلِوَّاذًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله لواوين بين العين واللام وبناؤه أيضاً لمبالغة اللازم لأنه يقال: جَلَذَ الإبل: إذا سار سيراً بسرعة ويقال: اِجْلَوَّذَ الإبل: إذا سار سيراً بزيادة سرعة",
-  "translation": "Üçüncü babın vezni اِفْعَوَّلَ يَفْعَوِّلُ اِفْعِوَّالًا, mevzunu اِجْلَوَّذَ يَجْلَوِّذُ اِجْلِوَّاذًا’dır. Alâmeti, mâzisinin başında hemze ve ayn ile lâm arasında iki vâv ziyadesiyle altı harf üzere olmasıdır. Binası da lâzım fiilde mübalağa içindir: جَلَذَ الإبل hızlı yürümek, اِجْلَوَّذَ الإبل ise daha hızlı yürümektir.",
+  "translation": "Üçüncü babın vezni اِفْعَوَّلَ يَفْعَوِّلُ اِفْعِوَّالًا, mevzunu اِجْلَوَّذَ يَجْلَوِّذُ اِجْلِوَّاذًا’dır. Alâmeti, mâzisinin başında hemze ve ayn ile lâm arasında iki vâv ziyadesiyle altı harf üzere olmasıdır. Bu bab da geçişsiz fiilin anlamını güçlendirir. Develer hızlı yürüdüğünde جَلَذَ الْإِبِلُ, daha da hızlı yürüdüğünde اِجْلَوَّذَ الْإِبِلُ denir.",
   "tokens": [
     {
       "id": "p31_t1",
@@ -225,7 +225,7 @@
       "analysis": {
         "kind": "Harf-i cer",
         "fields": {
-          "meaning": "“-in üzere”",
+          "meaning": "Üzere. عَلَى سِتَّةِ أَحْرُفٍ ifadesi “altı harfli” demektir.",
           "effect": "Sonrasındaki ismi mecrûr yapar."
         }
       }
@@ -270,7 +270,7 @@
         "kind": "Harf-i cer + masdar",
         "fields": {
           "root": "ز ي د",
-          "meaning": "Asıl harflere eklenen harf",
+          "meaning": "Ekleme. Ardından gelen harf adları neyin eklendiğini gösterir.",
           "role": "Harf-i cerle mecrûr",
           "irab": "Kesra ile mecrûr"
         }
@@ -335,7 +335,7 @@
         "details": [
           {
             "label": "Nüsha farkı",
-            "value": "Baskının 8. sayfasında لواوين yazılıdır. Başka bir okuyuşta وَالْوَاوَيْنِ sözü وَ ile الْهَمْزَةِ kelimesine bağlanır. İki vâvın eklendiği anlatılır."
+            "value": "Baskının 8. sayfasında لواوين yazılıdır. Başka bir okuyuşta وَالْوَاوَيْنِ sözü وَ ile الْهَمْزَةِ kelimesine bağlanır. İki vâvın eklendiği anlatılır. Çevirideki “ve” bu ikinci okuyuşa dayanır. Her iki okuyuşta da ikil isim yâ ile mecrûrdur."
           }
         ]
       }
@@ -624,8 +624,9 @@
         "kind": "Fiil",
         "fields": {
           "root": "س ي ر",
-          "conjugation": "Fiil-i muzâri, malûm",
-          "person": "3. şahıs, müzekker, tekil"
+          "conjugation": "Fiil-i mâzi, malûm",
+          "person": "3. şahıs, müzekker, tekil",
+          "transitivity": "Lazım"
         }
       }
     },

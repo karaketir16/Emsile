@@ -37,6 +37,50 @@ type Card = Schedule[number] & { mode: Mode };
 type Cards = Record<string, Card>;
 type Question = { word: Word; mode: Mode; choices: string[] };
 
+// These forms require an explicit choice of analysis. Keep the answer in
+// the passage and supply only the instruction and distinct alternatives here.
+const patternLesson: Record<string, [string, ...string[]]> = {
+  p52_t40a: [
+    "Muzâri fiilin başındaki tâ harfini koru. İ‘lâlden önceki vezni bul.",
+    "يَفْعُلُ",
+    "تَفْعِلُ",
+    "تَفْعَلُ",
+  ],
+  p56_t5: [
+    "Başındaki tarif edatını ve sondaki i‘rab harekesini ayır.",
+    "مُفْتَعِل",
+    "مُنْفَعَل",
+    "مُفَعِّل",
+  ],
+  p57_t28: [
+    "İsm-i fâilin idğamdan önceki veznini bul. Tenvini hesaba katma.",
+    "مُفْتَعَل",
+    "مُنْفَعِل",
+    "مُفَاعِل",
+  ],
+  p59_t2: [
+    "İsm-i mef‘ûlün veznini bul. Tenvini hesaba katma.",
+    "مُفَاعِل",
+    "مُفَعَّل",
+    "مُفْعَل",
+  ],
+  p61_t65: [
+    "İsm-i tafdilin sonundaki i‘rab harekesini ayır.",
+    "أَفْعُل",
+    "فَعِيل",
+    "فَاعِل",
+  ],
+};
+const beforeMerge = [
+  "Meczûm fiilin idğamdan önceki veznini bul.",
+  "يَفْعِلْ",
+  "يَفْعَلْ",
+  "يَفْعُلُ",
+];
+function patternGuide(id: string) {
+  return id === "p60_t38" || id === "p60_t44" ? beforeMerge : patternLesson[id];
+}
+
 const storageKey = "emsile:word-review:1";
 function cardKey(token: string, mode: Mode) {
   return token + ":" + mode;
@@ -59,9 +103,17 @@ function loadCards(): Cards {
   }
   return cards;
 }
+// V2.9 treats the letter names and the disputed origin of "six" as
+// explanations. Keep their old records, but don't count unanswerable cards.
+const retired = new Set([
+  "p7_t23:pattern",
+  "p7_t23:root",
+  "p7_t29:root",
+  "p18_t21:root",
+]);
 function dueCards(cards: Cards) {
-  const ids = Object.keys(cards);
-  return dueIds(Object.values(cards)).map((i) => ids[i]);
+  const ids = Object.keys(cards).filter((id) => !retired.has(id));
+  return dueIds(ids.map((id) => cards[id])).map((i) => ids[i]);
 }
 export function dueWordCount() {
   return dueCards(loadCards()).length;
@@ -146,6 +198,9 @@ function proximity(word: Word, candidate: Word, mode: Mode) {
 }
 function makeQuestion(word: Word, mode: Mode, all: Word[]): Question {
   if (mode === "vowels") return { word, mode, choices: [] };
+  const guide = mode === "pattern" && patternGuide(word.id);
+  if (guide)
+    return { word, mode, choices: shuffle([word.pattern!, ...guide.slice(1)]) };
   const simplePast = ["فَعَلَ", "فَعِلَ", "فَعُلَ"];
   if (mode === "pattern" && simplePast.includes(word.pattern!))
     return { word, mode, choices: shuffle(simplePast) };
@@ -319,6 +374,9 @@ function Exercise({
   return (
     <section className={"card " + styles.exercise}>
       <h2>{modes[mode][1]}</h2>
+      {mode === "pattern" && patternGuide(word.id) && (
+        <p>{patternGuide(word.id)[0]}</p>
+      )}
       <div className={styles.context} lang="ar" dir="rtl">
         {context
           .slice(Math.max(0, word.position - 3), word.position + 4)
@@ -337,7 +395,16 @@ function Exercise({
       {vowels && <p>{word.gloss}</p>}
       {done ? (
         <>
-          <strong role="status">{shown ? "Kitaptaki cevap" : "Doğru!"}</strong>
+          <strong role="status">
+            {shown ? (vowels ? "Öğretim okuması" : "Doğru cevap") : "Doğru!"}
+          </strong>
+          {vowels && word.id === "p54_t38" && (
+            <p>
+              Baskıda <bdi lang="ar">قَعَسَ</bdi> yazılıdır. Öğretim okumasının
+              gerekçesi için <a href="#ibare/54">54. pasajdaki okuma farkına</a>{" "}
+              bak.
+            </p>
+          )}
           <div className={styles.word} dir="rtl" lang="ar">
             {word.arabic}
           </div>
@@ -567,8 +634,9 @@ export function TextPractice({ source }: { source?: string }) {
     const mode = cards[key].mode;
     return word && eligible(word, mode) ? [{ word, mode }] : [];
   });
-  const nextDate = Object.values(cards)
-    .map((c) => c.due)
+  const nextDate = Object.keys(cards)
+    .filter((key) => !retired.has(key))
+    .map((key) => cards[key].due)
     .sort()[0];
   return (
     <>
@@ -668,6 +736,20 @@ export function TextPractice({ source }: { source?: string }) {
                 );
               })}
             </div>
+            {!single && !notebook && (
+              <button
+                className="outline"
+                onClick={() =>
+                  begin(
+                    shuffle(Object.keys(patternLesson)).map((id) =>
+                      makeQuestion(byId.get(id)!, "pattern", all),
+                    ),
+                  )
+                }
+              >
+                Güncellenen 5 vezni çalış
+              </button>
+            )}
           </>
         )}
       </section>

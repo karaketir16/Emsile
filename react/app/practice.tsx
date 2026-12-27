@@ -31,6 +31,7 @@ import {
   formatReviewDate,
   nextReviewDate,
   recordAnswer,
+  reviewId,
 } from "./schedule";
 
 const quizLength = 10;
@@ -223,9 +224,17 @@ function formDetails(form: Form) {
   const category = categoryById(form.category);
   const verb = verbById(form.verb);
   const [person, number, gender] = features(form);
+  const shared =
+    form.person === "first" &&
+    form.voice === "mechul" &&
+    /^(emr|nehy)(Hazir|Gaib)$/.test(form.category);
   return [
     `${verb.bab}. bab`,
-    category.title,
+    shared
+      ? form.category.startsWith("emr")
+        ? "Mütekellim emri"
+        : "Mütekellim nehyi"
+      : category.title,
     !category.noun && labelVoice(form.voice),
     person,
     gender,
@@ -236,6 +245,10 @@ function formDetails(form: Form) {
 }
 
 function hint(form: Form) {
+  if (form.category === "masdarMerre")
+    return "İş kaç kez yapılıyor? Masdar-ı merre işin tekrar sayısını bildirir.";
+  if (form.category === "masdarNev")
+    return "İş kaç farklı biçimde yapılıyor? Masdar-ı nev‘ işin yapılış tarzını bildirir.";
   if (form.broken) return "Kırık çoğulda kelimenin iç yapısı değişir.";
   if (form.number === "dual")
     return "Bu biçim tam iki kişiyi veya varlığı anlatır.";
@@ -607,7 +620,7 @@ export function Practice({
       attempts: progress.attempts + 1,
       correct: progress.correct + Number(ok),
       review: reviewIds,
-      ...(quiz && { schedule: recordAnswer(progress.schedule, form.id, ok) }),
+      ...(quiz && { schedule: recordAnswer(progress.schedule, cardId, ok) }),
       round: { ...round!, ...patch, errors: errors + Number(!ok) },
       last: "pratik/" + mode,
     });
@@ -615,11 +628,12 @@ export function Practice({
   const q = questions[cursor];
   // Quizzes saved before review support stored the form id only in the shuffled order.
   const form = forms[q?.formId ?? order[cursor]];
+  const cardId = reviewId(q?.formId ?? order[cursor]);
   function answer(option: string) {
     const ok = option === q.answer;
     let ids = progress.review;
-    if (ok && review) ids = ids.filter((id) => id !== form.id);
-    if (!ok && !ids.includes(form.id)) ids = [...ids, form.id];
+    if (ok && review) ids = ids.filter((id) => id !== cardId);
+    if (!ok && !ids.includes(cardId)) ids = [...ids, cardId];
     score(
       ok,
       { answered: ok, wrongAnswer: ok ? round?.wrongAnswer : option },
@@ -728,10 +742,10 @@ export function Practice({
               )}
               <p className="rounded-xl bg-emerald-50 p-3 text-sm text-emerald-950">
                 {formDetails(form)}
-                {progress.schedule[form.id] && (
+                {progress.schedule[cardId] && (
                   <span className="block">
                     Sonraki tekrar{" "}
-                    {formatReviewDate(progress.schedule[form.id].due)}
+                    {formatReviewDate(progress.schedule[cardId].due)}
                   </span>
                 )}
                 {review && (

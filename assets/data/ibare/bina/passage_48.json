@@ -386,9 +386,9 @@
       "analysis": {
         "kind": "Harf adı",
         "fields": {
-          "wordForm": "Müfred, muzaf",
+          "wordForm": "Müfred, marife, muzaf",
           "term": "Lâmü’l-fiil",
-          "role": "Muzafun ileyh",
+          "role": "لَامِ, جِنْسِ kelimesinin muzafun ileyhi ve فِعْلِهِ kelimesinin muzafıdır.",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -741,7 +741,7 @@
         "p48_t28"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin beş harfli oluşundan tanırız.",
+      "meaning": "Bu babın mâzisi beş harflidir. Başa tâ eklenir ve son kök harfi tekrarlanır.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

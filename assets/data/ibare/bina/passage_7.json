@@ -81,11 +81,11 @@
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Bu vezne oturan örnek fiil",
           "pronoun": "هُ: 3. şahıs, müzekker, tekil",
-          "referent": "Üçüncü baba döner.",
+          "referent": "Bu babın az önce verilen veznine işaret eder.",
           "role": "Mübtedâ",
           "wordForm": "Müfred ve muzaf",
           "irab": "Zamme ile merfû",
-          "construction": "هُ zamiri muzafun ileyhtir."
+          "construction": "هُ zamiri muzafun ileyh olarak mahallen mecrûrdur."
         }
       }
     },
@@ -212,16 +212,16 @@
       "id": "p7_t12",
       "arabic": "فِعْلِهِ",
       "printedArabic": "فعله",
-      "gloss": "Fiilinin",
+      "gloss": "Bu babın fiilinin",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
           "root": "ف ع ل",
           "pattern": "فِعْل",
           "role": "Muzafun ileyh",
-          "pronoun": "هِ fiile döner ve muzafun ileyh olarak mahallen mecrûrdur.",
+          "pronoun": "هِ bu baba döner ve muzafun ileyh olarak mahallen mecrûrdur.",
           "irab": "Kesra ile mecrûr",
-          "construction": "فِعْلِ kendisine bitişen zamire muzaf olur."
+          "construction": "فِعْلِ önceki عَيْن kelimesinin muzafun ileyhi, هِ zamirinin ise muzafıdır."
         }
       }
     },
@@ -380,16 +380,16 @@
       "id": "p7_t21",
       "arabic": "فِعْلِهِ",
       "printedArabic": "فعله",
-      "gloss": "Fiilinin",
+      "gloss": "Bu babın fiilinin",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
           "root": "ف ع ل",
           "pattern": "فِعْل",
           "role": "Muzafun ileyh",
-          "pronoun": "هِ fiile döner ve muzafun ileyh olarak mahallen mecrûrdur.",
+          "pronoun": "هِ bu baba döner ve muzafun ileyh olarak mahallen mecrûrdur.",
           "irab": "Kesra ile mecrûr",
-          "construction": "فِعْلِ kendisine bitişen zamire muzaf olur."
+          "construction": "فِعْلِ önceki عَيْن kelimesinin muzafun ileyhi, هِ zamirinin ise muzafıdır."
         }
       }
     },
@@ -413,10 +413,8 @@
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
-          "root": "ل و م",
-          "pattern": "فَعْل",
           "wordForm": "Müfred ve muzaf",
-          "term": "Lâmü’l-fiil: kökün üçüncü harfi",
+          "term": "Lâmü’l-fiil kökün üçüncü harfidir. فَتَحَ örneğinde bu harf ح’dır.",
           "pronoun": "هُ: fiile döner.",
           "irab": "Zamme ile merfû",
           "role": "أَوْ ile عَيْنُ kelimesine atfedilmiştir.",
@@ -515,10 +513,10 @@
       "analysis": {
         "kind": "Sayı",
         "fields": {
-          "root": "س ت ت",
           "meaning": "Altı",
           "role": "Haber",
-          "irab": "Zamme ile merfû"
+          "irab": "Zamme ile merfû",
+          "morphology": "Lisânü’l-Arab’ın ستت maddesinde aktarılan açıklamaya göre سِتَّةٌ kelimesinin aslı سِدْسَةٌ olup السَّادِسُ (altıncı) ile ilişkilidir."
         }
       }
     },

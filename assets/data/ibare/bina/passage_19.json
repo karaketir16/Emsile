@@ -294,17 +294,21 @@
       "printedArabic": "الإبلَ",
       "gloss": "Develer",
       "analysis": {
-        "kind": "Cins isim",
+        "kind": "Topluluk ismi (ism-i cem‘)",
         "fields": {
           "role": "Fâil",
           "irab": "Zamme ile merfû",
           "root": "أ ب ل",
-          "wordForm": "Cemi veya cins isim"
+          "wordForm": "Marife ve müennes"
         },
         "details": [
           {
             "label": "Baskı farkı",
             "value": "Matbu metindeki son fetha, fâil konumuna göre damme ile düzeltildi."
+          },
+          {
+            "label": "Topluluk ismi",
+            "value": "إِبِل deve topluluğunu bildirir. Aynı kelimeden yapılmış bir tekili yoktur."
           }
         ]
       }
@@ -426,7 +430,7 @@
       "id": "p19_t26",
       "arabic": "الْبَابَ",
       "printedArabic": "البابَ",
-      "gloss": "Kapıyı (burada kapıları)",
+      "gloss": "Kapıyı (burada birçok kapıyı)",
       "analysis": {
         "kind": "İsim",
         "fields": {
@@ -438,7 +442,7 @@
         "details": [
           {
             "label": "Teksir yorumu",
-            "value": "Baskıda الْبَابَ tekil yazılmıştır. Örnek mef‘ûldeki çokluğu gösterdiği için çeviride “birçok kapıyı” karşılığı kullanıldı."
+            "value": "الْبَابَ tekildir ve “kapıyı” demektir. Örnek nesnedeki çokluğu anlattığı için “birçok kapıyı” diye çevrilir. Açık çoğul biçimi الْأَبْوَابَ olur."
           }
         ]
       }

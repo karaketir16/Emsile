@@ -12,7 +12,9 @@ React ve Next.js sürümü `react/` dizininde. [Binâ’nın 35 babını](https:
 
 [İki fiille başla](https://karaketir16.github.io/Emsile/#dersler/baslangic) dersinde mâzi ile muzâriyi ayırın, kökü bulun ve öğrendiklerinizi yeni bir fiilde deneyin. [Aralıklı tekrar](https://karaketir16.github.io/Emsile/#pratik/aralikli) planı doğru yanıtlarla 1, 3, 7, 14 ve 30 günlük aralıklarla ilerler. Yanlış cevaplanan çekimler ertesi gün yeniden sorulur. Aynı kelimenin harekeleme, kök, vezin ve anlam çalışmalarının tekrar tarihleri ayrı tutulur.
 
-V2.8’de [besmelenin ilk kelimesini](https://karaketir16.github.io/Emsile/#ibare/1/p1_t1) açıp **Harf-i cer** ve **İsim** bölümlerini ayrı ayrı inceleyebilirsiniz. 545 kelimede toplam 1.176 parça açıklanır. Türkçe tahlil satırları soldan sağa, içlerindeki Arapça ifadeler sağdan sola okunur. Telefonda uzun açıklamalar için paneli büyütebilirsiniz.
+V2.9’da [metin alıştırmalarından](https://karaketir16.github.io/Emsile/#metin) **Güncellenen 5 vezni çalış** turunu başlatabilirsiniz. İbarede **Harekeler** düğmesi baskı yazımıyla öğretim okuması arasında geçiş yapar. Çekim tablolarında 100 fiilin cümle içinde kullanımını inceleyebilirsiniz. Meçhul emir ve nehiy tablolarındaki ortak mütekellim satırları aynı tekrar kartını kullanır.
+
+[Besmelenin ilk kelimesini](https://karaketir16.github.io/Emsile/#ibare/1/p1_t1) açıp **Harf-i cer** ve **İsim** bölümlerini ayrı ayrı inceleyebilirsiniz. 546 kelimede toplam 1.178 parça açıklanır. Türkçe tahlil satırları soldan sağa, içlerindeki Arapça ifadeler sağdan sola okunur. Telefonda uzun açıklamalar için paneli büyütebilirsiniz.
 
 61 pasajdaki 1.949 kelime için 962 terkip ve cümle açıklaması bulunur. [14. pasajdaki örneği](https://karaketir16.github.io/Emsile/#ibare/14/p14_t14) açın. **Terkip** ile iki mef‘ûlü birlikte görün. **Genişlet** ile fiil cümlesini, **Daralt** ile daha küçük grubu inceleyin. Pasajın altındaki sayfa bağlantılarından Binâ baskısını açabilirsiniz.
 

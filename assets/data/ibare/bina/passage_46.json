@@ -519,8 +519,7 @@
           "root": "ق و ل",
           "conjugation": "Fiil-i muzâri, meçhul",
           "person": "3. şahıs, müzekker, tekil",
-          "baseForm": "قِيلَ يُقَالُ",
-          "transitivity": "Meçhul"
+          "baseForm": "قِيلَ يُقَالُ"
         }
       }
     },
@@ -681,8 +680,7 @@
           "root": "ق و ل",
           "conjugation": "Fiil-i muzâri, meçhul",
           "person": "3. şahıs, müzekker, tekil",
-          "baseForm": "قِيلَ يُقَالُ",
-          "transitivity": "Meçhul"
+          "baseForm": "قِيلَ يُقَالُ"
         }
       }
     },
@@ -818,8 +816,9 @@
           "derivedFrom": "بَالَغَ يُبَالِغُ",
           "pattern": "مُفَاعَلَة",
           "morphology": "Masdar",
-          "role": "Mef‘ûl-i mutlak",
-          "irab": "Fetha ile mansub"
+          "role": "“İyice” anlamıyla tüylerin ne ölçüde dikildiğini bildirir.",
+          "irab": "Fetha ile mansub",
+          "syntax": "مُبَالَغَةً, اِنْتَشَرَ fiilinin masdarı değildir. Mef‘ûl-i mutlak yorumunda ب ل غ kökünden bir fiil takdir edilir."
         }
       }
     }
@@ -941,7 +940,7 @@
       ],
       "type": "Örnek dizisi",
       "meaning": "ürpermek fiilinin mâzisi, muzârisi ve masdarı",
-      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "explanation": "ق، ش، ع، ر sırasıyla fâ, ayn, birinci lâm ve ikinci lâma karşılık gelir. Son râ tekrarlanıp şeddeli okunur.",
       "parentId": "p46_g6_9"
     },
     {
@@ -1077,9 +1076,9 @@
         "p46_t41",
         "p46_t42"
       ],
-      "type": "Fiil cümlesi",
-      "meaning": "Hafif dikilme için kaş‘ara denir.",
-      "explanation": "Yukālü ile aktarılan örneği izâ ile başlayan açıklamaya bağla."
+      "type": "Gerekçe bildiren yapı",
+      "meaning": "Çünkü tüyler hafifçe dikildiğinde kaş‘ara denir.",
+      "explanation": "هُ zamiri أَنَّ harfinin ismidir. يُقَالُ ile başlayan cümle onun haberidir. أَنَّ ve devamı bir masdar-ı müevvel oluşturur ve başındaki لِ sebebiyle mahallen mecrûrdur."
     },
     {
       "id": "p46_g17_28",
@@ -1153,7 +1152,7 @@
         "p46_t28"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin altı harfli oluşundan tanırız.",
+      "meaning": "Bu babın mâzisi altı harflidir. Başa hemze eklenir ve dördüncü kök harfi tekrarlanır.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

@@ -2,6 +2,17 @@ import { grammarLabel, pronouns, type Form } from "./data";
 
 type Pronoun = (typeof pronouns)[number];
 
+function FirstPersonNote() {
+  return (
+    <p>
+      Birinci şahsın ayrı bir ikil biçimi yoktur. <bdi lang="ar">نَحْنُ</bdi> ve{" "}
+      <bdi lang="ar">ـنَا</bdi> iki veya daha çok kişi için kullanılır. İki
+      kişiden söz ederken <bdi lang="ar">نَحْنُ</bdi> “ikimiz”,{" "}
+      <bdi lang="ar">كِتَابُنَا</bdi> “ikimizin kitabı” anlamına gelebilir.
+    </p>
+  );
+}
+
 function AttachedExamples({ word }: { word: Pronoun }) {
   const suffix = word.arabic.replace("ـ", "");
   const first = word.person === "first";
@@ -37,6 +48,7 @@ function AttachedExamples({ word }: { word: Pronoun }) {
           {object} {first ? "gördü" : "gördüm"}.
         </div>
       </div>
+      {first && !mine && <FirstPersonNote />}
       {mine && (
         <p>
           “Benim” anlamında <bdi lang="ar">ـي</bdi>, “beni” anlamında fiilden
@@ -57,6 +69,8 @@ export function TableGuide({
   if ("labelTr" in selected) {
     if (selected.kind === "attached")
       return <AttachedExamples word={selected} />;
+    if (selected.person === "first" && selected.number === "plural")
+      return <FirstPersonNote />;
     return (
       <p className="mt-5">
         Ayrı zamirler tek başına kullanılabilir. Örneğin <bdi lang="ar">هُوَ</bdi>{" "}
@@ -95,9 +109,32 @@ export function TableGuide({
           {selected.arabic === "تَرْمِينَ" && (
             <p>
               Tekil müenneste sondaki nûn ref alâmeti, çoğul müenneste ise fâil
-              olan zamirdir.
+              olan zamirdir. Cezmde tekil <bdi lang="ar">لَمْ تَرْمِي</bdi>, çoğul{" "}
+              <bdi lang="ar">لَمْ تَرْمِينَ</bdi> olur.
             </p>
           )}
+        </section>
+      )}
+      {(selected.category === "masdarMerre" ||
+        selected.category === "masdarNev") && (
+        <section className="tableGuide">
+          <h3>Sayı ve i‘rab</h3>
+          <p>
+            Tabloda tekil ve ikil mansub, çoğul ise merfû gösterilir. Sayı
+            değişimini görmek için üç biçimi de merfû hâlde karşılaştır.
+          </p>
+          <div className="guideRows">
+            <div>
+              <bdi lang="ar">
+                {selected.category === "masdarMerre"
+                  ? "نَصْرَةٌ، نَصْرَتَانِ، نَصَرَاتٌ"
+                  : "نِصْرَةٌ، نِصْرَتَانِ، نِصْرَاتٌ"}
+              </bdi>
+              {selected.category === "masdarMerre"
+                ? "Kaç kez?"
+                : "Kaç farklı biçimde?"}
+            </div>
+          </div>
         </section>
       )}
       {selected.category === "ismFail" && (

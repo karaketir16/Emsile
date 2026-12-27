@@ -382,7 +382,9 @@ class _Slot {
   bool get isSecondPerson => person == FormPerson.second;
   bool get isFirstPerson => person == FormPerson.first;
 
-  String get subjectPhrase => _annotated(switch ((person, number)) {
+  String get subjectPhrase => _annotated(_subject);
+
+  String get _subject => switch ((person, number)) {
     (FormPerson.third, FormNumber.singular) => 'O',
     (FormPerson.third, FormNumber.dual) => 'İkisi',
     (FormPerson.third, FormNumber.plural) => 'Onlar',
@@ -392,7 +394,7 @@ class _Slot {
     (FormPerson.first, FormNumber.singular) => 'Ben',
     (FormPerson.first, _) => 'Biz',
     _ => '',
-  });
+  };
 
   String get dativePhrase => _annotated(switch ((person, number)) {
     (FormPerson.third, FormNumber.singular) => 'Ona',
@@ -419,7 +421,14 @@ class _Slot {
   });
 
   String activeMeaning(_TurkishTense tense, {String? adverb}) {
-    final verb = switch (tense) {
+    return _sentence(subjectPhrase, _activeVerb(tense), adverb: adverb);
+  }
+
+  String taaccubMeaning(String emphasis) =>
+      '$_subject $emphasis ${_activeVerb(_TurkishTense.past)}!';
+
+  String _activeVerb(_TurkishTense tense) {
+    return switch (tense) {
       _TurkishTense.past => _byPerson(
         thirdSingular: 'yardım etti',
         thirdPlural: 'yardım ettiler',
@@ -461,7 +470,6 @@ class _Slot {
         firstPlural: 'yardım etmedik',
       ),
     };
-    return _sentence(subjectPhrase, verb, adverb: adverb);
   }
 
   String activeCommandMeaning({bool negative = false}) {
@@ -1502,8 +1510,7 @@ void _addTaaccubForms(List<ConjugationForm> forms, List<String> letters) {
         gender: slot.gender,
         pronounLabel: slot.pronounLabel,
         arabic: evvelArabic,
-        meaning:
-            'O ne garip yardım etti (${slot.subjectPhrase.toLowerCase()}).',
+        meaning: slot.taaccubMeaning('ne çok'),
       ),
     );
 
@@ -1516,7 +1523,7 @@ void _addTaaccubForms(List<ConjugationForm> forms, List<String> letters) {
         gender: slot.gender,
         pronounLabel: slot.pronounLabel,
         arabic: saniArabic,
-        meaning: 'Ne acayip yardım etti (${slot.subjectPhrase.toLowerCase()}).',
+        meaning: slot.taaccubMeaning('ne kadar da çok'),
       ),
     );
   }

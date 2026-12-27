@@ -181,7 +181,7 @@
       "id": "p34_t12",
       "arabic": "وَدِحْرَاجًا",
       "punctuation": "،",
-      "gloss": "Ve dihrâcen",
+      "gloss": "Ve yuvarlamak (ikinci masdar, dihrâcen)",
       "analysis": {
         "kind": "Bağlaç + masdar",
         "fields": {
@@ -274,7 +274,7 @@
       "analysis": {
         "kind": "Harf-i cer",
         "fields": {
-          "meaning": "“-in üzere”",
+          "meaning": "Üzere. عَلَى أَرْبَعَةِ أَحْرُفٍ ifadesi “dört harfli” demektir.",
           "effect": "Sonrasındaki ismi mecrûr yapar."
         }
       }
@@ -609,7 +609,7 @@
     {
       "id": "p34_t40",
       "arabic": "دَرْبَخَ",
-      "gloss": "Eğildi/çöktü",
+      "gloss": "Eğildi, belini büktü",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -619,7 +619,7 @@
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "transitivity": "Lazım",
-          "meaning": "Eğildi, boyun eğdi"
+          "meaning": "Eğildi, belini büktü"
         }
       }
     },
@@ -763,7 +763,7 @@
       ],
       "type": "Örnek dizisi",
       "meaning": "yuvarlamak fiilinin mâzisi, muzârisi ve iki masdarı",
-      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "explanation": "دَحْرَجَ fiilinde د fâya, ح ayna, ر ilk lâma, ج ikinci lâma karşılık gelir. Dördü de aslîdir.",
       "parentId": "p34_g8_12"
     },
     {
@@ -833,7 +833,7 @@
       ],
       "type": "İsim cümlesi",
       "meaning": "Rubâî mücerredin mâzi, muzâri ve masdar kalıpları",
-      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+      "explanation": "Baskıda “tek bab” sözünden sonra نَحْوُ (örneğin) ile vezinler verilir. Burada vezinler ayrı bir başlık altında gösterilir."
     },
     {
       "id": "p34_g14_24",
@@ -872,7 +872,7 @@
         "p34_t24"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "meaning": "Mâzi dört harflidir. Dört harfin tamamı aslîdir.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

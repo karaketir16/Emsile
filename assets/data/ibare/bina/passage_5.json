@@ -31,7 +31,7 @@
           "root": "ث ن ي",
           "wordForm": "Sıra sayısı, müfred ve marife",
           "role": "الْبَابُ kelimesinin sıfatı",
-          "irab": "Zamme ile merfû"
+          "irab": "İsm-i menkūs olduğu için son yâ üzerinde takdir edilen damme ile merfûdur."
         }
       }
     },
@@ -81,11 +81,11 @@
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Bu vezne oturan örnek fiil",
           "pronoun": "هُ: 3. şahıs, müzekker, tekil",
-          "referent": "İkinci baba döner.",
+          "referent": "Bu babın az önce verilen veznine işaret eder.",
           "role": "Mübtedâ",
           "wordForm": "Müfred ve muzaf",
           "irab": "Zamme ile merfû",
-          "construction": "هُ zamiri muzafun ileyhtir."
+          "construction": "هُ zamiri muzafun ileyh olarak mahallen mecrûrdur."
         }
       }
     },
@@ -212,16 +212,16 @@
       "id": "p5_t12",
       "arabic": "فِعْلِهِ",
       "printedArabic": "فعله",
-      "gloss": "Fiilinin",
+      "gloss": "Bu babın fiilinin",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
           "root": "ف ع ل",
           "pattern": "فِعْل",
           "role": "Muzafun ileyh",
-          "pronoun": "هِ fiile döner ve muzafun ileyh olarak mahallen mecrûrdur.",
+          "pronoun": "هِ bu baba döner ve muzafun ileyh olarak mahallen mecrûrdur.",
           "irab": "Kesra ile mecrûr",
-          "construction": "فِعْلِ kendisine bitişen zamire muzaf olur."
+          "construction": "فِعْلِ önceki عَيْن kelimesinin muzafun ileyhi, هِ zamirinin ise muzafıdır."
         }
       }
     },

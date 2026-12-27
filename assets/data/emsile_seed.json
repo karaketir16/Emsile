@@ -38,7 +38,7 @@
       "gender": "masculine",
       "pronounLabel": "O (er.)",
       "arabic": "نَصَرَ",
-      "meaning": "O erkek yardım etti."
+      "meaning": "O yardım etti."
     },
     {
       "category": "mazi",
@@ -48,7 +48,7 @@
       "gender": "masculine",
       "pronounLabel": "O ikisi (er.)",
       "arabic": "نَصَرَا",
-      "meaning": "O iki erkek yardım etti."
+      "meaning": "İkisi yardım etti."
     },
     {
       "category": "mazi",
@@ -58,7 +58,7 @@
       "gender": "masculine",
       "pronounLabel": "Onlar (er.)",
       "arabic": "نَصَرُوا",
-      "meaning": "O erkekler yardım etti."
+      "meaning": "Onlar yardım ettiler."
     },
     {
       "category": "mazi",
@@ -68,7 +68,7 @@
       "gender": "feminine",
       "pronounLabel": "O (kad.)",
       "arabic": "نَصَرَتْ",
-      "meaning": "O kadın yardım etti."
+      "meaning": "O yardım etti."
     },
     {
       "category": "mazi",
@@ -78,7 +78,7 @@
       "gender": "feminine",
       "pronounLabel": "O ikisi (kad.)",
       "arabic": "نَصَرَتَا",
-      "meaning": "O iki kadın yardım etti."
+      "meaning": "İkisi yardım etti."
     },
     {
       "category": "mazi",
@@ -88,7 +88,7 @@
       "gender": "feminine",
       "pronounLabel": "Onlar (kad.)",
       "arabic": "نَصَرْنَ",
-      "meaning": "O kadınlar yardım etti."
+      "meaning": "Onlar yardım ettiler."
     },
     {
       "category": "mazi",
@@ -98,7 +98,7 @@
       "gender": "masculine",
       "pronounLabel": "Sen (er.)",
       "arabic": "نَصَرْتَ",
-      "meaning": "Sen erkek yardım ettin."
+      "meaning": "Sen yardım ettin."
     },
     {
       "category": "mazi",
@@ -108,7 +108,7 @@
       "gender": "masculine",
       "pronounLabel": "Siz ikiniz (er.)",
       "arabic": "نَصَرْتُمَا",
-      "meaning": "Siz iki erkek yardım ettiniz."
+      "meaning": "İkiniz yardım ettiniz."
     },
     {
       "category": "mazi",
@@ -118,7 +118,7 @@
       "gender": "masculine",
       "pronounLabel": "Siz (er.)",
       "arabic": "نَصَرْتُمْ",
-      "meaning": "Siz erkekler yardım ettiniz."
+      "meaning": "Siz yardım ettiniz."
     },
     {
       "category": "mazi",
@@ -128,7 +128,7 @@
       "gender": "feminine",
       "pronounLabel": "Sen (kad.)",
       "arabic": "نَصَرْتِ",
-      "meaning": "Sen kadın yardım ettin."
+      "meaning": "Sen yardım ettin."
     },
     {
       "category": "mazi",
@@ -138,7 +138,7 @@
       "gender": "feminine",
       "pronounLabel": "Siz ikiniz (kad.)",
       "arabic": "نَصَرْتُمَا",
-      "meaning": "Siz iki kadın yardım ettiniz."
+      "meaning": "İkiniz yardım ettiniz."
     },
     {
       "category": "mazi",
@@ -148,7 +148,7 @@
       "gender": "feminine",
       "pronounLabel": "Siz (kad.)",
       "arabic": "نَصَرْتُنَّ",
-      "meaning": "Siz kadınlar yardım ettiniz."
+      "meaning": "Siz yardım ettiniz."
     },
     {
       "category": "mazi",
@@ -178,7 +178,7 @@
       "gender": "masculine",
       "pronounLabel": "O (er.)",
       "arabic": "نُصِرَ",
-      "meaning": "O erkeğe yardım edildi."
+      "meaning": "Ona yardım edildi."
     },
     {
       "category": "mazi",
@@ -188,7 +188,7 @@
       "gender": "masculine",
       "pronounLabel": "O ikisi (er.)",
       "arabic": "نُصِرَا",
-      "meaning": "O iki erkeğe yardım edildi."
+      "meaning": "İkisine yardım edildi."
     },
     {
       "category": "mazi",
@@ -198,7 +198,7 @@
       "gender": "masculine",
       "pronounLabel": "Onlar (er.)",
       "arabic": "نُصِرُوا",
-      "meaning": "O erkeklere yardım edildi."
+      "meaning": "Onlara yardım edildi."
     },
     {
       "category": "mazi",
@@ -208,7 +208,7 @@
       "gender": "feminine",
       "pronounLabel": "O (kad.)",
       "arabic": "نُصِرَتْ",
-      "meaning": "O kadına yardım edildi."
+      "meaning": "Ona yardım edildi."
     },
     {
       "category": "mazi",
@@ -218,7 +218,7 @@
       "gender": "feminine",
       "pronounLabel": "O ikisi (kad.)",
       "arabic": "نُصِرَتَا",
-      "meaning": "O iki kadına yardım edildi."
+      "meaning": "İkisine yardım edildi."
     },
     {
       "category": "mazi",
@@ -228,7 +228,7 @@
       "gender": "feminine",
       "pronounLabel": "Onlar (kad.)",
       "arabic": "نُصِرْنَ",
-      "meaning": "O kadınlara yardım edildi."
+      "meaning": "Onlara yardım edildi."
     },
     {
       "category": "mazi",
@@ -238,7 +238,7 @@
       "gender": "masculine",
       "pronounLabel": "Sen (er.)",
       "arabic": "نُصِرْتَ",
-      "meaning": "Sana erkek olarak yardım edildi."
+      "meaning": "Sana yardım edildi."
     },
     {
       "category": "mazi",
@@ -248,7 +248,7 @@
       "gender": "masculine",
       "pronounLabel": "Siz ikiniz (er.)",
       "arabic": "نُصِرْتُمَا",
-      "meaning": "Siz iki erkeğe yardım edildi."
+      "meaning": "İkinize yardım edildi."
     },
     {
       "category": "mazi",
@@ -258,7 +258,7 @@
       "gender": "masculine",
       "pronounLabel": "Siz (er.)",
       "arabic": "نُصِرْتُمْ",
-      "meaning": "Siz erkeklere yardım edildi."
+      "meaning": "Size yardım edildi."
     },
     {
       "category": "mazi",
@@ -268,7 +268,7 @@
       "gender": "feminine",
       "pronounLabel": "Sen (kad.)",
       "arabic": "نُصِرْتِ",
-      "meaning": "Sana kadın olarak yardım edildi."
+      "meaning": "Sana yardım edildi."
     },
     {
       "category": "mazi",
@@ -278,7 +278,7 @@
       "gender": "feminine",
       "pronounLabel": "Siz ikiniz (kad.)",
       "arabic": "نُصِرْتُمَا",
-      "meaning": "Siz iki kadına yardım edildi."
+      "meaning": "İkinize yardım edildi."
     },
     {
       "category": "mazi",
@@ -288,7 +288,7 @@
       "gender": "feminine",
       "pronounLabel": "Siz (kad.)",
       "arabic": "نُصِرْتُنَّ",
-      "meaning": "Siz kadınlara yardım edildi."
+      "meaning": "Size yardım edildi."
     },
     {
       "category": "mazi",
@@ -318,7 +318,7 @@
       "gender": "masculine",
       "pronounLabel": "O (er.)",
       "arabic": "يَنْصُرُ",
-      "meaning": "O erkek yardım ediyor."
+      "meaning": "O yardım ediyor."
     },
     {
       "category": "muzari",
@@ -328,7 +328,7 @@
       "gender": "masculine",
       "pronounLabel": "O ikisi (er.)",
       "arabic": "يَنْصُرَانِ",
-      "meaning": "O iki erkek yardım ediyor."
+      "meaning": "İkisi yardım ediyor."
     },
     {
       "category": "muzari",
@@ -338,7 +338,7 @@
       "gender": "masculine",
       "pronounLabel": "Onlar (er.)",
       "arabic": "يَنْصُرُونَ",
-      "meaning": "O erkekler yardım ediyor."
+      "meaning": "Onlar yardım ediyorlar."
     },
     {
       "category": "muzari",
@@ -348,7 +348,7 @@
       "gender": "feminine",
       "pronounLabel": "O (kad.)",
       "arabic": "تَنْصُرُ",
-      "meaning": "O kadın yardım ediyor."
+      "meaning": "O yardım ediyor."
     },
     {
       "category": "muzari",
@@ -358,7 +358,7 @@
       "gender": "feminine",
       "pronounLabel": "O ikisi (kad.)",
       "arabic": "تَنْصُرَانِ",
-      "meaning": "O iki kadın yardım ediyor."
+      "meaning": "İkisi yardım ediyor."
     },
     {
       "category": "muzari",
@@ -368,7 +368,7 @@
       "gender": "feminine",
       "pronounLabel": "Onlar (kad.)",
       "arabic": "يَنْصُرْنَ",
-      "meaning": "O kadınlar yardım ediyor."
+      "meaning": "Onlar yardım ediyorlar."
     },
     {
       "category": "muzari",
@@ -378,7 +378,7 @@
       "gender": "masculine",
       "pronounLabel": "Sen (er.)",
       "arabic": "تَنْصُرُ",
-      "meaning": "Sen erkek yardım ediyorsun."
+      "meaning": "Sen yardım ediyorsun."
     },
     {
       "category": "muzari",
@@ -388,7 +388,7 @@
       "gender": "masculine",
       "pronounLabel": "Siz ikiniz (er.)",
       "arabic": "تَنْصُرَانِ",
-      "meaning": "Siz iki erkek yardım ediyorsunuz."
+      "meaning": "İkiniz yardım ediyorsunuz."
     },
     {
       "category": "muzari",
@@ -398,7 +398,7 @@
       "gender": "masculine",
       "pronounLabel": "Siz (er.)",
       "arabic": "تَنْصُرُونَ",
-      "meaning": "Siz erkekler yardım ediyorsunuz."
+      "meaning": "Siz yardım ediyorsunuz."
     },
     {
       "category": "muzari",
@@ -408,7 +408,7 @@
       "gender": "feminine",
       "pronounLabel": "Sen (kad.)",
       "arabic": "تَنْصُرِينَ",
-      "meaning": "Sen kadın yardım ediyorsun."
+      "meaning": "Sen yardım ediyorsun."
     },
     {
       "category": "muzari",
@@ -418,7 +418,7 @@
       "gender": "feminine",
       "pronounLabel": "Siz ikiniz (kad.)",
       "arabic": "تَنْصُرَانِ",
-      "meaning": "Siz iki kadın yardım ediyorsunuz."
+      "meaning": "İkiniz yardım ediyorsunuz."
     },
     {
       "category": "muzari",
@@ -428,7 +428,7 @@
       "gender": "feminine",
       "pronounLabel": "Siz (kad.)",
       "arabic": "تَنْصُرْنَ",
-      "meaning": "Siz kadınlar yardım ediyorsunuz."
+      "meaning": "Siz yardım ediyorsunuz."
     },
     {
       "category": "muzari",
@@ -458,7 +458,7 @@
       "gender": "masculine",
       "pronounLabel": "O (er.)",
       "arabic": "يُنْصَرُ",
-      "meaning": "O erkeğe yardım ediliyor."
+      "meaning": "Ona yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -468,7 +468,7 @@
       "gender": "masculine",
       "pronounLabel": "O ikisi (er.)",
       "arabic": "يُنْصَرَانِ",
-      "meaning": "O iki erkeğe yardım ediliyor."
+      "meaning": "İkisine yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -478,7 +478,7 @@
       "gender": "masculine",
       "pronounLabel": "Onlar (er.)",
       "arabic": "يُنْصَرُونَ",
-      "meaning": "O erkeklere yardım ediliyor."
+      "meaning": "Onlara yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -488,7 +488,7 @@
       "gender": "feminine",
       "pronounLabel": "O (kad.)",
       "arabic": "تُنْصَرُ",
-      "meaning": "O kadına yardım ediliyor."
+      "meaning": "Ona yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -498,7 +498,7 @@
       "gender": "feminine",
       "pronounLabel": "O ikisi (kad.)",
       "arabic": "تُنْصَرَانِ",
-      "meaning": "O iki kadına yardım ediliyor."
+      "meaning": "İkisine yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -508,7 +508,7 @@
       "gender": "feminine",
       "pronounLabel": "Onlar (kad.)",
       "arabic": "يُنْصَرْنَ",
-      "meaning": "O kadınlara yardım ediliyor."
+      "meaning": "Onlara yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -518,7 +518,7 @@
       "gender": "masculine",
       "pronounLabel": "Sen (er.)",
       "arabic": "تُنْصَرُ",
-      "meaning": "Sana erkek olarak yardım ediliyor."
+      "meaning": "Sana yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -528,7 +528,7 @@
       "gender": "masculine",
       "pronounLabel": "Siz ikiniz (er.)",
       "arabic": "تُنْصَرَانِ",
-      "meaning": "Siz iki erkeğe yardım ediliyor."
+      "meaning": "İkinize yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -538,7 +538,7 @@
       "gender": "masculine",
       "pronounLabel": "Siz (er.)",
       "arabic": "تُنْصَرُونَ",
-      "meaning": "Siz erkeklere yardım ediliyor."
+      "meaning": "Size yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -548,7 +548,7 @@
       "gender": "feminine",
       "pronounLabel": "Sen (kad.)",
       "arabic": "تُنْصَرِينَ",
-      "meaning": "Sana kadın olarak yardım ediliyor."
+      "meaning": "Sana yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -558,7 +558,7 @@
       "gender": "feminine",
       "pronounLabel": "Siz ikiniz (kad.)",
       "arabic": "تُنْصَرَانِ",
-      "meaning": "Siz iki kadına yardım ediliyor."
+      "meaning": "İkinize yardım ediliyor."
     },
     {
       "category": "muzari",
@@ -568,7 +568,7 @@
       "gender": "feminine",
       "pronounLabel": "Siz (kad.)",
       "arabic": "تُنْصَرْنَ",
-      "meaning": "Siz kadınlara yardım ediliyor."
+      "meaning": "Size yardım ediliyor."
     },
     {
       "category": "muzari",

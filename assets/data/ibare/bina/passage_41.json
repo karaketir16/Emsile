@@ -7,6 +7,14 @@
     {
       "label": "İlhâk ve kök",
       "text": "Binâ’da سَلْقَى fiilinin asıl harfleri س ل ق, sondaki yâ ise ilhâk harfidir. Bu yâ, يُسَلْقِي biçiminde açıkça görülür."
+    },
+    {
+      "label": "Masdarların okunuşu",
+      "text": "Burada فَعْلَاءً ve سَلْقَاءً fetha ile başlar. The Nahwi’nin Binâ metninde aynı masdarlar kesra ile فِعْلَاءً ve سِلْقَاءً okunur."
+    },
+    {
+      "label": "İlhâkın iki tarafı",
+      "text": "الْمَصْدَرَيْنِ iki masdarı bildirir. Buradaki kısa açıklama yalnız örnek alınan kalıbı anar. The Nahwi’de أَيِ الْمُلْحَقِ وَالْمُلْحَقِ بِهِ ifadesinde hem benzetilen hem de örnek alınan kalıp mecrûr olarak geçer."
     }
   ],
   "tokens": [
@@ -157,7 +165,7 @@
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "presentForm": "يُسَلْقِي",
-          "syntax": "Fiil ve haber"
+          "syntax": "Mâzi fiil. مَوْزُونُهُ kelimesinin haberi, bu fiille başlayan örnek dizisinin tamamıdır."
         },
         "details": [
           {
@@ -483,7 +491,7 @@
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "presentForm": "يُسَلْقِي",
-          "syntax": "Fiil ve haber"
+          "syntax": "Mâzi fiil. Fâili زَيْدٌ kelimesidir."
         }
       }
     },
@@ -745,7 +753,7 @@
           "pattern": "مُفْعَل",
           "morphology": "İsm-i mef‘ûl",
           "wordForm": "Müfred, marife",
-          "role": "Takdir edilen هُوَ mübtedâsının haberi",
+          "role": "Bu kısa okuyuşta هُوَ mübtedâsı takdir edilirse الْمُلْحَقُ onun haberidir.",
           "irab": "Zamme ile merfû"
         },
         "details": [
@@ -766,8 +774,8 @@
         "fields": {
           "pronoun": "هِ rubâî baba döner.",
           "structure": "بِ harf-i cer, هِ muttasıl mecrûr zamirdir.",
-          "role": "Mecrûr isim",
-          "irab": "Mahallen mecrûr"
+          "role": "الْمُلْحَقُ kelimesine bağlı câr-mecrûr",
+          "irab": "هِ zamiri mahallen mecrûrdur."
         }
       }
     }
@@ -858,7 +866,7 @@
       ],
       "type": "İzafet",
       "meaning": "iki masdarın uyuşması",
-      "explanation": "Tesniye olan ikinci isim mecrûr olduğu için yâ ile bitmiştir.",
+      "explanation": "الْمَصْدَرَيْنِ tesniyedir. Muzafun ileyh olduğu için yâ ile mecrûrdur. Yâ cer alâmetidir. Kelimenin son harfi nûndur.",
       "parentId": "p41_g39_45"
     },
     {
@@ -904,7 +912,7 @@
       ],
       "type": "Açıklama",
       "meaning": "yani kendisine ilhak edilen kalıp",
-      "explanation": "Bihî zamirini mülhakla birlikte oku.",
+      "explanation": "بِهِ ifadesini الْمُلْحَقُ ile birlikte oku. بِ harf-i cer, هِ ise zamirdir.",
       "parentId": "p41_g39_45"
     },
     {
@@ -1049,7 +1057,7 @@
         "p41_t22"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "meaning": "Bu babın mâzisi dört harflidir. Sona yâ eklenir.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

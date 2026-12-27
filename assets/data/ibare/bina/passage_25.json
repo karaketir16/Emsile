@@ -2,7 +2,7 @@
   "id": "passage_25",
   "order": 25,
   "orijinal_metin": "الباب الثالث: اِفْعَلَّ يَفْعَلُّ اِفْعِلَالًا، موزونه اِحْمَرَّ يَحْمَرُّ اِحْمِرَارًا، وعلامته أن يكون ماضيه على خمسة أحرف بزيادة الهمزة في أوله وحرف آخر من جنس لام فعله في آخره وبناؤه لمبالغة اللازم وقيل للألوان والعيوب مثال الألوان نحو: اِحْمَرَّ زيد ومثال العيوب نحو: اِعْوَرَّ زيد",
-  "translation": "Üçüncü babın vezni اِفْعَلَّ يَفْعَلُّ اِفْعِلَالًا, mevzunu اِحْمَرَّ يَحْمَرُّ اِحْمِرَارًا’dır. Alâmeti, mâzisinin başında hemze ve sonunda lâmü’l-fiilin cinsinden bir harf ziyadesiyle beş harf üzere olmasıdır. Binası lâzım fiilde mübalağa içindir; renkler ve ayıplar için geldiği de söylenmiştir. Renk misali “Zeyd kızardı”, ayıp misali “Zeyd tek gözlü oldu” cümlesidir.",
+  "translation": "Üçüncü babın vezni اِفْعَلَّ يَفْعَلُّ اِفْعِلَالًا, mevzunu اِحْمَرَّ يَحْمَرُّ اِحْمِرَارًا’dır. Alâmeti, mâzisinin başında hemze ve sonunda lâmü’l-fiilin cinsinden bir harf ziyadesiyle beş harf üzere olmasıdır. Binası lâzım fiilde mübalağa içindir. Bu babın renkleri ve bedensel kusurları bildirdiği de söylenmiştir. Renge “Zeyd kızardı”, bedensel kusura “Zeyd’in bir gözü görmez oldu” örnek verilir.",
   "tokens": [
     {
       "id": "p25_t1",
@@ -286,7 +286,7 @@
         "fields": {
           "root": "ز ي د",
           "morphology": "Masdar",
-          "meaning": "Asıl harflere eklenen harf",
+          "meaning": "Kök harflerine bir veya daha fazla harf ekleme",
           "irab": "Kesra ile mecrûr",
           "role": "Câr-mecrûr",
           "construction": "Muzaf"
@@ -346,7 +346,7 @@
         "kind": "Bağlaç + isim",
         "fields": {
           "wordForm": "Müfred ve nekre",
-          "role": "Atfedilen isim",
+          "role": "الْهَمْزَةِ kelimesine atfedilen isim",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -420,7 +420,7 @@
           "role": "Muzafun ileyh",
           "irab": "Kesra ile mecrûr",
           "pronoun": "هِ",
-          "referent": "Mevzu bahis fiil"
+          "referent": "Söz konusu fiil"
         }
       }
     },
@@ -540,7 +540,7 @@
       "id": "p25_t34",
       "arabic": "وَالْعُيُوبِ",
       "printedArabic": "والعيوب",
-      "gloss": "Ve ayıplar",
+      "gloss": "Ve bedensel kusurlar",
       "analysis": {
         "kind": "Bağlaç + çoğul isim",
         "fields": {
@@ -656,7 +656,7 @@
       "id": "p25_t41",
       "arabic": "الْعُيُوبِ",
       "printedArabic": "العيوب",
-      "gloss": "Ayıpların",
+      "gloss": "Bedensel kusurların",
       "analysis": {
         "kind": "Çoğul isim",
         "fields": {
@@ -687,14 +687,14 @@
     {
       "id": "p25_t43",
       "arabic": "اِعْوَرَّ",
-      "gloss": "Tek gözlü oldu",
+      "gloss": "Bir gözü görmez oldu",
       "analysis": {
         "kind": "Fiil",
         "fields": {
           "root": "ع و ر",
           "bab": "Sülâsî mezîd, if‘ilâl babı",
           "pattern": "اِفْعَلَّ",
-          "meaning": "Ayıplarda mübalağa örneği",
+          "meaning": "Bedensel kusur örneği",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "transitivity": "Lazım"
@@ -780,7 +780,7 @@
       ],
       "type": "Fiil ve masdar",
       "meaning": "Kızardı, kızarıyor, kızarmak",
-      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başta hemze ve sonda şeddeli râ bulunur.",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. اِحْمَرَّ ve يَحْمَرُّ sonunda râ şeddelidir. اِحْمِرَارًا masdarında iki râ arasına elif girer. Mâzi ve masdar vasıl hemzesiyle başlar.",
       "parentId": "p25_g6_9"
     },
     {
@@ -988,7 +988,7 @@
         "p25_t34"
       ],
       "type": "Meçhul fiil cümlesi",
-      "meaning": "Renkleri ve kusurları anlatmak için kullanıldığı da söylenmiştir.",
+      "meaning": "Renkleri ve bedensel kusurları anlatmak için kullanıldığı da söylenmiştir.",
       "explanation": "قِيلَ sözü aktaran kişiyi belirtmez. لِ ile başlayan bölüm aktarılan görüşü açıklar."
     },
     {
@@ -998,7 +998,7 @@
         "p25_t34"
       ],
       "type": "Câr-mecrûr ve atıf",
-      "meaning": "Renkler ve kusurlar için",
+      "meaning": "Renkler ve bedensel kusurlar için",
       "explanation": "İkinci isim وَ ile ilkine bağlanır. İki çoğul isim de mecrûrdur.",
       "parentId": "p25_g32_34"
     },
@@ -1047,7 +1047,7 @@
         "p25_t44"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Kusur için şu örnek verilir. Zeyd tek gözlü oldu.",
+      "meaning": "Bedensel kusur için şu örnek verilir. Zeyd’in bir gözü görmez oldu.",
       "explanation": "مِثَالُ ile başlayan tamlama konuyu bildirir. نَحْوُ sözü doğrudan örneğe bağlar."
     },
     {
@@ -1057,7 +1057,7 @@
         "p25_t41"
       ],
       "type": "İzafet",
-      "meaning": "Kusur örneği",
+      "meaning": "Bedensel kusur örneği",
       "explanation": "İkinci kelime مِثَالُ isminin tamlayanı olarak mecrûr gelir.",
       "parentId": "p25_g40_44"
     },
@@ -1068,7 +1068,7 @@
         "p25_t44"
       ],
       "type": "Fiil cümlesi",
-      "meaning": "Zeyd tek gözlü oldu.",
+      "meaning": "Zeyd’in bir gözü görmez oldu.",
       "explanation": "اِعْوَرَّ burada gözle ilgili bir durumu anlatır. زَيْدٌ bu durumu yaşayan fâildir.",
       "parentId": "p25_g40_44"
     }

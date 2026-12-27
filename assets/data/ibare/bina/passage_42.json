@@ -278,7 +278,6 @@
           "person": "3. şahıs, müzekker, tekil",
           "root": "ز ي د",
           "baseForm": "زِيدَ يُزَادُ",
-          "transitivity": "Meçhul",
           "syntax": "Sıla cümlesinin fiili"
         }
       }
@@ -293,7 +292,7 @@
         "fields": {
           "structure": "فِي harf-i cerri ve هِ zamiri",
           "pronoun": "هِ: 3. şahıs, müzekker, tekil",
-          "referent": "Mevsûl olan مَا edatına döner.",
+          "referent": "هِ, مَا ism-i mevsûlüne dönen sıla zamiridir.",
           "irab": "Zamir mahallen mecrûrdur."
         }
       }

@@ -31,7 +31,7 @@
           "root": "ث ن ي",
           "wordForm": "Sıra sayısı, müfred ve marife",
           "role": "الْبَابُ kelimesinin sıfatı",
-          "irab": "Zamme ile merfû"
+          "irab": "İsm-i menkūs olduğu için son yâ üzerinde takdir edilen damme ile merfûdur."
         }
       }
     },
@@ -92,11 +92,11 @@
           "pattern": "مَفْعُول",
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Bu vezne oturan örnek fiil",
-          "pronoun": "هُ: tef‘îl babına döner.",
+          "pronoun": "هُ bu babın az önce verilen veznine işaret eder.",
           "role": "Mübtedâ",
           "wordForm": "Müfred ve muzaf",
           "irab": "Zamme ile merfû",
-          "construction": "هُ zamiri muzafun ileyhtir."
+          "construction": "هُ zamiri muzafun ileyh olarak mahallen mecrûrdur."
         }
       }
     },
@@ -344,10 +344,9 @@
       "analysis": {
         "kind": "Harf adı",
         "fields": {
-          "term": "Fâü’l-fiil: kökün birinci harfi",
+          "term": "Fâü’l-fiil kökün ilk harfidir. فَرَّحَ örneğinde bu harf ف’dir.",
           "role": "بَيْنَ kelimesinin muzafun ileyhi",
           "irab": "Kesra ile mecrûr",
-          "root": "ف أ و",
           "wordForm": "Müfred ve marife"
         }
       }
@@ -414,16 +413,16 @@
       "id": "p18_t26",
       "arabic": "فِعْلِهِ",
       "printedArabic": "فعله",
-      "gloss": "Fiilinin",
+      "gloss": "Bu babın fiilinin",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
           "root": "ف ع ل",
           "pattern": "فِعْل",
           "role": "Muzafun ileyh",
-          "pronoun": "هِ fiile döner ve muzafun ileyh olarak mahallen mecrûrdur.",
+          "pronoun": "هِ bu baba döner ve muzafun ileyh olarak mahallen mecrûrdur.",
           "irab": "Kesra ile mecrûr",
-          "construction": "فِعْلِ kendisine bitişen zamire muzaf olur."
+          "construction": "فِعْلِ önceki عَيْن kelimesinin muzafun ileyhi, هِ zamirinin ise muzafıdır."
         }
       }
     }
@@ -486,7 +485,7 @@
       ],
       "type": "Fiil ve masdar",
       "meaning": "Sevindirdi, sevindiriyor, sevindirmek",
-      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Ortadaki râ şeddeli okunur.",
+      "explanation": "Mâzi فَرَّحَ ve muzâri يُفَرِّحُ biçimlerinde râ şeddelidir. تَفْرِيحًا masdarında râ kesreli ve şeddesizdir.",
       "parentId": "p18_g6_9"
     },
     {
@@ -511,8 +510,8 @@
         "p18_t26"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı mâzinin dört harfli oluşu ve ek harflerin yeriyle tanırız.",
-      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Ortadaki râ şeddeli okunur."
+      "meaning": "Bu babın mâzisi dört harflidir ve ikinci kök harfi şeddelidir.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir."
     },
     {
       "id": "p18_g11_26",
@@ -535,8 +534,8 @@
         "p18_t26"
       ],
       "type": "Masdar-ı müevvel",
-      "meaning": "Mâzinin ortadaki râ tekrarlanarak dört harfli olması",
-      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "meaning": "İkinci kök harfinin tekrarlanmasıyla mâzinin dört harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir. فَرَّحَ örneğinde tekrarlanan harf ر’dir.",
       "parentId": "p18_g10_26"
     },
     {

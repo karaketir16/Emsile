@@ -19,6 +19,8 @@ import {
 } from "./data";
 import { Starter } from "./starter";
 import { TableGuide } from "./table-guide";
+import { VerbContext, verbSense } from "./verb-context";
+import { StudyText } from "./study-text";
 import { Heading, Segments, Complete, BookmarkButton } from "./ui";
 import { useStudy } from "./progress";
 
@@ -82,6 +84,7 @@ export function Lessons({ id }: { id?: string }) {
     );
   const muhtelife = id === "muhtelife";
   const category = categoryById(id);
+  const rule = rules[category.id];
   const i = categories.indexOf(category);
   const next = categories[muhtelife ? 0 : i + 1];
   return (
@@ -116,7 +119,9 @@ export function Lessons({ id }: { id?: string }) {
           <details className="card">
             <summary>Ders notları</summary>
             {notes.map((n) => (
-              <p key={n}>{n}</p>
+              <p key={n}>
+                <StudyText>{n}</StudyText>
+              </p>
             ))}
           </details>
           <a className="outline" href="#pratik/eslestir">
@@ -126,11 +131,15 @@ export function Lessons({ id }: { id?: string }) {
       ) : (
         <>
           <article className="card reading">
-            <p>{rules[category.id].text}</p>
-            {rules[category.id].passive && (
+            <p>
+              <StudyText>{rule.text}</StudyText>
+            </p>
+            {rule.passive && (
               <>
                 <h3>Meçhul</h3>
-                <p>{rules[category.id].passive}</p>
+                <p>
+                  <StudyText>{rule.passive}</StudyText>
+                </p>
               </>
             )}
           </article>
@@ -181,7 +190,7 @@ export function Filter({
         >
           {verbCatalog.map((v) => (
             <option key={v.id} value={v.id}>
-              {v.bab}. bab · {v.past} · {v.meaning}
+              {v.bab}. bab · {v.past} · {verbSense(v)}
             </option>
           ))}
         </select>
@@ -433,7 +442,13 @@ export function Tables({
       {!zamir && current.explanation && (
         <details className="card verbNote">
           <summary>{current.kind} · Çekim kuralı</summary>
-          <p>{current.explanation}</p>
+          <p>
+            <StudyText>
+              {current.id === "qala"
+                ? "قَالَ biçiminde ortadaki vâv elife dönüşür. Konuşanı gösteren تُ eki gelince lâm sâkin olur, elif düşer ve bu fiilde kāf damme alır. قُلْتُ “Ben dedim.” Muzâride يَقُولُ ile يَقُلْنَ biçimlerini karşılaştır."
+                : current.explanation}
+            </StudyText>
+          </p>
         </details>
       )}
       {zamir ? (
@@ -441,6 +456,11 @@ export function Tables({
       ) : (
         <Grid items={items} render={button} noun={category.noun} />
       )}
+      {!("labelTr" in selected) &&
+        (!category.noun ||
+          ["ismTasgir", "ismTafdil"].includes(category.id)) && (
+          <VerbContext form={selected} verb={current} />
+        )}
       <TableGuide selected={selected} items={items} />
       {!zamir && (
         <div className="actions">

@@ -91,11 +91,11 @@
           "pattern": "مَفْعُول",
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Bu vezne oturan örnek fiil",
-          "pronoun": "هُ: mezîd bir harfli birinci baba döner.",
+          "pronoun": "هُ bu babın az önce verilen veznine işaret eder.",
           "role": "Mübtedâ",
           "wordForm": "Müfred ve muzaf",
           "irab": "Zamme ile merfû",
-          "construction": "هُ zamiri muzafun ileyhtir."
+          "construction": "هُ zamiri muzafun ileyh olarak mahallen mecrûrdur."
         }
       }
     },
@@ -391,7 +391,7 @@
       ],
       "type": "Fiil ve masdar",
       "meaning": "İkram etti, ikram ediyor, ikram etmek",
-      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başa hemze getirilir.",
+      "explanation": "Mâzi أَكْرَمَ ve masdar إِكْرَامًا hemzeyle başlar. Muzâri يُكْرِمُ ise dammeli muzâraat harfi يُ ile başlar.",
       "parentId": "p16_g6_9"
     },
     {
@@ -410,8 +410,8 @@
         "p16_t20"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı mâzinin dört harfli oluşu ve ek harflerin yeriyle tanırız.",
-      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Başa hemze getirilir."
+      "meaning": "Bu babın mâzisi dört harflidir ve başında ek bir hemze vardır.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir."
     },
     {
       "id": "p16_g11_20",

@@ -452,7 +452,7 @@
       ],
       "type": "Vezin dizisi",
       "meaning": "Geçmiş zaman, muzâri ve üç masdar kalıbı",
-      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Ardından zaman ve şahıs bildirmeyen üç masdar kalıbını bul.",
       "parentId": "p20_g1_7"
     },
     {
@@ -524,8 +524,8 @@
         "p20_t25"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı mâzinin dört harfli oluşu ve ek harflerin yeriyle tanırız.",
-      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Kâftan sonra elif gelir."
+      "meaning": "Bu babı mâzinin dört harfli oluşundan ve eklenen elifin yerinden tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. قَاتَلَ örneğinde elif, ق ile ت arasındadır."
     },
     {
       "id": "p20_g15_25",

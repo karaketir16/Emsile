@@ -262,7 +262,8 @@
           "person": "3. şahıs, müennes, tekil",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
-          "pattern": "فَعَلَتْ"
+          "pattern": "فَعَلَتْ",
+          "irab": "إِنْ edatından sonra şart fiili olarak mahallen meczûmdur."
         },
         "details": [
           {
@@ -350,8 +351,14 @@
           "root": "س م و",
           "baseForm": "سَمَّى يُسَمِّي",
           "pattern": "يُفَعَّلُ",
-          "irab": "Mukadder zamme ile merfûdur."
-        }
+          "irab": "Şartın cevabıdır. Şart fiili mâzi olduğundan muzâri cevap merfû gelebilir. Burada elif üzerinde mukadder zamme ile merfûdur."
+        },
+        "details": [
+          {
+            "label": "Gizli nâib-i fâil",
+            "value": "هُوَ zamiri, adı verilen fiile döner."
+          }
+        ]
       }
     },
     {
@@ -365,7 +372,7 @@
           "root": "ه م ز",
           "pattern": "مَفْعُول",
           "wordForm": "İsm-i mef‘ûl, müfred, muzaf, mansub",
-          "role": "يُسَمَّى fiilinin ikinci mef'ûlü",
+          "role": "يُسَمَّى fiilinin ikinci mef‘ûlü",
           "irab": "Fetha ile mansubdur.",
           "construction": "Muzaf"
         }
@@ -446,7 +453,8 @@
           "person": "3. şahıs, müennes, tekil",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
-          "pattern": "فَعَلَتْ"
+          "pattern": "فَعَلَتْ",
+          "irab": "إِنْ edatından sonra şart fiili olarak mahallen meczûmdur."
         },
         "details": [
           {
@@ -534,8 +542,14 @@
           "root": "س م و",
           "baseForm": "سَمَّى يُسَمِّي",
           "pattern": "يُفَعَّلُ",
-          "irab": "Mukadder zamme ile merfûdur."
-        }
+          "irab": "Şartın cevabıdır. Şart fiili mâzi olduğundan muzâri cevap merfû gelebilir. Burada elif üzerinde mukadder zamme ile merfûdur."
+        },
+        "details": [
+          {
+            "label": "Gizli nâib-i fâil",
+            "value": "هُوَ zamiri, adı verilen fiile döner."
+          }
+        ]
       }
     },
     {
@@ -549,7 +563,7 @@
           "root": "ه م ز",
           "pattern": "مَفْعُول",
           "wordForm": "İsm-i mef‘ûl, müfred, muzaf, mansub",
-          "role": "يُسَمَّى fiilinin ikinci mef'ûlü",
+          "role": "يُسَمَّى fiilinin ikinci mef‘ûlü",
           "irab": "Fetha ile mansubdur.",
           "construction": "Muzaf"
         }
@@ -630,7 +644,8 @@
           "person": "3. şahıs, müennes, tekil",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
-          "pattern": "فَعَلَتْ"
+          "pattern": "فَعَلَتْ",
+          "irab": "إِنْ edatından sonra şart fiili olarak mahallen meczûmdur."
         },
         "details": [
           {
@@ -718,8 +733,14 @@
           "root": "س م و",
           "baseForm": "سَمَّى يُسَمِّي",
           "pattern": "يُفَعَّلُ",
-          "irab": "Mukadder zamme ile merfûdur."
-        }
+          "irab": "Şartın cevabıdır. Şart fiili mâzi olduğundan muzâri cevap merfû gelebilir. Burada elif üzerinde mukadder zamme ile merfûdur."
+        },
+        "details": [
+          {
+            "label": "Gizli nâib-i fâil",
+            "value": "هُوَ zamiri, adı verilen fiile döner."
+          }
+        ]
       }
     },
     {
@@ -733,7 +754,7 @@
           "root": "ه م ز",
           "pattern": "مَفْعُول",
           "wordForm": "İsm-i mef‘ûl, müfred, muzaf, mansub",
-          "role": "يُسَمَّى fiilinin ikinci mef'ûlü",
+          "role": "يُسَمَّى fiilinin ikinci mef‘ûlü",
           "irab": "Fetha ile mansubdur.",
           "construction": "Muzaf"
         }
@@ -1084,11 +1105,17 @@
         "kind": "İsm-i tafdil",
         "fields": {
           "root": "ع ل م",
-          "pattern": "أَعْلَم",
+          "pattern": "أَفْعَل",
           "wordForm": "İsm-i tafdil, müfred, müzekker",
           "role": "Mübtedanın haberi",
           "irab": "Zamme ile merfû"
-        }
+        },
+        "details": [
+          {
+            "label": "İsm-i tafdil",
+            "value": "ع ل م kökünden أَفْعَل kalıbında türemiştir. أَعْلَمُ burada “daha iyi bilir” anlamındadır."
+          }
+        ]
       }
     },
     {
@@ -1359,9 +1386,9 @@
         "p61_t66",
         "p61_t67"
       ],
-      "type": "İsim cümlesi",
+      "type": "Kapanış",
       "meaning": "Allah ve Resulü doğruyu daha iyi bilir. Son.",
-      "explanation": "Vâv iki ismi birbirine bağlar. A‘lemü haber, en-nihâye ise bitiş kaydıdır."
+      "explanation": "İsim cümlesi بِالصَّوَابِ ile biter. النِّهَايَةُ ayrı bir bitiş kaydıdır. Söylenmeyen mübteda ile birlikte هَذِهِ النِّهَايَةُ şeklinde okunabilir."
     },
     {
       "id": "p61_g15_19",

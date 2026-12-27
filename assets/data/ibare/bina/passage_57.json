@@ -2,7 +2,7 @@
   "id": "passage_57",
   "order": 57,
   "orijinal_metin": "واعلم أن كل فعل إما صحيح وهو الذي ليس في مقابلة فائه وعينه ولامه حرف من حروف العلة وهي الواو والياء والألف والهمزة والتضعيف نحو: نَصَرَ وإما معتل وهو الذي يكون في مقابلة فائه وعينه ولامه حرف من حروف العلة نحو: وَعَدَ وقال وطغى",
-  "translation": "Her fiil ya sahihtir: fâü’l-fiili, aynü’l-fiili ve lâmü’l-fiili karşılığında metnin saydığı illet/arıza unsurlarından biri bulunmayan fiildir; metin burada vâv, yâ, elif, hemze ve taz‘îfi birlikte anar. Örneği نَصَرَ. Ya da mu‘teldir: fâü’l-fiili, aynü’l-fiili veya lâmü’l-fiili karşılığında illet harflerinden biri bulunan fiildir. Örneği وَعَدَ, قَالَ ve طَغَى.",
+  "translation": "Bil ki her fiil ya sahihtir ya da mu‘teldir. Metin, sahih fiilin üç kök harfinde de vâv, yâ, elif, hemze veya taz‘îf bulunmadığını söyler. Örneği نَصَرَ fiilidir. Mu‘tel fiilin ise kök harflerinden en az biri illet harfidir. وَعَدَ, قَالَ ve طَغَى buna örnektir.",
   "tokens": [
     {
       "id": "p57_t1",
@@ -447,13 +447,19 @@
         "kind": "Terim",
         "fields": {
           "root": "ع ل ل",
-          "pattern": "مُفْتَعَل",
+          "pattern": "مُفْتَعِل",
           "derivedFrom": "اِعْتَلَّ يَعْتَلُّ",
-          "wordForm": "İsm-i mef‘ûl, müfred, müzekker, nekre",
+          "wordForm": "İsm-i fâil, müfred, müzekker, nekre",
           "role": "Atfedilen haber",
           "irab": "Zamme ile merfû",
           "term": "İlletli fiil"
-        }
+        },
+        "details": [
+          {
+            "label": "İdğam",
+            "value": "İsm-i fâilin aslı مُعْتَلِلٌ biçimindedir. İlk lâmın kesresi düşer ve iki lâm birleşerek مُعْتَلٌّ olur."
+          }
+        ]
       }
     },
     {
@@ -676,7 +682,7 @@
     {
       "id": "p57_t42",
       "arabic": "وَعَدَ",
-      "gloss": "Vaad etti",
+      "gloss": "Söz verdi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -735,7 +741,7 @@
   "notes": [
     {
       "label": "Terim notu",
-      "text": "Metin hemze ve taz‘îfi de bu kapsamda saymaktadır; standart sarf terminolojisinde hurûf-ı illet yalnız و، ا، ي’dir."
+      "text": "İllet harfleri vâv, yâ ve eliftir (و، ي، ا). Metin burada hemze ve taz‘îfi de sayar. Taz‘îf, üç harfli fiillerde ikinci ve üçüncü kök harflerinin aynı olmasıdır. Yedi kısım sayılırken sahih, kökünde illet harfi, hemze ve taz‘îf bulunmayan sâlim fiili anlatır. Geniş anlamda ise kökünde illet harfi bulunmayan mehmûz ve mudâaf fiiller de sahihtir."
     }
   ],
   "phrases": [
@@ -807,7 +813,7 @@
       ],
       "type": "Câr-mecrûr",
       "meaning": "fâ, ayn ve lâmının karşılığında",
-      "explanation": "Üç ismi vâv birbirine bağlar. Bitişik zamirler fiile döner.",
+      "explanation": "Bu grup لَيْسَ fiilinin öne alınmış haberidir. حَرْفٌ ise sonraya bırakılmış ismidir. Üç ismi vâv birbirine bağlar. Bitişik zamirler fiile döner.",
       "parentId": "p57_g7_18"
     },
     {
@@ -821,7 +827,7 @@
       ],
       "type": "Câr-mecrûr",
       "meaning": "fâ, ayn ve lâmının karşılığında",
-      "explanation": "Burada kökün üç konumu sayılır. Örneklerde illetin yerine dikkat et.",
+      "explanation": "Bu grup يَكُونُ fiilinin öne alınmış haberidir. حَرْفٌ ise sonraya bırakılmış ismidir. Burada kökün üç konumu sayılır. Örneklerde illetin yerine dikkat et.",
       "parentId": "p57_g29_40"
     },
     {

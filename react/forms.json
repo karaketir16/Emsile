@@ -55,7 +55,7 @@
     },
     {
       "id": "ismMeful",
-      "title": "İsm-i Mef’ul",
+      "title": "İsm-i Mef‘ûl",
       "noun": true
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "id": "ismZamanMekan",
-      "title": "İsm-i Zaman / Mekân",
+      "title": "İsm-i Zaman / İsm-i Mekân / Masdar-ı Mîmî",
       "noun": true
     },
     {
@@ -145,12 +145,12 @@
     },
     {
       "id": "fiilTaaccubEvvel",
-      "title": "Fiil-i Taaccübü Evvel",
+      "title": "Fiil-i Taaccüb-i Evvel",
       "noun": false
     },
     {
       "id": "fiilTaaccubSani",
-      "title": "Fiil-i Taaccübü Sânî",
+      "title": "Fiil-i Taaccüb-i Sânî",
       "noun": false
     }
   ],
@@ -3584,7 +3584,7 @@
       "number": "singular",
       "label": "O (er.)",
       "arabic": "مَا أَنْصَرَهُ",
-      "meaning": "O ne garip yardım etti (o (erkek)).",
+      "meaning": "O ne çok yardım etti!",
       "broken": false
     },
     {
@@ -3595,7 +3595,7 @@
       "number": "singular",
       "label": "O (er.)",
       "arabic": "أَنْصِرْ بِهِ",
-      "meaning": "Ne acayip yardım etti (o (erkek)).",
+      "meaning": "O ne kadar da çok yardım etti!",
       "broken": false
     },
     {
@@ -3606,7 +3606,7 @@
       "number": "dual",
       "label": "O ikisi (er.)",
       "arabic": "مَا أَنْصَرَهُمَا",
-      "meaning": "O ne garip yardım etti (ikisi (erkek)).",
+      "meaning": "İkisi ne çok yardım etti!",
       "broken": false
     },
     {
@@ -3617,7 +3617,7 @@
       "number": "dual",
       "label": "O ikisi (er.)",
       "arabic": "أَنْصِرْ بِهِمَا",
-      "meaning": "Ne acayip yardım etti (ikisi (erkek)).",
+      "meaning": "İkisi ne kadar da çok yardım etti!",
       "broken": false
     },
     {
@@ -3628,7 +3628,7 @@
       "number": "plural",
       "label": "Onlar (er.)",
       "arabic": "مَا أَنْصَرَهُمْ",
-      "meaning": "O ne garip yardım etti (onlar (erkek)).",
+      "meaning": "Onlar ne çok yardım ettiler!",
       "broken": false
     },
     {
@@ -3639,7 +3639,7 @@
       "number": "plural",
       "label": "Onlar (er.)",
       "arabic": "أَنْصِرْ بِهِمْ",
-      "meaning": "Ne acayip yardım etti (onlar (erkek)).",
+      "meaning": "Onlar ne kadar da çok yardım ettiler!",
       "broken": false
     },
     {
@@ -3650,7 +3650,7 @@
       "number": "singular",
       "label": "O (kad.)",
       "arabic": "مَا أَنْصَرَهَا",
-      "meaning": "O ne garip yardım etti (o (kadın)).",
+      "meaning": "O ne çok yardım etti!",
       "broken": false
     },
     {
@@ -3661,7 +3661,7 @@
       "number": "singular",
       "label": "O (kad.)",
       "arabic": "أَنْصِرْ بِهَا",
-      "meaning": "Ne acayip yardım etti (o (kadın)).",
+      "meaning": "O ne kadar da çok yardım etti!",
       "broken": false
     },
     {
@@ -3672,7 +3672,7 @@
       "number": "dual",
       "label": "O ikisi (kad.)",
       "arabic": "مَا أَنْصَرَهُمَا",
-      "meaning": "O ne garip yardım etti (ikisi (kadın)).",
+      "meaning": "İkisi ne çok yardım etti!",
       "broken": false
     },
     {
@@ -3683,7 +3683,7 @@
       "number": "dual",
       "label": "O ikisi (kad.)",
       "arabic": "أَنْصِرْ بِهِمَا",
-      "meaning": "Ne acayip yardım etti (ikisi (kadın)).",
+      "meaning": "İkisi ne kadar da çok yardım etti!",
       "broken": false
     },
     {
@@ -3694,7 +3694,7 @@
       "number": "plural",
       "label": "Onlar (kad.)",
       "arabic": "مَا أَنْصَرَهُنَّ",
-      "meaning": "O ne garip yardım etti (onlar (kadın)).",
+      "meaning": "Onlar ne çok yardım ettiler!",
       "broken": false
     },
     {
@@ -3705,7 +3705,7 @@
       "number": "plural",
       "label": "Onlar (kad.)",
       "arabic": "أَنْصِرْ بِهِنَّ",
-      "meaning": "Ne acayip yardım etti (onlar (kadın)).",
+      "meaning": "Onlar ne kadar da çok yardım ettiler!",
       "broken": false
     },
     {
@@ -3716,7 +3716,7 @@
       "number": "singular",
       "label": "Sen (er.)",
       "arabic": "مَا أَنْصَرَكَ",
-      "meaning": "O ne garip yardım etti (sen (erkek)).",
+      "meaning": "Sen ne çok yardım ettin!",
       "broken": false
     },
     {
@@ -3727,7 +3727,7 @@
       "number": "singular",
       "label": "Sen (er.)",
       "arabic": "أَنْصِرْ بِكَ",
-      "meaning": "Ne acayip yardım etti (sen (erkek)).",
+      "meaning": "Sen ne kadar da çok yardım ettin!",
       "broken": false
     },
     {
@@ -3738,7 +3738,7 @@
       "number": "dual",
       "label": "Siz ikiniz (er.)",
       "arabic": "مَا أَنْصَرَكُمَا",
-      "meaning": "O ne garip yardım etti (ikiniz (erkek)).",
+      "meaning": "İkiniz ne çok yardım ettiniz!",
       "broken": false
     },
     {
@@ -3749,7 +3749,7 @@
       "number": "dual",
       "label": "Siz ikiniz (er.)",
       "arabic": "أَنْصِرْ بِكُمَا",
-      "meaning": "Ne acayip yardım etti (ikiniz (erkek)).",
+      "meaning": "İkiniz ne kadar da çok yardım ettiniz!",
       "broken": false
     },
     {
@@ -3760,7 +3760,7 @@
       "number": "plural",
       "label": "Siz (er.)",
       "arabic": "مَا أَنْصَرَكُمْ",
-      "meaning": "O ne garip yardım etti (siz (erkek)).",
+      "meaning": "Siz ne çok yardım ettiniz!",
       "broken": false
     },
     {
@@ -3771,7 +3771,7 @@
       "number": "plural",
       "label": "Siz (er.)",
       "arabic": "أَنْصِرْ بِكُمْ",
-      "meaning": "Ne acayip yardım etti (siz (erkek)).",
+      "meaning": "Siz ne kadar da çok yardım ettiniz!",
       "broken": false
     },
     {
@@ -3782,7 +3782,7 @@
       "number": "singular",
       "label": "Sen (kad.)",
       "arabic": "مَا أَنْصَرَكِ",
-      "meaning": "O ne garip yardım etti (sen (kadın)).",
+      "meaning": "Sen ne çok yardım ettin!",
       "broken": false
     },
     {
@@ -3793,7 +3793,7 @@
       "number": "singular",
       "label": "Sen (kad.)",
       "arabic": "أَنْصِرْ بِكِ",
-      "meaning": "Ne acayip yardım etti (sen (kadın)).",
+      "meaning": "Sen ne kadar da çok yardım ettin!",
       "broken": false
     },
     {
@@ -3804,7 +3804,7 @@
       "number": "dual",
       "label": "Siz ikiniz (kad.)",
       "arabic": "مَا أَنْصَرَكُمَا",
-      "meaning": "O ne garip yardım etti (ikiniz (kadın)).",
+      "meaning": "İkiniz ne çok yardım ettiniz!",
       "broken": false
     },
     {
@@ -3815,7 +3815,7 @@
       "number": "dual",
       "label": "Siz ikiniz (kad.)",
       "arabic": "أَنْصِرْ بِكُمَا",
-      "meaning": "Ne acayip yardım etti (ikiniz (kadın)).",
+      "meaning": "İkiniz ne kadar da çok yardım ettiniz!",
       "broken": false
     },
     {
@@ -3826,7 +3826,7 @@
       "number": "plural",
       "label": "Siz (kad.)",
       "arabic": "مَا أَنْصَرَكُنَّ",
-      "meaning": "O ne garip yardım etti (siz (kadın)).",
+      "meaning": "Siz ne çok yardım ettiniz!",
       "broken": false
     },
     {
@@ -3837,7 +3837,7 @@
       "number": "plural",
       "label": "Siz (kad.)",
       "arabic": "أَنْصِرْ بِكُنَّ",
-      "meaning": "Ne acayip yardım etti (siz (kadın)).",
+      "meaning": "Siz ne kadar da çok yardım ettiniz!",
       "broken": false
     },
     {
@@ -3848,7 +3848,7 @@
       "number": "singular",
       "label": "Ben",
       "arabic": "مَا أَنْصَرَنِي",
-      "meaning": "O ne garip yardım etti (ben).",
+      "meaning": "Ben ne çok yardım ettim!",
       "broken": false
     },
     {
@@ -3859,7 +3859,7 @@
       "number": "singular",
       "label": "Ben",
       "arabic": "أَنْصِرْ بِي",
-      "meaning": "Ne acayip yardım etti (ben).",
+      "meaning": "Ben ne kadar da çok yardım ettim!",
       "broken": false
     },
     {
@@ -3870,7 +3870,7 @@
       "number": "plural",
       "label": "Biz",
       "arabic": "مَا أَنْصَرَنَا",
-      "meaning": "O ne garip yardım etti (biz).",
+      "meaning": "Biz ne çok yardım ettik!",
       "broken": false
     },
     {
@@ -3881,7 +3881,7 @@
       "number": "plural",
       "label": "Biz",
       "arabic": "أَنْصِرْ بِنَا",
-      "meaning": "Ne acayip yardım etti (biz).",
+      "meaning": "Biz ne kadar da çok yardım ettik!",
       "broken": false
     }
   ]

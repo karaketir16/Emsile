@@ -150,7 +150,7 @@
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "presentForm": "يُعَثْيِرُ",
-          "syntax": "Fiil ve haber"
+          "syntax": "Mâzi fiil. مَوْزُونُهُ kelimesinin haberi, bu fiille başlayan örnek dizisinin tamamıdır."
         }
       }
     },
@@ -716,7 +716,7 @@
         "p39_t23"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "meaning": "Bu babın mâzisi dört harflidir. İkinci ve üçüncü kök harfleri arasına yâ eklenir.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

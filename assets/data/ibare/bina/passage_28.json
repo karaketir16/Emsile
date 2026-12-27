@@ -77,9 +77,15 @@
           "person": "3. şahıs, müzekker, tekil",
           "bab": "Sülâsî mücerred 2. bab",
           "pattern": "فُعِلَ",
-          "transitivity": "Lâzım",
+          "transitivity": "Bu kullanımda malûmu müteaddidir.",
           "syntax": "Sıla cümlesinin fiili"
-        }
+        },
+        "details": [
+          {
+            "label": "Meçhul çekim",
+            "value": "زَادَ hem “arttı” hem “artırdı” anlamına gelir. Burada زِيدَ “eklendi” demektir. Eklenen üç harfi bildiren ثَلَاثَةُ أَحْرُفٍ nâib-i fâildir."
+          }
+        ]
       }
     },
     {
@@ -91,8 +97,9 @@
         "kind": "Harf + zamir",
         "fields": {
           "pronoun": "هِ: 3. şahıs, müzekker, tekil",
-          "referent": "Mevsûl olan “mâ” kelimesine döner.",
-          "irab": "Mahallen mecrûr"
+          "referent": "مَا ism-i mevsûlü",
+          "irab": "هِ zamiri mahallen mecrûrdur.",
+          "role": "زِيدَ fiiline bağlı câr-mecrûr (zarf-ı lağv)"
         }
       }
     },

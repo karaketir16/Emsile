@@ -8,7 +8,7 @@ import {
   lessonIds,
   legacyFormCount,
 } from "./data";
-import { restoreSchedule, type Schedule } from "./schedule";
+import { restoreFormSchedule, reviewId, type Schedule } from "./schedule";
 import { currentPlace } from "./ibare";
 import type { Round } from "./practice";
 
@@ -124,7 +124,7 @@ function restore(loaded: (Progress & { formCount?: number }) | null): Progress {
       isCount(loaded.starterStep) && loaded.starterStep <= 3
         ? loaded.starterStep
         : 0,
-    schedule: restoreSchedule(loaded.schedule),
+    schedule: restoreFormSchedule(loaded.schedule),
     last: last.startsWith("pratik/") && !round ? "" : last,
     lessons: Array.isArray(loaded.lessons)
       ? loaded.lessons.filter((id) => lessonIds.includes(id))
@@ -144,7 +144,13 @@ function restore(loaded: (Progress & { formCount?: number }) | null): Progress {
     correct: isCount(loaded.correct) ? loaded.correct : 0,
     attempts: isCount(loaded.attempts) ? loaded.attempts : 0,
     review: Array.isArray(loaded.review)
-      ? [...new Set(loaded.review.filter((id) => isCount(id) && forms[id]))]
+      ? [
+          ...new Set(
+            loaded.review
+              .filter((id) => isCount(id) && forms[id])
+              .map(reviewId),
+          ),
+        ]
       : [],
   };
 }

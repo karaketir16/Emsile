@@ -288,7 +288,7 @@
       "analysis": {
         "kind": "Harf-i cer",
         "fields": {
-          "meaning": "Üzerine, üzere",
+          "meaning": "Üzere. عَلَى أَرْبَعَةِ أَحْرُفٍ ifadesi “dört harfli” demektir.",
           "role": "Harf-i cer",
           "effect": "İsmi mecrûr yapar."
         }
@@ -705,7 +705,7 @@
         "p38_t23"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "meaning": "Mâzi dört harflidir. İkinci ve üçüncü kök harfleri arasına vâv eklenir.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

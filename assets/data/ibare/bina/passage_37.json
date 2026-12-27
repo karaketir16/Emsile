@@ -2,7 +2,7 @@
   "id": "passage_37",
   "order": 37,
   "orijinal_metin": "قال الباب الثاني: فَيْعَلَ يُفَيْعِلُ فَيْعَلَهً وفِيْعَالاً، موزونه بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وبِيْطَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء بين الفاء والعين وبناؤه للتعدية فقط نحو: بَيْطَرَ زيدٌ القلمَ: أي شقَهَ",
-  "translation": "Müellifin açıklamasına göre mülhak rubâînin ikinci babı فَيْعَلَ يُفَيْعِلُ فَيْعَلَةً وَفِيعَالًا’dır. Mevzunu بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وَبِيطَارًا’dır. Alâmeti, mâzisinin fâ ile ayn arasında yâ ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir. “Zeyd kalemi yardı” buna örnektir.",
+  "translation": "Müellifin açıklamasına göre mülhak rubâînin ikinci babı فَيْعَلَ يُفَيْعِلُ فَيْعَلَةً وَفِيعَالًا’dır. Mevzunu بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وَبِيطَارًا’dır. Alâmeti, mâzisinin fâ ile ayn arasında yâ ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir. بَيْطَرَ زَيْدٌ الْقَلَمَ “Zeyd kalemi yardı” demektir. Ardından gelen أَيْ شَقَّهُ sözü “yani onu yardı” anlamıyla fiili açıklar.",
   "notes": [
     {
       "label": "İlhâk ve kök",
@@ -305,7 +305,7 @@
       "analysis": {
         "kind": "Harf-i cer",
         "fields": {
-          "meaning": "Üzerine, üzere",
+          "meaning": "Üzere. عَلَى أَرْبَعَةِ أَحْرُفٍ ifadesi “dört harfli” demektir.",
           "role": "Harf-i cer",
           "effect": "İsmi mecrûr yapar."
         }
@@ -636,7 +636,7 @@
       ],
       "type": "İsim cümlesi",
       "meaning": "Yalnız geçişli kullanılır.",
-      "explanation": "Fakat kelimesi anlamı geçişli kullanımla sınırlar."
+      "explanation": "Arapça فَقَطْ burada “yalnızca” demektir ve kullanımı geçişli fiillerle sınırlar."
     },
     {
       "id": "p37_g29_31",
@@ -767,7 +767,7 @@
         "p37_t23"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "meaning": "Mâzi dört harflidir. Birinci ve ikinci kök harfleri arasına yâ eklenir.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

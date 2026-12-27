@@ -2,7 +2,7 @@
   "id": "passage_58",
   "order": 58,
   "orijinal_metin": "أقسام الفعل المعتل: مثال وهو الذي يكون في مقابلة فائه حرف من حروف العلة نحو: وَعَدَ ويسر، وإما أجوف وهو الذي يكون في مقابلة عينه حرف من حروف العلة نحو: قَالَ وكال، وإما ناقص وهو الذي يكون في مقابلة لامه حرف من حروف العلة نحو: غَزَا ورمى، وإما لفيف وهو الذي يكون فيه حرفان من حروف العلة وهو على قسمين: الأول: اللفيف المقرون وهو الذي يكون في مقابلة عينه ولامه حرفان من حروف العلة نحو: طَوَى، والثاني: اللفيف المفروق وهو الذي يكون في مقابلة فائه ولامه حرفان من حروف العلة نحو: وَقَى",
-  "translation": "Mu‘tel fiilin kısımları şunlardır: Misâl, fâsı karşılığında illet harfi bulunan fiildir; örneği وَعَدَ ve يَسَرَ. Ecvaf, aynı karşılığında illet harfi bulunan fiildir; örneği قَالَ ve كَالَ. Nâkıs, lâmı karşılığında illet harfi bulunan fiildir; örneği غَزَا ve رَمَى. Lefîf, içinde iki illet harfi bulunan fiildir. Lefîf-i makrûn, aynı ve lâmı karşılığında iki illet harfi bulunandır; örneği طَوَى. Lefîf-i mefrûk, fâsı ve lâmı karşılığında iki illet harfi bulunandır; örneği وَقَى.",
+  "translation": "Mu‘tel fiil dört kısma ayrılır. İlk kök harfi illetli olan fiile misâl (وَعَدَ, يَسَرَ), ikinci kök harfi illetli olana ecvaf (قَالَ, كَالَ), son kök harfi illetli olana nâkıs (غَزَا, رَمَى) denir. Lefîf, kökünde iki illet harfi bulunan fiildir ve ikiye ayrılır. Birincisi, ikinci ve üçüncü kök harfleri illetli olan lefîf-i makrûndur (طَوَى). İkincisi, ilk ve son kök harfleri illetli olan lefîf-i mefrûktur (وَقَى).",
   "tokens": [
     {
       "id": "p58_t1",
@@ -256,7 +256,7 @@
     {
       "id": "p58_t16",
       "arabic": "وَعَدَ",
-      "gloss": "Vaad etti",
+      "gloss": "Söz verdi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -978,7 +978,7 @@
         "kind": "Harf-i cer",
         "fields": {
           "morphology": "Cer harfi",
-          "meaning": "Ayrılma, istinat",
+          "meaning": "عَلَى قِسْمَيْنِ birlikte “iki kısım hâlinde” anlamına gelir. Bu grup هُوَ zamirinin haberidir.",
           "effect": "Sonrasını mecrur yapar."
         }
       }
@@ -1263,7 +1263,7 @@
           "bab": "Sülâsî mücerred 2. bab",
           "pattern": "فَعَلَ",
           "transitivity": "Müteaddi",
-          "term": "Lafîf makrûn"
+          "term": "Lefîf-i makrûn"
         }
       }
     },
@@ -1295,7 +1295,7 @@
           "wordForm": "Müfred, marife",
           "role": "وَالثَّانِي mübtedasının haberi",
           "irab": "Zamme ile merfû",
-          "term": "Lafîf"
+          "term": "Lefîf"
         }
       }
     },
@@ -1531,7 +1531,7 @@
           "bab": "Sülâsî mücerred 2. bab",
           "pattern": "فَعَلَ",
           "transitivity": "Müteaddi",
-          "term": "Lafîf mefrûk"
+          "term": "Lefîf-i mefrûk"
         }
       }
     }

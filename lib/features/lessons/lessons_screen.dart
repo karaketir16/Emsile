@@ -496,9 +496,9 @@ class _LessonScaffold extends StatelessWidget {
 }
 
 const _muhtelifeNotes = [
-  'Emr-i Hâzır formunun başındaki hemze vasıl hemzesidir; kelimeye geçişte okunmaz.',
-  'Emr-i Hâzır formunun aslı, emir lâmı ile kurulan “li-tensur” yapısıdır.',
-  'İsm-i Zaman, İsm-i Mekân ve Masdar-ı Mîmî “mef‘al” kalıbındandır; “mef‘il” kalıbı da kullanılabilir.',
+  'اُنْصُرْ örneğindeki vasıl hemzesi kelimeyle başlarken okunur. Önceki kelimeye bağlandığında düşer.',
+  'Malûm emr-i hâzırda تَنْصُرْ biçiminin başındaki تَ kaldırılır. Kalan نْ ile başlanamadığı için vasıl hemzesi getirilir.',
+  'نَصَرَ örneğinde zaman ismi, yer ismi ve mîmli masdar aynı biçimdedir. مَنْصَرٌ kelimesinin anlamı bağlamdan anlaşılır.',
   'İsm-i Âlet için “mif‘al” yanında “mif‘âl” ve “mif‘ale” kalıpları da kullanılabilir.',
   'İsm-i Mensub, Masdar-ı Gayr-ı Mîmî’den yapılır.',
   'Fiil-i Taaccüb kalıplarının sonundaki zamir ismin yerini tutar; yerine açık bir isim getirilebilir.',
@@ -525,7 +525,7 @@ String _categoryDescription(FormCategory category) {
     case FormCategory.nefyIstikbal:
       return 'Gelecek zamanın olumsuz çekimi';
     case FormCategory.tekidNefyIstikbal:
-      return 'Gelecek zamanın kesin olumsuzluk çekimi';
+      return 'لَنْ ile gelecek zamanın olumsuz çekimi';
     case FormCategory.emrGaib:
       return 'Üçüncü şahıslara yapılan emir çekimi';
     case FormCategory.nehyGaib:
@@ -557,6 +557,9 @@ String _categoryDescription(FormCategory category) {
 }
 
 String _categoryExplanation(FormCategory category) {
+  const cezm = 'Ef‘âl-i hamsede nûn düşer. تَرْمِينَ → لَمَّا تَرْمِي. Müennes çoğul nûnu (nûn-i nisve) korunur.'
+      '\n• Diğer mu‘rab muzârilerde cezm alâmeti sonu sahihse sükûn, illetliyse illet harfinin düşmesidir. يَرْمِي → لَمَّا يَرْمِ.';
+
   switch (category) {
     case FormCategory.mazi:
       return 'Fiil-i Mâzi geçmişte gerçekleşen işi bildirir.';
@@ -573,53 +576,36 @@ String _categoryExplanation(FormCategory category) {
           '\n\n• Kırık çoğulu Emsile kitaplarında مَنَاصِرُ şeklinde geçer.'
           '\n• Kullanımda مَنَاصِيرُ şekline de rastlanır.';
     case FormCategory.cahdMutlak:
-      return 'لَمْ, geçmişte hükmü sona ermiş bir işi olumsuz yapmak için kullanılır. Muzâri fiilin anlamını geçmiş zamana çevirir.'
-          '\n\n• Müennes çoğul nûnu dışında ikil, müzekker çoğul ve müennes tekil muhatap nûnlarını düşürür.'
-          '\n• Sonu sahih harf olan müfred fiili cezm eder; sonu illetli ise son harfi düşürür.'
-          '\n• Allah Teâlâ hakkında kullanıldığında geçici bir zaman sınırlaması bildirmez.';
+      return 'لَمْ muzâriyi cezm eder ve geçmişte bir işin gerçekleşmediğini bildirir. لَمْ يَنْصُرْ “yardım etmedi” demektir.'
+          '\n\n• $cezm';
     case FormCategory.cahdMustagrak:
-      return 'لَمَّا, işin konuşma anına kadar yapılmadığını; sonrasında yapılmasının mümkün veya beklendiğini bildirir.'
-          '\n\n• Muzâri fiili olumsuz yapar ve anlamını geçmiş zamana çevirir.'
-          '\n• Müennes çoğul nûnu dışında ikil, müzekker çoğul ve müennes tekil muhatap nûnlarını düşürür.'
-          '\n• Sonu sahih harf olan müfred fiili cezm eder; sonu illetli ise son harfi düşürür.';
+      return 'لَمَّا muzâriyi cezm eder. لَمَّا يَنْصُرْ “henüz yardım etmedi” demektir. Yardım etmesi hâlâ beklenebilir.'
+          '\n\n• $cezm';
     case FormCategory.nefyHal:
-      return 'مَا, muzâri fiili şimdiki zamana tahsis ederek olumsuz yapar.'
-          '\n\n• Fiilin lafzında ve harekelerinde değişiklik yapmaz.';
+      return 'Bu derste مَا يَنْصُرُ “yardım etmiyor” anlamındadır. Olumsuzluk bildiren مَا muzârinin sonunu değiştirmez.';
     case FormCategory.nefyIstikbal:
-      return 'لَا, muzâri fiili gelecek zamana tahsis ederek olumsuz yapar.'
-          '\n\n• Fiilin lafzında ve harekelerinde değişiklik yapmaz.';
+      return 'Olumsuzluk lâ’sı لَا muzâriyi olumsuz yapar. Emsile’de لَا يَنْصُرُ “yardım etmeyecek” diye öğretilir. Bağlama göre “yardım etmez” veya “yardım etmiyor” anlamı da mümkündür.'
+          '\n\n• Olumsuzluk lâ’sı muzârinin sonunu değiştirmez. Nehiy lâ’sı ise cezm eder. لَا يَنْصُرْ “yardım etmesin” demektir.';
     case FormCategory.tekidNefyIstikbal:
-      return 'لَنْ, gelecek zamanı kuvvetli biçimde olumsuz yapar.'
-          '\n\n• Müennes çoğul nûnu dışında ikil, müzekker çoğul ve müennes tekil muhatap nûnlarını düşürür.'
-          '\n• Müfred fiillerin sonunu nasb eder.';
+      return 'لَنْ muzâriyi nasb eder ve gelecek zamanı olumsuz yapar. لَنْ يَنْصُرَ “yardım etmeyecek” demektir.'
+          '\n\n• Ef‘âl-i hamsede nûn düşer. Müennes çoğul nûnu korunur.';
     case FormCategory.emrGaib:
-      return 'Emr-i Gâib, hazır olmayan şahsa bir işin yapılmasını emretmektir. Muzârinin gâib ve gâibe biçimlerinin başına emir lâmı لِ getirilir.'
-          '\n\n• Malûm çekimde yalnız gâib ve gâibe biçimleri kullanılır.'
-          '\n• Müennes çoğul nûnu dışında ikil ve müzekker çoğul nûnları düşer.'
-          '\n• Sonu sahih harf olan müfred fiil cezm edilir; sonu illetli ise son harfi düşer.'
-          '\n• Anlam haber kipinden emir kipine ve gelecek zamana döner.';
+      return 'Emir lâmı لِ muzâriyi cezm eder. لِيَنْصُرْ “yardım etsin” demektir. Bu tabloda malûm biçimler üçüncü şahıstır.'
+          '\n\n• $cezm';
     case FormCategory.nehyGaib:
-      return 'Nehy-i Gâib, hazır olmayan şahsın bir işi yapmasını yasaklamaktır. Muzârinin gâib ve gâibe biçimlerinin başına nehiy lâsı لَا getirilir.'
-          '\n\n• Malûm çekimde yalnız gâib ve gâibe biçimleri kullanılır.'
-          '\n• Müennes çoğul nûnu dışında ikil ve müzekker çoğul nûnları düşer.'
-          '\n• Sonu sahih harf olan müfred fiil cezm edilir; sonu illetli ise son harfi düşer.'
-          '\n• Fiil olumsuzlaşır; anlam haber kipinden yasaklama kipine ve gelecek zamana döner.';
+      return 'Nehiy lâ’sı لَا muzâriyi cezm eder. لَا يَنْصُرْ “yardım etmesin” demektir. Bu tabloda malûm biçimler üçüncü şahıstır.'
+          '\n\n• $cezm';
     case FormCategory.emrHazir:
-      return 'Emr-i Hâzır, karşımızda bulunan şahsa emir vermektir. Malûm çekimde yalnız muhatap ve muhataba biçimleri kullanılır.'
-          '\n\n• Önce muzâri fiil cezm edilir, ardından muzaraat harfi kaldırılır.'
-          '\n• Kalan ilk harf cezimli ise başına vasıl hemzesi getirilir.'
-          '\n• Sondan bir önceki harf dammeli ise vasıl hemzesi dammeli, değilse kesralı okunur.'
-          '\n• Müennes çoğul nûnu dışında ikil, müennes tekil ve müzekker çoğul nûnları düşer.'
-          '\n• Sonu illetli müfred fiillerde son harf düşer.';
+      return 'Malûm emr-i hâzır ikinci şahsa yöneliktir. Önce muzâriyi cezm et, sonra başındaki muzaraat harfini kaldır. تَنْصُرُ → تَنْصُرْ → اُنْصُرْ.'
+          '\n\n• Kalan ilk harf cezimliyse vasıl hemzesi gerekir. Sâlim üçlü fiillerde muzârinin orta kök harfinin aslî harekesi dammeyse “u”, diğer durumlarda “i” ile başla.'
+          '\n\n• يَنْصُرُ → اُنْصُرْ، اُنْصُرِي. يَضْرِبُ → اِضْرِبْ، اِضْرِبُوا. Çoğul ekinin getirdiği damme hemzenin okunuşunu değiştirmez.'
+          '\n\n• $cezm';
     case FormCategory.nehyHazir:
-      return 'Nehy-i Hâzır, karşımızda bulunan şahsın bir işi yapmasını yasaklamaktır. Muhatap ve muhataba muzâri biçimlerinin başına لَا getirilir.'
-          '\n\n• Malûm çekimde yalnız muhatap ve muhataba biçimleri kullanılır.'
-          '\n• Müennes çoğul nûnu dışında ikil, müennes tekil ve müzekker çoğul nûnları düşer.'
-          '\n• Sonu sahih harf olan müfred fiil cezm edilir; sonu illetli ise son harfi düşer.'
-          '\n• Fiil olumsuzlaşır ve anlam yasaklama kipine döner.';
+      return 'Nehiy lâ’sı لَا ikinci şahıs muzârisini cezm eder. لَا تَنْصُرْ “yardım etme” demektir. Muzaraat harfi korunur.'
+          '\n\n• $cezm';
     case FormCategory.ismZamanMekan:
-      return 'İsm-i Zaman, İsm-i Mekân ve Masdar-ı Mîmî مَفْعَلٌ kalıbındandır; مَفْعِلٌ kalıbı da kullanılabilir.'
-          '\n\n• Yapılma zamanını, yapılma yerini veya fiilin mîmli masdarını bildirir.';
+      return 'Sâlim üçlü fiillerde muzârinin orta kök harfi kesralıysa zaman ve mekân isimleri genellikle مَفْعِلٌ, diğer durumlarda مَفْعَلٌ kalıbında gelir. Mîmli masdar bu grupta genellikle مَفْعَلٌ kalıbındadır.'
+          '\n\n• يَنْصُرُ fiilinde ص dammelidir. مَنْصَرٌ bağlama göre yardım zamanı, yardım yeri veya yardım etme anlamına gelir.';
     case FormCategory.ismAlet:
       return 'İsm-i Âlet, işin yapıldığı aracı bildirir.'
           '\n\n• مِفْعَلٌ kalıbından yapılır.'
@@ -630,11 +616,9 @@ String _categoryExplanation(FormCategory category) {
       return 'Keyfiyete, yani bir işin yapılış biçimine veya çeşidine delâlet eden masdardır.'
           '\n\n• Kullanımda daha çok tekil biçimi tercih edilir.';
     case FormCategory.ismTasgir:
-      return 'İsm-i Tasğir küçültme veya azlık anlamı verir.'
-          '\n\n• Üç harfli isimlerde فُعَيْلٌ vezni kullanılır.'
-          '\n• Dört harfli isimlerde فُعَيْعِلٌ vezni kullanılır.'
-          '\n• Beş harfli isimlerde فُعَيْعِيلٌ vezni kullanılır.'
-          '\n• Emsile kitabında müennes çekimleri yer almaz.';
+      return 'İsm-i Tasğir küçültme veya azlık bildirir. Üç harfli isimlerde فُعَيْلٌ, dört harflilerde فُعَيْعِلٌ kalıbı kullanılır.'
+          '\n\n• Dördüncü harfi med harfi olan beş harfli isimlerde فُعَيْعِيلٌ kalıbı görülür. عُصْفُورٌ → عُصَيْفِيرٌ. Beş aslî harfli سَفَرْجَلٌ ise son harfi düşerek سُفَيْرِجٌ olur.'
+          '\n\n• نُصَيْرٌ burada “küçük bir yardım” demektir. Bu örnekteki ـُونَ çoğulu her soyut isme uygulanmaz. Tablodaki müennes biçimler ek alıştırma için gösterilmiştir.';
     case FormCategory.ismMensub:
       return 'İsm-i Mensub, bir işe, yere veya şeye mensubiyet ve alâka bildirir. Türkçedeki “-sal/-sel” ve yerine göre “-lı/-li” eklerine yaklaşır.'
           '\n\n• Mimsiz masdarın sonuna şeddeli يّ eklenir; önceki son harf kesralı yapılır.'
@@ -665,11 +649,11 @@ String? _voiceExplanation(FormCategory category, Voice voice) {
 
   switch (category) {
     case FormCategory.mazi:
-      return '• Sondan bir önceki harf kesralı yapılır.'
-          '\n• Bu harften önceki harekeli harfler dammeli yapılır.'
+      return '• Sâlim üçlü mâzi gövdesinde orta kök harfi kesralı olur. نَصَرْتُ → نُصِرْتُ.'
+          '\n• Gövdede bu harften önceki harekeli harfler dammeli yapılır.'
           '\n• Cezimli harflerin harekesi değiştirilmez.';
     case FormCategory.muzari:
-      return '• Sondan bir önceki harf fethalı yapılır.'
+      return '• Sâlim üçlü muzâride orta kök harfi fethalı olur. يَنْصُرُونَ → يُنْصَرُونَ.'
           '\n• Muzaraat harfi dammeli yapılır.';
     case FormCategory.cahdMutlak:
     case FormCategory.cahdMustagrak:
@@ -677,19 +661,19 @@ String? _voiceExplanation(FormCategory category, Voice voice) {
     case FormCategory.nefyIstikbal:
     case FormCategory.tekidNefyIstikbal:
       return 'Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:'
-          '\n\n• Sondan bir önceki harf fethalı yapılır.'
+          '\n\n• Sâlim üçlü muzâride orta kök harfi fethalı olur. يَنْصُرُونَ → يُنْصَرُونَ.'
           '\n• Muzaraat harfi dammeli yapılır.';
     case FormCategory.emrGaib:
     case FormCategory.nehyGaib:
       return '• Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır.'
-          '\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir.';
+          '\n• Gâib ve hâzır tablolarında tekrarlanan “ben” ve “biz” biçimleri birinci şahıstır (mütekellim).';
     case FormCategory.emrHazir:
       return '• Meçhul çekimde emir lâmı kullanılır.'
           '\n• Fiil-i Muzârinin meçhule dönüşüm kuralları uygulanır.'
-          '\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir.';
+          '\n• Gâib ve hâzır tablolarında tekrarlanan “ben” ve “biz” biçimleri birinci şahıstır (mütekellim).';
     case FormCategory.nehyHazir:
       return '• Meçhul çekim, Nehy-i Gâibin meçhule dönüşümü gibi yapılır.'
-          '\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir.';
+          '\n• Gâib ve hâzır tablolarında tekrarlanan “ben” ve “biz” biçimleri birinci şahıstır (mütekellim).';
     case FormCategory.masdar:
     case FormCategory.ismFail:
     case FormCategory.ismMeful:

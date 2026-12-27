@@ -100,7 +100,7 @@
     {
       "id": "p52_t7",
       "arabic": "تَسَلْقَى",
-      "gloss": "Sırt üstü yattı",
+      "gloss": "Sırtüstü yattı",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -117,7 +117,7 @@
     {
       "id": "p52_t8",
       "arabic": "يَتَسَلْقَى",
-      "gloss": "Sırt üstü yatar",
+      "gloss": "Sırtüstü yatar",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -134,7 +134,7 @@
       "id": "p52_t9",
       "arabic": "تَسَلْقِيًا",
       "punctuation": "،",
-      "gloss": "Sırt üstü yatmak",
+      "gloss": "Sırtüstü yatmak",
       "analysis": {
         "kind": "Masdar",
         "fields": {
@@ -422,7 +422,7 @@
     {
       "id": "p52_t27",
       "arabic": "تَسَلْقَى",
-      "gloss": "Sırt üstü yattı",
+      "gloss": "Sırtüstü yattı",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -615,7 +615,7 @@
           "root": "ل ح ق",
           "singular": "مُلْحَق",
           "wordForm": "Cem‘-i müennes sâlim, marife",
-          "role": "Müşârun ileyh",
+          "role": "هَذِهِ işaret isminden bedeldir. Onun mahalline uyarak mecrûr olur.",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -643,11 +643,19 @@
         "fields": {
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
-          "pattern": "يَفْعُلُ",
+          "pattern": "تَفْعُلُ",
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müennes, tekil",
-          "irab": "Zamme ile merfû"
-        }
+          "irab": "Zamme ile merfû",
+          "hiddenPronoun": "هِيَ",
+          "role": "İsmi حَقِيقَةَ kelimesine dönen gizli هِيَ zamiridir. Haberi بِزِيَادَةِ غَيْرِ التَّاءِ grubudur."
+        },
+        "details": [
+          {
+            "label": "İ‘lâl",
+            "value": "تَكْوُنُ biçiminde vâvın zammesi kâfa geçer ve تَكُونُ olur."
+          }
+        ]
       }
     },
     {
@@ -888,12 +896,13 @@
       "id": "p52_t54",
       "arabic": "كَمَا",
       "printedArabic": "كما",
-      "gloss": "Nitekim",
+      "gloss": "Olduğu gibi",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "meaning": "Benzetme",
-          "wordForm": "Harf-i cer veya kâf-ı teşbih"
+          "wordForm": "Benzetme bildiren harf-i cer كَ ve masdariyye مَا",
+          "irab": "مَا كَانَتْ فِي تَدَحْرَجَ bütünü كَ ile mahallen mecrûrdur."
         }
       }
     },
@@ -946,7 +955,7 @@
       "printedArabic": "لأن",
       "gloss": "Çünkü",
       "analysis": {
-        "kind": "Harf + inne",
+        "kind": "Harf-i cer + enne",
         "fields": {
           "meaning": "Gerekçe bildirir",
           "wordForm": "Gerekçe edatı"
@@ -963,7 +972,7 @@
         "fields": {
           "root": "ل ح ق",
           "wordForm": "Müfred ve marife",
-          "role": "لِأَنَّ edatının ismi",
+          "role": "أَنَّ harfinin ismi",
           "irab": "Fetha ile mansub"
         }
       }
@@ -993,7 +1002,9 @@
           "baseForm": "كَانَ يَكُونُ",
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil",
-          "irab": "Zamme ile merfû"
+          "irab": "Zamme ile merfû",
+          "hiddenPronoun": "هُوَ",
+          "referent": "الْإِلْحَاقَ"
         }
       }
     },
@@ -1142,14 +1153,14 @@
       "id": "p52_t72",
       "arabic": "بِهِ",
       "printedArabic": "به",
-      "gloss": "Onunla",
+      "gloss": "O husus",
       "analysis": {
         "kind": "Harf + zamir",
         "fields": {
-          "referent": "İlhâk hükmü",
+          "referent": "هِ, ilhâk hükmünü gösteren مَا ism-i mevsûlüne dönen âid zamiridir.",
           "irab": "Zamir mahallen mecrûrdur.",
           "pronoun": "هِ bitişik zamirdir.",
-          "structure": "بِ harf-i cer, هِ onunla mecrûr olan zamirdir."
+          "structure": "صُرِّحَ بِهِ birlikte “o husus açıkça belirtildi” demektir. Bu cümle مَا ism-i mevsûlünün sılasıdır."
         }
       }
     },
@@ -1255,7 +1266,7 @@
         "p52_t25"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu örnek geçişsiz kullanılır.",
+      "meaning": "Bu bab geçişsiz fiiller için kullanılır.",
       "explanation": "Binâühû mübtedadır. Lâm ve ardından gelen isim haber görevindedir."
     },
     {
@@ -1563,7 +1574,7 @@
       ],
       "type": "Gerekçe cümlesi",
       "meaning": "Çünkü ilhâk kelimenin ortasında veya sonunda gerçekleşir.",
-      "explanation": "Lâ ilk konumu dışlar. Bel diğer konumları belirtir."
+      "explanation": "الْإِلْحَاقَ, أَنَّ harfinin ismidir. لَا يَكُونُ ile başlayan cümle haberidir. Gizli هُوَ zamiri ilhâka döner."
     },
     {
       "id": "p52_g33_44",
@@ -1583,7 +1594,7 @@
       ],
       "type": "Açıklama cümlesi",
       "meaning": "Bu grupta ilhâkı tâ dışındaki ek sağlar.",
-      "explanation": "İnnemâ, ilhâkı sağlayan harfi sınırlar."
+      "explanation": "إِنَّمَا تَكُونُ ile başlayan cümle أَنَّ harfinin haberidir. إِنَّمَا ilhâkı sağlayan harfi sınırlar."
     },
     {
       "id": "p52_g11_23",
@@ -1626,7 +1637,7 @@
         "p52_t23"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin beş harfli oluşundan tanırız.",
+      "meaning": "Bu babın alâmeti, mâzisinin başına tâ, sonuna yâ eklenerek beş harfli olmasıdır.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

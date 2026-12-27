@@ -2,7 +2,7 @@
   "notes": [
     "اُنْصُرْ örneğindeki vasıl hemzesi kelimeyle başlarken okunur. Önceki kelimeye bağlandığında düşer.",
     "Malûm emr-i hâzırda تَنْصُرْ biçiminin başındaki تَ kaldırılır. Kalan نْ ile başlanamadığı için vasıl hemzesi getirilir.",
-    "İsm-i Zaman, İsm-i Mekân ve Masdar-ı Mîmî “mef‘al” kalıbındandır; “mef‘il” kalıbı da kullanılabilir.",
+    "Sâlim üçlülerde muzârinin orta kök harfi kesralıysa zaman ve yer adı genellikle مَفْعِلٌ, diğer durumlarda مَفْعَلٌ kalıbında gelir. Mîmli masdar bu fiillerde genellikle مَفْعَلٌ kalıbındadır.",
     "İsm-i Âlet için “mif‘al” yanında “mif‘âl” ve “mif‘ale” kalıpları da kullanılabilir.",
     "İsm-i Mensub için bir ismin sonuna şeddeli yâ getirilir. Bu derste نَصْرٌ ismi örnek alınır.",
     "Fiil-i Taaccüb kalıplarının sonundaki zamir ismin yerini tutar; yerine açık bir isim getirilebilir."
@@ -11,12 +11,12 @@
     "mazi": {
       "summary": "Geçmiş zamanda gerçekleşen işleri bildiren fiil çekimi",
       "text": "Fiil-i Mâzi geçmişte gerçekleşen işi bildirir.",
-      "passive": "• Sondan bir önceki harf kesralı yapılır.\n• Bu harften önceki harekeli harfler dammeli yapılır.\n• Cezimli harflerin harekesi değiştirilmez."
+      "passive": "Sâlim üçlü fiilin mâzi gövdesinde ilk harf dammeli, orta harf kesralı okunur. نَصَرَ → نُصِرَ, نَصَرْتُ → نُصِرْتُ. İlletli fiillerde ses değişebilir. قَالَ fiilinin meçhulü قِيلَ olur."
     },
     "muzari": {
       "summary": "Şimdiki, geniş ve gelecek zamandaki işleri bildiren fiil çekimi",
       "text": "Muzâride şahsa göre أ، ت، ي، ن harflerinden biri kullanılır. Bunlara muzaraat harfleri denir. Gövdenin harekeleri de değişebilir. نَصَرَ fiilinin muzârisi يَنْصُرُ olur.",
-      "passive": "• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+      "passive": "Sâlim üçlü fiilin muzârisinde muzaraat harfi dammeli, orta kök harfi fethalı okunur. Şahıs eki bu ölçüyü değiştirmez. يَنْصُرُونَ → يُنْصَرُونَ."
     },
     "masdar": {
       "summary": "Fiilin şahıs ve zamandan bağımsız isim hali",
@@ -30,57 +30,57 @@
     },
     "ismMeful": {
       "summary": "Eylemden etkileneni bildiren isim kalıbı",
-      "text": "İsm-i Mef‘ûl, işten etkileneni bildirir.\n\n• Kırık çoğulu Emsile kitaplarında مَنَاصِرُ şeklinde geçer.\n• Kullanımda مَنَاصِيرُ şekline de rastlanır.",
+      "text": "İsm-i Mef‘ûl işten etkileneni bildirir. مَنْصُورٌ “yardım edilen”, مَنْصُورُونَ “yardım edilenler” demektir. Emsile’nin en-Nahvî’deki metninde (s. 240–241) kırık çoğul olarak مَنَاصِرُ da geçer.",
       "passive": null
     },
     "cahdMutlak": {
       "summary": "Geçmişte bir işin gerçekleşmediğini bildiren çekim",
-      "text": "لَمْ muzâri fiili cezm eder ve anlamı geçmişe taşır. لَمْ يَنْصُرْ “yardım etmedi” demektir. Olumsuzluğun konuşma anına kadar sürüp sürmediği bağlamdan anlaşılır.\n\n• يَنْصُرُ biçiminde son harekenin yerini sükûn alır.\n• Ef‘âl-i hamsede sondaki nûn düşer. Müennes çoğul nûnu korunur.",
-      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+      "text": "لَمْ يَنْصُرْ “yardım etmedi” demektir. Olumsuzluğun şimdi de sürüp sürmediğini bağlam gösterir.\n\nلَمْ muzâriyi cezm eder. Ef‘âl-i hamsede (ikil, müzekker çoğul ve müennes tekil muhatap biçimlerinde) ref nûnu düşer. Müennes çoğul nûnu korunur. Diğer mu‘rab muzârilerde son harf sahihse sükûn alır, illetliyse düşer.\n\n• Sen (müennes) تَرْمِينَ → لَمْ تَرْمِي. Burada yâ şahıs ekidir.\n• O (müzekker) يَرْمِي → لَمْ يَرْمِ. Burada yâ kökün son harfidir.",
+      "passive": "Sâlim üçlü fiilin muzârisinde muzaraat harfi dammeli, orta kök harfi fethalı okunur. Şahıs eki bu ölçüyü değiştirmez. يَنْصُرُونَ → يُنْصَرُونَ."
     },
     "cahdMustagrak": {
       "summary": "Konuşma anına kadar süren olumsuzluk çekimi",
-      "text": "لَمَّا, işin konuşma anına kadar yapılmadığını; sonrasında yapılmasının mümkün veya beklendiğini bildirir.\n\n• Muzâri fiili olumsuz yapar ve anlamını geçmiş zamana çevirir.\n• Müennes çoğul nûnu dışında ikil, müzekker çoğul ve müennes tekil muhatap nûnlarını düşürür.\n• Sonu sahih harf olan müfred fiili cezm eder; sonu illetli ise son harfi düşürür.",
-      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+      "text": "لَمَّا يَنْصُرْ “henüz yardım etmedi” demektir. Yardımın hâlâ beklendiği anlaşılabilir.\n\nلَمَّا muzâriyi cezm eder. Ef‘âl-i hamsede (ikil, müzekker çoğul ve müennes tekil muhatap biçimlerinde) ref nûnu düşer. Müennes çoğul nûnu korunur. Diğer mu‘rab muzârilerde son harf sahihse sükûn alır, illetliyse düşer.\n\n• Sen (müennes) تَرْمِينَ → لَمَّا تَرْمِي. Burada yâ şahıs ekidir.\n• O (müzekker) يَرْمِي → لَمَّا يَرْمِ. Burada yâ kökün son harfidir.",
+      "passive": "Sâlim üçlü fiilin muzârisinde muzaraat harfi dammeli, orta kök harfi fethalı okunur. Şahıs eki bu ölçüyü değiştirmez. يَنْصُرُونَ → يُنْصَرُونَ."
     },
     "nefyHal": {
       "summary": "Şimdiki zamanın olumsuz çekimi",
       "text": "مَا muzâriyi olumsuz yapar. Bu tabloda مَا يَنْصُرُ için “yardım etmiyor” karşılığı kullanılır. Zamanı bağlam belirler.\n\n• مَا burada muzârinin sonunu değiştirmez.",
-      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+      "passive": "Sâlim üçlü fiilin muzârisinde muzaraat harfi dammeli, orta kök harfi fethalı okunur. Şahıs eki bu ölçüyü değiştirmez. يَنْصُرُونَ → يُنْصَرُونَ."
     },
     "nefyIstikbal": {
       "summary": "Gelecek zamanın olumsuz çekimi",
       "text": "Olumsuzluk lâ’sı لَا muzâriyi olumsuz yapar. Emsile’de لَا يَنْصُرُ “yardım etmeyecek” diye öğretilir. Bağlama göre “yardım etmez” veya “yardım etmiyor” anlamı da mümkündür.\n\n• Olumsuzluk lâ’sı muzârinin sonunu değiştirmez. Nehiy lâ’sı ise cezm eder. لَا يَنْصُرْ “yardım etmesin” demektir.",
-      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+      "passive": "Sâlim üçlü fiilin muzârisinde muzaraat harfi dammeli, orta kök harfi fethalı okunur. Şahıs eki bu ölçüyü değiştirmez. يَنْصُرُونَ → يُنْصَرُونَ."
     },
     "tekidNefyIstikbal": {
       "summary": "لَنْ ile gelecek zamanın olumsuzu",
       "text": "لَنْ gelecek zaman için olumsuzluk bildirir ve muzâriyi nasb eder. Bu tabloda vurguyu göstermek için “kesinlikle” kullanıldı. لَنْ tek başına “asla” veya “sonsuza kadar” anlamını zorunlu kılmaz. Süreyi bağlam belirler.\n\n• لَنْ أَخْرُجَ الْيَوْمَ “Bugün dışarı çıkmayacağım.”\n• يَنْصُرُ biçiminin sonu fetha alır ve لَنْ يَنْصُرَ olur.\n• Ef‘âl-i hamsede sondaki nûn düşer. يَنْصُرُونَ yerine لَنْ يَنْصُرُوا gelir. Müennes çoğul nûnu ise لَنْ يَنْصُرْنَ biçiminde korunur.",
-      "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
+      "passive": "Sâlim üçlü fiilin muzârisinde muzaraat harfi dammeli, orta kök harfi fethalı okunur. Şahıs eki bu ölçüyü değiştirmez. يَنْصُرُونَ → يُنْصَرُونَ."
     },
     "emrGaib": {
       "summary": "Üçüncü şahıslara yapılan emir çekimi",
-      "text": "Emr-i Gâib, hazır olmayan şahsa bir işin yapılmasını emretmektir. Muzârinin gâib ve gâibe biçimlerinin başına emir lâmı لِ getirilir.\n\n• Malûm çekimde yalnız gâib ve gâibe biçimleri kullanılır.\n• Müennes çoğul nûnu dışında ikil ve müzekker çoğul nûnları düşer.\n• Sonu sahih harf olan müfred fiil cezm edilir; sonu illetli ise son harfi düşer.\n• Anlam haber kipinden emir kipine ve gelecek zamana döner.",
-      "passive": "• Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır.\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir."
+      "text": "Bu derste malûm gâib tablosu üçüncü şahsı gösterir. Emir lâmı لِ muzâriyi cezm eder. لِيَنْصُرْ “yardım etsin” demektir.\n\nEf‘âl-i hamsede (ikil, müzekker çoğul ve müennes tekil muhatap biçimlerinde) ref nûnu düşer. Müennes çoğul nûnu korunur. Diğer mu‘rab muzârilerde son harf sahihse sükûn alır, illetliyse düşer.",
+      "passive": "Emir lâmı لِ meçhul muzâriyi cezm eder. لِأُنْصَرْ ve لِنُنْصَرْ biçimleri hem gâib hem hâzır tablosunda tekrarlanır. “Ben” ve “biz” satırları iki tabloda da mütekellimdir (birinci şahıs)."
     },
     "nehyGaib": {
       "summary": "Üçüncü şahıslara yapılan yasaklama çekimi",
-      "text": "Nehy-i Gâib, hazır olmayan şahsın bir işi yapmasını yasaklamaktır. Muzârinin gâib ve gâibe biçimlerinin başına nehiy lâsı لَا getirilir.\n\n• Malûm çekimde yalnız gâib ve gâibe biçimleri kullanılır.\n• Müennes çoğul nûnu dışında ikil ve müzekker çoğul nûnları düşer.\n• Sonu sahih harf olan müfred fiil cezm edilir; sonu illetli ise son harfi düşer.\n• Fiil olumsuzlaşır; anlam haber kipinden yasaklama kipine ve gelecek zamana döner.",
-      "passive": "• Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır.\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir."
+      "text": "Bu derste malûm gâib tablosu üçüncü şahsı gösterir. Nehiy lâ’sı لَا muzâriyi cezm eder. لَا يَنْصُرْ “yardım etmesin” demektir.\n\nEf‘âl-i hamsede (ikil, müzekker çoğul ve müennes tekil muhatap biçimlerinde) ref nûnu düşer. Müennes çoğul nûnu korunur. Diğer mu‘rab muzârilerde son harf sahihse sükûn alır, illetliyse düşer.",
+      "passive": "Nehiy lâ’sı لَا meçhul muzâriyi cezm eder. لَا أُنْصَرْ ve لَا نُنْصَرْ biçimleri hem gâib hem hâzır tablosunda tekrarlanır. “Ben” ve “biz” satırları iki tabloda da mütekellimdir (birinci şahıs)."
     },
     "emrHazir": {
       "summary": "Karşımızdaki muhataba doğrudan yapılan emir çekimi",
-      "text": "Emr-i Hâzır, karşımızda bulunan şahsa emir vermektir. Malûm çekimde yalnız muhatap ve muhataba biçimleri kullanılır.\n\n• Önce muzâri fiil cezm edilir, ardından muzaraat harfi kaldırılır.\n• Kalan ilk harf cezimli ise başına vasıl hemzesi getirilir.\n• Sondan bir önceki harf dammeli ise vasıl hemzesi dammeli, değilse kesralı okunur.\n• Müennes çoğul nûnu dışında ikil, müennes tekil ve müzekker çoğul nûnları düşer.\n• Sonu illetli müfred fiillerde son harf düşer.",
-      "passive": "• Meçhul çekimde emir lâmı kullanılır.\n• Fiil-i Muzârinin meçhule dönüşüm kuralları uygulanır.\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir."
+      "text": "Bu derste malûm hâzır tablosu ikinci şahsı gösterir. Sâlim üçlüde cezimli muzârinin başındaki muzaraat harfini kaldır. Kalan ilk harf sâkinse vasıl hemzesi ekle. تَنْصُرْ → اُنْصُرْ.\n\nVasıl hemzesiyle başlarken muzârideki orta kök harfinin aslî harekesine bak. Dammeyse “u”, diğer durumlarda “i” oku.\n• يَنْصُرُ → اُنْصُرْ، اُنْصُرِي، اُنْصُرُوا\n• يَضْرِبُ → اِضْرِبْ، اِضْرِبُوا. Çoğul ekinden gelen geçici damme ölçü alınmaz.\n\nEmirde de تَرْمِينَ → اِرْمِي olurken şahıs yâ’sı kalır. تَرْمِي → اِرْمِ olurken kökün yâ’sı düşer.",
+      "passive": "Emir lâmı لِ meçhul muzâriyi cezm eder. لِأُنْصَرْ ve لِنُنْصَرْ biçimleri hem gâib hem hâzır tablosunda tekrarlanır. “Ben” ve “biz” satırları iki tabloda da mütekellimdir (birinci şahıs)."
     },
     "nehyHazir": {
       "summary": "Karşımızdaki muhataba yapılan yasaklama çekimi",
-      "text": "Nehy-i Hâzır, karşımızda bulunan şahsın bir işi yapmasını yasaklamaktır. Muhatap ve muhataba muzâri biçimlerinin başına لَا getirilir.\n\n• Malûm çekimde yalnız muhatap ve muhataba biçimleri kullanılır.\n• Müennes çoğul nûnu dışında ikil, müennes tekil ve müzekker çoğul nûnları düşer.\n• Sonu sahih harf olan müfred fiil cezm edilir; sonu illetli ise son harfi düşer.\n• Fiil olumsuzlaşır ve anlam yasaklama kipine döner.",
-      "passive": "• Meçhul çekim, Nehy-i Gâibin meçhule dönüşümü gibi yapılır.\n• Malûm çekime ek olarak mütekellim biçimleri de çekilir."
+      "text": "Bu derste malûm hâzır tablosu ikinci şahsı gösterir. Nehiy lâ’sı لَا muzâriyi cezm eder. لَا تَنْصُرْ “yardım etme” demektir.\n\nEf‘âl-i hamsede (ikil, müzekker çoğul ve müennes tekil muhatap biçimlerinde) ref nûnu düşer. Müennes çoğul nûnu korunur. Diğer mu‘rab muzârilerde son harf sahihse sükûn alır, illetliyse düşer. تَرْمِينَ → لَا تَرْمِي (sen, müennes), تَرْمِي → لَا تَرْمِ (sen, müzekker).",
+      "passive": "Nehiy lâ’sı لَا meçhul muzâriyi cezm eder. لَا أُنْصَرْ ve لَا نُنْصَرْ biçimleri hem gâib hem hâzır tablosunda tekrarlanır. “Ben” ve “biz” satırları iki tabloda da mütekellimdir (birinci şahıs)."
     },
     "ismZamanMekan": {
-      "summary": "Eylemin yapıldığı zaman, mekân veya mimli mastar hali",
-      "text": "İsm-i Zaman, İsm-i Mekân ve Masdar-ı Mîmî مَفْعَلٌ kalıbındandır; مَفْعِلٌ kalıbı da kullanılabilir.\n\n• Yapılma zamanını, yapılma yerini veya fiilin mîmli masdarını bildirir.",
+      "summary": "İsm-i Zaman, İsm-i Mekân ve Masdar-ı Mîmî",
+      "text": "يَنْصُرُ fiilinde ص dammelidir. Bu yüzden مَنْصَرٌ hem zaman hem yer adı olur. Mîmli masdar da aynı biçimdedir. “Yardım zamanı”, “yardım yeri” ve “yardım etme” anlamlarını bağlam ayırır.\n\nSâlim üçlülerde muzârinin orta kök harfi kesralıysa zaman ve yer adı genellikle مَفْعِلٌ, diğer durumlarda مَفْعَلٌ kalıbında gelir. Mîmli masdar bu fiillerde genellikle مَفْعَلٌ kalıbındadır. Örneğin يَضْرِبُ için zaman ve yer adı مَضْرِبٌ, mîmli masdar مَضْرَبٌ olur.",
       "passive": null
     },
     "ismAlet": {
@@ -90,32 +90,32 @@
     },
     "masdarMerre": {
       "summary": "Eylemin kaç defa yapıldığını bildiren mastar",
-      "text": "Kemmiyete, yani bir işin kaç defa yapıldığına delâlet eden masdardır.",
+      "text": "Masdar-ı merre “kaç kez?” sorusunu cevaplar. نَصْرَةً ilk harfi fethalı olduğu için “bir kez yardım etme” demektir. نِصْرَةً ise yardımın tarzını bildirir.\n\nMerfû biçimleri birlikte oku. نَصْرَةٌ، نَصْرَتَانِ، نَصَرَاتٌ. Mansub ikilde نَصْرَتَيْنِ denir.",
       "passive": null
     },
     "masdarNev": {
       "summary": "Eylemin yapılış tarzını ve çeşidini bildiren mastar",
-      "text": "Keyfiyete, yani bir işin yapılış biçimine veya çeşidine delâlet eden masdardır.\n\n• Kullanımda daha çok tekil biçimi tercih edilir.",
+      "text": "Masdar-ı nev “nasıl?” sorusunu cevaplar. نِصْرَةً ilk harfi kesralı olduğu için yardımın yapılış tarzını bildirir. نَصْرَةً ise bir kez yardım etmeyi anlatır.\n\nMerfû biçimler نِصْرَةٌ، نِصْرَتَانِ، نِصْرَاتٌ şeklindedir. Çoğulda نِصَرَاتٌ okuyuşu da vardır. Mansub ikilde نِصْرَتَيْنِ denir.",
       "passive": null
     },
     "ismTasgir": {
       "summary": "Küçültme, sevgi veya azlık bildiren isim kalıbı",
-      "text": "İsm-i Tasğir küçültme veya azlık anlamı verir.\n\n• Üç harfli isimlerde فُعَيْلٌ vezni kullanılır.\n• Dört harfli isimlerde فُعَيْعِلٌ vezni kullanılır.\n• Beş harfli isimlerde فُعَيْعِيلٌ vezni kullanılır.\n• Emsile kitabında müennes çekimleri yer almaz.",
+      "text": "Emsile’de نُصَيْرٌ “küçük bir yardım” diye açıklanır. Tablodaki نُصَيْرُونَ örneğine bakarak her soyut isme ـُونَ ekleme. Bazı ders kitaplarında “küçük yardımcı” anlamı verilir. Bu okumada نُصَيْرَةٌ küçük bir kadın yardımcıdır. Tablodaki müennes biçimler ek alıştırmadır.\n\n• Üç harfli isimlerde temel kalıp فُعَيْلٌ, dört harflilerde فُعَيْعِلٌ olur.\n• Dördüncü harfi med harfi olan عُصْفُورٌ, فُعَيْعِيلٌ kalıbında عُصَيْفِيرٌ olur.\n• Beş harfi de aslî olan سَفَرْجَلٌ ise son harfi düşerek سُفَيْرِجٌ olabilir.",
       "passive": null
     },
     "ismMensub": {
       "summary": "Nispet, aitlik veya mensubiyet bildiren isim kalıbı",
-      "text": "İsm-i Mensub, bir işe, yere veya şeye mensubiyet ve alâka bildirir. Türkçedeki “-sal/-sel” ve yerine göre “-lı/-li” eklerine yaklaşır.\n\n• Mimsiz masdarın sonuna şeddeli يّ eklenir; önceki son harf kesralı yapılır.\n• Şahıs isminden yapılırsa münasebet bildirir: مُحَمَّدِيٌّ.\n• Yer isminden yapılırsa mahal bildirir: إِسْتَانْبُولِيٌّ.\n• Diğer isimlerden yapılırsa hâl bildirir: رَحْمِيٌّ.",
+      "text": "Nispet, bir isimle ilişki bildirir. Bu örneklerde son harf kesralı okunur ve şeddeli yâ eklenir. مُحَمَّدِيٌّ Muhammed’e, إِسْتَانْبُولِيٌّ İstanbul’a, نَصْرِيٌّ ise yardıma nispet edilir.",
       "passive": null
     },
     "mubalagaIsmFail": {
       "summary": "Eylemin çokça yapıldığını bildiren abartılı sıfat kalıbı",
-      "text": "Mübalağa İsm-i Fâil, işi çokça yapanı bildirir.\n\n• Modern Arapçada alet ismi olarak da kullanılır.\n• Örnek: بَرَّادٌ “buzdolabı”, غَسَّالَةٌ “çamaşır makinesi”.",
+      "text": "نَصَّارٌ “çok yardım eden kişi” demektir. فَعَّالٌ kalıbı burada işin sık yapıldığını anlatır. Aynı kalıpta بَرَّادٌ “buzdolabı”, tâ-i merbûtalı فَعَّالَةٌ kalıbında غَسَّالَةٌ “çamaşır makinesi” gibi araç adları da vardır.",
       "passive": null
     },
     "ismTafdil": {
       "summary": "En veya daha üstünlük bildiren karşılaştırma kalıbı",
-      "text": "İsm-i Tafdil, iki şey arasında üstünlük veya en üstünlük bildirir. Türkçede “daha” ve “en” anlamlarını verir.\n\n• Müzekker ve müennes biçimleri ile kurallı ve kırık çoğulları bulunur.",
+      "text": "İsm-i Tafdil “daha” veya “en” anlamı verir. ال takısı ve izafet yoksa müzekker tekil kalır. هُمَا أَنْصَرُ مِنْهُ “O ikisi ondan daha çok yardım eder.”\n\nال ile kullanıldığında sayı ve cinsiyet bakımından nitelediği isme uyar. Marifeye izafette hem uyum hem müzekker tekil kullanım mümkündür. Müennes kırık çoğul, el-Üsve’nin Sarf tablosunda (s. 30) نُصَرُ, en-Nahvî’nin Emsile metninde (s. 254–255) نُصَرٌ diye yazılır. فُعَل kalıbı tek başına tenvini engellemez.",
       "passive": null
     },
     "fiilTaaccubEvvel": {

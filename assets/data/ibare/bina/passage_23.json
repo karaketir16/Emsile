@@ -41,7 +41,7 @@
       "analysis": {
         "kind": "Vezin",
         "fields": {
-          "bab": "Sülâsî mezîd iki harf, infa‘âl babı",
+          "bab": "Sülâsî mezîd iki harf, infi‘âl babı",
           "morphology": "Başta hemze ve nun ziyadelidir.",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
@@ -57,7 +57,7 @@
       "analysis": {
         "kind": "Vezin",
         "fields": {
-          "bab": "İnfa‘âl babı",
+          "bab": "İnfi‘âl babı",
           "morphology": "Bu babın muzâri ölçüsüdür.",
           "conjugation": "Fiil-i muzâri, malûm",
           "person": "3. şahıs, müzekker, tekil",
@@ -73,7 +73,7 @@
       "analysis": {
         "kind": "Masdar vezni",
         "fields": {
-          "bab": "İnfa‘âl babı",
+          "bab": "İnfi‘âl babı",
           "pattern": "اِنْفِعَال",
           "morphology": "Masdar",
           "irab": "Fetha ile mansub"
@@ -93,7 +93,7 @@
           "morphology": "İsm-i mef‘ûl",
           "meaning": "Bu vezne oturan örnek fiil",
           "pronoun": "هُ",
-          "referent": "İnfa‘âl babı",
+          "referent": "İnfi‘âl babı",
           "role": "Mübtedâ",
           "construction": "Muzaf",
           "irab": "Zamme ile merfû"
@@ -110,7 +110,7 @@
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "root": "ك س ر",
-          "bab": "Sülâsî mezîd, infa‘âl babı",
+          "bab": "Sülâsî mezîd, infi‘âl babı",
           "pattern": "اِنْفَعَلَ",
           "meaning": "Kırma fiilinin etkisinin nesnede gerçekleşmesi",
           "transitivity": "Lazım",
@@ -128,7 +128,7 @@
           "conjugation": "Fiil-i muzâri, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "root": "ك س ر",
-          "bab": "Sülâsî mezîd, infa‘âl babı",
+          "bab": "Sülâsî mezîd, infi‘âl babı",
           "pattern": "يَنْفَعِلُ",
           "transitivity": "Lazım",
           "hiddenPronoun": "هُوَ",
@@ -145,7 +145,7 @@
         "kind": "Masdar",
         "fields": {
           "root": "ك س ر",
-          "bab": "Sülâsî mezîd, infa‘âl babı",
+          "bab": "Sülâsî mezîd, infi‘âl babı",
           "pattern": "اِنْفِعَال",
           "morphology": "Masdar",
           "irab": "Fetha ile mansub",
@@ -164,7 +164,7 @@
           "root": "ع ل م",
           "wordForm": "Müfred, muzaf ve merfû",
           "pronoun": "هُ",
-          "referent": "İnfa‘âl babı",
+          "referent": "İnfi‘âl babı",
           "meaning": "Babı diğer bablardan ayıran lafzî özellik",
           "role": "Mübtedâ",
           "construction": "Muzaf",
@@ -286,7 +286,7 @@
         "fields": {
           "root": "ز ي د",
           "morphology": "Masdar",
-          "meaning": "Asıl harflere eklenen harf",
+          "meaning": "Kök harflerine bir veya daha fazla harf ekleme",
           "irab": "Kesra ile mecrûr",
           "role": "Câr-mecrûr",
           "construction": "Muzaf"
@@ -361,7 +361,7 @@
         "fields": {
           "root": "ب ن ي",
           "pronoun": "هُ",
-          "referent": "İnfa‘âl babı",
+          "referent": "İnfi‘âl babı",
           "meaning": "Babın mana işlevi",
           "role": "Mübtedâ",
           "irab": "Zamme ile merfû",
@@ -443,7 +443,7 @@
         "kind": "Bağlaç + fiil",
         "fields": {
           "root": "ك س ر",
-          "bab": "Sülâsî mezîd, infa‘âl babı",
+          "bab": "Sülâsî mezîd, infi‘âl babı",
           "pattern": "اِنْفَعَلَ",
           "meaning": "Mutâvaat sonucunu gösterir.",
           "conjugation": "Fiil-i mâzi, malûm",
@@ -511,7 +511,7 @@
         "fields": {
           "root": "ك س ر",
           "pattern": "اِنْفِعَال",
-          "role": "İnnâ'nin ismi",
+          "role": "إِنَّ edatının ismi",
           "irab": "Fetha ile mansub",
           "construction": "Muzaf",
           "wordForm": "Müfred ve marife"
@@ -541,7 +541,7 @@
         "kind": "İsim",
         "fields": {
           "root": "أ ث ر",
-          "role": "İnnâ'nin haberi",
+          "role": "إِنَّ edatının haberi",
           "irab": "Zamme ile merfû",
           "wordForm": "Müfred ve nekre"
         }
@@ -560,7 +560,7 @@
           "person": "3. şahıs, müzekker, tekil",
           "hiddenPronoun": "هُوَ",
           "transitivity": "Lazım",
-          "role": "Sıfat"
+          "role": "حَصَلَ ile başlayan fiil cümlesi أَثَرٌ kelimesinin sıfatı olarak mahallen merfûdur."
         }
       }
     },
@@ -737,7 +737,7 @@
       ],
       "type": "Fiil ve masdar",
       "meaning": "Kırıldı, kırılıyor, kırılmak",
-      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başta vasıl hemzesi ile nûn vardır.",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Mâzi ve masdar vasıl hemzesi ve nûnla başlar. Muzâri يَنْـ ile başlar.",
       "parentId": "p23_g6_9"
     },
     {

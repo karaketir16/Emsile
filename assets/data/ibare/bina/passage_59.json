@@ -2,7 +2,7 @@
   "id": "passage_59",
   "order": 59,
   "orijinal_metin": "وإما مضاعف وهو الذي يكون عينه ولامه من جنس واحد نحو: مَدَّ، أصله مَدَدَ حذفت حركة الدال الأولى ثم أدغمت في الدال الثانية، والإدغام إدخال أحد المتجانسين في الآخر، وهو ثلاثة أنواع",
-  "translation": "Sahih fiilin türlerinden biri de mudâaftır: aynı ve lâmı aynı cinsten olan fiildir. Örneği مَدَّ’dir; aslı مَدَدَ idi. Birinci dâlın harekesi kaldırıldı, sonra ikinci dâla idğam edildi. İdğam, aynı cinsten iki harften birini diğerinin içine sokmaktır. İdğam üç türdür.",
+  "translation": "Bir başka tür de mudâaftır. Burada ikinci ve üçüncü kök harfleri aynı olan üç harfli fiil kastedilir. Örneğin مَدَّ fiilinin aslı مَدَدَ biçimidir. İlk dâlın harekesi kaldırılmış, ardından ilk dâl ikinci dâla katılmıştır. Aynı cinsten iki harften birini diğerine katmaya idğam denir. İdğam üç türlüdür.",
   "tokens": [
     {
       "id": "p59_t1",
@@ -26,12 +26,12 @@
         "kind": "Terim",
         "fields": {
           "root": "ض ع ف",
-          "pattern": "مُفَعَّل",
-          "derivedFrom": "ضَعَّفَ يُضَعِّفُ",
+          "pattern": "مُفَاعَل",
+          "derivedFrom": "ضَاعَفَ يُضَاعِفُ",
           "wordForm": "İsm-i mef‘ûl, müfred, nekre",
           "role": "Atfedilen haber",
           "irab": "Zamme ile merfû",
-          "term": "Ayn ve lâmı aynı cinsten olan fiil"
+          "term": "İkinci ve üçüncü kök harfleri aynı olan üç harfli fiil"
         }
       }
     },
@@ -259,7 +259,7 @@
       "id": "p59_t16",
       "arabic": "حَرَكَةُ",
       "printedArabic": "حركة",
-      "gloss": "Hareketi",
+      "gloss": "Harekesi",
       "analysis": {
         "kind": "İsim",
         "fields": {
@@ -682,7 +682,7 @@
         "p59_t10"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Aynı ve lâmı aynı cinsten olan fiil mudâaftır.",
+      "meaning": "İkinci ve üçüncü kök harfleri aynı olan üç harfli fiil mudâaftır.",
       "explanation": "Ayn ve lâm kökün ikinci ve üçüncü harfini ifade eder."
     }
   ]

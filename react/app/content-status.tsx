@@ -12,7 +12,7 @@ export function ContentStatus({ route }: { route: string }) {
   const label = passage
     ? id + ". pasaj"
     : page === "ana"
-      ? "Emsile 2.8"
+      ? "Emsile 2.9"
       : id
         ? locationTitle(route)
         : "Emsile";

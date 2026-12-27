@@ -518,7 +518,7 @@
       ],
       "type": "Örnek dizisi",
       "meaning": "yuvarlanmak fiilinin mâzisi, muzârisi ve masdarı",
-      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "explanation": "د، ح، ر، ج sırasıyla fâ, ayn, birinci lâm ve ikinci lâma karşılık gelir.",
       "parentId": "p43_g5_8"
     },
     {
@@ -631,7 +631,7 @@
         "p43_t20"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin beş harfli oluşundan tanırız.",
+      "meaning": "Bu babın mâzisi beş harflidir. Başa tâ eklenir.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

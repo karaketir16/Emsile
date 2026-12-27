@@ -247,7 +247,7 @@
           "singular": "حَرْفٌ",
           "root": "ح ر ف",
           "wordForm": "Müfred, marife, merfû",
-          "role": "Atfedilen isim (mübteda)",
+          "role": "Atıfla bağlanan bölümde mahzuf يَكُونَ fiilinin merfû ismi",
           "irab": "Zamme ile merfû",
           "syntax": "Atıf + isim"
         }
@@ -279,7 +279,7 @@
           "derivedFrom": "تَحَرَّكَ يَتَحَرَّكُ",
           "pattern": "مُتَفَعِّل",
           "wordForm": "İsm-i fâil, müfred, nekre, mansub",
-          "role": "Haber (mahzuf fiilin haberi)",
+          "role": "Mahzuf يَكُونَ fiilinin mansub haberi",
           "irab": "Fetha ile mansubdur."
         }
       }
@@ -551,7 +551,7 @@
           "singular": "حَرْفٌ",
           "root": "ح ر ف",
           "wordForm": "Müfred, marife, merfû",
-          "role": "Atfedilen isim (mübteda)",
+          "role": "Atıfla bağlanan bölümde mahzuf يَكُونَ fiilinin merfû ismi",
           "irab": "Zamme ile merfû",
           "syntax": "Atıf + isim"
         }
@@ -582,7 +582,7 @@
           "root": "س ك ن",
           "pattern": "فَاعِل",
           "wordForm": "İsm-i fâil, müfred, nekre, mansub",
-          "role": "Haber",
+          "role": "Mahzuf يَكُونَ fiilinin mansub haberi",
           "irab": "Fetha ile mansubdur."
         }
       }
@@ -662,17 +662,23 @@
           "hiddenPronoun": "هُوَ",
           "root": "م د د",
           "bab": "Sülâsî mücerred 1. bab",
-          "pattern": "يَفْعُلْ (idğamdan önce يَمْدُدْ)",
+          "pattern": "يَفْعُلْ",
           "transitivity": "Müteaddi",
           "irab": "لَمْ ile meczûmdur. Cezm alâmeti takdir edilen sükûndur. Son dâl iki sâkin yan yana gelmesin diye burada fetha ile okunur."
-        }
+        },
+        "details": [
+          {
+            "label": "İdğam",
+            "value": "İdğamdan önce يَمْدُدْ biçimindedir. İlk dâlın dammesi mîme taşınır. İki dâl birleşir ve bu okuyuşta يَمُدَّ olur."
+          }
+        ]
       }
     },
     {
       "id": "p60_t38a",
       "arabic": "بِحَرَكَاتِ",
       "printedArabic": "بحركات",
-      "gloss": "Hareketleriyle",
+      "gloss": "Harekeleriyle",
       "analysis": {
         "kind": "Harf-i cer + isim",
         "fields": {
@@ -786,7 +792,7 @@
       "id": "p60_t41b",
       "arabic": "حَرَكَةُ",
       "printedArabic": "حركة",
-      "gloss": "Hareketi",
+      "gloss": "Harekesi",
       "analysis": {
         "kind": "İsim",
         "fields": {
@@ -1175,10 +1181,16 @@
           "hiddenPronoun": "هُوَ",
           "root": "م د د",
           "bab": "Sülâsî mücerred 1. bab",
-          "pattern": "يَفْعُلْ (idğamdan önce يَمْدُدْ)",
+          "pattern": "يَفْعُلْ",
           "transitivity": "Müteaddi",
           "irab": "لَمْ ile meczûmdur. Cezm alâmeti takdir edilen sükûndur. Son dâl iki sâkin yan yana gelmesin diye burada fetha ile okunur."
-        }
+        },
+        "details": [
+          {
+            "label": "İdğam",
+            "value": "İdğamdan önce يَمْدُدْ biçimindedir. İlk dâlın dammesi mîme taşınır. İki dâl birleşir ve bu okuyuşta يَمُدَّ olur."
+          }
+        ]
       }
     },
     {
@@ -1208,14 +1220,19 @@
         "fields": {
           "conjugation": "Fiil-i muzâri, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ج و ز",
           "baseForm": "جَازَ يَجُوزُ",
           "pattern": "يَفْعُلُ",
           "transitivity": "Lâzım",
           "irab": "Dammeli muzâri fiil",
           "syntax": "Atıf + fiil"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "Fâil قَوْلُ «لَمْ يَمْدُدْ» بِالْفَكِّ şeklinde takdir edilebilir. İki dâlı ayrı okuyarak لَمْ يَمْدُدْ demek de câizdir."
+          }
+        ]
       }
     },
     {
@@ -1449,7 +1466,7 @@
         "kind": "Bağlaç + sıfat",
         "fields": {
           "wordForm": "Sıra sayısı, müfred, marife",
-          "role": "Atfedilen isim",
+          "role": "Atıfla bağlanan bölümde mahzuf يَكُونَ fiilinin merfû ismi",
           "irab": "Mukadder zamme ile merfûdur.",
           "syntax": "Atıf + sıfat"
         }
@@ -1482,7 +1499,7 @@
           "structure": "بِ harf-i cer, سُكُونٍ mecrûr masdardır.",
           "root": "س ك ن",
           "wordForm": "Masdar, müfred, nekre",
-          "role": "بِ ile mecrur",
+          "role": "Mahzuf يَكُونَ fiilinin mansub haberi",
           "irab": "Kesra ile mecrurdur."
         }
       }
@@ -1887,7 +1904,7 @@
         "p60_t9"
       ],
       "type": "Masdar-ı müevvel",
-      "meaning": "iki türdeş harfin de hareketli olması",
+      "meaning": "iki türdeş harfin de harekeli olması",
       "explanation": "Yekûnenin ismi elifle merfû, haberi yâ ile mansubdur.",
       "parentId": "p60_g4_17"
     },
@@ -1960,7 +1977,7 @@
         "p60_t17"
       ],
       "type": "Atıf",
-      "meaning": "yahut ilk harfin sâkin, ikinci harfin hareketli olması",
+      "meaning": "yahut ilk harfin sâkin, ikinci harfin harekeli olması",
       "explanation": "Vâv, ikinci harfin durumunu ilkine bağlar.",
       "parentId": "p60_g4_17"
     },
@@ -1979,7 +1996,7 @@
         "p60_t61"
       ],
       "type": "Masdar-ı müevvel",
-      "meaning": "İki türdeş harften ilkinin hareketli, ikincisinin kalıcı olarak sâkin olması",
+      "meaning": "İki türdeş harften ilkinin harekeli, ikincisinin kalıcı olarak sâkin olması",
       "explanation": "En ve fiil grubu hükmün şartını tarif eder.",
       "parentId": "p60_g82_92"
     },
@@ -1999,7 +2016,7 @@
         "p60_t61"
       ],
       "type": "İsim cümlesi",
-      "meaning": "İlk harf hareketli, ikincisi aslî sükûnla sâkindir.",
+      "meaning": "İlk harf harekeli, ikincisi aslî sükûnla sâkindir.",
       "explanation": "Bu durumda iki harf ayrı tutulur."
     },
     {
@@ -2019,7 +2036,7 @@
         "p60_t35"
       ],
       "type": "Masdar-ı müevvel",
-      "meaning": "ikinci harfin geçici olarak sâkin olması ve ilkinin harekesini koruması",
+      "meaning": "İki türdeş harften ilkinin harekeli, ikincisinin geçici bir sükûnla sâkin olması",
       "explanation": "En ve fiil grubu, hüvenin haberidir.",
       "parentId": "p60_g25_37"
     },
@@ -2041,7 +2058,7 @@
         "p60_t35"
       ],
       "type": "İsim cümlesi",
-      "meaning": "İlk harf hareketli, ikincisi geçici sükûnla sâkindir.",
+      "meaning": "İlk harf harekeli, ikincisi geçici sükûnla sâkindir.",
       "explanation": "Bu durumda harfleri birleştirmek de ayırmak da mümkündür."
     },
     {
@@ -2084,8 +2101,8 @@
         "p60_t17"
       ],
       "type": "İsim cümlesi",
-      "meaning": "İki harf de hareketli ya da ilki sâkin, ikincisi hareketlidir.",
-      "explanation": "Ev iki ayrı ihtimali bağlar. İkisinde de ikinci harf hareketlidir."
+      "meaning": "İki harf de harekeli ya da ilki sâkin, ikincisi harekelidir.",
+      "explanation": "Ev iki ayrı ihtimali bağlar. İkisinde de ikinci harf harekelidir."
     }
   ]
 }

@@ -233,7 +233,7 @@
       "analysis": {
         "kind": "Harf-i cer",
         "fields": {
-          "meaning": "“-in üzerine”",
+          "meaning": "Üzere. عَلَى سِتَّةِ أَحْرُفٍ ifadesi “altı harfli” demektir.",
           "effect": "Sonrasındaki ismi mecrûr yapar."
         }
       }
@@ -278,7 +278,7 @@
         "kind": "Harf-i cer + masdar",
         "fields": {
           "root": "ز ي د",
-          "meaning": "Asıl harflere eklenen harf",
+          "meaning": "Ekleme. Ardından gelen harf adları neyin eklendiğini gösterir.",
           "role": "Harf-i cerle mecrûr",
           "irab": "Kesra ile mecrûr"
         }
@@ -848,7 +848,7 @@
       ],
       "type": "Fiil ve masdar",
       "meaning": "Çıkardı, çıkarıyor, çıkarmak",
-      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Üç kök harfinden önce hemze, sîn ve tâ bulunur.",
+      "explanation": "Mâzi ve masdarda ilk kök harfi خ öncesinde ا س ت bulunur. Muzâride ise ي س ت bulunur. Baştaki ي şahıs harfidir.",
       "parentId": "p29_g6_9"
     },
     {

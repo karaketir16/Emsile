@@ -169,7 +169,7 @@
     {
       "id": "p14_t11",
       "arabic": "حَسِبَ",
-      "gloss": "Zannetti, saydı",
+      "gloss": "Zannetti, öyle kabul etti",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -296,7 +296,7 @@
           "root": "و ر ث",
           "bab": "Sülâsî mücerred 6. bab",
           "pattern": "فَعِلَ",
-          "transitivity": "Bu örnekte lâzım"
+          "transitivity": "Metinde lâzım örneğidir. Müteaddi de kullanılabilir."
         },
         "details": [
           {
@@ -445,7 +445,7 @@
       ],
       "type": "Fiil cümlesi",
       "meaning": "Zeyd mirasçı oldu.",
-      "explanation": "وَرِثَ bu örnekte bir mal adı almadan kullanılmıştır. Cümlede yalnız fiil ve fâil var.",
+      "explanation": "Metin وَرِثَ زَيْدٌ cümlesini lâzım örneği olarak verir. Bir fiilin mef‘ûlünün söylenmemesi tek başına geçişsiz olduğunu göstermez. وَوَرِثَ سُلَيْمَانُ دَاوُدَ (Neml 27/16) cümlesinde دَاوُدَ mef‘ûldür.",
       "parentId": "p14_g15_19"
     }
   ]

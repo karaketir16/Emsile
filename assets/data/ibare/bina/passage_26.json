@@ -114,8 +114,14 @@
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "hiddenPronoun": "هُوَ",
-          "transitivity": "Müteaddi"
-        }
+          "transitivity": "Burada “konuştu” anlamıyla nesnesiz kullanılmıştır."
+        },
+        "details": [
+          {
+            "label": "Kullanım",
+            "value": "Söylenen söz doğrudan veya بِ ile belirtilebilir. تَكَلَّمَ كَلِمَةً ve تَكَلَّمَ بِكَلِمَةٍ “bir söz söyledi” demektir."
+          }
+        ]
       }
     },
     {
@@ -179,7 +185,7 @@
       "analysis": {
         "kind": "Harf",
         "fields": {
-          "morphology": "Masdariyye and nasb harfi",
+          "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
         },
         "details": [
@@ -283,7 +289,7 @@
         "fields": {
           "root": "ز ي د",
           "morphology": "Masdar",
-          "meaning": "Asıl harflere eklenen harf",
+          "meaning": "Kök harflerine bir veya daha fazla harf ekleme",
           "irab": "Kesra ile mecrûr",
           "role": "Câr-mecrûr",
           "construction": "Muzaf"
@@ -343,7 +349,7 @@
         "kind": "Bağlaç + isim",
         "fields": {
           "wordForm": "Müfred ve nekre",
-          "role": "Atfedilen isim",
+          "role": "التَّاءِ kelimesine atfedilen isim",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -417,7 +423,7 @@
           "role": "Muzafun ileyh",
           "irab": "Kesra ile mecrûr",
           "pronoun": "هِ",
-          "referent": "Mevzu bahis fiil"
+          "referent": "Söz konusu fiil"
         }
       }
     },
@@ -493,7 +499,7 @@
           "root": "ك ل ف",
           "pattern": "تَفَعُّل",
           "morphology": "Masdar",
-          "meaning": "Aşama aşama, zorlukla öğrenme",
+          "meaning": "Burada istenen şeyi aşama aşama elde etme",
           "irab": "Kesra ile mecrûr",
           "role": "Haber",
           "wordForm": "Müfred ve marife"
@@ -561,8 +567,14 @@
           "root": "س أ ل",
           "wordForm": "Müfred ve nekre",
           "irab": "Fetha ile mansub",
-          "role": "Mef‘ûl-ü mutlak"
-        }
+          "role": "Bu tahlilde tafsil bildiren câmid hâl"
+        },
+        "details": [
+          {
+            "label": "Hâl sahibi",
+            "value": "Hâl sahibi الْعِلْمَ kelimesidir. مَسْأَلَةً بَعْدَ مَسْأَلَةٍ ilmin nasıl öğrenildiğini gösterir ve “mesele mesele” demektir."
+          }
+        ]
       }
     },
     {
@@ -660,7 +672,7 @@
       ],
       "type": "Fiil ve masdar",
       "meaning": "Konuştu, konuşuyor, konuşmak",
-      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başta tâ bulunur ve lâm şeddeli okunur.",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Mâzi ve masdar تَـ ile, muzâri يَتَـ ile başlar. Üçünde de ل şeddelidir.",
       "parentId": "p26_g6_9"
     },
     {

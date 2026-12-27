@@ -80,7 +80,7 @@
         "kind": "Harf + zamir",
         "fields": {
           "pronoun": "هَا: 3. şahıs, müennes, tekil",
-          "referent": "Mülhak bablar (مُلْحَقَات)",
+          "referent": "Sayımın akışına göre هَا büyük olasılıkla otuz beş baba döner. Başlıktaki مُلْحَقَات da zamirin mercii olabilir.",
           "irab": "Zamir mahallen mecrûrdur."
         }
       }
@@ -104,7 +104,7 @@
     {
       "id": "p47_t7",
       "arabic": "تَدَحْرَجَ",
-      "gloss": "Tedahrece",
+      "gloss": "Tedahrace",
       "analysis": {
         "kind": "Fiil örneği",
         "fields": {
@@ -113,7 +113,8 @@
           "pattern": "تَفَعْلَلَ",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ"
+          "hiddenPronoun": "هُوَ",
+          "syntax": "Burada fiil kalıp adı olarak kullanılır. مُلْحَقِ kelimesinin muzafun ileyhi olarak mahallen mecrûrdur."
         }
       }
     }

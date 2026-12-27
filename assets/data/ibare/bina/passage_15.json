@@ -2,7 +2,7 @@
   "id": "passage_15",
   "order": 15,
   "orijinal_metin": "واثنا عشر باباً منها لما زاد على الثلاثي وهو ثلاثة أنواع: النوع الأول: الفعل الثلاثي المزيد بحرف واحد وهو ما زيد فيه حرف واحد على الثلاثي وهو ثلاثة أبواب:",
-  "translation": "Otuz beş babdan on iki bab, sülâsî üzerine ziyade edilen fiiller içindir. Bunlar üç çeşittir. Birinci çeşit, sülâsî üzerine bir harf ziyade edilen fiildir ve üç babdır.",
+  "translation": "Otuz beş babın on ikisi, üç harfli köklerine ek harf alan fiillere ayrılır. Bu fiiller üç çeşittir. İlk çeşitte köke bir harf eklenir. Bu çeşit üç babdan oluşur.",
   "tokens": [
     {
       "id": "p15_t1",
@@ -73,7 +73,7 @@
         "fields": {
           "meaning": "Aitlik bildirir",
           "structure": "لِ harf-i cer, مَا ise ism-i mevsûldür.",
-          "role": "Haberin müteallakı",
+          "role": "لِمَا زَادَ عَلَى الثُّلَاثِيِّ öbeği haber görevindedir. Câr-mecrûr, takdir edilen habere bağlanır.",
           "irab": "مَا mahallen mecrûrdur."
         }
       }

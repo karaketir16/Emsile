@@ -177,7 +177,7 @@ export function Reader({
           <button
             className="outline"
             aria-pressed={vowels}
-            title="Kitaptaki eksik harekeleri tamamla"
+            title="Baskı yazımı ile öğretim okuması arasında geçiş yap"
             onClick={() => change({ vowels: !vowels })}
           >
             Harekeler
@@ -382,6 +382,9 @@ function Text({
         <article className="card reading">
           {content.title && <h3>{content.title}</h3>}
           {content.subtitle && <p>{content.subtitle}</p>}
+            <small aria-live="polite">
+              {vowels ? "Öğretim okuması" : "Baskı yazımı"}
+            </small>
           <ReadingControls
             index={index}
             text={content.tokens

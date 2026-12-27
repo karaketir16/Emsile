@@ -515,7 +515,7 @@ function CompareEndings() {
       <h3>
         Hangi muzâri <bdi lang="ar">ي</bdi> ile biter?
       </h3>
-      <p>İki fiil de “sırt üstü yatmak” anlamına gelir.</p>
+      <p>İki fiil de “sırtüstü yatmak” anlamına gelir.</p>
       <div className={`${styles.options} ${styles.two}`}>
         {pair.map((item) => (
           <button

@@ -605,7 +605,7 @@
       ],
       "type": "Örnek dizisi",
       "meaning": "bir araya toplanmak fiilinin mâzisi, muzârisi ve masdarı",
-      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "explanation": "ح، ر، ج، م sırasıyla fâ, ayn, birinci lâm ve ikinci lâma karşılık gelir.",
       "parentId": "p45_g6_9"
     },
     {
@@ -758,7 +758,7 @@
         "p45_t25"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin altı harfli oluşundan tanırız.",
+      "meaning": "Bu babın mâzisi altı harflidir. Başa hemze, ikinci kök harfinden sonra nûn eklenir.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

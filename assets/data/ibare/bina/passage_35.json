@@ -87,7 +87,7 @@
           "referent": "Otuz beş bab",
           "structure": "مِنْ harf-i cer, هَا muttasıl mecrûr zamirdir.",
           "pronoun": "هَا",
-          "role": "Şibh-i cümle haber",
+          "role": "Bu tahlilde سِتَّةٌ kelimesinin sıfatı olan câr-mecrûr",
           "irab": "Mahallen merfû"
         }
       }
@@ -105,7 +105,7 @@
           "pattern": "مُفْعَل",
           "morphology": "İsm-i mef‘ûl",
           "wordForm": "Müfred, muzaf",
-          "role": "Mecrûr isim",
+          "role": "Mecrûr isim ve muzaf. لِمُلْحَقِ دَحْرَجَ öbeği haber görevindedir.",
           "irab": "Kesra ile mecrûr"
         }
       }
@@ -175,7 +175,13 @@
           "wordForm": "Marife, mecrûr",
           "role": "Müşârun ileyh veya bedel",
           "irab": "Kesra ile mecrûr"
-        }
+        },
+        "details": [
+          {
+            "label": "Nüsha farkı",
+            "value": "Baskıda لِهَذِهِ السِّتِّ yazılıdır. Başka bir metinde لِهَذِهِ السِّتَّةِ geçer. Sayılan isim burada açıkça yazılmamıştır. Müzekker olan بَابٌ kastedildiğinde ikinci biçim baştaki سِتَّةٌ ile uyumludur."
+          }
+        ]
       }
     },
     {
@@ -249,7 +255,7 @@
       ],
       "type": "İsim cümlesi",
       "meaning": "Altısı dahreceye mülhaktır.",
-      "explanation": "Minhâ, otuz beş babın içinden bir grup seçer."
+      "explanation": "Bu tahlilde سِتَّةٌ mübtedâdır. مِنْهَا sıfat olarak altı babın hangi gruptan seçildiğini belirtir. لِمُلْحَقِ دَحْرَجَ ise haberdir."
     },
     {
       "id": "p35_g8_12",

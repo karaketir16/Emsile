@@ -61,7 +61,7 @@
     },
     {
       "id": "p21_t4",
-      "arabic": "الْإِثْنَيْنِ",
+      "arabic": "الِاثْنَيْنِ",
       "printedArabic": "الإثنين",
       "gloss": "İki kişinin",
       "analysis": {
@@ -71,7 +71,13 @@
           "role": "Muzafun ileyh",
           "irab": "Yâ ile mecrûr",
           "wordForm": "Tesniye ve marife"
-        }
+        },
+        "details": [
+          {
+            "label": "Bağlı okuma",
+            "value": "بَيْنَ الِاثْنَيْنِ ifadesinde sayı adının vasıl hemzesi okunmaz. İki sâkin yan yana gelmesin diye lâm kesralı okunur. Cer alâmeti sondaki nûndan önce gelen yâdır."
+          }
+        ]
       }
     },
     {
@@ -197,7 +203,7 @@
     },
     {
       "id": "p21_t12",
-      "arabic": "الْإِثْنَيْنِ",
+      "arabic": "الِاثْنَيْنِ",
       "printedArabic": "الإثنين",
       "gloss": "İki kişinin",
       "analysis": {
@@ -207,7 +213,13 @@
           "role": "Muzafun ileyh",
           "irab": "Yâ ile mecrûr",
           "wordForm": "Tesniye ve marife"
-        }
+        },
+        "details": [
+          {
+            "label": "Bağlı okuma",
+            "value": "بَيْنَ الِاثْنَيْنِ ifadesinde sayı adının vasıl hemzesi okunmaz. İki sâkin yan yana gelmesin diye lâm kesralı okunur. Cer alâmeti sondaki nûndan önce gelen yâdır."
+          }
+        ]
       }
     },
     {

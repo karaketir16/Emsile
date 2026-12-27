@@ -16,7 +16,7 @@
           "meaning": "Ardından gelen",
           "root": "ت ب ع",
           "wordForm": "Cem‘-i mükesser, muzaf",
-          "role": "Mübtedâ",
+          "role": "Başlık هَذِهِ تَوَابِعُ şeklinde okunursa gizli mübtedânın haberidir.",
           "irab": "Zamme ile merfû"
         }
       }
@@ -78,10 +78,16 @@
         "kind": "Bağlaç + sayı",
         "fields": {
           "numberType": "Asıl sayı",
-          "wordForm": "Tesniye",
-          "role": "Matuf",
-          "irab": "Elif ile merfû"
-        }
+          "wordForm": "Tesniyeye mülhak sayı",
+          "role": "Mübtedâ",
+          "irab": "Tesniyeye mülhak olduğu için elifle merfûdur."
+        },
+        "details": [
+          {
+            "label": "Okunuş",
+            "value": "اثْنَانِ vasıl hemzesiyle yazılır. Vâvdan sonra hemze okunmaz ve kelime وَاثْنَانِ şeklinde bağlanır."
+          }
+        ]
       }
     },
     {
@@ -135,7 +141,7 @@
       ],
       "type": "İsim cümlesi",
       "meaning": "Bu grupta ihranceme kalıbına bağlanan iki bab vardır.",
-      "explanation": "Lâm harfi, babların hangi kalıba ilhak edildiğini gösterir."
+      "explanation": "وَ bu cümleyi önceki sayı dökümüne bağlar. اثْنَانِ mübtedâ, لِمُلْحَقِ اِحْرَنْجَمَ ise haberdir."
     },
     {
       "id": "p53_g1_4",
@@ -147,7 +153,7 @@
       ],
       "type": "İzafet",
       "meaning": "Rubâî mezîdin mülhaklarına tâbi olanlar",
-      "explanation": "İlk ismi arkasından gelen isim grubuyla birlikte oku."
+      "explanation": "Bu başlığın başında هَذِهِ olduğu düşünülebilir. Bu durumda تَوَابِعُ haberdir."
     }
   ]
 }

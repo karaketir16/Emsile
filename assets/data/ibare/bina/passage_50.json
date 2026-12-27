@@ -513,7 +513,7 @@
         "p50_t26"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu örnek geçişsiz kullanılır.",
+      "meaning": "Bu bab geçişsiz fiiller için kullanılır.",
       "explanation": "Binâühû mübtedadır. Lâm ve ardından gelen isim haber görevindedir."
     },
     {
@@ -671,7 +671,7 @@
         "p50_t24"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin beş harfli oluşundan tanırız.",
+      "meaning": "Bu babın alâmeti, mâzisinin başına tâ, birinci ve ikinci kök harfleri arasına yâ eklenerek beş harfli olmasıdır.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

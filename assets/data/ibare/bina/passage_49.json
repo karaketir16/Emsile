@@ -408,8 +408,9 @@
           "derivedFrom": "لَزِمَ يَلْزَمُ",
           "pattern": "فَاعِل",
           "wordForm": "Müfred, marife",
-          "role": "لِ harf-i cerriyle mecrûr, haber",
-          "irab": "Kesra ile mecrûr"
+          "role": "اللَّازِمِ lâm ile mecrûr isimdir.",
+          "irab": "Kesra ile mecrûr",
+          "syntax": "لِلَّازِمِ câr-mecrûr grubu haber görevindedir."
         }
       }
     },
@@ -670,7 +671,7 @@
         "p49_t24"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin beş harfli oluşundan tanırız.",
+      "meaning": "Bu babın mâzisi beş harflidir. Başa tâ, ilk kök harfinden sonra vâv eklenir.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

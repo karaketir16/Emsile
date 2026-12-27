@@ -96,9 +96,9 @@
         "kind": "Harf + zamir",
         "fields": {
           "pronoun": "هِ",
-          "referent": "Ziyade yapılan fiil",
-          "irab": "Mahallen mecrûr",
-          "role": "Câr-mecrûr, zarf-ı müstekar"
+          "referent": "مَا ism-i mevsûlü",
+          "irab": "هِ zamiri mahallen mecrûrdur.",
+          "role": "زِيدَ fiiline bağlı câr-mecrûr (zarf-ı lağv)"
         }
       }
     },

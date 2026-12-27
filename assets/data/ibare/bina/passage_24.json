@@ -285,7 +285,7 @@
         "fields": {
           "root": "ز ي د",
           "morphology": "Masdar",
-          "meaning": "Asıl harflere eklenen harf",
+          "meaning": "Kök harflerine bir veya daha fazla harf ekleme",
           "irab": "Kesra ile mecrûr",
           "role": "Câr-mecrûr",
           "construction": "Muzaf"
@@ -482,12 +482,18 @@
       "printedArabic": "الإبل",
       "gloss": "Develeri",
       "analysis": {
-        "kind": "Cins isim",
+        "kind": "Topluluk ismi (ism-i cem‘)",
         "fields": {
           "role": "Mef‘ûlün bih",
           "irab": "Fetha ile mansub",
-          "wordForm": "Cem-i kıllet/cins ismi ve marife"
-        }
+          "wordForm": "Marife ve müennes"
+        },
+        "details": [
+          {
+            "label": "Topluluk ismi",
+            "value": "إِبِل deve topluluğunu bildirir. Aynı kelimeden yapılmış bir tekili yoktur."
+          }
+        ]
       }
     },
     {
@@ -534,12 +540,18 @@
       "printedArabic": "الإبل",
       "gloss": "Develer",
       "analysis": {
-        "kind": "Cins isim",
+        "kind": "Topluluk ismi (ism-i cem‘)",
         "fields": {
           "role": "Bedel",
           "irab": "Zamme ile merfû",
-          "wordForm": "Cem-i kıllet/cins ismi ve marife"
-        }
+          "wordForm": "Marife ve müennes"
+        },
+        "details": [
+          {
+            "label": "Topluluk ismi",
+            "value": "إِبِل deve topluluğunu bildirir. Aynı kelimeden yapılmış bir tekili yoktur."
+          }
+        ]
       }
     }
   ],
@@ -601,7 +613,7 @@
       ],
       "type": "Fiil ve masdar",
       "meaning": "Toplandı, toplanıyor, toplanmak",
-      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başa hemze, cîmden sonra tâ gelir.",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Mâzi ve masdar vasıl hemzesiyle, muzâri يَـ ile başlar. Üçünde de ج harfinden sonra ت gelir.",
       "parentId": "p24_g6_9"
     },
     {
@@ -768,7 +780,7 @@
         "p24_t33"
       ],
       "type": "Bağlı fiil cümleleri",
-      "meaning": "Develeri topladım, o develer da toplandı.",
+      "meaning": "Develeri topladım, o develer de toplandı.",
       "explanation": "فَ iki eylemi bağlar. Önce yapılan işi, sonra işin doğurduğu sonucu oku.",
       "parentId": "p24_g28_33"
     },

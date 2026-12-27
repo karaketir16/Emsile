@@ -554,9 +554,9 @@
       "id": "p54_t36",
       "arabic": "لِأَنَّهُ",
       "printedArabic": "لأنه",
-      "gloss": "Çünkü o",
+      "gloss": "Çünkü",
       "analysis": {
-        "kind": "Harf + inne + zamir",
+        "kind": "Harf-i cer + enne + zamir",
         "fields": {
           "meaning": "Gerekçe bildirir",
           "wordForm": "Harf + zamir",
@@ -682,11 +682,11 @@
       "arabic": "الْجُمْلَةِ",
       "printedArabic": "الجملة",
       "punctuation": "،",
-      "gloss": "Genel olarak",
+      "gloss": "Bütün, genel durum",
       "analysis": {
         "kind": "İsim",
         "fields": {
-          "meaning": "Toplam, genel durum",
+          "meaning": "فِي الْجُمْلَةِ “genel olarak” demektir. Burada ikinci örneğe kıyasla göğsün bir miktar öne çıktığını anlatır.",
           "wordForm": "Müfred, marife",
           "role": "فِي ile mecrûr",
           "irab": "Kesra ile mecrûr"
@@ -1070,9 +1070,9 @@
         "p54_t43",
         "p54_t44"
       ],
-      "type": "Fiil cümlesi",
-      "meaning": "Göğsün hafif çıkıntısı için ka‘ise denir.",
-      "explanation": "Yukālü açıklanan fiilin söylenişine giriş yapar."
+      "type": "Gerekçe cümlesi",
+      "meaning": "Çünkü adamın göğsü hafifçe öne çıktığında قَعِسَ الرَّجُلُ denir.",
+      "explanation": "هُ şan zamiri olarak okunabilir. يُقَالُ ile başlayan cümle أَنَّ harfinin haberidir. إِذَا bu sözün ne zaman söylendiğini gösterir."
     },
     {
       "id": "p54_g45_53",
@@ -1088,8 +1088,8 @@
         "p54_t53"
       ],
       "type": "Fiil cümlesi",
-      "meaning": "Daha belirgin bir duruş için ik‘ansese denir.",
-      "explanation": "Son kelime iki hareketin de belirginliğini vurgular."
+      "meaning": "Adamın göğsü belirgin biçimde öne çıkıp sırtı içeri çöktüğünde اِقْعَنْسَسَ الرَّجُلُ denir.",
+      "explanation": "Burada da إِذَا sözün ne zaman söylendiğini gösterir. Her iki örnekte إِذَا şart bildirirse önceki يُقَالُ ve aktarılan söz, söylenmeyen cevaba işaret eder."
     },
     {
       "id": "p54_g17_32",
@@ -1175,7 +1175,7 @@
         "p54_t32"
       ],
       "type": "İsim cümlesi",
-      "meaning": "Bu babı, mâzisinin altı harfli oluşundan tanırız.",
+      "meaning": "Bu babın alâmeti, mâzisinin başına hemze, ikinci ve üçüncü kök harfleri arasına nûn eklenip son kök harfi tekrarlanarak altı harfli olmasıdır.",
       "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]

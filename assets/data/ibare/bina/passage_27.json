@@ -285,7 +285,7 @@
         "fields": {
           "root": "ز ي د",
           "morphology": "Masdar",
-          "meaning": "Asıl harflere eklenen harf",
+          "meaning": "Kök harflerine bir veya daha fazla harf ekleme",
           "irab": "Kesra ile mecrûr",
           "role": "Câr-mecrûr",
           "construction": "Muzaf"
@@ -446,7 +446,7 @@
     },
     {
       "id": "p27_t28",
-      "arabic": "الْاِثْنَيْنِ",
+      "arabic": "الِاثْنَيْنِ",
       "printedArabic": "الاثنين",
       "gloss": "İki kişinin",
       "analysis": {
@@ -456,7 +456,13 @@
           "role": "Muzafun ileyh",
           "irab": "Yâ ile mecrûr",
           "wordForm": "Tesniye ve marife"
-        }
+        },
+        "details": [
+          {
+            "label": "Bağlı okuma",
+            "value": "بَيْنَ الِاثْنَيْنِ ifadesinde sayı adının vasıl hemzesi okunmaz. İki sâkin yan yana gelmesin diye lâm kesralı okunur. Cer alâmeti sondaki nûndan önce gelen yâdır."
+          }
+        ]
       }
     },
     {
@@ -526,7 +532,7 @@
     },
     {
       "id": "p27_t33",
-      "arabic": "الْاِثْنَيْنِ",
+      "arabic": "الِاثْنَيْنِ",
       "printedArabic": "الاثنين",
       "gloss": "İki kişinin",
       "analysis": {
@@ -536,7 +542,13 @@
           "role": "Muzafun ileyh",
           "irab": "Yâ ile mecrûr",
           "wordForm": "Tesniye ve marife"
-        }
+        },
+        "details": [
+          {
+            "label": "Bağlı okuma",
+            "value": "بَيْنَ الِاثْنَيْنِ ifadesinde sayı adının vasıl hemzesi okunmaz. İki sâkin yan yana gelmesin diye lâm kesralı okunur. Cer alâmeti sondaki nûndan önce gelen yâdır."
+          }
+        ]
       }
     },
     {
@@ -670,7 +682,7 @@
     },
     {
       "id": "p27_t42",
-      "arabic": "الْاِثْنَيْنِ",
+      "arabic": "الِاثْنَيْنِ",
       "printedArabic": "الاثنين",
       "gloss": "İki kişinin",
       "analysis": {
@@ -680,7 +692,13 @@
           "role": "Muzafun ileyh",
           "irab": "Yâ ile mecrûr",
           "wordForm": "Tesniye ve marife"
-        }
+        },
+        "details": [
+          {
+            "label": "Bağlı okuma",
+            "value": "بَيْنَ الِاثْنَيْنِ ifadesinde sayı adının vasıl hemzesi okunmaz. İki sâkin yan yana gelmesin diye lâm kesralı okunur. Cer alâmeti sondaki nûndan önce gelen yâdır."
+          }
+        ]
       }
     },
     {
@@ -811,7 +829,7 @@
       ],
       "type": "Fiil ve masdar",
       "meaning": "Uzaklaştı, uzaklaşıyor, uzaklaşmak",
-      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başa tâ, bâdan sonra elif gelir.",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Mâzi ve masdar تَـ ile, muzâri يَتَـ ile başlar. Üçünde de ب harfinden sonra elif gelir.",
       "parentId": "p27_g6_9"
     },
     {
@@ -1068,7 +1086,7 @@
         "p27_t46"
       ],
       "type": "İsim cümlesi",
-      "meaning": "İkiden fazla kişinin katıldığı işe topluluğun barışması örnektir.",
+      "meaning": "İki veya daha fazla kişinin katıldığı işe örnek olarak topluluğun barışması verilir.",
       "explanation": "İlk cümlede iki kişi ayrı ayrı anılmıştı. Burada tek topluluk adı birden çok tarafı içerir."
     },
     {

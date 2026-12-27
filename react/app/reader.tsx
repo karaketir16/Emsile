@@ -24,6 +24,7 @@ import { BookmarkButton, Complete, Heading } from "./ui";
 import { useStudy } from "./progress";
 import { WordTools, PassageNote, useNotebook } from "./notebook";
 import { ReadingControls } from "./reading-controls";
+import { Report } from "./about";
 import notebookStyles from "./notebook.module.css";
 import styles from "./reader.module.css";
 
@@ -103,8 +104,11 @@ export function Reader({
         <h2>{book.title}</h2>
         <p className="mb-6 mt-2">
           Bir kelime seç. Terkip görünümünde önce kelime grubunu, ardından
-          cümledeki görevini incele. Metin ve tahliller yapay zekâ ile
-          hazırlanmıştır, yanlışlar olabilir.
+          cümledeki görevini incele. Tahliller yapay zekâ desteğiyle
+          hazırlanmıştır, yanlışlar olabilir.{" "}
+          <a href="#hakkinda" className="underline">
+            Hakkında ve Kaynaklar
+          </a>
         </p>
         <div className="card rows">
           {book.sections.map((s) => (
@@ -382,9 +386,9 @@ function Text({
         <article className="card reading">
           {content.title && <h3>{content.title}</h3>}
           {content.subtitle && <p>{content.subtitle}</p>}
-            <small aria-live="polite">
-              {vowels ? "Öğretim okuması" : "Baskı yazımı"}
-            </small>
+          <small aria-live="polite">
+            {vowels ? "Öğretim okuması" : "Baskı yazımı"}
+          </small>
           <ReadingControls
             index={index}
             text={content.tokens
@@ -579,6 +583,15 @@ function Text({
             ) : (
               details
             )}
+            <Report
+              key={phrase?.id ?? token.id}
+              context={{
+                passage: index + 1,
+                id: token.id,
+                arabic: token.arabic,
+                phrase,
+              }}
+            />
           </div>
         </aside>
       </div>

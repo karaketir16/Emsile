@@ -26,4 +26,16 @@ test("Tema korunur ve okunmamış pasaj internet olmadan açılır", async ({
   await page.goto("./#ara");
   await page.getByRole("searchbox").fill("نصر");
   await expect(page.locator('a[href="#ibare/3/p3_t6"]')).toBeVisible();
+  await page.goto("./#hakkinda");
+  await expect(
+    page.getByRole("heading", { name: "Hakkında ve Kaynaklar" }),
+  ).toBeVisible();
+  for (const file of ["emsile", "bina"]) {
+    const link = page.locator('a[href$="/' + file + '.pdf"]');
+    const signature = await link.evaluate(async (el: HTMLAnchorElement) => {
+      const pdf = await (await fetch(el.href)).blob();
+      return pdf.slice(0, 5).text();
+    });
+    expect(signature).toBe("%PDF-");
+  }
 });

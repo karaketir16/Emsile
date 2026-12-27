@@ -1,4 +1,5 @@
 import { babLessons, forms, passages, locationTitle, verbById } from "./data";
+import { version } from "./about";
 
 const passageChecks =
   "Kelime sırası, parçaların birleşimi, terkiplerin kapsamı ve açık fâil ile gizli zamir çakışmaları otomatik denetlendi. Tashihli okumalar için pasaj notlarına bakabilirsin.";
@@ -12,7 +13,7 @@ export function ContentStatus({ route }: { route: string }) {
   const label = passage
     ? id + ". pasaj"
     : page === "ana"
-      ? "Emsile 2.9"
+      ? "Emsile " + version
       : id
         ? locationTitle(route)
         : "Emsile";

@@ -1144,18 +1144,6 @@ progress {
 .outline:not(:focus-visible) {
   outline: none;
 }
-.sources {
-  margin-top: 26px;
-  color: var(--muted);
-  font-size: 14px;
-}
-.sources p {
-  font-size: 14px;
-  line-height: 1.5;
-}
-.sources a {
-  text-decoration: underline;
-}
 .meaning {
   position: sticky;
   top: 8px;

@@ -6,6 +6,10 @@ const book = JSON.parse(
 );
 await mkdir("public/passages", { recursive: true });
 await copyFile("../docs/البناء والأساس.pdf", "public/passages/bina.pdf");
+await copyFile(
+  "../docs/Emsile_Ders_Notu_Zafer_ESEN_01.01.2025.pdf",
+  "public/passages/emsile.pdf",
+);
 const index = [];
 const parts = JSON.parse(await readFile("content/word-parts.json", "utf8"));
 const unused = new Set(Object.keys(parts));

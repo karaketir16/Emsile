@@ -6,6 +6,8 @@ Mobil öncelikli Arapça sarf çalışma uygulaması.
 
 ## Web uygulaması
 
+[Hakkında ve Kaynaklar](https://karaketir16.github.io/Emsile/#hakkinda) sayfasında ders notunu ve Binâ metnini PDF olarak açabilir, içerik hakkında bilgi edinebilir ve sürüm geçmişini okuyabilirsiniz. Kelime veya terkip tahlilindeki **Hata bildir** bağlantısı GitHub’da ilgili pasajı içeren bir taslak açar. Kişisel notlar taslağa eklenmez. Bildirim yalnızca gönderdiğinizde herkese açık hâle gelir.
+
 React ve Next.js sürümü `react/` dizininde. [Binâ’nın 35 babını](https://karaketir16.github.io/Emsile/#bablar) karşılaştırabilir ve [100 fiillik katalogda](https://karaketir16.github.io/Emsile/#fiiller) kök, anlam, bab veya fiil türüne göre arama yapabilirsiniz. Her fiilde malum mâzi ve muzâri tabloları bulunur. Özel çekimli yedi örnekte ilgili kuralı tablonun yanında okuyabilirsiniz.
 
 [İbare alıştırmalarını](https://karaketir16.github.io/Emsile/#metin) tüm kitaptan, tek bir pasajdan veya [kelime defterinizden](https://karaketir16.github.io/Emsile/#defter) başlatabilirsiniz. Notlar, ilerleme ve tekrar tarihleri aynı cihazdaki tarayıcıda saklanır. İlk çevrimiçi yüklemeden sonra görünüm ayarlarında “Çevrimdışı kullanıma hazır” mesajını kontrol edin. Sesli okuma için cihazın Arapça ses desteği gerekir.

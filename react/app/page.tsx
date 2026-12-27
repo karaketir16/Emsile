@@ -39,6 +39,7 @@ import { Lessons, Tables } from "./sarf";
 import { Reader } from "./reader";
 import { Practice, finished, refreshQuestions } from "./practice";
 import { ContentStatus } from "./content-status";
+import { About } from "./about";
 import { Preferences } from "./preferences";
 import { Notebook } from "./notebook";
 import { TextPractice, dueWordCount } from "./text-practice";
@@ -308,19 +309,11 @@ function Home() {
           </span>
         </a>
       </div>
-      <details className="sources">
-        <summary>Kaynaklar ve hakkında</summary>
-        <p>
-          Derslerde Zafer Esen’in{" "}
-          <a href="https://arapcadiyari.blogspot.com">Emsile Ders Notu</a> ve{" "}
-          <a href="https://x.com/habbazzade">Habbazzade’nin Arapça dersleri</a>{" "}
-          kaynak olarak kullanıldı.
-        </p>
-        <p>
-          İlerleme, kaydedilenler ve son alıştırma bu cihazdaki tarayıcıda
-          saklanır.
-        </p>
-      </details>
+      <a href="#hakkinda" className="nextLink mt-6">
+        <BookOpenText size={18} />
+        Hakkında ve Kaynaklar
+        <ArrowRight size={16} />
+      </a>
     </>
   );
 }
@@ -383,7 +376,9 @@ export default function Page() {
             saklanacak.
           </p>
         )}
-        {page === "fiiller" ? (
+        {page === "hakkinda" ? (
+          <About />
+        ) : page === "fiiller" ? (
           <VerbList key={id} bab={Number(id)} />
         ) : page === "defter" ? (
           <Notebook />

@@ -2,7 +2,7 @@
   "id": "passage_19",
   "order": 19,
   "orijinal_metin": "وبناؤه للتكثير وهو قد يكون في الفعل نحو: طَوَّفَ زيد الكعبة وقد يكون في الفاعل نحو: مَوَّتَ الإبل وقد يكون في المفعول نحو: غَلَّقَ زيد الباب",
-  "translation": "Bu bab teksir içindir. Teksir bazen fiilde olur: “Zeyd Kâbe’yi çokça tavaf etti”; bazen fâilde olur: “Develer çoğaldı”; bazen mef‘ûlde olur: “Zeyd kapıları çokça kapattı.”",
+  "translation": "Bu bab çokluk (teksir) bildirir. Çokluk bazen eylemdedir (Zeyd Kâbe’yi defalarca tavaf etti), bazen fâildedir (çok sayıda deve telef oldu), bazen de mef‘ûldedir (Zeyd birçok kapıyı kapattı).",
   "tokens": [
     {
       "id": "p19_t1",
@@ -135,13 +135,18 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ط و ف",
           "bab": "Sülâsî mezîd, tef‘îl babı",
           "pattern": "فَعَّلَ",
           "meaning": "Fiilde teksir: Kâbe’yi çokça tavaf etti.",
           "transitivity": "Müteaddi"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {
@@ -184,13 +189,13 @@
         "details": [
           {
             "label": "قَدْ",
-            "value": "Aynı teksir manasının başka yere bağlanabileceğini bildirir."
+            "value": "Burada söz konusu kullanımın bazen görüldüğünü bildirir."
           }
         ],
         "fields": {
-          "structure": "وَ atıf harfi, قَدْ ise ihtilal/taklil bildiren harftir.",
+          "structure": "وَ atıf harfidir. قَدْ burada muzâri fiille “bazen” anlamı verir (taklîl).",
           "meaning": "Ve bazen, bazen de",
-          "effect": "Muzari fiilin başına gelerek ihtimal/azlık bildirir, amel etmez."
+          "effect": "Muzâri fiilin i‘râbını değiştirmez."
         }
       }
     },
@@ -257,7 +262,7 @@
     {
       "id": "p19_t17",
       "arabic": "مَوَّتَ",
-      "gloss": "Develer arasında çok sayıda ölüm meydana geldi / çok sayıda deve telef oldu",
+      "gloss": "Topluca telef oldu",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -265,11 +270,16 @@
           "root": "م و ت",
           "bab": "Sülâsî mezîd, tef‘îl babı",
           "pattern": "فَعَّلَ",
-          "meaning": "Fâilde teksir: PDF örneği, çok sayıda devenin telef olmasını gösterir.",
+          "meaning": "Çokluk, telef olan develerin sayısındadır.",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
-          "transitivity": "Lazım/Müteaddi"
-        }
+          "transitivity": "Bu örnekte lâzım"
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "الْإِبِلُ"
+          }
+        ]
       }
     },
     {
@@ -297,13 +307,13 @@
         "details": [
           {
             "label": "قَدْ",
-            "value": "Üçüncü teksir türüne geçiş yapar."
+            "value": "Burada söz konusu kullanımın bazen görüldüğünü bildirir."
           }
         ],
         "fields": {
-          "structure": "وَ atıf harfi, قَدْ ise ihtilal/taklil bildiren harftir.",
+          "structure": "وَ atıf harfidir. قَدْ burada muzâri fiille “bazen” anlamı verir (taklîl).",
           "meaning": "Ve bazen, bazen de",
-          "effect": "Muzari fiilin başına gelerek ihtimal/azlık bildirir, amel etmez."
+          "effect": "Muzâri fiilin i‘râbını değiştirmez."
         }
       }
     },
@@ -371,19 +381,24 @@
     {
       "id": "p19_t24",
       "arabic": "غَلَّقَ",
-      "gloss": "Çokça kapattı",
+      "gloss": "Kapattı",
       "analysis": {
         "kind": "Fiil",
         "fields": {
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "غ ل ق",
           "bab": "Sülâsî mezîd, tef‘îl babı",
           "pattern": "فَعَّلَ",
           "meaning": "Mef‘ûlde teksir: kapatılan nesnelerin çok olması",
           "transitivity": "Müteaddi"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {
@@ -405,7 +420,7 @@
       "id": "p19_t26",
       "arabic": "الْبَابَ",
       "printedArabic": "الباب",
-      "gloss": "Kapıyı/kapıları",
+      "gloss": "Kapıyı (burada kapıları)",
       "analysis": {
         "kind": "İsim",
         "fields": {
@@ -417,7 +432,7 @@
         "details": [
           {
             "label": "Teksir yorumu",
-            "value": "Mef‘ûlde teksir manası sebebiyle kapatılan kapıların çokluğu anlaşılır."
+            "value": "Baskıda الْبَابَ tekil yazılmıştır. Örnek mef‘ûldeki çokluğu gösterdiği için çeviride “birçok kapıyı” karşılığı kullanıldı."
           }
         ]
       }

@@ -1,7 +1,6 @@
 {
   "id": "passage_32",
   "order": 32,
-  "orijinal_metin": "الباب الرابع: اِفْعَالَّ يَفْعَالُّ اِفْعِيلَالًا موزونه: اِحْمَارَّ يَحْمَارُّ اِحْمِيرَارًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله والألف بين العين واللام وحرف آخر من جنس lam فعله في آخره وبناؤه لمبالغة اللازم، ولكن هذا الباب أبلغ من bab الإفعلال لأنه يقال: حَمُرَ زيد: إذا كان له حمرة في الجملة ويقال: اِحْمَرَّ زيد: إذا كان حمرة مبالغة ويقال: اِحْمَارَّ زيد: إذا كان له حمرة زيادة مبالغة",
   "orijinal_metin": "الباب الرابع: اِفْعَالَّ يَفْعَالُّ اِفْعِيلَالًا موزونه: اِحْمَارَّ يَحْمَارُّ اِحْمِيرَارًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله والألف بين العين واللام وحرف آخر من جنس لام فعله في آخره وبناؤه لمبالغة اللازم، ولكن هذا الباب أبلغ من باب الإفعلال لأنه يقال: حَمُرَ زيد: إذا كان له حمرة في الجملة ويقال: اِحْمَرَّ زيد: إذا كان حمرة مبالغة ويقال: اِحْمَارَّ زيد: إذا كان له حمرة زيادة مبالغة",
   "translation": "Dördüncü babın vezni اِفْعَالَّ يَفْعَالُّ اِفْعِيلَالًا, mevzunu اِحْمَارَّ يَحْمَارُّ اِحْمِيرَارًا’dır. Alâmeti, mâzisinin başında hemze, ayn ile lâm arasında elif ve sonunda lâmü’l-fiil cinsinden bir harf ziyadesiyle altı harf üzere olmasıdır. Binası lâzım fiilde mübalağa içindir; fakat bu bab if‘ilâl babından daha beliğdir: حَمُرَ زيد, onda genel olarak bir kırmızılık bulunduğunu; اِحْمَرَّ زيد, onda mübalağalı kırmızılık bulunduğunu; اِحْمَارَّ زيد ise onda daha fazla mübalağalı kırmızılık bulunduğunu bildirir.",
   "tokens": [
@@ -22,7 +21,6 @@
     },
     {
       "id": "p32_t2",
-      "arabic": "الرَّابِcُ",
       "arabic": "الرَّابِعُ",
       "printedArabic": "الرابع",
       "punctuation": ":",
@@ -85,7 +83,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -167,13 +165,19 @@
       "id": "p32_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -188,7 +192,13 @@
           "nasb": "أَنْ sebebiyle mansub",
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -372,7 +382,6 @@
         "fields": {
           "root": "ح ر ف",
           "wordForm": "Nekre ve müfred",
-          "role": "الْهَمْZَةِ kelimesine atfedilmiştir.",
           "role": "الْهَمْزَةِ kelimesine atfedilmiştir.",
           "irab": "Kesra ile mecrûr"
         }
@@ -607,7 +616,6 @@
     {
       "id": "p32_t42",
       "arabic": "الْإِفْعِلَالِ",
-      "printedArabic": "الإفعلal",
       "printedArabic": "الإفعلال",
       "gloss": "İf‘ilâl",
       "analysis": {
@@ -952,7 +960,6 @@
         "kind": "İsim/masdar",
         "fields": {
           "root": "ح م ر",
-          "role": "كَan fiilinin ismi",
           "role": "كَانَ fiilinin ismi",
           "irab": "Zamme ile merfû"
         }

@@ -40,13 +40,13 @@ test("Hemze, idgam, misâl ve ecvef çekimleri şahıs ekine uyar", () => {
     ["akhadha", "آخُذُ", "Ben alıyorum."],
     ["akhadha", "نَأْخُذُ", "Biz alıyoruz."],
     ["madda", "مَدَدْتُ", "Ben uzattım."],
-    ["madda", "مَدُّوا", "Onlar (erkek) uzattılar."],
-    ["madda", "يَمْدُدْنَ", "Onlar (kadın) uzatıyorlar."],
-    ["waada", "وَعَدْتُمْ", "Siz (erkek) söz verdiniz."],
+    ["madda", "مَدُّوا", "Onlar uzattılar."],
+    ["madda", "يَمْدُدْنَ", "Onlar uzatıyorlar."],
+    ["waada", "وَعَدْتُمْ", "Siz söz verdiniz."],
     ["waada", "أَعِدُ", "Ben söz veriyorum."],
-    ["qala", "قَالَتَا", "İkisi (kadın) dedi."],
+    ["qala", "قَالَتَا", "İkisi dedi."],
     ["qala", "قُلْنَا", "Biz dedik."],
-    ["qala", "يَقُلْنَ", "Onlar (kadın) diyorlar."],
+    ["qala", "يَقُلْنَ", "Onlar diyorlar."],
   ]) {
     expect(irregularForms).toContainEqual(
       expect.objectContaining({

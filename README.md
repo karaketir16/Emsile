@@ -10,7 +10,9 @@ React ve Next.js sürümü `react/` dizininde. [Binâ’nın 35 babını](https:
 
 [İbare alıştırmalarını](https://karaketir16.github.io/Emsile/#metin) tüm kitaptan, tek bir pasajdan veya [kelime defterinizden](https://karaketir16.github.io/Emsile/#defter) başlatabilirsiniz. Notlar, ilerleme ve tekrar tarihleri aynı cihazdaki tarayıcıda saklanır. İlk çevrimiçi yüklemeden sonra görünüm ayarlarında “Çevrimdışı kullanıma hazır” mesajını kontrol edin. Sesli okuma için cihazın Arapça ses desteği gerekir.
 
-Çoktan seçmeli sorularla başlayan [aralıklı tekrar](https://karaketir16.github.io/Emsile/#pratik/aralikli) planı, doğru yanıtlarla 1, 3, 7, 14 ve 30 günlük aralıklarla ilerler. Yanlış cevaplanan çekimler ertesi gün yeniden sorulur.
+[İki fiille başla](https://karaketir16.github.io/Emsile/#dersler/baslangic) dersinde mâzi ile muzâriyi ayırın, kökü bulun ve öğrendiklerinizi yeni bir fiilde deneyin. [Aralıklı tekrar](https://karaketir16.github.io/Emsile/#pratik/aralikli) planı doğru yanıtlarla 1, 3, 7, 14 ve 30 günlük aralıklarla ilerler. Yanlış cevaplanan çekimler ertesi gün yeniden sorulur. Aynı kelimenin harekeleme, kök, vezin ve anlam çalışmalarının tekrar tarihleri ayrı tutulur.
+
+V2.6’da içerik denetimleri 17.609 çekimin yapısını ve 61 pasajın baskı metniyle tutarlılığını kapsar. “İçerik kontrolü” bölümünde her ekran için denetimin kapsamını görebilirsiniz. Çeviri ve dil bilgisi yorumları için öğretmen incelemesi bekleniyor.
 
 Node.js 24 ile proje kökünden çalıştırın.
 

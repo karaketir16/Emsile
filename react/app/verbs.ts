@@ -133,7 +133,14 @@ const paradigm = data.forms
     const [prefix, suffix] = form.arabic.split(stem);
     if (suffix === undefined)
       throw new Error("Bilinmeyen çekim kalıbı: " + form.arabic);
-    return { form, passive, past, imperative, prefix, suffix };
+    return {
+      form,
+      passive,
+      past,
+      imperative,
+      prefix: prefix.replace(/^لا /, "لَا "),
+      suffix,
+    };
   });
 
 function arabic(verb: Verb, slot: (typeof paradigm)[number]) {
@@ -187,7 +194,7 @@ function conjugate(word: Turkish, form: Template) {
     }
     case "nefyIstikbal":
     case "tekidNefyIstikbal": {
-      const prefix = category === "tekidNefyIstikbal" ? "asla " : "";
+      const prefix = category === "tekidNefyIstikbal" ? "kesinlikle " : "";
       const future = prefix + negative + "y" + low + "c" + low;
       if (person === "first")
         return future + "ğ" + unrounded + (singular ? "m" : "z");
@@ -220,13 +227,12 @@ function conjugate(word: Turkish, form: Template) {
   }
 }
 
-function meaning(word: Turkish, form: Template) {
-  const subject = form.label
-    .replace("O ikisi", "İkisi")
-    .replace("Siz ikiniz", "İkiniz")
-    .replace("(er.)", "(erkek)")
-    .replace("(kad.)", "(kadın)");
-  return subject + " " + conjugate(word, form) + ".";
+// Grammatical gender belongs to the Arabic slot, not the Turkish pronoun.
+export function subjectFor({ person, number }: Template) {
+  if (person === "first") return number === "singular" ? "Ben" : "Biz";
+  if (person === "second")
+    return number === "singular" ? "Sen" : number === "dual" ? "İkiniz" : "Siz";
+  return number === "singular" ? "O" : number === "dual" ? "İkisi" : "Onlar";
 }
 
 function generateForms(examples: Verb[]): (Template & { verb: string })[] {
@@ -239,14 +245,100 @@ function generateForms(examples: Verb[]): (Template & { verb: string })[] {
         ...slot.form,
         verb: verb.id,
         arabic: arabic(verb, slot),
-        meaning: meaning(gloss, slot.form),
+        meaning:
+          subjectFor(slot.form) + " " + conjugate(gloss, slot.form) + ".",
       });
     }
   }
   return forms;
 }
 
-// The complete نصر dataset already includes the non-verb forms.
+const nounGlosses: Record<string, [string, string, string]> = {
+  masdar: ["Yardım etmek.", "İki yardım.", "Yardımlar."],
+  ismFail: ["Yardım eden kişi.", "Yardım eden iki kişi.", "Yardım edenler."],
+  ismMeful: [
+    "Yardım edilen kişi.",
+    "Yardım edilen iki kişi.",
+    "Yardım edilenler.",
+  ],
+  masdarMerre: [
+    "Bir kez yardım etmek.",
+    "İki kez yardım etmek.",
+    "Birkaç kez yardım etmek.",
+  ],
+  masdarNev: [
+    "Bir biçimde yardım etmek.",
+    "İki farklı biçimde yardım etmek.",
+    "Yardım etme biçimleri.",
+  ],
+  ismTasgir: ["Küçük bir yardım.", "İki küçük yardım.", "Küçük yardımlar."],
+  ismMensub: [
+    "Yardımla ilgili olan.",
+    "Yardımla ilgili iki şey.",
+    "Yardımla ilgili olanlar.",
+  ],
+  mubalagaIsmFail: [
+    "Çok yardım eden kişi.",
+    "Çok yardım eden iki kişi.",
+    "Çok yardım edenler.",
+  ],
+  ismTafdil: [
+    "Daha çok yardım eden kişi.",
+    "Daha çok yardım eden iki kişi.",
+    "Daha çok yardım edenler.",
+  ],
+};
+
+const help = turkish("yardım etti", "yardım ediyor");
+const receiveHelp = turkish("yardım edildi", "yardım ediliyor");
+const recipients: Record<string, string> = {
+  O: "Ona",
+  İkisi: "İkisine",
+  Onlar: "Onlara",
+  Sen: "Sana",
+  İkiniz: "İkinize",
+  Siz: "Size",
+  Ben: "Bana",
+  Biz: "Bize",
+};
+
+function nasaraMeaning(form: Template) {
+  if (form.person === "none") {
+    const index =
+      form.number === "singular" ? 0 : form.number === "dual" ? 1 : 2;
+    return nounGlosses[form.category]?.[index] ?? form.meaning;
+  }
+  const subject = subjectFor(form);
+  if (form.category.startsWith("fiilTaaccub")) {
+    const emphasis =
+      form.category === "fiilTaaccubEvvel" ? "ne çok" : "ne kadar da çok";
+    return (
+      subject +
+      " " +
+      emphasis +
+      " " +
+      conjugate(help, { ...form, category: "mazi" }) +
+      "!"
+    );
+  }
+  if (form.voice === "mechul") {
+    // In Turkish the recipient is dative. Bana yardım edildi / edilsin.
+    const impersonal = { ...form, person: "third", number: "singular" };
+    if (form.category === "emrHazir") impersonal.category = "emrGaib";
+    if (form.category === "nehyHazir") impersonal.category = "nehyGaib";
+    return recipients[subject] + " " + conjugate(receiveHelp, impersonal) + ".";
+  }
+  return subject + " " + conjugate(help, form) + ".";
+}
+
+// Keep the Flutter export intact, including the exact order of saved form IDs.
+export const nasaraForms = data.forms.map((form) => ({
+  ...form,
+  verb: "nasara",
+  arabic: form.arabic.replace(/^لا /, "لَا "),
+  meaning: nasaraMeaning(form),
+}));
+
 export const extraForms = generateForms(verbs.slice(1));
 
 function turkish(past: string, present: string): Turkish {

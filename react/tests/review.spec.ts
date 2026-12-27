@@ -31,6 +31,13 @@ test("yanlışlar listesi tekilleşir ve yalnızca tekrar turunda temizlenir", a
   expect((await progress(page)).review).toEqual([first.formId]);
   for (const q of questions) {
     await quiz.getByText(q.answer, { exact: true }).click();
+    const comparison = quiz.getByRole("region", {
+      name: "Cevap karşılaştırması",
+    });
+    if (q === first) {
+      await expect(comparison).toContainText(wrong);
+      await expect(comparison).toContainText(first.answer);
+    } else await expect(comparison).toHaveCount(0);
     await quiz.getByText(/Sonraki soru|Sonucu gör/).click();
   }
   await page.getByRole("link", { name: "Yanlışlarımı çalış (1)" }).click();
@@ -54,6 +61,9 @@ test("yanlışlar listesi tekilleşir ve yalnızca tekrar turunda temizlenir", a
     quiz.getByText("Bu çekim tekrar listenden çıktı."),
   ).toBeVisible();
   await page.reload();
+  await expect(
+    quiz.getByRole("region", { name: "Cevap karşılaştırması" }),
+  ).toBeVisible();
   await quiz.getByText("Sonucu gör").click();
   await expect(
     page.getByText("Tekrar listendeki tüm çekimleri doğru yanıtladın."),
@@ -63,4 +73,39 @@ test("yanlışlar listesi tekilleşir ve yalnızca tekrar turunda temizlenir", a
     attempts: 7,
     correct: 4,
   });
+});
+
+test("Kayıtlı tur güncel Türkçe anlamla açılır, cinsiyet ayrımı ve sıra korunur", async ({
+  page,
+}) => {
+  await page.goto("./#pratik/secim");
+  await page.getByLabel("Çekim grubu").selectOption("mazi");
+  await page.getByRole("button", { name: "Başla", exact: true }).click();
+  await expect(page.locator(".quiz")).toBeVisible();
+  const round = (await progress(page)).round!;
+  await page.evaluate(() => {
+    const key = "emsile:progress:1";
+    const saved = JSON.parse(localStorage.getItem(key)!);
+    delete saved.round.questionVersion;
+    saved.round.cursor = 1;
+    saved.round.questions[1] = {
+      formId: 0,
+      prompt: "O (erkek) yardım etti.",
+      arabic: false,
+      answer: "نَصَرَ",
+      options: ["نَصَرَ", "نَصَرَتْ"],
+    };
+    localStorage.setItem(key, JSON.stringify(saved));
+  });
+  await page.reload();
+  const quiz = page.locator(".quiz");
+  await expect(quiz.getByRole("heading")).toHaveText(
+    "O yardım etti. (müzekker)",
+  );
+  await expect(quiz.getByText("نَصَرَتْ", { exact: true })).toHaveCount(0);
+  const current = (await progress(page)).round!;
+  expect(current.cursor).toBe(1);
+  expect(current.order).toEqual(round.order);
+  await quiz.getByText("نَصَرَ", { exact: true }).click();
+  await expect(quiz.getByText("Sonraki soru")).toBeVisible();
 });

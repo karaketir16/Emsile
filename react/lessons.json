@@ -1,10 +1,10 @@
 {
   "notes": [
-    "Emr-i Hâzır formunun başındaki hemze vasıl hemzesidir; kelimeye geçişte okunmaz.",
-    "Emr-i Hâzır formunun aslı, emir lâmı ile kurulan “li-tensur” yapısıdır.",
+    "اُنْصُرْ örneğindeki vasıl hemzesi kelimeyle başlarken okunur. Önceki kelimeye bağlandığında düşer.",
+    "Malûm emr-i hâzırda تَنْصُرْ biçiminin başındaki تَ kaldırılır. Kalan نْ ile başlanamadığı için vasıl hemzesi getirilir.",
     "İsm-i Zaman, İsm-i Mekân ve Masdar-ı Mîmî “mef‘al” kalıbındandır; “mef‘il” kalıbı da kullanılabilir.",
     "İsm-i Âlet için “mif‘al” yanında “mif‘âl” ve “mif‘ale” kalıpları da kullanılabilir.",
-    "İsm-i Mensub, Masdar-ı Gayr-ı Mîmî’den yapılır.",
+    "İsm-i Mensub için bir ismin sonuna şeddeli yâ getirilir. Bu derste نَصْرٌ ismi örnek alınır.",
     "Fiil-i Taaccüb kalıplarının sonundaki zamir ismin yerini tutar; yerine açık bir isim getirilebilir."
   ],
   "rules": {
@@ -15,7 +15,7 @@
     },
     "muzari": {
       "summary": "Şimdiki, geniş ve gelecek zamandaki işleri bildiren fiil çekimi",
-      "text": "Fiil-i Muzâri, mâzi fiilin başına şahsa göre أ، ت، ي، ن harflerinden biri getirilerek yapılır. Bunlara muzaraat harfleri denir.",
+      "text": "Muzâride şahsa göre أ، ت، ي، ن harflerinden biri kullanılır. Bunlara muzaraat harfleri denir. Gövdenin harekeleri de değişebilir. نَصَرَ fiilinin muzârisi يَنْصُرُ olur.",
       "passive": "• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
     },
     "masdar": {
@@ -25,17 +25,17 @@
     },
     "ismFail": {
       "summary": "Eylemi yapan etken özneyi bildiren sıfat kalıbı",
-      "text": "İsm-i Fâil, işi yapanı bildirir.\n\n• Semâî olarak kullanılan on kuralsız kırık çoğul kalıbı vardır.\n• Tabloda bu kırık çoğulların yalnız kullanılan örnekleri gösterilir.",
+      "text": "İsm-i Fâil, işi yapanı bildirir. نَاصِرٌ “yardım eden” demektir. نَاصِرُونَ kurallı çoğuldur. نُصَّارٌ gibi kırık çoğulların kalıpları ise kullanımdan öğrenilir.",
       "passive": null
     },
     "ismMeful": {
-      "summary": "Eylemden etkilenen edilgen nesneyi bildiren isim kalıbı",
+      "summary": "Eylemden etkileneni bildiren isim kalıbı",
       "text": "İsm-i Mef‘ûl, işten etkileneni bildirir.\n\n• Kırık çoğulu Emsile kitaplarında مَنَاصِرُ şeklinde geçer.\n• Kullanımda مَنَاصِيرُ şekline de rastlanır.",
       "passive": null
     },
     "cahdMutlak": {
-      "summary": "Geçmiş zamanda kesin olumsuzluk çekimi",
-      "text": "لَمْ, geçmişte hükmü sona ermiş bir işi olumsuz yapmak için kullanılır. Muzâri fiilin anlamını geçmiş zamana çevirir.\n\n• Müennes çoğul nûnu dışında ikil, müzekker çoğul ve müennes tekil muhatap nûnlarını düşürür.\n• Sonu sahih harf olan müfred fiili cezm eder; sonu illetli ise son harfi düşürür.\n• Allah Teâlâ hakkında kullanıldığında geçici bir zaman sınırlaması bildirmez.",
+      "summary": "Geçmişte bir işin gerçekleşmediğini bildiren çekim",
+      "text": "لَمْ muzâri fiili cezm eder ve anlamı geçmişe taşır. لَمْ يَنْصُرْ “yardım etmedi” demektir. Olumsuzluğun konuşma anına kadar sürüp sürmediği bağlamdan anlaşılır.\n\n• يَنْصُرُ biçiminde son harekenin yerini sükûn alır.\n• Ef‘âl-i hamsede sondaki nûn düşer. Müennes çoğul nûnu korunur.",
       "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
     },
     "cahdMustagrak": {
@@ -45,17 +45,17 @@
     },
     "nefyHal": {
       "summary": "Şimdiki zamanın olumsuz çekimi",
-      "text": "مَا, muzâri fiili şimdiki zamana tahsis ederek olumsuz yapar.\n\n• Fiilin lafzında ve harekelerinde değişiklik yapmaz.",
+      "text": "مَا muzâriyi olumsuz yapar. Bu tabloda مَا يَنْصُرُ için “yardım etmiyor” karşılığı kullanılır. Zamanı bağlam belirler.\n\n• مَا burada muzârinin sonunu değiştirmez.",
       "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
     },
     "nefyIstikbal": {
       "summary": "Gelecek zamanın olumsuz çekimi",
-      "text": "لَا, muzâri fiili gelecek zamana tahsis ederek olumsuz yapar.\n\n• Fiilin lafzında ve harekelerinde değişiklik yapmaz.",
+      "text": "Olumsuzluk lâ’sı لَا muzâriyi olumsuz yapar. Emsile’de لَا يَنْصُرُ “yardım etmeyecek” diye öğretilir. Bağlama göre “yardım etmez” veya “yardım etmiyor” anlamı da mümkündür.\n\n• Olumsuzluk lâ’sı muzârinin sonunu değiştirmez. Nehiy lâ’sı ise cezm eder. لَا يَنْصُرْ “yardım etmesin” demektir.",
       "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
     },
     "tekidNefyIstikbal": {
-      "summary": "Gelecek zamanın kesin olumsuzluk çekimi",
-      "text": "لَنْ, gelecek zamanı kuvvetli biçimde olumsuz yapar.\n\n• Müennes çoğul nûnu dışında ikil, müzekker çoğul ve müennes tekil muhatap nûnlarını düşürür.\n• Müfred fiillerin sonunu nasb eder.",
+      "summary": "لَنْ ile gelecek zamanın olumsuzu",
+      "text": "لَنْ gelecek zaman için olumsuzluk bildirir ve muzâriyi nasb eder. Bu tabloda vurguyu göstermek için “kesinlikle” kullanıldı. لَنْ tek başına “asla” veya “sonsuza kadar” anlamını zorunlu kılmaz. Süreyi bağlam belirler.\n\n• لَنْ أَخْرُجَ الْيَوْمَ “Bugün dışarı çıkmayacağım.”\n• يَنْصُرُ biçiminin sonu fetha alır ve لَنْ يَنْصُرَ olur.\n• Ef‘âl-i hamsede sondaki nûn düşer. يَنْصُرُونَ yerine لَنْ يَنْصُرُوا gelir. Müennes çoğul nûnu ise لَنْ يَنْصُرْنَ biçiminde korunur.",
       "passive": "Meçhul çekim, Fiil-i Muzârinin meçhule dönüşümü gibi yapılır:\n\n• Sondan bir önceki harf fethalı yapılır.\n• Muzaraat harfi dammeli yapılır."
     },
     "emrGaib": {
@@ -120,12 +120,12 @@
     },
     "fiilTaaccubEvvel": {
       "summary": "Hayret, şaşırma veya beğeni bildiren taaccüb kalıpları",
-      "text": "Hayret ve şaşırma bildirir. Çekimi fiilin kendisiyle değil bitişik zamirlerle yapılır.\n\n• Malûmdan olup meçhulü gelmez.\n• Sonundaki zamir ismin yerini tutar; yerine açık bir isim getirilebilir.",
+      "text": "مَا أَنْصَرَهُ “O ne çok yardım etti!” anlamında bir ünlemdir. مَا أَنْصَرَ bölümü sabit kalır. Hayretle anılan kişi veya varlık, sondaki bitişik zamirle ya da onun yerine gelen mansub bir isimle gösterilir.",
       "passive": null
     },
     "fiilTaaccubSani": {
       "summary": "Hayret, şaşırma veya beğeni bildiren taaccüb kalıpları",
-      "text": "Hayret ve şaşırma bildirir. Çekimi fiilin kendisiyle değil bitişik zamirlerle yapılır.\n\n• Malûmdan olup meçhulü gelmez.\n• Sonundaki zamir ismin yerini tutar; yerine açık bir isim getirilebilir.\n• هُ, هُمَا, هُمْ ve هُنَّ zamirlerindeki ه, öncesinde kesra veya sakin ي varsa kesralı okunur.",
+      "text": "أَنْصِرْ بِهِ “O ne kadar da çok yardım etti!” anlamında bir ünlemdir. أَنْصِرْ emir görünümündedir ama burada bir istek bildirmez. Hayretle anılan kişi veya varlık بِـ ile gösterilir.\n\n• بِـ ile birleşince هُ, هُمَا, هُمْ ve هُنَّ zamirlerinin başındaki ه kesralı okunur.",
       "passive": null
     }
   }

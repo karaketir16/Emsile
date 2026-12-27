@@ -15,7 +15,10 @@ import {
   verbById,
   availableCategories,
   tableRoute,
+  grammarLabel,
 } from "./data";
+import { Starter } from "./starter";
+import { TableGuide } from "./table-guide";
 import { Heading, Segments, Complete, BookmarkButton } from "./ui";
 import { useStudy } from "./progress";
 
@@ -23,10 +26,18 @@ export function Lessons({ id }: { id?: string }) {
   const {
     progress: { lessons },
   } = useStudy();
+  if (id === "baslangic") return <Starter />;
   if (!id)
     return (
       <>
         <Heading title="Dersler" />
+        <a href="#dersler/baslangic" className="card feature mb-4">
+          <div>
+            <h2>İki fiille başla</h2>
+            <p>Üç adımda mâzi, muzâri ve kök</p>
+          </div>
+          {lessons.includes("baslangic") ? <CheckCircle2 /> : <ArrowRight />}
+        </a>
         <div className="courseLinks">
           <a href="#dersler/muhtelife" className="card feature">
             <div>
@@ -329,12 +340,15 @@ export function Tables({
     return (
       <a
         aria-current={selected === f ? "true" : undefined}
+        data-shared={
+          (selected !== f && selected.arabic === f.arabic) || undefined
+        }
         href={"#" + route(pos)}
       >
         <span lang="ar" dir="rtl">
           {f.arabic}
         </span>
-        <small>{"labelTr" in f ? f.labelTr : f.label}</small>
+        <small>{"labelTr" in f ? f.labelTr : grammarLabel(f.label)}</small>
       </a>
     );
   }
@@ -391,7 +405,7 @@ export function Tables({
           <strong>
             {"labelTr" in selected
               ? selected.labelTr
-              : selected.label + " · " + category.title}
+              : grammarLabel(selected.label) + " · " + category.title}
           </strong>
           <p>{selected.meaning}</p>
         </div>
@@ -406,6 +420,17 @@ export function Tables({
         )}
       </section>
       {!zamir && current.explanation && (
+        <p className="coverageHint">
+          Bu fiil için uygulamada malum mâzi ve muzâri tabloları var.
+          {current.id === "qala" && (
+            <>
+              {" "}
+              Meçhul mâziye örnek <bdi lang="ar">قِيلَ</bdi> (denildi).
+            </>
+          )}
+        </p>
+      )}
+      {!zamir && current.explanation && (
         <details className="card verbNote">
           <summary>{current.kind} · Çekim kuralı</summary>
           <p>{current.explanation}</p>
@@ -416,13 +441,8 @@ export function Tables({
       ) : (
         <Grid items={items} render={button} noun={category.noun} />
       )}
-      {zamir ? (
-        <p className="mt-5">
-          {kind === "attached"
-            ? "Bitişik zamirler kelimenin sonuna eklenir. Yerine göre iyelik veya mef‘ûl anlamı taşır."
-            : "Ayrı zamirler tek başına kullanılabilir ve fiilin hangi şahsa ait olduğunu gösterir."}
-        </p>
-      ) : (
+      <TableGuide selected={selected} items={items} />
+      {!zamir && (
         <div className="actions">
           <a className="outline" href={"#dersler/" + category.id}>
             Ders anlatımı

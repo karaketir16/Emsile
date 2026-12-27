@@ -71,7 +71,7 @@
       "type": "cahd_mustagrak",
       "label": "Cahd-ı Mustağrak",
       "arabic": "لَمَّا يَنْصُرْ",
-      "meaning": "Henüz (hiç) yardım etmedi.",
+      "meaning": "Henüz yardım etmedi.",
       "sortOrder": 70,
       "row": 4,
       "column": "left"
@@ -88,7 +88,7 @@
     {
       "type": "nefy_istikbal",
       "label": "Nefy-i İstikbâl",
-      "arabic": "لا يَنْصُرُ",
+      "arabic": "لَا يَنْصُرُ",
       "meaning": "Yardım etmeyecek.",
       "sortOrder": 90,
       "row": 5,
@@ -98,7 +98,7 @@
       "type": "tekid_nefy_istikbal",
       "label": "Te'kid-i Nefy-i İstikbâl",
       "arabic": "لَنْ يَنْصُرَ",
-      "meaning": "Asla (elbette) yardım etmeyecek.",
+      "meaning": "Kesinlikle yardım etmeyecek.",
       "sortOrder": 100,
       "row": 5,
       "column": "right"
@@ -115,7 +115,7 @@
     {
       "type": "nehy_gaib",
       "label": "Nehy-i Gâib",
-      "arabic": "لا يَنْصُرْ",
+      "arabic": "لَا يَنْصُرْ",
       "meaning": "Yardım etmesin!",
       "sortOrder": 120,
       "row": 6,
@@ -133,7 +133,7 @@
     {
       "type": "nehy_hazir",
       "label": "Nehy-i Hâzır",
-      "arabic": "لا تَنْصُرْ",
+      "arabic": "لَا تَنْصُرْ",
       "meaning": "Yardım etme!",
       "sortOrder": 140,
       "row": 7,
@@ -170,7 +170,7 @@
       "type": "masdar_bina_nev",
       "label": "Masdar Bina-i Nev'",
       "arabic": "نِصْرَةً",
-      "meaning": "Bir türlü (çeşit) yardım etmek.",
+      "meaning": "Bir biçimde yardım etmek.",
       "sortOrder": 180,
       "row": 9,
       "column": "right"
@@ -179,7 +179,7 @@
       "type": "ism_tasgir",
       "label": "İsm-i Tasğir",
       "arabic": "نُصَيْرٌ",
-      "meaning": "Az yardım eden. (Küçük bir yardım)",
+      "meaning": "Küçük bir yardım.",
       "sortOrder": 190,
       "row": 10,
       "column": "left"
@@ -188,7 +188,7 @@
       "type": "ism_mensub",
       "label": "İsm-i Mensub",
       "arabic": "نَصْرِيٌّ",
-      "meaning": "Yardıma mensup olan.",
+      "meaning": "Yardımla ilgili olan.",
       "sortOrder": 200,
       "row": 10,
       "column": "right"
@@ -215,7 +215,7 @@
       "type": "fiil_taaccub_evvel",
       "label": "Fiil-i Taaccüb-i Evvel",
       "arabic": "مَا أَنْصَرَهُ",
-      "meaning": "Acayip yardım etti!",
+      "meaning": "Ne çok yardım etti!",
       "sortOrder": 230,
       "row": 12,
       "column": "left"
@@ -224,7 +224,7 @@
       "type": "fiil_taaccub_sani",
       "label": "Fiil-i Taaccüb-i Sânî",
       "arabic": "أَنْصِرْ بِهِ",
-      "meaning": "Ne acayip (ne kadar da) yardım etti!",
+      "meaning": "Ne kadar da çok yardım etti!",
       "sortOrder": 240,
       "row": 12,
       "column": "right"

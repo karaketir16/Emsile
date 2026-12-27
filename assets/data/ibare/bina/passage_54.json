@@ -83,7 +83,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -141,7 +141,7 @@
           "root": "ق ع س س",
           "pattern": "اِفْعِنْلَال",
           "wordForm": "Müfred, nekre ve mansub",
-          "role": "Temyiz veya mef'ûl",
+          "role": "Mef‘ûl-i mutlak (kendi fiilinin masdarı)",
           "irab": "Fetha ile mansub"
         }
       }
@@ -166,13 +166,19 @@
       "id": "p54_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -189,7 +195,13 @@
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil",
           "nasb": "أَنْ sebebiyle mansub"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -577,9 +589,14 @@
           "root": "ق ع س",
           "transitivity": "Lazım",
           "conjugation": "Fiil-i mâzi, malûm",
-          "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ"
-        }
+          "person": "3. şahıs, müzekker, tekil"
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "الرَّجُلُ"
+          }
+        ]
       }
     },
     {
@@ -619,9 +636,14 @@
         "fields": {
           "root": "خ ر ج",
           "conjugation": "Fiil-i mâzi, malûm",
-          "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ"
-        }
+          "person": "3. şahıs, müzekker, tekil"
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "صَدْرُهُ"
+          }
+        ]
       }
     },
     {
@@ -695,9 +717,14 @@
           "pattern": "اِفْعَنْلَلَ",
           "effect": "Mübalağalı mana",
           "conjugation": "Fiil-i mâzi, malûm",
-          "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ"
-        }
+          "person": "3. şahıs, müzekker, tekil"
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "الرَّجُلُ"
+          }
+        ]
       }
     },
     {
@@ -737,9 +764,14 @@
         "fields": {
           "root": "خ ر ج",
           "conjugation": "Fiil-i mâzi, malûm",
-          "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ"
-        }
+          "person": "3. şahıs, müzekker, tekil"
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "صَدْرُهُ"
+          }
+        ]
       }
     },
     {
@@ -768,9 +800,14 @@
         "fields": {
           "root": "د خ ل",
           "conjugation": "Fiil-i mâzi, malûm",
-          "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ"
-        }
+          "person": "3. şahıs, müzekker, tekil"
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "ظَهْرُهُ"
+          }
+        ]
       }
     },
     {

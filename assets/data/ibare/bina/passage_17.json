@@ -65,13 +65,13 @@
         "details": [
           {
             "label": "قَدْ",
-            "value": "Muzâri fiille burada ihtimal ve bazen manası verir."
+            "value": "Burada söz konusu kullanımın bazen görüldüğünü bildirir."
           }
         ],
         "fields": {
-          "structure": "وَ atıf harfi, قَدْ ise ihtilal/taklil bildiren harftir.",
+          "structure": "وَ atıf harfidir. قَدْ burada muzâri fiille “bazen” anlamı verir (taklîl).",
           "meaning": "Ve bazen, bazen de",
-          "effect": "Muzari fiilin başına gelerek ihtimal/azlık bildirir, amel etmez."
+          "effect": "Muzâri fiilin i‘râbını değiştirmez."
         }
       }
     },
@@ -165,12 +165,17 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ك ر م",
           "bab": "Sülâsî mezîd, if‘âl babı",
           "pattern": "أَفْعَلَ",
           "transitivity": "Müteaddi"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {
@@ -260,12 +265,17 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ص ب ح",
           "bab": "Sülâsî mezîd, if‘âl babı",
           "pattern": "أَفْعَلَ",
           "transitivity": "Lazım"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "الرَّجُلُ"
+          }
+        ]
       }
     },
     {

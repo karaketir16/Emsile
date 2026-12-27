@@ -2,7 +2,7 @@
   "id": "passage_40",
   "order": 40,
   "orijinal_metin": "الباب الخامس: فَعْلَلَ يُفَعْلِلُ فَعْلَلَةً وَفِعْلَالًا، موزونه جَلْبَبَ يُجَلْبِبُ جَلْبَبَةً وَجِلْبَابًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة حرف واحد من جنس لام فعله في آخره وبناؤه للتعدية فقط نحو: جَلْبَبَ زيد إذا لبس الجلباب",
-  "translation": "Mülhak rubâînin beşinci babı فَعْلَلَ يُفَعْلِلُ فَعْلَلَةً وَفِعْلَالًا’dır. Mevzunu جَلْبَبَ يُجَلْبِبُ جَلْبَبَةً وَجِلْبَابًا’dır. Alâmeti, mâzisinin sonunda lâmü’l-fiilin cinsinden bir harf ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir.",
+  "translation": "Mülhak rubâînin beşinci babı فَعْلَلَ يُفَعْلِلُ فَعْلَلَةً وَفِعْلَالًا’dır. Mevzunu جَلْبَبَ يُجَلْبِبُ جَلْبَبَةً وَجِلْبَابًا’dır. Alâmeti, mâzisinin sonunda lâmü’l-fiilin cinsinden bir harf ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir. Metinde Zeyd cilbâbını giydiğinde جَلْبَبَ زَيْدٌ denildiği belirtilir.",
   "tokens": [
     {
       "id": "p40_t1",
@@ -101,7 +101,7 @@
       "id": "p40_t7",
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -204,14 +204,20 @@
       "id": "p40_t13",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "meaning": "Fiili masdarlaştırır.",
           "role": "Nasb ve masdariyye harfi"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -228,7 +234,13 @@
           "irab": "Fetha ile mansub (أَنْ ile)",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -503,7 +515,7 @@
     {
       "id": "p40_t32",
       "arabic": "جَلْبَبَ",
-      "gloss": "Cilbâb giydirdi",
+      "gloss": "Cilbâb giydi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -515,7 +527,13 @@
           "person": "3. şahıs, müzekker, tekil",
           "presentForm": "يُجَلْبِبُ",
           "syntax": "Fiil"
-        }
+        },
+        "details": [
+          {
+            "label": "Metindeki açıklama",
+            "value": "Bu örneğin anlamını hemen ardından gelen لَبِسَ الْجِلْبَابَ (cilbâbı giydi) ifadesi açıklar."
+          }
+        ]
       }
     },
     {

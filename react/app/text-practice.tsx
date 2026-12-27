@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowRight, BookOpen, Check, Delete } from "lucide-react";
 import { passages } from "./data";
 import { savedWords } from "./notebook";
@@ -36,27 +36,33 @@ type Cards = Record<string, Card>;
 type Question = { word: Word; mode: Mode; choices: string[] };
 
 const storageKey = "emsile:word-review:1";
-// Keys refer to source tokens, not positions in a shuffled set or the form catalog.
+function cardKey(token: string, mode: Mode) {
+  return token + ":" + mode;
+}
+
 function loadCards(): Cards {
   const cards: Cards = {};
   try {
     const raw = JSON.parse(localStorage.getItem(storageKey) ?? "{}");
-    for (const [id, card] of Object.entries(raw as Cards)) {
+    for (const [key, card] of Object.entries(raw as Cards)) {
       if (!card || !modeKeys.includes(card.mode)) continue;
       const checked = restoreSchedule({ 0: card })[0];
-      if (checked) cards[id] = { ...checked, mode: card.mode };
+      // Older cards were keyed by token alone. Keep their mode, due date and level.
+      const id = key.split(":")[0];
+      if (checked)
+        cards[cardKey(id, card.mode)] = { ...checked, mode: card.mode };
     }
   } catch {
     // Reading and the current round still work when browser storage is unavailable.
   }
   return cards;
 }
-function dueTokens(cards: Cards) {
+function dueCards(cards: Cards) {
   const ids = Object.keys(cards);
   return dueIds(Object.values(cards)).map((i) => ids[i]);
 }
 export function dueWordCount() {
-  return dueTokens(loadCards()).length;
+  return dueCards(loadCards()).length;
 }
 
 const marks = [
@@ -71,6 +77,15 @@ const marks = [
 ];
 function bare(word: string) {
   return word.replace(/[\u064b-\u0652]/gu, "");
+}
+// Only final fatḥatan with a supporting alif has these two accepted placements.
+function spelling(value: string) {
+  return value.normalize().replace(/اً$/u, "ًا").normalize();
+}
+function mismatch(target: string, input: string) {
+  const letters = (text: string) => spelling(text).match(/\P{M}\p{M}*/gu) ?? [];
+  const typed = letters(input);
+  return letters(target).findIndex((letter, i) => letter !== typed[i]);
 }
 function answer(word: Word, mode: Mode) {
   if (mode === "vowels") return word.arabic;
@@ -95,20 +110,56 @@ function shuffle<T>(values: T[]) {
   }
   return result;
 }
+function proximity(word: Word, candidate: Word, mode: Mode) {
+  if (mode === "pattern") {
+    const target = bare(word.pattern!),
+      other = bare(candidate.pattern!);
+    if (target === other) return 20;
+    return (
+      (word.kind === candidate.kind ? 5 : 0) +
+      (target[0] === other[0] ? 2 : 0) -
+      Math.abs(target.length - other.length)
+    );
+  }
+  if (mode === "root") {
+    const root = word.root!.split(" "),
+      other = candidate.root!.split(" ");
+    const shared = root.filter((letter) => other.includes(letter)).length;
+    return (
+      shared * 2 +
+      (root[0] === other[0] ? 3 : 0) +
+      (root.length === other.length ? 4 : 0)
+    );
+  }
+  return (
+    (word.kind === candidate.kind ? 10 : 0) +
+    (word.pattern && word.pattern === candidate.pattern ? 3 : 0) -
+    Math.min(
+      4,
+      Math.abs(
+        word.gloss.split(" ").length - candidate.gloss.split(" ").length,
+      ),
+    )
+  );
+}
 function makeQuestion(word: Word, mode: Mode, all: Word[]): Question {
   if (mode === "vowels") return { word, mode, choices: [] };
+  const simplePast = ["فَعَلَ", "فَعِلَ", "فَعُلَ"];
+  if (mode === "pattern" && simplePast.includes(word.pattern!))
+    return { word, mode, choices: shuffle(simplePast) };
   // A spelling may have different glosses in different passages. Never offer
   // another recorded interpretation of this same word as a distractor.
-  const same = all.filter(
-    (w) => w.arabic.normalize() === word.arabic.normalize(),
-  );
-  const excluded = new Set(same.map((w) => answer(w, mode).normalize()));
-  const others = shuffle(all.filter((w) => eligible(w, mode)));
+  const target = spelling(word.arabic);
+  const same = all.filter((w) => spelling(w.arabic) === target);
+  const excluded = new Set(same.map((w) => spelling(answer(w, mode))));
+  const others = shuffle(all.filter((w) => eligible(w, mode)))
+    .map((w) => ({ word: w, score: proximity(word, w, mode) }))
+    .sort((a, b) => b.score - a.score);
   const choices = [answer(word, mode)];
-  for (const candidate of others) {
+  for (const { word: candidate } of others) {
     const value = answer(candidate, mode);
-    if (excluded.has(value.normalize())) continue;
-    excluded.add(value.normalize());
+    if (excluded.has(spelling(value))) continue;
+    excluded.add(spelling(value));
     choices.push(value);
     if (choices.length === 4) break;
   }
@@ -123,6 +174,7 @@ function Vowels({
   onGuess: (value: string) => void;
 }) {
   const letters = Array.from(bare(word.arabic));
+  const letterGroup = useRef<HTMLDivElement>(null);
   const [active, select] = useState(0);
   const [placed, put] = useState(() => letters.map(() => ""));
   const composed = letters.map((c, i) => c + placed[i]).join("");
@@ -149,6 +201,7 @@ function Vowels({
       </div>
       <div
         className={styles.letters}
+        ref={letterGroup}
         dir="rtl"
         role="group"
         aria-label="Harfler"
@@ -181,7 +234,14 @@ function Vowels({
         <button
           className="primary"
           disabled={composed === letters.join("")}
-          onClick={() => onGuess(composed)}
+          onClick={() => {
+            const index = mismatch(word.arabic, composed);
+            if (index >= 0) {
+              select(index);
+              letterGroup.current?.querySelectorAll("button")[index]?.focus();
+            }
+            onGuess(composed);
+          }}
         >
           Kontrol et
           <Check size={16} />
@@ -193,14 +253,26 @@ function Vowels({
 
 function hint(word: Word, mode: Mode, guess: string) {
   if (mode === "vowels") {
-    const parts = (s: string) => s.normalize().match(/\P{M}\p{M}*/gu) ?? [];
-    const input = parts(guess);
-    const index = parts(word.arabic).findIndex(
-      (letter, i) => letter !== input[i],
+    const index = mismatch(word.arabic, guess);
+    return (
+      index +
+      1 +
+      ". harfin (" +
+      bare(word.arabic)[index] +
+      ") harekesini kontrol et."
     );
-    return index + 1 + ". harfin harekesini kontrol et.";
   }
   if (mode === "root") return "İlk kök harfi " + word.root![0] + ".";
+  if (
+    mode === "pattern" &&
+    bare(word.pattern!) === "فعل" &&
+    bare(word.arabic).length === 3
+  )
+    return (
+      "Ortadaki " +
+      bare(word.arabic)[1] +
+      " harfinin harekesini vezindeki ع harfine taşı."
+    );
   if (mode === "pattern")
     return (
       "Veznin başlangıcı " +
@@ -233,7 +305,7 @@ function Exercise({
   const correct = answer(word, mode);
   function guess(value: string) {
     if (done) return;
-    const ok = value.normalize() === correct.normalize();
+    const ok = spelling(value) === spelling(correct);
     const card = onScore(ok);
     if (ok) finish(card);
     else {
@@ -439,16 +511,16 @@ export function TextPractice({ source }: { source?: string }) {
         </>
       );
     function score(ok: boolean) {
-      const token = current.word.id;
-      if (!ok && !missed.includes(token)) miss([...missed, token]);
+      const key = cardKey(current.word.id, current.mode);
+      if (!ok && !missed.includes(key)) miss([...missed, key]);
       update({
         attempts: progress.attempts + 1,
         correct: progress.correct + Number(ok),
       });
       const latest = warning ? cards : loadCards();
-      const schedule: Schedule = latest[token] ? { 0: latest[token] } : {};
+      const schedule: Schedule = latest[key] ? { 0: latest[key] } : {};
       const card = { ...recordAnswer(schedule, 0, ok)[0], mode: current.mode };
-      const next = { ...latest, [token]: card };
+      const next = { ...latest, [key]: card };
       setCards(next);
       try {
         localStorage.setItem(storageKey, JSON.stringify(next));
@@ -487,10 +559,12 @@ export function TextPractice({ source }: { source?: string }) {
     : notebook
       ? all.filter((w) => saved.has(w.id))
       : all;
-  const due = new Set(dueTokens(cards));
-  const pending = all
-    .filter((w) => due.has(w.id))
-    .sort((a, b) => cards[a.id].due.localeCompare(cards[b.id].due));
+  const byId = new Map(all.map((word) => [word.id, word]));
+  const pending = dueCards(cards).flatMap((key) => {
+    const word = byId.get(key.split(":")[0]);
+    const mode = cards[key].mode;
+    return word && eligible(word, mode) ? [{ word, mode }] : [];
+  });
   const nextDate = Object.values(cards)
     .map((c) => c.due)
     .sort()[0];
@@ -522,7 +596,7 @@ export function TextPractice({ source }: { source?: string }) {
           <>
             <h2>
               {pending.length
-                ? "Bugün " + pending.length + " kelime"
+                ? "Bugün " + pending.length + " alıştırma"
                 : "Bugün bekleyen kelime yok"}
             </h2>
             {pending.length ? (
@@ -530,14 +604,9 @@ export function TextPractice({ source }: { source?: string }) {
                 className="primary"
                 onClick={() =>
                   begin(
-                    pending.slice(0, 5).map((w) => {
-                      const mode = cards[w.id].mode;
-                      return makeQuestion(
-                        w,
-                        eligible(w, mode) ? mode : "gloss",
-                        all,
-                      );
-                    }),
+                    pending
+                      .slice(0, 5)
+                      .map(({ word, mode }) => makeQuestion(word, mode, all)),
                   )
                 }
               >
@@ -579,7 +648,7 @@ export function TextPractice({ source }: { source?: string }) {
                     onClick={() => {
                       const unique = new Map<string, Word>();
                       for (const word of shuffle(candidates))
-                        unique.set(word.arabic.normalize(), word);
+                        unique.set(spelling(word.arabic), word);
                       begin(
                         Array.from(unique.values())
                           .slice(0, 5)

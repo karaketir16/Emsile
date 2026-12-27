@@ -1039,13 +1039,18 @@
         "fields": {
           "conjugation": "Fiil-i muzâri, meçhûl",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ق و ل",
           "baseForm": "قَالَ يَقُولُ",
           "pattern": "يُفْعَلُ",
           "irab": "Dammeli muzâri fiil",
           "syntax": "Atıf + fiil"
-        }
+        },
+        "details": [
+          {
+            "label": "Nâib-i fâil",
+            "value": "الْأَقْسَامُ"
+          }
+        ]
       }
     },
     {

@@ -1,9 +1,8 @@
 {
   "id": "passage_38",
   "order": 38,
-  "orijinal_metin": "الباب الثالث: فَعْوَلَ يُفَعْوِلُ فَعْوَلَةً وَفِعْوَالًا موزونه: جَهْوَرَ يُجَهْوِرُ جَهْوَرَةً وَجِهْوَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الواو بين العين واللام وبnaؤه أيضاً للتعدية نحو: جَهْوَرَ زيد القرآن",
   "orijinal_metin": "الباب الثالث: فَعْوَلَ يُفَعْوِلُ فَعْوَلَةً وَفِعْوَالًا موزونه: جَهْوَرَ يُجَهْوِرُ جَهْوَرَةً وَجِهْوَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الواو بين العين واللام وبناؤه أيضاً للتعدية نحو: جَهْوَرَ زيد القرآن",
-  "translation": "Mülhak rubâînin üçüncü babı فَعْوَلَ يُفَعْوِلُ فَعْوَلَةً وَفِعْوَالًا’dır. Mevzunu جَهْوَرَ يُجَهْوِرُ جَهْوَرَةً وَجِهْوَارًا’dır. Alâmeti, mâzisinin ayn ile lâm arasında vâv ziyadesiyle dört harf üzere olmasıdır. Binası da müteaddilik içindir.",
+  "translation": "Mülhak rubâînin üçüncü babı فَعْوَلَ يُفَعْوِلُ فَعْوَلَةً وَفِعْوَالًا’dır. Mevzunu جَهْوَرَ يُجَهْوِرُ جَهْوَرَةً وَجِهْوَارًا’dır. Alâmeti, mâzisinin ayn ile lâm arasında vâv ziyadesiyle dört harf üzere olmasıdır. Binası da müteaddilik içindir. “Zeyd Kur’an’ı sesli okudu” buna örnektir.",
   "tokens": [
     {
       "id": "p38_t1",
@@ -102,7 +101,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -205,14 +204,20 @@
       "id": "p38_t13",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "meaning": "Fiili masdarlaştırır.",
           "role": "Nasb ve masdariyye harfi"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -229,7 +234,13 @@
           "irab": "Fetha ile mansub (أَنْ ile)",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {

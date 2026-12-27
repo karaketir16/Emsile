@@ -83,7 +83,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -141,7 +141,7 @@
           "root": "س ل ق ي",
           "pattern": "تَفَعْلِي",
           "wordForm": "Müfred, nekre ve mansub",
-          "role": "Temyiz veya mef'ûl",
+          "role": "Mef‘ûl-i mutlak (kendi fiilinin masdarı)",
           "irab": "Fetha ile mansub"
         }
       }
@@ -166,13 +166,19 @@
       "id": "p52_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -189,7 +195,13 @@
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil",
           "nasb": "أَنْ sebebiyle mansub"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -365,7 +377,13 @@
       "analysis": {
         "kind": "Bağlaç + masdar + zamir",
         "fields": {
-          "meaning": "Babın mana işlevi"
+          "root": "ب ن ي",
+          "derivedFrom": "بَنَى يَبْنِي",
+          "pattern": "فِعَال",
+          "meaning": "Babın hangi işlev için kullanıldığı",
+          "pronoun": "هُ: beşinci baba döner.",
+          "irab": "Zamme ile merfû",
+          "role": "Mübtedâ"
         }
       }
     },
@@ -377,12 +395,12 @@
       "analysis": {
         "kind": "Harf-i cer + ism-i fâil",
         "fields": {
-          "root": "ب ن ي",
-          "derivedFrom": "بَنَى يَبْنِي",
-          "pattern": "فِعَال",
-          "meaning": "Babın hangi işlev için kullanıldığı",
-          "pronoun": "هُ: beşinci baba döner.",
-          "irab": "Zamme ile merfû"
+          "root": "ل ز م",
+          "derivedFrom": "لَزِمَ يَلْزَمُ",
+          "pattern": "فَاعِل",
+          "wordForm": "Müfred, marife",
+          "role": "لِ harf-i cerriyle mecrûr, haber",
+          "irab": "Kesra ile mecrûr"
         }
       }
     },
@@ -395,12 +413,10 @@
       "analysis": {
         "kind": "İsim",
         "fields": {
-          "root": "ل ز م",
-          "derivedFrom": "لَزِمَ يَلْزَمُ",
-          "pattern": "فَاعِل",
-          "wordForm": "Müfred, marife",
-          "role": "لِ harf-i cerriyle mecrûr, haber",
-          "irab": "Kesra ile mecrûr"
+          "root": "ن ح و",
+          "wordForm": "Müfred, muzaf",
+          "role": "Haber (mübtedası hazfedilmiş)",
+          "irab": "Zamme ile merfû"
         }
       }
     },
@@ -415,9 +431,14 @@
           "pattern": "تَفَعْلَى",
           "transitivity": "Lazım",
           "conjugation": "Fiil-i mâzi, malûm",
-          "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ"
-        }
+          "person": "3. şahıs, müzekker, tekil"
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {
@@ -758,7 +779,7 @@
         "fields": {
           "referent": "İlhâk",
           "wordForm": "Şahıs zamiri, 3. şahıs, müzekker, tekil",
-          "role": "Fâil veya mübtedâ haberi",
+          "role": "İkinci mübtedâ. Haberi بِتَكْرَارِ الْبَاءِ ifadesidir.",
           "irab": "Mahallen merfû"
         }
       }

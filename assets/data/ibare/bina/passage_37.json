@@ -2,7 +2,7 @@
   "id": "passage_37",
   "order": 37,
   "orijinal_metin": "الباب الثاني: فَيْعَلَ يُفَيْعِلُ فَيْعَلَةً وَفِيعَالًا، موزونه بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وَبِيطَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء بين الفاء والعين وبناؤه للتعدية فقط نحو: بَيْطَرَ زيد القلم: أي شَقَّهُ",
-  "translation": "Mülhak rubâînin ikinci babı فَيْعَلَ يُفَيْعِلُ فَيْعَلَةً وَفِيعَالًا’dır. Mevzunu بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وَبِيطَارًا’dır. Alâmeti, mâzisinin fâ ile ayn arasında yâ ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir.",
+  "translation": "Mülhak rubâînin ikinci babı فَيْعَلَ يُفَيْعِلُ فَيْعَلَةً وَفِيعَالًا’dır. Mevzunu بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وَبِيطَارًا’dır. Alâmeti, mâzisinin fâ ile ayn arasında yâ ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir. “Zeyd kalemi yardı” buna örnektir.",
   "tokens": [
     {
       "id": "p37_t1",
@@ -101,7 +101,7 @@
       "id": "p37_t7",
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -204,14 +204,20 @@
       "id": "p37_t13",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "meaning": "Fiili masdarlaştırır.",
           "role": "Nasb ve masdariyye harfi"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -228,7 +234,13 @@
           "irab": "Fetha ile mansub (أَنْ ile)",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -397,7 +409,6 @@
         "kind": "Harf-i cer + masdar",
         "fields": {
           "root": "ع د و",
-          "derivedFrom": "عَدَّى يُعَدِّi",
           "derivedFrom": "عَدَّى يُعَدِّي",
           "bab": "Sülâsî mezîd, tef‘îl babı",
           "pattern": "تَفْعِلَة",
@@ -475,7 +486,6 @@
     {
       "id": "p37_t30",
       "arabic": "الْقَلَمَ",
-      "printedArabic": "القlem",
       "printedArabic": "القلم",
       "punctuation": ":",
       "gloss": "Kalemi",

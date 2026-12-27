@@ -301,10 +301,10 @@ const lessons = [
     meaning: "Tüylerin ürpermesi",
     past: "اِقْشَعَرَّ",
     present: "يَقْشَعِرُّ",
-    patternPast: "اِفْعَلَّلَ",
+    patternPast: "اِفْعَلَلَّ",
     patternPresent: "يَفْعَلِلُّ",
     masdars: ["اِقْشِعْرَارًا"],
-    patternMasdars: ["اِفْعِلَّالًا"],
+    patternMasdars: ["اِفْعِلْلَالًا"],
     group: "Rubâî mezîd",
     description:
       "Başa hemze gelir, son kök harfi tekrarlanır. Binâ, derideki tüylerin belirgin biçimde dikilmesini geçişsiz fiilde mübalağaya örnek verir.",

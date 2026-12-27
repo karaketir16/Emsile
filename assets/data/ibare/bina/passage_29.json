@@ -1,9 +1,8 @@
 {
   "id": "passage_29",
   "order": 29,
-  "orijinal_metin": "البab الأول: اِسْتَفْعَلَ يَسْتَفْعِلُ اِسْتِفْعَالًا موزونه: اِسْتَخْرَجَ يَسْتَخْرِجُ اِسْتِخْرَاجًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة والسين والتاء في أوله وبناؤه للتعدية غالباً وقد يكون لازماً مثال المتعدi نحو: اِسْتَخْرَجَ زيد المال ومثال اللازم نحو: اِسْتَحْجَرَ الطين وقيل لطلب الفعل نحو: اِسْتَغْفَرَ الله: أي اُطْلُبْ المغفرة من الله تعالى",
   "orijinal_metin": "الباب الأول: اِسْتَفْعَلَ يَسْتَفْعِلُ اِسْتِفْعَالًا موزونه: اِسْتَخْرَجَ يَسْتَخْرِجُ اِسْتِخْرَاجًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة والسين والتاء في أوله وبناؤه للتعدية غالباً وقد يكون لازماً مثال المتعدي نحو: اِسْتَخْرَجَ زيد المال ومثال اللازم نحو: اِسْتَحْجَرَ الطين وقيل لطلب الفعل نحو: اِسْتَغْفَرَ الله: أي اُطْلُبْ المغفرة من الله تعالى",
-  "translation": "Sülâsî mezîd üç harfli birinci babın vezni اِسْتَفْعَلَ يَسْتَفْعِلُ اِسْتِفْعَالًا, mevzunu اِسْتَخْرَجَ يَسْتَخْرِجُ اِسْتِخْرَاجًا’dır. Alâmeti, mâzisinin başında hemze, sîn ve tâ ziyadesiyle altı harf üzere olmasıdır. Binası çoğunlukla müteaddi, bazen lâzım fiiller içindir; ayrıca طلب الفعل, yani işi istemek manasına da gelebilir. Müteaddi örneği: Zeyd malı çıkardı. Lâzım örneği: Çamur taşlaştı. Fiili isteme anlamına örnek: Allah’tan mağfiret istedi; yani Yüce Allah’tan bağışlanma talep etti.",
+  "translation": "Sülâsî mezîd üç harfli birinci babın vezni اِسْتَفْعَلَ يَسْتَفْعِلُ اِسْتِفْعَالًا, mevzunu اِسْتَخْرَجَ يَسْتَخْرِجُ اِسْتِخْرَاجًا’dır. Alâmeti, mâzisinin başında hemze, sîn ve tâ ziyadesiyle altı harf üzere olmasıdır. Binası çoğunlukla müteaddi, bazen lâzım fiiller içindir; ayrıca طلب الفعل, yani işi istemek manasına da gelebilir. Müteaddi örneği: Zeyd malı çıkardı. Lâzım örneği: Çamur taşlaştı. Fiili isteme anlamına örnek: Allah’tan mağfiret istedi; açıklaması “Yüce Allah’tan bağışlanma iste” şeklindedir.",
   "tokens": [
     {
       "id": "p29_t1",
@@ -84,7 +83,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -168,13 +167,19 @@
       "id": "p29_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -189,7 +194,13 @@
           "nasb": "أَنْ sebebiyle mansub",
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -382,7 +393,6 @@
     {
       "id": "p29_t26",
       "arabic": "وَقَدْ",
-      "printedArabic": "وقad",
       "printedArabic": "وقد",
       "gloss": "Ve bazen",
       "analysis": {

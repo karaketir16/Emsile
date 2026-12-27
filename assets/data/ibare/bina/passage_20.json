@@ -111,7 +111,7 @@
       "id": "p20_t8",
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -225,13 +225,19 @@
       "id": "p20_t15",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi, olması",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -247,7 +253,13 @@
           "nasb": "أَنْ sebebiyle mansub",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {

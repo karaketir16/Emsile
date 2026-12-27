@@ -23,6 +23,9 @@ test("Odak modunda sayfa değiştirme ve çıkış", async ({ page }, info) => {
   }
   await expect(page).toHaveURL(/#ibare\/4$/);
   await expect(
+    page.locator("article strong").filter({ hasText: /4\. pasaj$/ }),
+  ).toBeVisible();
+  await expect(
     page.getByRole("button", { name: "Çık", exact: true }),
   ).toBeVisible();
   await page.keyboard.press("Escape");
@@ -32,6 +35,7 @@ test("Odak modunda sayfa değiştirme ve çıkış", async ({ page }, info) => {
   await page.keyboard.press("PageUp");
   await expect(page).toHaveURL(/#ibare\/3$/);
   await expect(select).toHaveValue("3");
+  await expect(passage).toBeVisible();
   await page.getByRole("button", { name: "Okudum", exact: true }).click();
   await expect(
     page.getByRole("progressbar", { name: "Okunan pasajlar" }),

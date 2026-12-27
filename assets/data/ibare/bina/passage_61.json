@@ -74,12 +74,17 @@
         "fields": {
           "conjugation": "Fiil-i muzâri, nâkıs",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ",
           "irab": "Dammeli muzâri fiil"
-        }
+        },
+        "details": [
+          {
+            "label": "Nâkıs fiilin ismi",
+            "value": "أَحَدُ"
+          }
+        ]
       }
     },
     {
@@ -249,11 +254,16 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, nâkıs",
           "person": "3. şahıs, müennes, tekil",
-          "hiddenPronoun": "هِيَ",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "فَعَلَتْ"
-        }
+        },
+        "details": [
+          {
+            "label": "Nâkıs fiilin ismi",
+            "value": "الْهَمْزَةُ"
+          }
+        ]
       }
     },
     {
@@ -428,11 +438,16 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, nâkıs",
           "person": "3. şahıs, müennes, tekil",
-          "hiddenPronoun": "هِيَ",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "فَعَلَتْ"
-        }
+        },
+        "details": [
+          {
+            "label": "Nâkıs fiilin ismi",
+            "value": "الْهَمْزَةُ"
+          }
+        ]
       }
     },
     {
@@ -607,11 +622,16 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, nâkıs",
           "person": "3. şahıs, müennes, tekil",
-          "hiddenPronoun": "هِيَ",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "فَعَلَتْ"
-        }
+        },
+        "details": [
+          {
+            "label": "Nâkıs fiilin ismi",
+            "value": "الْهَمْزَةُ"
+          }
+        ]
       }
     },
     {
@@ -816,7 +836,7 @@
     },
     {
       "id": "p61_t50",
-      "arabic": "السَّبْعَةُ",
+      "arabic": "السَّبْعَةِ",
       "printedArabic": "السبعة",
       "gloss": "Yedi",
       "analysis": {
@@ -840,14 +860,19 @@
           "structure": "يَجْمَعُ fiili ile هَا zamirinin birleşimidir.",
           "conjugation": "Fiil-i muzâri, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ج م ع",
           "baseForm": "جَمَعَ يَجْمَعُ",
-          "pattern": "يَفْعُلُ",
+          "pattern": "يَفْعَلُ",
           "pronoun": "هَا: 3. şahıs, müennes, tekil",
           "referent": "Yedi kısım",
           "irab": "Dammeli muzâri fiil"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "هَذَا"
+          }
+        ]
       }
     },
     {

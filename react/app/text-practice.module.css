@@ -31,6 +31,13 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
+.choices:has(> button:nth-child(3):last-child) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.choices:has(> button:nth-child(3):last-child) button {
+  padding-inline: 4px;
+}
 .modes button,
 .letters button,
 .pad button {

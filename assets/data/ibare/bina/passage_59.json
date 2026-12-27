@@ -75,12 +75,17 @@
         "fields": {
           "conjugation": "Fiil-i muzâri, nâkıs",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ",
           "irab": "Dammeli muzâri fiil"
-        }
+        },
+        "details": [
+          {
+            "label": "Nâkıs fiilin ismi",
+            "value": "عَيْنُهُ"
+          }
+        ]
       }
     },
     {
@@ -239,10 +244,15 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, meçhûl",
           "person": "3. şahıs, müennes, tekil",
-          "hiddenPronoun": "هِيَ",
           "root": "ح ذ ف",
           "pattern": "فُعِلَتْ"
-        }
+        },
+        "details": [
+          {
+            "label": "Nâib-i fâil",
+            "value": "حَرَكَةُ"
+          }
+        ]
       }
     },
     {

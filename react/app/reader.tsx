@@ -427,7 +427,14 @@ function Text({
               <strong>{n.label}</strong> {n.text}
             </p>
           ))}
-          {content.editorialCorrection && <p>{content.editorialCorrection}</p>}
+          {content.editorialCorrection && (
+            <p className="coverageHint">
+              <strong>Tashihli okuma</strong>{" "}
+              <bdi lang="ar" dir="rtl">
+                {content.editorialCorrection}
+              </bdi>
+            </p>
+          )}
           <PassageNote number={index + 1} book={notebook} />
           {notebook.error && <p role="alert">{notebook.error}</p>}
         </article>

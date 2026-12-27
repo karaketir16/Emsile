@@ -2,7 +2,7 @@
   "id": "passage_21",
   "order": 21,
   "orijinal_metin": "وبناؤه للمشاركة بين الإثنين غالباً وقد يكون للواحد مثال المشاركة بين الإثنين نحو: قَاتَلَ زيد عمراً ومثال الواحد نحو: قَاتَلَهُمْ الله",
-  "translation": "Bu bab çoğunlukla iki kişi arasında ortaklık içindir, bazen tek kişi için de gelir. Ortaklık misali “Zeyd Amr ile savaştı”; tek kişi misali “Allah onları öldürdü/savaşta kahretti” cümlesidir.",
+  "translation": "Bu bab çoğunlukla iki kişi arasında ortaklık bildirir. “Zeyd Amr ile savaştı” buna örnektir. Bazen iş tek taraflıdır. “Allah onları kahretsin” sözü buna örnektir.",
   "tokens": [
     {
       "id": "p21_t1",
@@ -236,13 +236,18 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ق ت ل",
           "bab": "Sülâsî mezîd, müfâ‘ale babı",
           "pattern": "فَاعَلَ",
           "meaning": "Savaşmak",
           "transitivity": "Müteaddi"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {
@@ -323,8 +328,8 @@
     },
     {
       "id": "p21_t20",
-      "arabic": "قَاتَلَهُمْ",
-      "gloss": "Allah onları kahretsin / helâk etsin",
+      "arabic": "قَاتَلَهُمُ",
+      "gloss": "Onları kahretsin",
       "analysis": {
         "kind": "Fiil + zamir",
         "fields": {
@@ -333,12 +338,18 @@
           "root": "ق ت ل",
           "bab": "Sülâsî mezîd, müfâ‘ale babı",
           "pattern": "فَاعَلَ",
-          "pronoun": "هُمْ",
-          "referent": "Kafirler/düşmanlar",
-          "meaning": "Allah onları kahretsin/helak etsin (tek taraflı dua/beddua manasında)",
+          "pronoun": "هُمْ bitişik zamirdir. Mef‘ûl olarak mahallen mansubdur.",
+          "meaning": "Mâzi fiil burada beddua bildirir.",
           "transitivity": "Müteaddi"
-        }
-      }
+        },
+        "details": [
+          {
+            "label": "Bağlayarak okuma",
+            "value": "هُمْ zamirinin sonundaki mîm, ardından gelen اللَّهُ ile birlikte okunurken damme alır."
+          }
+        ]
+      },
+      "printedArabic": "قَاتَلَهُمْ"
     },
     {
       "id": "p21_t21",

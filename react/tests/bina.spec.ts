@@ -42,10 +42,21 @@ test("35 bab, masdar alıştırması, kaynak ve ders kaydı", async ({ page }) =
   await page.getByRole("button", { name: "Masdarı göster" }).click();
   for (const masdar of item.masdars)
     await expect(page.locator("section").first()).toContainText(masdar);
-  await page
-    .getByRole("button", { name: item.masdars[0], exact: true })
-    .click();
-  await expect(page.getByRole("status")).toContainText("Doğru!");
+  await page.getByRole("button", { name: "Masdarı gizle" }).click();
+  const task = page.getByRole("region", { name: "Masdar alıştırması" });
+  for (const [i, word] of item.masdars.entries()) {
+    if (i) await task.getByText("Sonraki masdar").click();
+    await expect(task.getByRole("heading")).toContainText(word);
+    await expect(task.getByRole("button")).toHaveCount(3);
+    const answer = task.getByRole("button", {
+      name: item.patternMasdars[i],
+      exact: true,
+    });
+    await answer.click();
+    await expect(answer).toBeDisabled();
+    await expect(task.getByRole("status")).toContainText("Doğru!");
+    await expect(task).toContainText("Yardımlı deneme");
+  }
   await expect(page.getByText("Binâ’da kuralı oku")).toHaveAttribute(
     "href",
     "#ibare/20",
@@ -60,4 +71,29 @@ test("35 bab, masdar alıştırması, kaynak ve ders kaydı", async ({ page }) =
     "value",
     "1",
   );
+});
+
+test("7. babda fâil ve mef‘ûl, 33 ve 35. bablarda muzâri sonu", async ({
+  page,
+}) => {
+  await page.goto("./#bablar/bab7");
+  const roles = page.getByRole("region", { name: "Cümlede görevler" });
+  await roles.getByText("عَمْرًا").click();
+  await expect(roles.getByRole("status")).toContainText("mansup");
+  await roles.getByText("زَيْدٌ").click();
+  await expect(roles.getByRole("heading")).toHaveText("Mef‘ûlü seç");
+  await roles.getByText("عَمْرًا").click();
+  await expect(roles.getByRole("status")).toContainText(
+    "Zeyd, Amr’a ikram etti.",
+  );
+  for (const number of [33, 35]) {
+    await page.goto("./#bablar/bab" + number);
+    const compare = page.getByRole("region", {
+      name: "33 ve 35. babı karşılaştır",
+    });
+    await compare.getByText("يَتَسَلْقَى").click();
+    await expect(compare.getByRole("status")).toContainText("Tekrar dene");
+    await compare.getByText("يَسْلَنْقِي").click();
+    await expect(compare.getByRole("status")).toContainText("Doğru!");
+  }
 });

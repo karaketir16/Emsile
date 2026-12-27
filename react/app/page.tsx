@@ -37,7 +37,8 @@ import { Study, useStudy, useSession } from "./progress";
 import { Library } from "./library";
 import { Lessons, Tables } from "./sarf";
 import { Reader } from "./reader";
-import { Practice, finished } from "./practice";
+import { Practice, finished, refreshQuestions } from "./practice";
+import { ContentStatus } from "./content-status";
 import { Preferences } from "./preferences";
 import { Notebook } from "./notebook";
 import { TextPractice, dueWordCount } from "./text-practice";
@@ -86,6 +87,8 @@ function subtitle(route: string) {
   }
   if (page === "ibare")
     return passages[Number(id) - 1]?.section + " · " + id + ". pasaj";
+  if (page === "dersler" && id === "baslangic")
+    return "Yardım etti mi, yardım ediyor mu? Kökü bul, zamanı ayırt et.";
   if (page === "dersler")
     return id === "muhtelife"
       ? "Aynı kökten türeyen 24 sîgayı ve anlamlarını keşfet."
@@ -110,7 +113,7 @@ function subtitle(route: string) {
 }
 function Home() {
   const { progress: p } = useStudy();
-  const last = p.last || "dersler/muhtelife";
+  const last = p.last || "dersler/baslangic";
   const result = last.startsWith("pratik/") && p.round && finished(p.round);
   const [page, id] = last.split("/");
   const activeRound = page === "pratik" ? p.round : undefined;
@@ -178,6 +181,11 @@ function Home() {
             {result ? "Sonucu gör" : p.last ? "Devam et" : "Derse başla"}
             <ArrowRight size={18} />
           </a>
+          {!p.last && (
+            <a className="nextStudy" href="#dersler/muhtelife">
+              24 sîgayı gör
+            </a>
+          )}
           {next && (
             <a className="nextStudy" href={"#" + next}>
               {nextLesson ? "Sonraki ders" : "Sonraki pasaj"}
@@ -222,7 +230,7 @@ function Home() {
         <a className="reviewLink" href="#metin/tekrar">
           <NotebookPen size={20} />
           <strong>Kelime tekrarı</strong>
-          <span>{wordsDue} kelime</span>
+          <span>{wordsDue} alıştırma</span>
           <ArrowRight className="ml-auto" size={17} />
         </a>
       )}
@@ -317,7 +325,7 @@ function Home() {
   );
 }
 export default function Page() {
-  const session = useSession();
+  const session = useSession(refreshQuestions);
   const { route } = session;
   const [page, id, sub, cell, verb] = route.split("/");
   const section =
@@ -402,6 +410,7 @@ export default function Page() {
         ) : (
           <Home />
         )}
+        <ContentStatus route={route} />
       </main>
     </Study.Provider>
   );

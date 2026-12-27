@@ -694,6 +694,63 @@ input[type="search"] {
 .broken small {
   font-size: 13px;
 }
+.gridTable a[data-shared],
+.broken a[data-shared] {
+  background: var(--sand);
+  box-shadow: inset 0 -3px var(--bronze);
+}
+.coverageHint,
+.tableGuide,
+.contentStatus {
+  margin: 18px 0;
+  line-height: 1.65;
+}
+.coverageHint,
+.tableGuide {
+  padding: 16px 20px;
+  background: var(--tint);
+  border-radius: 16px;
+}
+.reading .coverageHint bdi {
+  display: block;
+  margin-top: 8px;
+}
+.tableGuide p,
+.contentStatus p {
+  margin-top: 8px;
+}
+.guideRows {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+.guideRows div {
+  background: var(--surface);
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+}
+.guideRows bdi {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--green);
+}
+.contentStatus {
+  border-top: 1px solid var(--edge);
+  color: var(--muted);
+  font-size: 14px;
+}
+.contentStatus summary {
+  cursor: pointer;
+  padding: 14px 0;
+  color: var(--green);
+  font-weight: 600;
+}
+.contentStatus a {
+  color: var(--green);
+  text-decoration: underline;
+}
 .gridTable a[aria-current],
 .broken a[aria-current],
 .gridTable button:disabled,

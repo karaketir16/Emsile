@@ -1,4 +1,10 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { Maximize2, Minimize2, Square, Volume2 } from "lucide-react";
 import { passages } from "./data";
 import { useStudy } from "./progress";
@@ -19,7 +25,7 @@ function focusPreference() {
 
 function usePassageNavigation(index: number, exitFocus: () => void) {
   const toolbar = useRef<HTMLDivElement>(null);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const passage = toolbar.current
       ?.closest("article")
       ?.querySelector(".passage");
@@ -189,7 +195,7 @@ export function ReadingControls({
   const [focused, setFocused] = useState(focusPreference);
   const exitFocus = useCallback(() => setFocused(false), []);
   const toolbar = usePassageNavigation(index, exitFocus);
-  useEffect(() => {
+  useLayoutEffect(() => {
     try {
       sessionStorage.setItem(focusKey, focused ? "on" : "off");
     } catch {

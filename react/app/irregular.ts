@@ -1,4 +1,5 @@
 import data from "../forms.json";
+import { subjectFor } from "./verbs";
 
 type Slot = (typeof data.forms)[number];
 type Example = {
@@ -189,16 +190,11 @@ export const irregularForms: (Slot & { verb: string })[] = examples.flatMap(
   (verb) =>
     slots.map((paradigm) => {
       const { slot } = paradigm;
-      const subject = slot.label
-        .replace("O ikisi", "İkisi")
-        .replace("Siz ikiniz", "İkiniz")
-        .replace("(er.)", "(erkek)")
-        .replace("(kad.)", "(kadın)");
       return {
         ...slot,
         verb: verb.id,
         arabic: arabic(verb, paradigm),
-        meaning: subject + " " + turkish(verb, slot) + ".",
+        meaning: subjectFor(slot) + " " + turkish(verb, slot) + ".",
       };
     }),
 );

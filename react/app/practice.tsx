@@ -19,6 +19,7 @@ import {
   group,
   forms,
   labelVoice,
+  grammarLabel,
   pronouns,
   type Form,
 } from "./data";
@@ -58,6 +59,7 @@ const all = [
 ];
 
 export type Round = {
+  questionVersion?: number;
   verb?: string;
   returnTo: string;
   category: string;
@@ -88,28 +90,125 @@ export function finished(round: Round) {
     ? round.cursor === round.questions.length
     : Object.keys(round.placed).length === round.order.length;
 }
-function question(form: Form, items: Form[]) {
-  const arabic = Math.random() < 0.5;
+function question(form: Form, items: Form[], arabic = Math.random() < 0.5) {
   const from = arabic ? "arabic" : "meaning";
   const to = arabic ? "meaning" : "arabic";
-  const valid = new Set(
-    items.filter((f) => f[from] === form[from]).map((f) => f[to]),
-  );
-  const wrong = Array.from(
-    new Set(items.map((f) => f[to]).filter((s) => !valid.has(s))),
-  );
+  const equivalent = items.filter((f) => f[from] === form[from]);
+  const valid = new Set(equivalent.map((f) => f[to]));
+  // The same Turkish gloss may stand for both grammatical genders.
+  const qualifiers = [];
+  if (!arabic) {
+    const different = equivalent.filter((f) => f.arabic !== form.arabic);
+    if (
+      form.gender !== "common" &&
+      different.some((f) => f.gender !== form.gender)
+    )
+      qualifiers.push(form.gender === "masculine" ? "müzekker" : "müennes");
+    if (different.some((f) => f.broken !== form.broken))
+      qualifiers.push(form.broken ? "kırık çoğul" : "düzenli çoğul");
+  }
+  const prompt = qualifiers.length
+    ? form.meaning + " (" + qualifiers.join(", ") + ")"
+    : form[from];
+  const alternatives = shuffle(items.filter((f) => !valid.has(f[to])));
+  // Prefer a single grammatical difference, without duplicating valid answers.
+  const similarity = (f: Form) =>
+    Number(f.person === form.person) +
+    Number(f.gender === form.gender) +
+    Number(f.number === form.number);
+  alternatives.sort((a, b) => similarity(b) - similarity(a));
+  const wrong = Array.from(new Set(alternatives.map((f) => f[to])));
   return {
     formId: form.id,
-    prompt: form[from],
+    prompt,
     answer: form[to],
     arabic,
-    options: shuffle([form[to], ...shuffle(wrong).slice(0, 4)]),
+    options: shuffle([form[to], ...wrong.slice(0, 4)]),
   };
 }
 
-function formDetails(form: Form) {
-  const category = categoryById(form.category);
-  const verb = verbById(form.verb);
+// Retain the form, direction and place in a saved quiz when its glosses change.
+const questionVersion = 2;
+export function refreshQuestions(round: Round): Round {
+  if (!isQuiz(round.mode) || round.questionVersion === questionVersion)
+    return round;
+  const questions = round.questions.map((previous, i) => {
+    const form = forms[previous.formId ?? round.order[i]];
+    const items = group(form.category, form.voice, form.verb).items;
+    const pool =
+      round.mode === "secim"
+        ? items.filter((item) => round.order.includes(item.id))
+        : items;
+    const refreshed = question(
+      form,
+      pool.length >= 2 ? pool : items,
+      previous.arabic,
+    );
+    return refreshed.options.length >= 2
+      ? refreshed
+      : question(form, items, !previous.arabic);
+  });
+  const wrongAnswer = questions[round.cursor]?.options.includes(
+    round.wrongAnswer ?? "",
+  )
+    ? round.wrongAnswer
+    : undefined;
+  return { ...round, questions, questionVersion, wrongAnswer };
+}
+
+function Correction({
+  form,
+  wrong,
+  arabic,
+}: {
+  form: Form;
+  wrong: string;
+  arabic: boolean;
+}) {
+  const alternatives = group(form.category, form.voice, form.verb).items.filter(
+    (f) => f[arabic ? "meaning" : "arabic"] === wrong,
+  );
+  const chosen =
+    alternatives.find((f) => f.gender === form.gender) ?? alternatives[0];
+  if (!chosen) return null;
+  const expected = features(form);
+  const difference = features(chosen).findIndex(
+    (value, i) => value && expected[i] && value !== expected[i],
+  );
+  return (
+    <section
+      className="w-full rounded-xl border border-[var(--edge)] p-3 text-sm"
+      aria-label="Cevap karşılaştırması"
+    >
+      <h3>İki çekimi karşılaştır</h3>
+      {difference >= 0 && (
+        <p>
+          İlk örnek {features(chosen)[difference]?.toLocaleLowerCase("tr")},
+          aranan çekim {expected[difference]?.toLocaleLowerCase("tr")}.
+        </p>
+      )}
+      {[chosen, form].map((item, i) => (
+        <div key={item.id} className="mt-3">
+          <strong>
+            {i === 0
+              ? alternatives.length > 1
+                ? "Seçimine bir örnek"
+                : "Senin seçimin"
+              : "Sorudaki çekim"}
+          </strong>
+          <div lang="ar" dir="rtl">
+            {item.arabic}
+          </div>
+          <p>
+            {item.meaning} · {grammarLabel(item.label)}
+          </p>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+function features(form: Form) {
   const person = { first: "1. şahıs", second: "2. şahıs", third: "3. şahıs" }[
     form.person
   ];
@@ -117,13 +216,20 @@ function formDetails(form: Form) {
   const number = { singular: "Tekil", dual: "İkil", plural: "Çoğul" }[
     form.number
   ];
+  return [person, form.broken ? "Kırık çoğul" : number, gender];
+}
+
+function formDetails(form: Form) {
+  const category = categoryById(form.category);
+  const verb = verbById(form.verb);
+  const [person, number, gender] = features(form);
   return [
     `${verb.bab}. bab`,
     category.title,
     !category.noun && labelVoice(form.voice),
     person,
     gender,
-    form.broken ? "Kırık çoğul" : number,
+    number,
   ]
     .filter(Boolean)
     .join(" · ");
@@ -312,6 +418,7 @@ export function Practice({
           .filter((q) => q.options.length > 1)
       : [];
     const round = {
+      questionVersion,
       returnTo: progress.last.startsWith("pratik/")
         ? (previous?.returnTo ?? "")
         : progress.last,
@@ -513,7 +620,11 @@ export function Practice({
     let ids = progress.review;
     if (ok && review) ids = ids.filter((id) => id !== form.id);
     if (!ok && !ids.includes(form.id)) ids = [...ids, form.id];
-    score(ok, { answered: ok, wrongAnswer: ok ? undefined : option }, ids);
+    score(
+      ok,
+      { answered: ok, wrongAnswer: ok ? round?.wrongAnswer : option },
+      ids,
+    );
   }
   const five = order.slice(cursor, cursor + 5);
   function pair(right: number) {
@@ -564,10 +675,10 @@ export function Practice({
       <progress value={count} max={total} />
       <div className="feedback" role="status">
         {feedback ||
-          (round.wrongAnswer
-            ? "Tekrar dene."
-            : answered
-              ? "Doğru!"
+          (answered
+            ? "Doğru!"
+            : round.wrongAnswer
+              ? "Tekrar dene."
               : matching
                 ? "Önce sîgayı, sonra karşılığını seç."
                 : "")}
@@ -582,7 +693,7 @@ export function Practice({
           <h2 lang={q.arabic ? "ar" : "tr"} dir="auto">
             {q.prompt}
           </h2>
-          {round.wrongAnswer && (
+          {!answered && round.wrongAnswer && (
             <p className="text-sm text-amber-900" aria-live="polite">
               <strong>İpucu</strong> · {hint(form)}{" "}
               {!review && "Yanlışlarım listene eklendi."}
@@ -608,6 +719,13 @@ export function Practice({
           ))}
           {answered && (
             <>
+              {round.wrongAnswer && (
+                <Correction
+                  form={form}
+                  wrong={round.wrongAnswer}
+                  arabic={q.arabic}
+                />
+              )}
               <p className="rounded-xl bg-emerald-50 p-3 text-sm text-emerald-950">
                 {formDetails(form)}
                 {progress.schedule[form.id] && (
@@ -626,7 +744,12 @@ export function Practice({
                 className="primary mt-4"
                 onClick={() => {
                   update({
-                    round: { ...round, cursor: cursor + 1, answered: false },
+                    round: {
+                      ...round,
+                      cursor: cursor + 1,
+                      answered: false,
+                      wrongAnswer: undefined,
+                    },
                   });
                   say("");
                 }}
@@ -700,7 +823,7 @@ export function Practice({
             noun={categoryById(all[order[0]].category).noun}
             render={(f) => (
               <button
-                aria-label={f.label}
+                aria-label={grammarLabel(f.label)}
                 disabled={f.id in placed}
                 onClick={() => place(f)}
                 onDragOver={(e) => e.preventDefault()}
@@ -714,7 +837,7 @@ export function Practice({
                     {all[placed[f.id]].arabic} ✓
                   </span>
                 ) : (
-                  f.label
+                  grammarLabel(f.label)
                 )}
               </button>
             )}

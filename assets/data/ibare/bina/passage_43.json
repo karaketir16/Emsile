@@ -2,7 +2,7 @@
   "id": "passage_43",
   "order": 43,
   "orijinal_metin": "النوع الأول: تَفَعْلَلَ يَتَفَعْلَلُ تَفَعْلُلًا، موزونه: تَدَحْرَجَ يَتَدَحْرَجُ تَدَحْرُجًا، وعلامته أن يكون ماضيه على خمسة أحرف بزيادة التاء في أوله، وبناؤه للمطاوعة نحو: دَحْرَجْتُ الحجر فَتَدَحْرَجَ ذلك الحجر",
-  "translation": "Rubâî mezîd bir harfli tek bab تَفَعْلَلَ يَتَفَعْلَلُ تَفَعْلُلًا’dır. Mevzunu تَدَحْرَجَ يَتَدَحْرَجُ تَدَحْرُجًا’dır. Alâmeti, mâzisinin başında tâ ziyadesiyle beş harf üzere olmasıdır. Binası mutâvaat içindir.",
+  "translation": "Rubâî mezîd bir harfli tek bab تَفَعْلَلَ يَتَفَعْلَلُ تَفَعْلُلًا’dır. Mevzunu تَدَحْرَجَ يَتَدَحْرَجُ تَدَحْرُجًا’dır. Alâmeti, mâzisinin başında tâ ziyadesiyle beş harf üzere olmasıdır. Binası mutâvaat içindir. “Taşı yuvarladım, o da yuvarlandı” buna örnektir.",
   "tokens": [
     {
       "id": "p43_t1",
@@ -81,7 +81,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -162,13 +162,19 @@
       "id": "p43_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -185,7 +191,13 @@
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -400,9 +412,14 @@
           "pattern": "تَفَعْلَلَ",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "meaning": "Mutâvaat sonucunu gösterir."
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "ذَلِكَ"
+          }
+        ]
       }
     },
     {

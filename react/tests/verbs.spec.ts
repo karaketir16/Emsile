@@ -92,43 +92,35 @@ test("Şahıs hücreleri tekrarsızdır, lâzım fiilde meçhul yoktur", () => {
 });
 
 test("Bab harekeleri, emir hemzesi, nûn birleşmesi ve Türkçe ekler", () => {
-  expect(find("daraba", "emrHazir", "اِضْرِبْ").meaning).toBe("Sen (erkek) vur.");
+  expect(find("daraba", "emrHazir", "اِضْرِبْ").meaning).toBe("Sen vur.");
   expect(find("daraba", "cahdMustagrak", "لَمَّا يَضْرِبُوا").meaning).toBe(
-    "Onlar (erkek) henüz vurmadılar.",
+    "Onlar henüz vurmadılar.",
   );
-  expect(find("daraba", "nefyIstikbal", "لا تُضْرَبُ", "mechul").meaning).toBe(
-    "O (kadın) vurulmayacak.",
+  expect(find("daraba", "nefyIstikbal", "لَا تُضْرَبُ", "mechul").meaning).toBe(
+    "O vurulmayacak.",
   );
-  expect(find("fataha", "mazi", "فَتَحْتُمَا").meaning).toBe(
-    "İkiniz (erkek) açtınız.",
-  );
-  expect(find("fataha", "emrHazir", "اِفْتَحِي").meaning).toBe("Sen (kadın) aç.");
+  expect(find("fataha", "mazi", "فَتَحْتُمَا").meaning).toBe("İkiniz açtınız.");
+  expect(find("fataha", "emrHazir", "اِفْتَحِي").meaning).toBe("Sen aç.");
   expect(find("fataha", "muzari", "تُفْتَحِينَ", "mechul").meaning).toBe(
-    "Sen (kadın) açılıyorsun.",
+    "Sen açılıyorsun.",
   );
   expect(find("alima", "tekidNefyIstikbal", "لَنْ تَعْلَمِي").meaning).toBe(
-    "Sen (kadın) asla bilmeyeceksin.",
+    "Sen kesinlikle bilmeyeceksin.",
   );
-  expect(find("alima", "emrHazir", "اِعْلَمُوا").meaning).toBe(
-    "Siz (erkek) bilin.",
-  );
+  expect(find("alima", "emrHazir", "اِعْلَمُوا").meaning).toBe("Siz bilin.");
   expect(find("alima", "mazi", "عُلِمْنَا", "mechul").meaning).toBe(
     "Biz bilindik.",
   );
   expect(find("hasuna", "mazi", "حَسُنَّا").meaning).toBe("Biz güzel olduk.");
   expect(find("hasuna", "muzari", "يَحْسُنَّ").meaning).toBe(
-    "Onlar (kadın) güzel oluyorlar.",
+    "Onlar güzel oluyorlar.",
   );
-  expect(find("hasuna", "emrHazir", "اُحْسُنَّ").meaning).toBe(
-    "Siz (kadın) güzel olun.",
-  );
-  expect(find("hasiba", "emrHazir", "اِحْسِبَا").meaning).toBe(
-    "İkiniz (erkek) zannedin.",
-  );
+  expect(find("hasuna", "emrHazir", "اُحْسُنَّ").meaning).toBe("Siz güzel olun.");
+  expect(find("hasiba", "emrHazir", "اِحْسِبَا").meaning).toBe("İkiniz zannedin.");
   expect(find("hasiba", "nefyHal", "مَا أَحْسِبُ").meaning).toBe(
     "Ben zannetmiyorum.",
   );
   expect(find("hasiba", "tekidNefyIstikbal", "لَنْ نُحْسَبَ", "mechul").meaning).toBe(
-    "Biz asla zannedilmeyeceğiz.",
+    "Biz kesinlikle zannedilmeyeceğiz.",
   );
 });

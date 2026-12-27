@@ -1,8 +1,6 @@
 {
   "id": "passage_41",
   "order": 41,
-  "orijinal_metin": "الباب السادس: فَعْلَى يُفَعْلِي فَعْلَيَةً وَفَعْلَاءً، موزونه: سَلْقَى يُسَلْقِي سَلْقَيَةً وَسَلْقَاءً، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء في آخره وبnaؤه للازم فقط، نحو: سَلْقَى زيد: أي نام على قفاه، ويقال لهذه الستة الملحق بالرباعي ومعنى الإلحاق اتحاد المصدرين: أي الملحق به",
-  "orijinal_metin": "الباب السادس: فَعْلَى يُفَعْلِي فَعْلَيَةً وَفَعْلَاءً، موزونه: سَلْقَى يُسَلْقِي سَلْقَيَةً وَسَلْقَاءً، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء في آخره وبnaؤه للازم فقط، نحو: سَلْقَى زيد: أي نام على قفاه، ويقال لهذه الستة الملحق بالرباعي ومعنى الإلحاق اتحاد المصدرين: أي الملحق به",
   "orijinal_metin": "الباب السادس: فَعْلَى يُفَعْلِي فَعْلَيَةً وَفَعْلَاءً، موزونه: سَلْقَى يُسَلْقِي سَلْقَيَةً وَسَلْقَاءً، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء في آخره وبناؤه للازم فقط، نحو: سَلْقَى زيد: أي نام على قفاه، ويقال لهذه الستة الملحق بالرباعي ومعنى الإلحاق اتحاد المصدرين: أي الملحق به",
   "translation": "Mülhak rubâînin altıncı babı فَعْلَى يُفَعْلِي فَعْلَيَةً وَفَعْلَاءً’dır. Mevzunu سَلْقَى يُسَلْقِي سَلْقَيَةً وَسَلْقَاءً’dır. Alâmeti, mâzisinin sonunda yâ ziyadesiyle dört harf üzere olmasıdır. Binası sadece lâzım içindir; misali “Zeyd sırtüstü yattı”dır. Bu altı bab rubâîye mülhaktır; ilhâk, mülhak ile mülhakun bih fiillerin masdarlarının vezinde bir olmasıdır.",
   "tokens": [
@@ -104,7 +102,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -207,14 +205,20 @@
       "id": "p41_t13",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "meaning": "Fiili masdarlaştırır.",
           "role": "Nasb ve masdariyye harfi"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -231,7 +235,13 @@
           "irab": "Fetha ile mansub (أَنْ ile)",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {

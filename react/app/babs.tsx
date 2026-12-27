@@ -359,34 +359,68 @@ function BabLesson({ verb }: { verb: Verb }) {
   );
 }
 
-function MasdarQuestion({ lesson }: { lesson: BinaLesson }) {
-  const [options] = useState(() => {
-    const alternatives = binaLessons
-      .filter((other) => other.id !== lesson.id)
-      .map((other) => other.masdars[0]);
-    const pick = () =>
-      alternatives.splice(
-        Math.floor(Math.random() * alternatives.length),
-        1,
-      )[0];
-    const options = [pick(), pick()];
-    options.splice(Math.floor(Math.random() * 3), 0, lesson.masdars[0]);
-    return options;
-  });
+function masdarChoices(lesson: BinaLesson, answer: string) {
+  // All choices use the abstract root. Compare the affixes and vowels.
+  const patterns = new Set(binaLessons.flatMap((item) => item.patternMasdars));
+  const bare = (pattern: string) => pattern.replace(/\p{M}/gu, "");
+  const target = bare(answer);
+  const alternatives = Array.from(patterns)
+    .filter((pattern) => !lesson.patternMasdars.includes(pattern))
+    .map((pattern) => {
+      const other = bare(pattern);
+      const score =
+        Number(other[0] === target[0]) * 2 +
+        Number(other.at(-1) === target.at(-1)) -
+        Math.abs(other.length - target.length);
+      return { pattern, rank: score + Math.random() };
+    })
+    .sort((a, b) => b.rank - a.rank)
+    .slice(0, 2)
+    .map((item) => item.pattern);
+  alternatives.splice(Math.floor(Math.random() * 3), 0, answer);
+  return alternatives;
+}
+
+function MasdarQuestion({
+  lesson,
+  helped,
+}: {
+  lesson: BinaLesson;
+  helped: boolean;
+}) {
+  const [questions] = useState(() =>
+    lesson.patternMasdars.map((pattern) => masdarChoices(lesson, pattern)),
+  );
+  const [index, setIndex] = useState(0);
   const [selected, choose] = useState("");
-  const correct = lesson.masdars.includes(selected);
+  const [assisted, setAssisted] = useState(false);
+  const answer = lesson.patternMasdars[index];
+  const correct = selected === answer;
+  const more = index + 1 < questions.length;
   return (
-    <section className={`card ${styles.check}`}>
-      <h3>Hangisi bu fiilin masdarı?</h3>
+    <section className={`card ${styles.check}`} aria-label="Masdar alıştırması">
+      <small>
+        Masdar {index + 1} / {questions.length}
+        {(correct ? assisted : helped) && " · Yardımlı deneme"}
+      </small>
+      <h3>
+        <bdi lang="ar" dir="rtl">
+          {lesson.masdars[index]}
+        </bdi>{" "}
+        hangi vezindedir?
+      </h3>
       <div className={styles.options}>
-        {options.map((option) => (
+        {questions[index].map((option) => (
           <button
             className="outline"
             type="button"
             key={option}
             aria-pressed={selected === option}
             disabled={correct}
-            onClick={() => choose(option)}
+            onClick={() => {
+              choose(option);
+              setAssisted(helped);
+            }}
           >
             <span dir="rtl" lang="ar">
               {option}
@@ -396,8 +430,114 @@ function MasdarQuestion({ lesson }: { lesson: BinaLesson }) {
       </div>
       {selected && (
         <p role="status">
-          {correct ? "Doğru!" : "Tekrar dene. Masdar veznine dikkat et."}{" "}
-          <bdi lang="ar">{lesson.patternMasdars[0]}</bdi>
+          {correct ? (
+            <>
+              Doğru! <bdi lang="ar">{lesson.masdars[index]}</bdi> için vezin{" "}
+              <bdi lang="ar">{answer}</bdi>.
+            </>
+          ) : (
+            "Tekrar dene. Kök harflerinin yerini ve eklerin harekelerini karşılaştır."
+          )}
+        </p>
+      )}
+      {correct && more && (
+        <button
+          type="button"
+          className="outline"
+          onClick={() => {
+            setIndex(index + 1);
+            choose("");
+          }}
+        >
+          Sonraki masdar <ArrowRight size={16} />
+        </button>
+      )}
+    </section>
+  );
+}
+
+function SentenceRoles() {
+  const [step, advance] = useState(0);
+  const [wrong, select] = useState(-1);
+  const words = ["أَكْرَمَ", "زَيْدٌ", "عَمْرًا"];
+  return (
+    <section className={`card ${styles.check}`} aria-label="Cümlede görevler">
+      <h3>{["Fâili seç", "Mef‘ûlü seç", "Fâil ve mef‘ûl"][step]}</h3>
+      <div className={styles.options} dir="rtl">
+        {words.map((word, i) => (
+          <button
+            key={word}
+            type="button"
+            className="outline"
+            aria-pressed={i === wrong || (i > 0 && i <= step)}
+            disabled={step === 2 || (i > 0 && i <= step)}
+            onClick={() => {
+              if (i === step + 1) {
+                advance(step + 1);
+                select(-1);
+              } else select(i);
+            }}
+          >
+            <span lang="ar">{word}</span>
+          </button>
+        ))}
+      </div>
+      <p role="status">
+        {step === 2 ? (
+          "Zeyd, Amr’a ikram etti. Zeyd fâil olduğu için merfû, Amr mef‘ûl olduğu için mansuptur."
+        ) : (
+          <>
+            {wrong === 0
+              ? "Bu kelime fiil. "
+              : wrong === 2
+                ? "Bu isim mansup. "
+                : ""}
+            {step === 0
+              ? "İkram eden kim? Merfû ismi bul."
+              : "Zeyd fâildir. Kime ikram etti? Mansup ismi bul."}
+          </>
+        )}
+      </p>
+    </section>
+  );
+}
+
+function CompareEndings() {
+  const [choice, select] = useState(0);
+  const pair = binaLessons.filter(
+    (item) => item.number === 33 || item.number === 35,
+  );
+  return (
+    <section
+      className={`card ${styles.check}`}
+      aria-label="33 ve 35. babı karşılaştır"
+    >
+      <h3>
+        Hangi muzâri <bdi lang="ar">ي</bdi> ile biter?
+      </h3>
+      <p>İki fiil de “sırt üstü yatmak” anlamına gelir.</p>
+      <div className={`${styles.options} ${styles.two}`}>
+        {pair.map((item) => (
+          <button
+            key={item.id}
+            type="button"
+            className="outline"
+            aria-pressed={choice === item.number}
+            disabled={choice === 35}
+            onClick={() => select(item.number)}
+          >
+            {item.number}. bab{" "}
+            <span lang="ar" dir="rtl">
+              {item.present}
+            </span>
+          </button>
+        ))}
+      </div>
+      {choice !== 0 && (
+        <p role="status">
+          {choice === 35 ? "Doğru!" : "Tekrar dene."} 33. babda son hece{" "}
+          <bdi lang="ar">قَى</bdi> (kā), 35. babda <bdi lang="ar">قِي</bdi> (kī)
+          şeklindedir.
         </p>
       )}
     </section>
@@ -407,6 +547,7 @@ function MasdarQuestion({ lesson }: { lesson: BinaLesson }) {
 function DerivedLesson({ lesson }: { lesson: BinaLesson }) {
   const place = "bablar/" + lesson.id;
   const [revealed, setRevealed] = useState(false);
+  const [helped, setHelped] = useState(false);
   const next = binaLessons.find((item) => item.number === lesson.number + 1);
   return (
     <>
@@ -440,7 +581,10 @@ function DerivedLesson({ lesson }: { lesson: BinaLesson }) {
             type="button"
             className="outline"
             aria-expanded={revealed}
-            onClick={() => setRevealed(!revealed)}
+            onClick={() => {
+              setRevealed(!revealed);
+              setHelped(true);
+            }}
           >
             {revealed ? "Masdarı gizle" : "Masdarı göster"}
           </button>
@@ -471,7 +615,9 @@ function DerivedLesson({ lesson }: { lesson: BinaLesson }) {
           </a>
         </section>
       </div>
-      <MasdarQuestion lesson={lesson} />
+      <MasdarQuestion lesson={lesson} helped={helped} />
+      {lesson.number === 7 && <SentenceRoles />}
+      {(lesson.number === 33 || lesson.number === 35) && <CompareEndings />}
       <div className={styles.controls}>
         <a className="outline" href={"#metin/" + lesson.passage}>
           İbare alıştırmaları

@@ -55,6 +55,20 @@
 }
 .check p {
   margin-top: 12px;
+  line-height: 1.6;
+}
+.check p + button {
+  margin-top: 12px;
+}
+.check h3 [lang="ar"] {
+  font-size: 1.35em;
+}
+.check .two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.two button {
+  flex-wrap: wrap;
+  white-space: normal;
 }
 .check [aria-pressed="true"]:enabled {
   background: #f9e9e1;

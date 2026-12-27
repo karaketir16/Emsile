@@ -2,7 +2,7 @@
   "id": "passage_46",
   "order": 46,
   "orijinal_metin": "الباب الثاني: اِفْعَلَّلَ يَفْعَلِلُّ اِفْعِلَّالًا موزونه: اِقْشَعَرَّ يَقْشَعِرُّ اِقْشِعْرَارًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله، وحرف آخر من جنس اللام الثانية في آخره وبناؤه لمبالغة اللازم، لأنه يقال: قَشْعَرَ جلد الرجل: إذا انتشر شعر جلده في الجملة ويقال: اِقْشَعَرَّ جلد الرجل: إذا انتشر شعر جلده مبالغة",
-  "translation": "Rubâî mezîd iki harfli ikinci bab اِفْعَلَّلَ يَفْعَلِلُّ اِفْعِلَّالًا’dır. Mevzunu اِقْشَعَرَّ يَقْشَعِرُّ اِقْشِعْرَارًا’dır. Alâmeti, mâzisinin başında hemze ve sonunda ikinci lâm cinsinden bir harf ziyadesiyle altı harf üzere olmasıdır. Binası lâzım fiilde mübalağa içindir.",
+  "translation": "Rubâî mezîd iki harfli ikinci bab اِفْعَلَلَّ يَفْعَلِلُّ اِفْعِلْلَالًا’dır. Mevzunu اِقْشَعَرَّ يَقْشَعِرُّ اِقْشِعْرَارًا’dır. Alâmeti, mâzisinin başında hemze ve sonunda ikinci lâm cinsinden bir harf ziyadesiyle altı harf üzere olmasıdır. Binası lâzım fiilde mübalağa içindir. Adamın tenindeki tüyler hafifçe dikildiğinde قَشْعَرَ جِلْدُ الرَّجُلِ, iyice dikildiğinde ise اِقْشَعَرَّ جِلْدُ الرَّجُلِ denir.",
   "tokens": [
     {
       "id": "p46_t1",
@@ -37,17 +37,18 @@
     },
     {
       "id": "p46_t3",
-      "arabic": "اِفْعَلَّلَ",
-      "gloss": "Mâzi vezni: if‘allele",
+      "arabic": "اِفْعَلَلَّ",
+      "gloss": "Mâzi vezni (if‘alelle)",
       "analysis": {
         "kind": "Vezin",
         "fields": {
           "bab": "Rubâî mezîd iki harf 2. bab",
           "morphology": "Başta hemze ve sonda ikinci lâm cinsinden harf ziyadelidir.",
           "conjugation": "Fiil-i mâzi, malûm",
-          "pattern": "اِفْعَلَّلَ"
+          "pattern": "اِفْعَلَلَّ"
         }
-      }
+      },
+      "printedArabic": "اِفْعَلَّلَ"
     },
     {
       "id": "p46_t4",
@@ -64,23 +65,24 @@
     },
     {
       "id": "p46_t5",
-      "arabic": "اِفْعِلَّالًا",
-      "gloss": "Masdar vezni: if‘illâlen",
+      "arabic": "اِفْعِلْلَالًا",
+      "gloss": "Masdar vezni (if‘illâlen)",
       "analysis": {
         "kind": "Masdar vezni",
         "fields": {
           "bab": "Rubâî mezîd iki harf 2. bab",
-          "pattern": "اِفْعِلَّال",
+          "pattern": "اِفْعِلْلَال",
           "morphology": "Masdar"
         }
-      }
+      },
+      "printedArabic": "اِفْعِلَّالًا"
     },
     {
       "id": "p46_t6",
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -103,7 +105,7 @@
         "fields": {
           "root": "ق ش ع ر",
           "bab": "Rubâî mezîd iki harf 2. bab",
-          "pattern": "اِفْعَلَّلَ",
+          "pattern": "اِفْعَلَلَّ",
           "meaning": "Ürperme manasında mübalağa",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
@@ -138,7 +140,7 @@
         "kind": "Masdar",
         "fields": {
           "root": "ق ش ع ر",
-          "pattern": "اِفْعِلَّال",
+          "pattern": "اِفْعِلْلَال",
           "morphology": "Masdar"
         }
       }
@@ -163,13 +165,19 @@
       "id": "p46_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -186,7 +194,13 @@
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -520,10 +534,15 @@
           "root": "ق ش ع ر",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "transitivity": "Lazım",
           "meaning": "Temel ürperme"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "جِلْدُ"
+          }
+        ]
       }
     },
     {
@@ -573,7 +592,7 @@
       "id": "p46_t38",
       "arabic": "اِنْتَشَرَ",
       "printedArabic": "انتشر",
-      "gloss": "Dikeldi/yayıldı",
+      "gloss": "Dikildi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -582,9 +601,14 @@
           "pattern": "اِفْتَعَلَ",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "transitivity": "Lazım"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "شَعْرُ"
+          }
+        ]
       }
     },
     {
@@ -665,19 +689,24 @@
     {
       "id": "p46_t44",
       "arabic": "اِقْشَعَرَّ",
-      "gloss": "Tüyleri ürperdi",
+      "gloss": "İyice ürperdi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
           "root": "ق ش ع ر",
           "bab": "Rubâî mezîd iki harf 2. bab",
-          "pattern": "اِفْعَلَّلَ",
+          "pattern": "اِفْعَلَلَّ",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "transitivity": "Lazım",
           "meaning": "Mübalağalı ürperme"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "جِلْدُ"
+          }
+        ]
       }
     },
     {
@@ -727,7 +756,7 @@
       "id": "p46_t48",
       "arabic": "اِنْتَشَرَ",
       "printedArabic": "انتشر",
-      "gloss": "Dikeldi/yayıldı",
+      "gloss": "Dikildi",
       "analysis": {
         "kind": "Fiil",
         "fields": {
@@ -736,9 +765,14 @@
           "pattern": "اِفْتَعَلَ",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "transitivity": "Lazım"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "شَعْرُ"
+          }
+        ]
       }
     },
     {
@@ -788,6 +822,13 @@
           "irab": "Fetha ile mansub"
         }
       }
+    }
+  ],
+  "editorialCorrection": "اِفْعَلَلَّ يَفْعَلِلُّ اِفْعِلْلَالًا",
+  "notes": [
+    {
+      "label": "Vezin düzeltmesi",
+      "text": "اِقْشَعَرَّ örneğinde son harf şeddelidir. Bu nedenle mâzi vezninde şedde son lâma gelir. اِقْشِعْرَارًا masdarında iki râ ayrı okunduğu için vezinde de iki lâm ayrı yazılır."
     }
   ]
 }

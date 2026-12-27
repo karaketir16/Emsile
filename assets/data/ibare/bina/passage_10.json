@@ -180,12 +180,17 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ع ل م",
           "bab": "Sülâsî mücerred 4. bab",
           "pattern": "فَعِلَ",
           "transitivity": "Müteaddi"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {
@@ -271,12 +276,17 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "و ج ل",
           "bab": "Sülâsî mücerred 4. bab",
           "pattern": "فَعِلَ",
           "transitivity": "Lazım"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {

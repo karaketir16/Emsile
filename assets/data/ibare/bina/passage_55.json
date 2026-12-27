@@ -2,7 +2,7 @@
   "id": "passage_55",
   "order": 55,
   "orijinal_metin": "الباب الثاني: اِفْعَنْلَى يَفْعَنْلِي اِفْعِنْلَاءً، موزونه: اِسْلَنْقَى يَسْلَنْقِي اِسْلِنْقَاءً، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله، والنون بين العين واللام في آخره، وبناؤه للازم نحو: اِسْلَنْقَى زيد",
-  "translation": "Rubâî mezîd mülhaklarının اِحْرَنْجَمَ babına tâbi ikinci babı اِفْعَنْلَى يَفْعَنْلِي اِفْعِنْلَاءً’dır. Mevzunu اِسْلَنْقَى يَسْلَنْقِي اِسْلِنْقَاءً’dır. Alâmeti, mâzisinin başında hemze, ayn ile lâm arasında nûn ve sonunda yâ ziyadesiyle altı harf üzere olmasıdır. Binası lâzım içindir.",
+  "translation": "Rubâî mezîd mülhaklarının اِحْرَنْجَمَ babına tâbi ikinci babı اِفْعَنْلَى يَفْعَنْلِي اِفْعِنْلَاءً’dır. Mevzunu اِسْلَنْقَى يَسْلَنْقِي اِسْلِنْقَاءً’dır. Alâmeti, mâzisinin başında hemze, ayn ile lâm arasında nûn ve sonunda yâ ziyadesiyle altı harf üzere olmasıdır. Binası lâzım içindir. “Zeyd sırtüstü yattı” buna örnektir.",
   "tokens": [
     {
       "id": "p55_t1",
@@ -83,7 +83,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -141,7 +141,7 @@
           "root": "س ل ق ي",
           "pattern": "اِفْعِنْلَاء",
           "wordForm": "Müfred, nekre ve mansub",
-          "role": "Temyiz veya mef'ûl",
+          "role": "Mef‘ûl-i mutlak (kendi fiilinin masdarı)",
           "irab": "Fetha ile mansub"
         }
       }
@@ -166,13 +166,19 @@
       "id": "p55_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -189,7 +195,13 @@
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil",
           "nasb": "أَنْ sebebiyle mansub"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -460,9 +472,14 @@
           "pattern": "اِفْعَنْلَى",
           "transitivity": "Lazım",
           "conjugation": "Fiil-i mâzi, malûm",
-          "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ"
-        }
+          "person": "3. şahıs, müzekker, tekil"
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {

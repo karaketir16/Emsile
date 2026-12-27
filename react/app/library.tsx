@@ -9,6 +9,7 @@ import {
   pronouns,
   labelVoice,
   rules,
+  grammarLabel,
   verbCatalog,
   babLessons,
   availableCategories,
@@ -26,6 +27,11 @@ type Result = {
 };
 type Word = { id: string; arabic: string; gloss: string; root?: string };
 const lessons: Result[] = [
+  {
+    place: "dersler/baslangic",
+    title: "İki fiille başla",
+    description: "Kökü bul, mâzi ile muzâriyi ayır.",
+  },
   {
     place: "dersler/muhtelife",
     title: "Emsile-i Muhtelife",
@@ -66,7 +72,7 @@ function tableResults() {
             (c.noun
               ? ""
               : " · " + labelVoice(voice) + " · " + verb.bab + ". bab"),
-          description: form.label + " · " + form.meaning,
+          description: grammarLabel(form.label) + " · " + form.meaning,
           root: verb.root.replaceAll(" ", ""),
           arabic: form.arabic,
         })),

@@ -3,7 +3,13 @@ import verb from "../../assets/data/verbs/nasara.json";
 import book from "../../assets/data/ibare/bina.json";
 import data from "../forms.json";
 import lessons from "../lessons.json";
-import { extraForms, verbs, regularForms, regularVerbs } from "./verbs";
+import {
+  extraForms,
+  verbs,
+  regularForms,
+  regularVerbs,
+  nasaraForms,
+} from "./verbs";
 import { irregularForms, irregularVerbs } from "./irregular";
 import { binaLessons } from "./bina";
 export { verbs };
@@ -43,6 +49,7 @@ export const babLessons = [
   ...binaLessons,
 ];
 export const lessonIds = [
+  "baslangic",
   "muhtelife",
   ...data.categories.map((c) => c.id),
   ...babLessons.map((v) => "bablar/" + v.id),
@@ -59,7 +66,7 @@ export const rules: Record<
 export const legacyFormCount = data.forms.length;
 // IDs persist in rounds and review schedules. Only append to this ordering.
 export const forms = [
-  ...data.forms.map((f) => ({ ...f, verb: "nasara" })),
+  ...nasaraForms,
   ...extraForms,
   ...regularForms,
   ...irregularForms,
@@ -108,12 +115,15 @@ export function tableRoute(
   return verb === "nasara" ? path : path + "/" + verb;
 }
 export const labelVoice = (v: string) => (v === "malum" ? "Malum" : "Meçhul");
+export const grammarLabel = (label: string) =>
+  label.replace("(er.)", "(müz.)").replace("(kad.)", "(müen.)");
 export function locationTitle(place: string) {
   const [page, id] = place.split("/");
   switch (page) {
     case "bablar":
       return babLessons.find((b) => b.id === id)?.title ?? "Binâ’nın 35 babı";
     case "dersler":
+      if (id === "baslangic") return "İki fiille başla";
       return id === "muhtelife" ? "Emsile-i Muhtelife" : categoryById(id).title;
     case "ibare":
       return book.shortTitle;

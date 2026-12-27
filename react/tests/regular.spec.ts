@@ -37,14 +37,14 @@ test("87 yeni sahih fiilde kök, bab, çatı ve şahıslar tutarlıdır", () => 
 test("Sahih fiillerde harekeler, kaynaşma ve Türkçe ekler", () => {
   const examples = [
     ["kataba", "كَتَبْنَا", "Biz yazdık."],
-    ["kataba", "تُكْتَبُونَ", "Siz (erkek) yazılıyorsunuz."],
-    ["kataba", "اُكْتُبْ", "Sen (erkek) yaz."],
+    ["kataba", "تُكْتَبُونَ", "Siz yazılıyorsunuz."],
+    ["kataba", "اُكْتُبْ", "Sen yaz."],
     ["sakata", "سَكَتُّ", "Ben sustum."],
-    ["dahika", "لَمْ يَضْحَكُوا", "Onlar (erkek) gülmediler."],
-    ["dhahaba", "اِذْهَبُوا", "Siz (erkek) gidin."],
-    ["talaba", "اُطْلُبُوا", "Siz (erkek) isteyin."],
-    ["hamala", "لَنْ نَحْمِلَ", "Biz asla taşımayacağız."],
-    ["qanita", "يَقْنِطُ", "O (erkek) ümitsizliğe düşüyor."],
+    ["dahika", "لَمْ يَضْحَكُوا", "Onlar gülmediler."],
+    ["dhahaba", "اِذْهَبُوا", "Siz gidin."],
+    ["talaba", "اُطْلُبُوا", "Siz isteyin."],
+    ["hamala", "لَنْ نَحْمِلَ", "Biz kesinlikle taşımayacağız."],
+    ["qanita", "يَقْنِطُ", "O ümitsizliğe düşüyor."],
   ];
   for (const [id, arabic, meaning] of examples) {
     expect(

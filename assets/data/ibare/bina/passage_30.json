@@ -1,10 +1,8 @@
 {
   "id": "passage_30",
   "order": 30,
-  "orijinal_metin": "الباب الثاني: اِفْعَوْعَلَ يَفْعَوْعِلُ اِفْعِيعَالًا، موزونه: اِعْشَوْشَبَ يَعْشَوْشِبُ اِعْشِيشَابًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله وحرف آخر من جنس عين فعله والواو بين العين واللام وبnaؤه لمبالغة اللازم لأنه يقال: عَشُبَ الأرض: إذا نبت على وجه الأرض في الجملة ويقال: اِعْشَوْشَبَ الأرض: إذا كثر نبات وجه الأرض",
-  "orijinal_metin": "الباب الثاني: اِفْعَوْعَلَ يَفْعَوْعِلُ اِفْعِيعَالًا، موزونه: اِعْشَوْشَبَ يَعْشَوْشِبُ اِعْشِيشَابًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله وحref آخر من جنس عين فعله والواو بين العين واللام وبناؤه لمبالغة اللازم لأنه يقal: عَشُبَ الأرض: إذا نبت على وجه الأرض في الجملة ويقال: اِعْشَوْشَبَ الأرض: إذا كثر نبات وجه الأرض",
   "orijinal_metin": "الباب الثاني: اِفْعَوْعَلَ يَفْعَوْعِلُ اِفْعِيعَالًا، موزونه: اِعْشَوْشَبَ يَعْشَوْشِبُ اِعْشِيشَابًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله وحرف آخر من جنس عين فعله والواو بين العين واللام وبناؤه لمبالغة اللازم لأنه يقال: عَشُبَ الأرض: إذا نبت على وجه الأرض في الجملة ويقال: اِعْشَوْشَبَ الأرض: إذا كثر نبات وجه الأرض",
-  "translation": "İkinci babın vezni اِفْعَوْعَلَ يَفْعَوْعِلُ اِفْعِيعَالًا, mevzunu اِعْشَوْشَبَ يَعْشَوْشِبُ اِعْشِيشَابًا’dır. Alâmeti, mâzisinin başında hemze, aynü’l-fiil cinsinden ikinci bir harf ve ayn ile lâm arasında vâv ziyadesiyle altı harf üzere olmasıdır. Binası lâzım fiilde mübalağa içindir: عَشُبَ الأرض genel olarak bitmesi, اِعْشَوْشَبَ الأرض ise yerin çokça bitkilenmesidir.",
+  "translation": "İkinci babın vezni اِفْعَوْعَلَ يَفْعَوْعِلُ اِفْعِيعَالًا, mevzunu اِعْشَوْشَبَ يَعْشَوْشِبُ اِعْشِيشَابًا’dır. Alâmeti, mâzisinin başında hemze, aynü’l-fiil cinsinden ikinci bir harf ve ayn ile lâm arasında vâv ziyadesiyle altı harf üzere olmasıdır. Binası lâzım fiilde mübalağa içindir. Yerde ot bitince عَشُبَ الْأَرْضُ, bol miktarda ot bitince اِعْشَوْشَبَ الْأَرْضُ denir.",
   "tokens": [
     {
       "id": "p30_t1",
@@ -83,11 +81,10 @@
     },
     {
       "id": "p30_t6",
-      "arabic": "مَوْZُونُهُ",
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -169,13 +166,19 @@
       "id": "p30_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -190,7 +193,13 @@
           "nasb": "أَنْ sebebiyle mansub",
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -319,7 +328,6 @@
         "fields": {
           "root": "ح ر ف",
           "wordForm": "Nekre ve müfred",
-          "role": "الْهَمْZَةِ kelimesine atfedilmiştir.",
           "role": "الْهَمْزَةِ kelimesine atfedilmiştir.",
           "irab": "Mecrûr"
         }

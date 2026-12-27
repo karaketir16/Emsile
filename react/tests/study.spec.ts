@@ -27,7 +27,7 @@ test.beforeEach(async ({ page }) => {
 test("ders, kayıt ve devam", async ({ page }, info) => {
   await fits(page);
   await capture(page, info.outputPath("home.png"));
-  await page.getByText("Derse başla").click();
+  await page.getByText("24 sîgayı gör").click();
   await expect(page.locator(".muRow")).toHaveCount(24);
   await page.locator(".muRow").first().click();
   await page.getByRole("button", { name: "Kaydet", exact: true }).click();

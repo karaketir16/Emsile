@@ -315,9 +315,14 @@
         "fields": {
           "root": "ز ي د",
           "conjugation": "Fiil-i mâzi, meçhul",
-          "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "nâib-i fâil: هُوَ (gizli)"
-        }
+          "person": "3. şahıs, müzekker, tekil"
+        },
+        "details": [
+          {
+            "label": "Nâib-i fâil",
+            "value": "حَرْفٌ"
+          }
+        ]
       }
     },
     {

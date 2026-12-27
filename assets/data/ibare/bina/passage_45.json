@@ -2,7 +2,7 @@
   "id": "passage_45",
   "order": 45,
   "orijinal_metin": "الباب الأول: اِفْعَنْلَلَ يَفْعَنْلِلُ اِفْعِنْلَالًا، موزونه: اِحْرَنْجَمَ يَحْرَنْجِمُ اِحْرِنْجَامًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله والنون بين العين واللام الأولى، وبناؤه للمطاوعة أيضاً نحو: حَرْجَمْتُ الإبل فَاحْرَنْجَمَ ذلك الإبل",
-  "translation": "Rubâî mezîd iki harfli birinci bab اِفْعَنْلَلَ يَفْعَنْلِلُ اِفْعِنْلَالًا’dır. Mevzunu اِحْرَنْجَمَ يَحْرَنْجِمُ اِحْرِنْجَامًا’dır. Alâmeti, mâzisinin başında hemze ve ayn ile birinci lâm arasında nûn ziyadesiyle altı harf üzere olmasıdır. Binası da mutâvaat içindir.",
+  "translation": "Rubâî mezîd iki harfli birinci bab اِفْعَنْلَلَ يَفْعَنْلِلُ اِفْعِنْلَالًا’dır. Mevzunu اِحْرَنْجَمَ يَحْرَنْجِمُ اِحْرِنْجَامًا’dır. Alâmeti, mâzisinin başında hemze ve ayn ile birinci lâm arasında nûn ziyadesiyle altı harf üzere olmasıdır. Binası da mutâvaat içindir. “Develeri bir araya topladım, onlar da toplandı” buna örnektir.",
   "tokens": [
     {
       "id": "p45_t1",
@@ -81,7 +81,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -162,13 +162,19 @@
       "id": "p45_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -185,7 +191,13 @@
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -486,9 +498,14 @@
           "pattern": "اِفْعَنْلَلَ",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "meaning": "Mutâvaat sonucunu gösterir."
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "ذَلِكَ"
+          }
+        ]
       }
     },
     {

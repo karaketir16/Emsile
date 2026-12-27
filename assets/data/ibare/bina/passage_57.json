@@ -138,11 +138,16 @@
         "fields": {
           "conjugation": "Fiil-i mâzi, nâkıs, camid",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ل ي س",
           "meaning": "Olumsuzluk bildirir",
           "effect": "İsmini merfû, haberini mansub yapar."
-        }
+        },
+        "details": [
+          {
+            "label": "Nâkıs fiilin ismi",
+            "value": "حَرْفٌ"
+          }
+        ]
       }
     },
     {
@@ -491,12 +496,17 @@
         "fields": {
           "conjugation": "Fiil-i muzâri, nâkıs",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ك و ن",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ",
           "irab": "Dammeli muzâri fiil"
-        }
+        },
+        "details": [
+          {
+            "label": "Nâkıs fiilin ismi",
+            "value": "حَرْفٌ"
+          }
+        ]
       }
     },
     {

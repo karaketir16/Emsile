@@ -86,7 +86,7 @@
       "id": "p25_t6",
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -178,13 +178,19 @@
       "id": "p25_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi, olması",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -200,7 +206,13 @@
           "person": "3. şahıs, müzekker, tekil",
           "nasb": "أَنْ sebebiyle mansub",
           "irab": "Fetha ile mansub"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -505,8 +517,7 @@
           "root": "ق و ل",
           "conjugation": "Fiil-i mâzi, meçhul",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "نائب فاعل",
-          "transitivity": "Müteaddi"
+          "meaning": "Bir başka görüşü aktarır."
         }
       }
     },
@@ -601,9 +612,14 @@
           "meaning": "Renklerde mübalağa örneği",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "transitivity": "Lazım"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {
@@ -681,9 +697,14 @@
           "meaning": "Ayıplarda mübalağa örneği",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "transitivity": "Lazım"
-        }
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {

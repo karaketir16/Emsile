@@ -12,6 +12,7 @@ import { restoreSchedule, type Schedule } from "./schedule";
 import type { Round } from "./practice";
 
 export type Progress = {
+  starterStep: number;
   schedule: Schedule;
   round?: Round;
   last: string;
@@ -23,6 +24,7 @@ export type Progress = {
   review: number[];
 };
 const initial: Progress = {
+  starterStep: 0,
   schedule: {},
   last: "",
   lessons: [],
@@ -116,6 +118,10 @@ function restore(loaded: (Progress & { formCount?: number }) | null): Progress {
   const last = typeof loaded.last === "string" ? loaded.last : "";
   return {
     round,
+    starterStep:
+      isCount(loaded.starterStep) && loaded.starterStep <= 3
+        ? loaded.starterStep
+        : 0,
     schedule: restoreSchedule(loaded.schedule),
     last: last.startsWith("pratik/") && !round ? "" : last,
     lessons: Array.isArray(loaded.lessons)
@@ -139,7 +145,7 @@ export const Study = createContext({
   update: (_: Partial<Progress>) => {},
 });
 export const useStudy = () => useContext(Study);
-export function useSession() {
+export function useSession(refreshQuestions: (round: Round) => Round) {
   const [progress, set] = useState(initial);
   const [route, setRoute] = useState("ana");
   const [ready, setReady] = useState(false);
@@ -147,7 +153,9 @@ export function useSession() {
   useEffect(() => {
     try {
       const loaded = JSON.parse(localStorage.getItem(key) ?? "null");
-      set(restore(loaded));
+      const restored = restore(loaded);
+      if (restored.round) restored.round = refreshQuestions(restored.round);
+      set(restored);
     } catch {
       warn(true);
     }
@@ -170,7 +178,7 @@ export function useSession() {
     setReady(true);
     window.addEventListener("hashchange", navigate);
     return () => window.removeEventListener("hashchange", navigate);
-  }, []);
+  }, [refreshQuestions]);
   useEffect(() => {
     if (ready)
       try {

@@ -2,7 +2,7 @@
   "id": "passage_51",
   "order": 51,
   "orijinal_metin": "الباب الرابع: تَفَعْوَلَ يَتَفَعْوَلُ تَفَعُولًا، موزونه: تَرَهْوَكَ يَتَرَهْوَكُ تَرَهُوكًا، وعلامته أن يكون ماضيه على خمسة أحرف بزيادة التاء في أوله والواو بين العين واللام وبناؤه للازم نحو: تَرَهْوَكَ زيد",
-  "translation": "Mülhak rubâî mezîdin dördüncü babı تَفَعْوَلَ يَتَفَعْوَلُ تَفَعُولًا’dır. Mevzunu تَرَهْوَكَ يَتَرَهْوَكُ تَرَهُوكًا’dır. Alâmeti, mâzisinin başında tâ ve ayn ile lâm arasında vâv ziyadesiyle beş harf üzere olmasıdır. Binası lâzım içindir.",
+  "translation": "Mülhak rubâî mezîdin dördüncü babı تَفَعْوَلَ يَتَفَعْوَلُ تَفَعُولًا’dır. Mevzunu تَرَهْوَكَ يَتَرَهْوَكُ تَرَهُوكًا’dır. Alâmeti, mâzisinin başında tâ ve ayn ile lâm arasında vâv ziyadesiyle beş harf üzere olmasıdır. Binası lâzım içindir. “Zeyd kibirli bir tavırla yürüdü” buna örnektir.",
   "tokens": [
     {
       "id": "p51_t1",
@@ -83,7 +83,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -141,7 +141,7 @@
           "root": "ر ه و ك",
           "pattern": "تَفَعُول",
           "wordForm": "Müfred, nekre ve mansub",
-          "role": "Temyiz veya mef'ûl",
+          "role": "Mef‘ûl-i mutlak (kendi fiilinin masdarı)",
           "irab": "Fetha ile mansub"
         }
       }
@@ -166,13 +166,19 @@
       "id": "p51_t11",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "effect": "Muzâri fiili nasb eder."
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -189,7 +195,13 @@
           "conjugation": "Fiil-i muzâri, nâkıs fiil",
           "person": "3. şahıs, müzekker, tekil",
           "nasb": "أَنْ sebebiyle mansub"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {
@@ -429,9 +441,14 @@
           "pattern": "تَفَعْوَلَ",
           "transitivity": "Lazım",
           "conjugation": "Fiil-i mâzi, malûm",
-          "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ"
-        }
+          "person": "3. şahıs, müzekker, tekil"
+        },
+        "details": [
+          {
+            "label": "Fâil",
+            "value": "زَيْدٌ"
+          }
+        ]
       }
     },
     {

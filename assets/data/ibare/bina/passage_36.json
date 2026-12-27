@@ -2,7 +2,7 @@
   "id": "passage_36",
   "order": 36,
   "orijinal_metin": "الباب الأول: فَوْعَلَ يُفَوْعِلُ فَوْعَلَةً وَفِيعَالًا، موزونه: حَوْقَلَ يُحَوْقِلُ حَوْقَلَةً وَحِيقَالًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الواو بين الفاء والعين، وبناؤه للازم نحو: حَوْقَلَ زيد",
-  "translation": "Mülhak rubâînin birinci babı فَوْعَلَ يُفَوْعِلُ فَوْعَلَةً وَفِيعَالًا’dır. Mevzunu حَوْقَلَ يُحَوْقِلُ حَوْقَلَةً وَحِيقَالًا’dır. Alâmeti, mâzisinin fâ ile ayn arasında vâv ziyadesiyle dört harf üzere olmasıdır. Binası lâzım içindir.",
+  "translation": "Mülhak rubâînin birinci babı فَوْعَلَ يُفَوْعِلُ فَوْعَلَةً وَفِيعَالًا’dır. Mevzunu حَوْقَلَ يُحَوْقِلُ حَوْقَلَةً وَحِيقَالًا’dır. Alâmeti, mâzisinin fâ ile ayn arasında vâv ziyadesiyle dört harf üzere olmasıdır. Binası lâzım içindir. “Zeyd güçsüzleşti” buna örnektir.",
   "tokens": [
     {
       "id": "p36_t1",
@@ -102,7 +102,7 @@
       "arabic": "مَوْزُونُهُ",
       "printedArabic": "موزونه",
       "punctuation": ":",
-      "gloss": "Onun mevzunu",
+      "gloss": "Bu kalıba uyan örnek",
       "analysis": {
         "kind": "İsim + zamir",
         "fields": {
@@ -205,14 +205,20 @@
       "id": "p36_t13",
       "arabic": "أَنْ",
       "printedArabic": "أن",
-      "gloss": "-mesi",
+      "gloss": "-mesi (sonraki fiille)",
       "analysis": {
         "kind": "Harf",
         "fields": {
           "morphology": "Masdariyye ve nasb harfi",
           "meaning": "Fiili masdarlaştırır.",
           "role": "Nasb ve masdariyye harfi"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ birlikte “olması” anlamına gelir. أَنْ, ardından gelen fiili isim gibi kullanmamızı sağlar."
+          }
+        ]
       }
     },
     {
@@ -229,7 +235,13 @@
           "irab": "Fetha ile mansub (أَنْ ile)",
           "baseForm": "كَانَ يَكُونُ",
           "pattern": "يَفْعُلُ"
-        }
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "أَنْ يَكُونَ ifadesini Türkçeye “olması” diye çeviririz."
+          }
+        ]
       }
     },
     {

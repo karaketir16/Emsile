@@ -1,8 +1,8 @@
 {
   "id": "passage_51",
   "order": 51,
-  "orijinal_metin": "الباب الرابع: تَفَعْوَلَ يَتَفَعْوَلُ تَفَعُولًا، موزونه: تَرَهْوَكَ يَتَرَهْوَكُ تَرَهُوكًا، وعلامته أن يكون ماضيه على خمسة أحرف بزيادة التاء في أوله والواو بين العين واللام وبناؤه للازم نحو: تَرَهْوَكَ زيد",
-  "translation": "Mülhak rubâî mezîdin dördüncü babı تَفَعْوَلَ يَتَفَعْوَلُ تَفَعُولًا’dır. Mevzunu تَرَهْوَكَ يَتَرَهْوَكُ تَرَهُوكًا’dır. Alâmeti, mâzisinin başında tâ ve ayn ile lâm arasında vâv ziyadesiyle beş harf üzere olmasıdır. Binası lâzım içindir. “Zeyd kibirli bir tavırla yürüdü” buna örnektir.",
+  "orijinal_metin": "الباب الرابع: تَفَعْوَلَ يَتَفَعْوَلُ تَفَعْوُلًا، موزونه: تَرَهْوَكَ يَتَرَهْوَكُ تَرَهْوُكًا، وعلامته أن يكون ماضيه على خمسة أحرف بزيادة التاء في أوله والواو بين العين واللام وبناؤه للازم نحو: تَرَهْوَكَ زيد",
+  "translation": "Mülhak rubâî mezîdin dördüncü babı تَفَعْوَلَ يَتَفَعْوَلُ تَفَعْوُلًا’dır. Mevzunu تَرَهْوَكَ يَتَرَهْوَكُ تَرَهْوُكًا’dır. Alâmeti, mâzisinin başında tâ ve ayn ile lâm arasında vâv ziyadesiyle beş harf üzere olmasıdır. Binası lâzım içindir. “Zeyd kibirli bir tavırla yürüdü” buna örnektir.",
   "tokens": [
     {
       "id": "p51_t1",
@@ -66,13 +66,13 @@
     },
     {
       "id": "p51_t5",
-      "arabic": "تَفَعُولًا",
+      "arabic": "تَفَعْوُلًا",
       "punctuation": "،",
-      "gloss": "Masdar vezni: tefa‘ûlen",
+      "gloss": "Masdar vezni (tefa‘vülen)",
       "analysis": {
         "kind": "Masdar vezni",
         "fields": {
-          "pattern": "تَفَعُول",
+          "pattern": "تَفَعْوُل",
           "wordForm": "Masdar, mansub",
           "meaning": "تَفَعْوَلَ babının masdarı"
         }
@@ -104,7 +104,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ر ه و ك",
+          "root": "ر ه ك",
           "bab": "Mülhak rubâî mezîd 4. bab",
           "pattern": "تَفَعْوَلَ",
           "transitivity": "Lazım",
@@ -121,7 +121,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ر ه و ك",
+          "root": "ر ه ك",
           "pattern": "يَتَفَعْوَلُ",
           "bab": "Mülhak rubâî mezîd 4. bab",
           "conjugation": "Fiil-i muzâri, malûm",
@@ -132,14 +132,14 @@
     },
     {
       "id": "p51_t9",
-      "arabic": "تَرَهُوكًا",
+      "arabic": "تَرَهْوُكًا",
       "punctuation": "،",
       "gloss": "Kibirli yürümek",
       "analysis": {
         "kind": "Masdar",
         "fields": {
-          "root": "ر ه و ك",
-          "pattern": "تَفَعُول",
+          "root": "ر ه ك",
+          "pattern": "تَفَعْوُل",
           "wordForm": "Müfred, nekre ve mansub",
           "role": "Mef‘ûl-i mutlak (kendi fiilinin masdarı)",
           "irab": "Fetha ile mansub"
@@ -437,7 +437,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ر ه و ك",
+          "root": "ر ه ك",
           "pattern": "تَفَعْوَلَ",
           "transitivity": "Lazım",
           "conjugation": "Fiil-i mâzi, malûm",
@@ -464,6 +464,215 @@
           "irab": "Zamme ile merfû"
         }
       }
+    }
+  ],
+  "notes": [
+    {
+      "label": "Kök ve ilhâk",
+      "text": "تَرَهْوَكَ fiilinde ر ه ك asıl harflerdir. İlhâk için ه ile ك arasına و eklenir. Masdarı تَرَهْوُكًا okurken ه sâkin, و dammelidir."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p51_g1_2",
+      "tokenIds": [
+        "p51_t1",
+        "p51_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Dördüncü bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p51_g1_5"
+    },
+    {
+      "id": "p51_g15_16",
+      "tokenIds": [
+        "p51_t15",
+        "p51_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "beş harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p51_g14_16"
+    },
+    {
+      "id": "p51_g19_20",
+      "tokenIds": [
+        "p51_t19",
+        "p51_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başında",
+      "explanation": "Fî yer bildirir. Bitişik zamir mâzi biçimine döner.",
+      "parentId": "p51_g17_24"
+    },
+    {
+      "id": "p51_g25_26",
+      "tokenIds": [
+        "p51_t25",
+        "p51_t26"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu örnek geçişsiz kullanılır.",
+      "explanation": "Binâühû mübtedadır. Lâm ve ardından gelen isim haber görevindedir."
+    },
+    {
+      "id": "p51_g28_29",
+      "tokenIds": [
+        "p51_t28",
+        "p51_t29"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd kibirle yürüdü.",
+      "explanation": "Yürüyüşün biçimi fiilin anlamından gelir. Zeyd fâildir.",
+      "parentId": "p51_g27_29"
+    },
+    {
+      "id": "p51_g3_5",
+      "tokenIds": [
+        "p51_t3",
+        "p51_t4",
+        "p51_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Sondaki masdar işin adını bildirir.",
+      "parentId": "p51_g1_5"
+    },
+    {
+      "id": "p51_g7_9",
+      "tokenIds": [
+        "p51_t7",
+        "p51_t8",
+        "p51_t9"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "kibirle yürümek fiilinin mâzisi, muzârisi ve masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p51_g6_9"
+    },
+    {
+      "id": "p51_g14_16",
+      "tokenIds": [
+        "p51_t14",
+        "p51_t15",
+        "p51_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "beş harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p51_g11_24"
+    },
+    {
+      "id": "p51_g22_24",
+      "tokenIds": [
+        "p51_t22",
+        "p51_t23",
+        "p51_t24"
+      ],
+      "type": "Zarf grubu",
+      "meaning": "ayn ile lâm arasında",
+      "explanation": "Beyne iki sınırı gösterir. İkinci isim vâv ile ilkine atfedilir.",
+      "parentId": "p51_g17_24"
+    },
+    {
+      "id": "p51_g27_29",
+      "tokenIds": [
+        "p51_t27",
+        "p51_t28",
+        "p51_t29"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd kibirle yürüdü.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p51_g6_9",
+      "tokenIds": [
+        "p51_t6",
+        "p51_t7",
+        "p51_t8",
+        "p51_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “kibirle yürümek” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p51_g1_5",
+      "tokenIds": [
+        "p51_t1",
+        "p51_t2",
+        "p51_t3",
+        "p51_t4",
+        "p51_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Dördüncü babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p51_g17_24",
+      "tokenIds": [
+        "p51_t17",
+        "p51_t18",
+        "p51_t19",
+        "p51_t20",
+        "p51_t21",
+        "p51_t22",
+        "p51_t23",
+        "p51_t24"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başa tâ ve ikinci kök harfinden sonra vâv eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p51_g11_24"
+    },
+    {
+      "id": "p51_g11_24",
+      "tokenIds": [
+        "p51_t11",
+        "p51_t12",
+        "p51_t13",
+        "p51_t14",
+        "p51_t15",
+        "p51_t16",
+        "p51_t17",
+        "p51_t18",
+        "p51_t19",
+        "p51_t20",
+        "p51_t21",
+        "p51_t22",
+        "p51_t23",
+        "p51_t24"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin başa tâ ve ikinci kök harfinden sonra vâv eklenmesiyle beş harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p51_g10_24"
+    },
+    {
+      "id": "p51_g10_24",
+      "tokenIds": [
+        "p51_t10",
+        "p51_t11",
+        "p51_t12",
+        "p51_t13",
+        "p51_t14",
+        "p51_t15",
+        "p51_t16",
+        "p51_t17",
+        "p51_t18",
+        "p51_t19",
+        "p51_t20",
+        "p51_t21",
+        "p51_t22",
+        "p51_t23",
+        "p51_t24"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin beş harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

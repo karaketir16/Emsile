@@ -113,5 +113,41 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p53_g6_7",
+      "tokenIds": [
+        "p53_t6",
+        "p53_t7"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ihranceme kalıbına ilhak edilenler için",
+      "explanation": "Örnek fiil burada bir kalıbın adı olarak kullanılmıştır.",
+      "parentId": "p53_g5_7"
+    },
+    {
+      "id": "p53_g5_7",
+      "tokenIds": [
+        "p53_t5",
+        "p53_t6",
+        "p53_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu grupta ihranceme kalıbına bağlanan iki bab vardır.",
+      "explanation": "Lâm harfi, babların hangi kalıba ilhak edildiğini gösterir."
+    },
+    {
+      "id": "p53_g1_4",
+      "tokenIds": [
+        "p53_t1",
+        "p53_t2",
+        "p53_t3",
+        "p53_t4"
+      ],
+      "type": "İzafet",
+      "meaning": "Rubâî mezîdin mülhaklarına tâbi olanlar",
+      "explanation": "İlk ismi arkasından gelen isim grubuyla birlikte oku."
+    }
   ]
 }

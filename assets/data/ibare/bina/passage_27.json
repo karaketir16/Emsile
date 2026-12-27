@@ -752,5 +752,383 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p27_g1_5",
+      "tokenIds": [
+        "p27_t1",
+        "p27_t2",
+        "p27_t3",
+        "p27_t4",
+        "p27_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Beşinci babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "İki harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p27_g1_2",
+      "tokenIds": [
+        "p27_t1",
+        "p27_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Beşinci bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p27_g1_5"
+    },
+    {
+      "id": "p27_g3_5",
+      "tokenIds": [
+        "p27_t3",
+        "p27_t4",
+        "p27_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p27_g1_5"
+    },
+    {
+      "id": "p27_g6_9",
+      "tokenIds": [
+        "p27_t6",
+        "p27_t7",
+        "p27_t8",
+        "p27_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “uzaklaştı” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p27_g7_9",
+      "tokenIds": [
+        "p27_t7",
+        "p27_t8",
+        "p27_t9"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "Uzaklaştı, uzaklaşıyor, uzaklaşmak",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başa tâ, bâdan sonra elif gelir.",
+      "parentId": "p27_g6_9"
+    },
+    {
+      "id": "p27_g10_24",
+      "tokenIds": [
+        "p27_t10",
+        "p27_t11",
+        "p27_t12",
+        "p27_t13",
+        "p27_t14",
+        "p27_t15",
+        "p27_t16",
+        "p27_t17",
+        "p27_t18",
+        "p27_t19",
+        "p27_t20",
+        "p27_t21",
+        "p27_t22",
+        "p27_t23",
+        "p27_t24"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin beş harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Başa tâ, bâdan sonra elif gelir."
+    },
+    {
+      "id": "p27_g11_24",
+      "tokenIds": [
+        "p27_t11",
+        "p27_t12",
+        "p27_t13",
+        "p27_t14",
+        "p27_t15",
+        "p27_t16",
+        "p27_t17",
+        "p27_t18",
+        "p27_t19",
+        "p27_t20",
+        "p27_t21",
+        "p27_t22",
+        "p27_t23",
+        "p27_t24"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin başa tâ, ilk kök harfinden sonra elif getirilerek beş harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p27_g10_24"
+    },
+    {
+      "id": "p27_g14_16",
+      "tokenIds": [
+        "p27_t14",
+        "p27_t15",
+        "p27_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "beş harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p27_g11_24"
+    },
+    {
+      "id": "p27_g15_16",
+      "tokenIds": [
+        "p27_t15",
+        "p27_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "beş harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p27_g14_16"
+    },
+    {
+      "id": "p27_g17_20",
+      "tokenIds": [
+        "p27_t17",
+        "p27_t18",
+        "p27_t19",
+        "p27_t20"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Başına tâ eklenmesiyle",
+      "explanation": "بِزِيَادَةِ kelimesini izleyen harf adı, neyin eklendiğini bildirir. Konumu فِي أَوَّلِهِ gösterir.",
+      "parentId": "p27_g11_24"
+    },
+    {
+      "id": "p27_g17_18",
+      "tokenIds": [
+        "p27_t17",
+        "p27_t18"
+      ],
+      "type": "İzafet",
+      "meaning": "Bir tâ harfinin eklenmesiyle",
+      "explanation": "زِيَادَةِ masdardır. Tamlayan, eklenen harfin adıdır.",
+      "parentId": "p27_g17_20"
+    },
+    {
+      "id": "p27_g19_20",
+      "tokenIds": [
+        "p27_t19",
+        "p27_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Başında",
+      "explanation": "أَوَّلِ kelimesi فِي sebebiyle mecrûrdur. Sondaki zamir mâzi biçimine döner.",
+      "parentId": "p27_g17_20"
+    },
+    {
+      "id": "p27_g21_24",
+      "tokenIds": [
+        "p27_t21",
+        "p27_t22",
+        "p27_t23",
+        "p27_t24"
+      ],
+      "type": "Ek harf ve yeri",
+      "meaning": "Araya elif eklenmesi",
+      "explanation": "ب ile ع arasında ا bulunur. بَيْنَ ile başlayan ifade ekin yerini söyler.",
+      "parentId": "p27_g11_24"
+    },
+    {
+      "id": "p27_g22_24",
+      "tokenIds": [
+        "p27_t22",
+        "p27_t23",
+        "p27_t24"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "Birinci ve ikinci kök harfleri arasında",
+      "explanation": "بَيْنَ yer bildirir. İlk harf adı muzafun ileyh, ikinci ad ona atfedilmiştir. Örnekte burada ا bulunur.",
+      "parentId": "p27_g21_24"
+    },
+    {
+      "id": "p27_g25_29",
+      "tokenIds": [
+        "p27_t25",
+        "p27_t26",
+        "p27_t27",
+        "p27_t28",
+        "p27_t29"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab iki veya daha çok tarafın katıldığı bir işi bildirir.",
+      "explanation": "لِلْمُشَارَكَةِ işlevi, بَيْنَ ile başlayan bölüm tarafların sayısını gösterir."
+    },
+    {
+      "id": "p27_g27_29",
+      "tokenIds": [
+        "p27_t27",
+        "p27_t28",
+        "p27_t29"
+      ],
+      "type": "Zarf ve hâl",
+      "meaning": "İki ve daha fazla kişi arasında",
+      "explanation": "فَصَاعِدًا sayının ikiden başlayıp yukarı doğru çıkabileceğini bildirir.",
+      "parentId": "p27_g25_29"
+    },
+    {
+      "id": "p27_g27_28",
+      "tokenIds": [
+        "p27_t27",
+        "p27_t28"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "İki taraf arasında",
+      "explanation": "بَيْنَ muzaf, ikil isim muzafun ileyhtir. Mecrûr ikil ismin sonundaki yâya bak.",
+      "parentId": "p27_g27_29"
+    },
+    {
+      "id": "p27_g30_38",
+      "tokenIds": [
+        "p27_t30",
+        "p27_t31",
+        "p27_t32",
+        "p27_t33",
+        "p27_t34",
+        "p27_t35",
+        "p27_t36",
+        "p27_t37",
+        "p27_t38"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İki kişiye örnek olarak Zeyd’in Amr’dan uzaklaşması verilir.",
+      "explanation": "Örnek cümlede kişilerden biri fâil, öteki عَنْ ile gösterilir."
+    },
+    {
+      "id": "p27_g30_33",
+      "tokenIds": [
+        "p27_t30",
+        "p27_t31",
+        "p27_t32",
+        "p27_t33"
+      ],
+      "type": "İzafet ve zarf",
+      "meaning": "İki kişi arasındaki ortaklığa örnek",
+      "explanation": "مِثَالُ الْمُشَارَكَةِ tamlaması بَيْنَ ile başlayan öbekle sınırlandırılır.",
+      "parentId": "p27_g30_38"
+    },
+    {
+      "id": "p27_g30_31",
+      "tokenIds": [
+        "p27_t30",
+        "p27_t31"
+      ],
+      "type": "İzafet",
+      "meaning": "Karşılıklı eylem örneği",
+      "explanation": "الْمُشَارَكَةِ kelimesi örneğin neye ait olduğunu gösterir.",
+      "parentId": "p27_g30_33"
+    },
+    {
+      "id": "p27_g32_33",
+      "tokenIds": [
+        "p27_t32",
+        "p27_t33"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "İki kişinin arasında",
+      "explanation": "بَيْنَ muzaf, ikil isim muzafun ileyhtir. Mecrûr ikil ismin sonundaki yâya bak.",
+      "parentId": "p27_g30_33"
+    },
+    {
+      "id": "p27_g35_38",
+      "tokenIds": [
+        "p27_t35",
+        "p27_t36",
+        "p27_t37",
+        "p27_t38"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd Amr’dan uzaklaştı.",
+      "explanation": "زَيْدٌ fâildir. Kendisinden uzaklaşılan kişi, عَنْ ile fiile bağlanır.",
+      "parentId": "p27_g30_38"
+    },
+    {
+      "id": "p27_g37_38",
+      "tokenIds": [
+        "p27_t37",
+        "p27_t38"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Amr’dan",
+      "explanation": "عَمْرٍو kelimesi عَنْ sebebiyle mecrûrdur. Sondaki vâv yazıda kalır, okunmaz.",
+      "parentId": "p27_g35_38"
+    },
+    {
+      "id": "p27_g39_46",
+      "tokenIds": [
+        "p27_t39",
+        "p27_t40",
+        "p27_t41",
+        "p27_t42",
+        "p27_t43",
+        "p27_t44",
+        "p27_t45",
+        "p27_t46"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İkiden fazla kişinin katıldığı işe topluluğun barışması örnektir.",
+      "explanation": "İlk cümlede iki kişi ayrı ayrı anılmıştı. Burada tek topluluk adı birden çok tarafı içerir."
+    },
+    {
+      "id": "p27_g39_43",
+      "tokenIds": [
+        "p27_t39",
+        "p27_t40",
+        "p27_t41",
+        "p27_t42",
+        "p27_t43"
+      ],
+      "type": "İzafet ve zarf",
+      "meaning": "İki veya daha çok kişi arasındaki ortaklığa örnek",
+      "explanation": "فَصَاعِدًا ifadesiyle tarafların sayısı açık bırakılır.",
+      "parentId": "p27_g39_46"
+    },
+    {
+      "id": "p27_g39_40",
+      "tokenIds": [
+        "p27_t39",
+        "p27_t40"
+      ],
+      "type": "İzafet",
+      "meaning": "Ve ortaklık örneği",
+      "explanation": "وَ önceki misale bir yenisini bağlar. Ardından bir isim tamlaması gelir.",
+      "parentId": "p27_g39_43"
+    },
+    {
+      "id": "p27_g41_43",
+      "tokenIds": [
+        "p27_t41",
+        "p27_t42",
+        "p27_t43"
+      ],
+      "type": "Zarf ve hâl",
+      "meaning": "İki ve daha fazla kişi arasında",
+      "explanation": "فَصَاعِدًا sayının ikiden başlayıp yukarı doğru çıkabileceğini bildirir.",
+      "parentId": "p27_g39_43"
+    },
+    {
+      "id": "p27_g41_42",
+      "tokenIds": [
+        "p27_t41",
+        "p27_t42"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "İki kişi arasında",
+      "explanation": "بَيْنَ muzaf, ikil isim muzafun ileyhtir. Mecrûr ikil ismin sonundaki yâya bak.",
+      "parentId": "p27_g41_43"
+    },
+    {
+      "id": "p27_g45_46",
+      "tokenIds": [
+        "p27_t45",
+        "p27_t46"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Topluluk barıştı.",
+      "explanation": "الْقَوْمُ tek bir topluluk adıyla birçok insanı anlatır ve تَصَالَحَ fiilinin fâilidir.",
+      "parentId": "p27_g39_46"
+    }
   ]
 }

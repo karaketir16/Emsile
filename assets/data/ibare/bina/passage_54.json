@@ -2,7 +2,7 @@
   "id": "passage_54",
   "order": 54,
   "orijinal_metin": "الباب الأول: اِفْعَنْلَلَ يَفْعَنْلِلُ اِفْعِنْلَالًا، موزونه: اِقْعَنْسَسَ يَقْعَنْسِسُ اِقْعِنْسَاسًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة في أوله، والنون بين العين واللام وحرف آخر من جنس لام فعله في آخره، وبناؤه لمبالغة اللازم، لأنه يقال: قَعَسَ الرجل إذا خرج صدره في الجملة، ويقال: اِقْعَنْسَسَ الرجل إذا خرج صدره ودخل ظهره مبالغة",
-  "translation": "Rubâî mezîd mülhaklarının اِحْرَنْجَمَ babına tâbi birinci babı اِفْعَنْلَلَ يَفْعَنْلِلُ اِفْعِنْلَالًا’dır. Mevzunu اِقْعَنْسَسَ يَقْعَنْسِسُ اِقْعِنْسَاسًا’dır. Alâmeti, mâzisinin başında hemze, ayn ile lâm arasında nûn ve sonunda lâmü’l-fiilin cinsinden bir harf ziyadesiyle altı harf üzere olmasıdır. Binası lâzımın mübalağası içindir. قَعَسَ الرجل denildiğinde adamın göğsünün genel olarak çıkması; اِقْعَنْسَسَ الرجل denildiğinde göğsünün çıkıp sırtının içeri girmesi mübalağa olarak anlatılır.",
+  "translation": "Rubâî mezîd mülhaklarının اِحْرَنْجَمَ babına tâbi birinci babı اِفْعَنْلَلَ يَفْعَنْلِلُ اِفْعِنْلَالًا’dır. Mevzunu اِقْعَنْسَسَ يَقْعَنْسِسُ اِقْعِنْسَاسًا’dır. Alâmeti, mâzisinin başında hemze, ayn ile lâm arasında nûn ve sonunda lâmü’l-fiilin cinsinden bir harf ziyadesiyle altı harf üzere olmasıdır. Binası lâzımın mübalağası içindir. Adamın göğsü öne çıktığında قَعِسَ الرَّجُلُ denir. Bu duruş belirginleşip göğsü öne çıkar ve sırtı içeri çekilirse اِقْعَنْسَسَ الرَّجُلُ denir.",
   "tokens": [
     {
       "id": "p54_t1",
@@ -104,7 +104,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ق ع س س",
+          "root": "ق ع س",
           "bab": "İhranceme mülhakı 1. bab",
           "pattern": "اِفْعَنْلَلَ",
           "transitivity": "Lazım",
@@ -121,7 +121,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ق ع س س",
+          "root": "ق ع س",
           "pattern": "يَفْعَنْلِلُ",
           "bab": "İhranceme mülhakı 1. bab",
           "conjugation": "Fiil-i muzâri, malûm",
@@ -138,7 +138,7 @@
       "analysis": {
         "kind": "Masdar",
         "fields": {
-          "root": "ق ع س س",
+          "root": "ق ع س",
           "pattern": "اِفْعِنْلَال",
           "wordForm": "Müfred, nekre ve mansub",
           "role": "Mef‘ûl-i mutlak (kendi fiilinin masdarı)",
@@ -333,7 +333,7 @@
       "analysis": {
         "kind": "Bağlaç + harf adı",
         "fields": {
-          "role": "التَّاءِ üzerine matuf",
+          "role": "الْهَمْزَةِ üzerine matuf",
           "wordForm": "Müfred, marife",
           "irab": "Kesra ile mecrûr"
         }
@@ -390,7 +390,7 @@
         "kind": "Bağlaç + isim",
         "fields": {
           "wordForm": "Nekre ve müfred",
-          "role": "Matuf",
+          "role": "الْهَمْزَةِ üzerine matuf",
           "irab": "Kesra ile mecrûr",
           "root": "ح ر ف"
         }
@@ -581,15 +581,17 @@
     },
     {
       "id": "p54_t38",
-      "arabic": "قَعَسَ",
-      "gloss": "Göğsünü çıkardı",
+      "arabic": "قَعِسَ",
+      "printedArabic": "قَعَسَ",
+      "gloss": "Göğsü öne çıktı",
       "analysis": {
         "kind": "Fiil",
         "fields": {
           "root": "ق ع س",
           "transitivity": "Lazım",
           "conjugation": "Fiil-i mâzi, malûm",
-          "person": "3. şahıs, müzekker, tekil"
+          "person": "3. şahıs, müzekker, tekil",
+          "pattern": "فَعِلَ"
         },
         "details": [
           {
@@ -713,7 +715,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ق ع س س",
+          "root": "ق ع س",
           "pattern": "اِفْعَنْلَلَ",
           "effect": "Mübalağalı mana",
           "conjugation": "Fiil-i mâzi, malûm",
@@ -841,6 +843,340 @@
           "irab": "Fetha ile mansub"
         }
       }
+    }
+  ],
+  "notes": [
+    {
+      "label": "Kök ve ilhâk",
+      "text": "اِقْعَنْسَسَ fiilinin kökü ق ع س olur. Birinci س kökün son harfidir. İkincisi fiili اِحْرَنْجَمَ kalıbına uydurmak için eklenir."
+    },
+    {
+      "label": "Okuma farkı",
+      "text": "Baskıda قَعَسَ yazılıdır. Harekeli metin ve alıştırmalar, Lisânü’l-Arab’ın قعس maddesinde bu anlam için verilen قَعِسَ okuyuşunu izler."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p54_g1_2",
+      "tokenIds": [
+        "p54_t1",
+        "p54_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p54_g1_5"
+    },
+    {
+      "id": "p54_g15_16",
+      "tokenIds": [
+        "p54_t15",
+        "p54_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "altı harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p54_g14_16"
+    },
+    {
+      "id": "p54_g19_20",
+      "tokenIds": [
+        "p54_t19",
+        "p54_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başında",
+      "explanation": "Fî yer bildirir. Bitişik zamir mâzi biçimine döner.",
+      "parentId": "p54_g17_32"
+    },
+    {
+      "id": "p54_g31_32",
+      "tokenIds": [
+        "p54_t31",
+        "p54_t32"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "sonunda",
+      "explanation": "Fî harf-i cer, âhir ise kendisinden sonraki zamire muzaf olan isimdir.",
+      "parentId": "p54_g17_32"
+    },
+    {
+      "id": "p54_g38_39",
+      "tokenIds": [
+        "p54_t38",
+        "p54_t39"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Adamın göğsü çıkık oldu.",
+      "explanation": "Er-racülü açık fâildir.",
+      "parentId": "p54_g36_44"
+    },
+    {
+      "id": "p54_g46_47",
+      "tokenIds": [
+        "p54_t46",
+        "p54_t47"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Adam göğsünü ileri çıkarıp belini içeri çekti.",
+      "explanation": "Arapça cümlede kişi fâildir.",
+      "parentId": "p54_g45_53"
+    },
+    {
+      "id": "p54_g49_50",
+      "tokenIds": [
+        "p54_t49",
+        "p54_t50"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "göğsü çıktı",
+      "explanation": "Sadru fâil, zamir ise adamı gösterir.",
+      "parentId": "p54_g48_53"
+    },
+    {
+      "id": "p54_g51_52",
+      "tokenIds": [
+        "p54_t51",
+        "p54_t52"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "ve sırtı içeri girdi",
+      "explanation": "Zahru ikinci fiilin fâilidir.",
+      "parentId": "p54_g48_53"
+    },
+    {
+      "id": "p54_g3_5",
+      "tokenIds": [
+        "p54_t3",
+        "p54_t4",
+        "p54_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Sondaki masdar işin adını bildirir.",
+      "parentId": "p54_g1_5"
+    },
+    {
+      "id": "p54_g7_9",
+      "tokenIds": [
+        "p54_t7",
+        "p54_t8",
+        "p54_t9"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "göğsü ileri çıkıp beli içeri çekilmek fiilinin mâzisi, muzârisi ve masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p54_g6_9"
+    },
+    {
+      "id": "p54_g14_16",
+      "tokenIds": [
+        "p54_t14",
+        "p54_t15",
+        "p54_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "altı harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p54_g11_32"
+    },
+    {
+      "id": "p54_g22_24",
+      "tokenIds": [
+        "p54_t22",
+        "p54_t23",
+        "p54_t24"
+      ],
+      "type": "Zarf grubu",
+      "meaning": "ayn ile lâm arasında",
+      "explanation": "Beyne iki sınırı gösterir. İkinci isim vâv ile ilkine atfedilir.",
+      "parentId": "p54_g17_32"
+    },
+    {
+      "id": "p54_g33_35",
+      "tokenIds": [
+        "p54_t33",
+        "p54_t34",
+        "p54_t35"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişsiz anlamı pekiştirir.",
+      "explanation": "Lâm kullanım amacını gösterir. Mübalağa ve lâzım izafet oluşturur."
+    },
+    {
+      "id": "p54_g6_9",
+      "tokenIds": [
+        "p54_t6",
+        "p54_t7",
+        "p54_t8",
+        "p54_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “göğsü ileri çıkıp beli içeri çekilmek” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p54_g1_5",
+      "tokenIds": [
+        "p54_t1",
+        "p54_t2",
+        "p54_t3",
+        "p54_t4",
+        "p54_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p54_g40_44",
+      "tokenIds": [
+        "p54_t40",
+        "p54_t41",
+        "p54_t42",
+        "p54_t43",
+        "p54_t44"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Göğsü bir miktar dışarı çıktığında",
+      "explanation": "Sadru kelimesi harekete konu olduğu için fâildir.",
+      "parentId": "p54_g36_44"
+    },
+    {
+      "id": "p54_g48_53",
+      "tokenIds": [
+        "p54_t48",
+        "p54_t49",
+        "p54_t50",
+        "p54_t51",
+        "p54_t52",
+        "p54_t53"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Göğsü ileri çıkıp sırtı belirgin biçimde içeri girdiğinde",
+      "explanation": "Vâv iki fiil cümlesini birbirine bağlar.",
+      "parentId": "p54_g45_53"
+    },
+    {
+      "id": "p54_g36_44",
+      "tokenIds": [
+        "p54_t36",
+        "p54_t37",
+        "p54_t38",
+        "p54_t39",
+        "p54_t40",
+        "p54_t41",
+        "p54_t42",
+        "p54_t43",
+        "p54_t44"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Göğsün hafif çıkıntısı için ka‘ise denir.",
+      "explanation": "Yukālü açıklanan fiilin söylenişine giriş yapar."
+    },
+    {
+      "id": "p54_g45_53",
+      "tokenIds": [
+        "p54_t45",
+        "p54_t46",
+        "p54_t47",
+        "p54_t48",
+        "p54_t49",
+        "p54_t50",
+        "p54_t51",
+        "p54_t52",
+        "p54_t53"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Daha belirgin bir duruş için ik‘ansese denir.",
+      "explanation": "Son kelime iki hareketin de belirginliğini vurgular."
+    },
+    {
+      "id": "p54_g17_32",
+      "tokenIds": [
+        "p54_t17",
+        "p54_t18",
+        "p54_t19",
+        "p54_t20",
+        "p54_t21",
+        "p54_t22",
+        "p54_t23",
+        "p54_t24",
+        "p54_t25",
+        "p54_t26",
+        "p54_t27",
+        "p54_t28",
+        "p54_t29",
+        "p54_t30",
+        "p54_t31",
+        "p54_t32"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başa hemze ve araya nûn eklenip son kök harfinin tekrarlanmasıyla",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p54_g11_32"
+    },
+    {
+      "id": "p54_g11_32",
+      "tokenIds": [
+        "p54_t11",
+        "p54_t12",
+        "p54_t13",
+        "p54_t14",
+        "p54_t15",
+        "p54_t16",
+        "p54_t17",
+        "p54_t18",
+        "p54_t19",
+        "p54_t20",
+        "p54_t21",
+        "p54_t22",
+        "p54_t23",
+        "p54_t24",
+        "p54_t25",
+        "p54_t26",
+        "p54_t27",
+        "p54_t28",
+        "p54_t29",
+        "p54_t30",
+        "p54_t31",
+        "p54_t32"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin başa hemze ve araya nûn eklenip son kök harfinin tekrarlanmasıyla altı harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p54_g10_32"
+    },
+    {
+      "id": "p54_g10_32",
+      "tokenIds": [
+        "p54_t10",
+        "p54_t11",
+        "p54_t12",
+        "p54_t13",
+        "p54_t14",
+        "p54_t15",
+        "p54_t16",
+        "p54_t17",
+        "p54_t18",
+        "p54_t19",
+        "p54_t20",
+        "p54_t21",
+        "p54_t22",
+        "p54_t23",
+        "p54_t24",
+        "p54_t25",
+        "p54_t26",
+        "p54_t27",
+        "p54_t28",
+        "p54_t29",
+        "p54_t30",
+        "p54_t31",
+        "p54_t32"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin altı harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

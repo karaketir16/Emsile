@@ -124,7 +124,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ح و ق ل",
+          "root": "ح ق ل",
           "bab": "Mülhak rubâî 1. bab",
           "pattern": "فَوْعَلَ",
           "transitivity": "Lazım",
@@ -142,13 +142,13 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ح و ق ل",
+          "root": "ح ق ل",
           "bab": "Mülhak rubâî 1. bab",
           "pattern": "يُفَوْعِلُ",
           "conjugation": "Fiil-i muzâri, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "irab": "Zamme ile merfû",
-          "baseForm": "حَوْقَلَ يَحَوْقِلُ"
+          "baseForm": "حَوْقَلَ يُحَوْقِلُ"
         }
       }
     },
@@ -159,7 +159,7 @@
       "analysis": {
         "kind": "Masdar",
         "fields": {
-          "root": "ح و ق ل",
+          "root": "ح ق ل",
           "pattern": "فَوْعَلَة",
           "morphology": "Masdar",
           "wordForm": "Müfred, nekre, mansub",
@@ -171,11 +171,11 @@
       "id": "p36_t11",
       "arabic": "وَحِيقَالًا",
       "punctuation": "،",
-      "gloss": "Ve hîqâlen",
+      "gloss": "Ve güçsüzleşmek (ikinci masdar)",
       "analysis": {
         "kind": "Bağlaç + masdar",
         "fields": {
-          "root": "ح و ق ل",
+          "root": "ح ق ل",
           "pattern": "فِيعَال",
           "structure": "وَ atıf harfi, حِيقَالًا matûf masdardır.",
           "morphology": "Alternatif masdar",
@@ -444,7 +444,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ح و ق ل",
+          "root": "ح ق ل",
           "bab": "Mülhak rubâî 1. bab",
           "pattern": "فَوْعَلَ",
           "transitivity": "Lazım",
@@ -468,6 +468,199 @@
           "irab": "Zamme ile merfû"
         }
       }
+    }
+  ],
+  "notes": [
+    {
+      "label": "Kök ve ilhâk",
+      "text": "حَوْقَلَ fiilinde ح ile ق arasındaki و ilhâk harfidir. Binâ’nın فَوْعَلَ kalıbına göre asıl harfler ح ق ل olur."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p36_g1_2",
+      "tokenIds": [
+        "p36_t1",
+        "p36_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p36_g1_6"
+    },
+    {
+      "id": "p36_g17_18",
+      "tokenIds": [
+        "p36_t17",
+        "p36_t18"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p36_g16_18"
+    },
+    {
+      "id": "p36_g24_25",
+      "tokenIds": [
+        "p36_t24",
+        "p36_t25"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kullanım geçişsizdir.",
+      "explanation": "Lâm kullanım amacını gösterir."
+    },
+    {
+      "id": "p36_g27_28",
+      "tokenIds": [
+        "p36_t27",
+        "p36_t28"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd güçsüzleşti.",
+      "explanation": "Zeyd merfû fâildir. Fiilin bir nesnesi yoktur.",
+      "parentId": "p36_g26_28"
+    },
+    {
+      "id": "p36_g16_18",
+      "tokenIds": [
+        "p36_t16",
+        "p36_t17",
+        "p36_t18"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p36_g13_23"
+    },
+    {
+      "id": "p36_g21_23",
+      "tokenIds": [
+        "p36_t21",
+        "p36_t22",
+        "p36_t23"
+      ],
+      "type": "Zarf grubu",
+      "meaning": "fâ ile ayn arasında",
+      "explanation": "Beyne yer zarfıdır. Vâv, ikinci harf adını ilkine bağlar.",
+      "parentId": "p36_g19_23"
+    },
+    {
+      "id": "p36_g26_28",
+      "tokenIds": [
+        "p36_t26",
+        "p36_t27",
+        "p36_t28"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd güçsüzleşti.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p36_g3_6",
+      "tokenIds": [
+        "p36_t3",
+        "p36_t4",
+        "p36_t5",
+        "p36_t6"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve iki masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Vâv, ikinci masdarı birincisine bağlar.",
+      "parentId": "p36_g1_6"
+    },
+    {
+      "id": "p36_g8_11",
+      "tokenIds": [
+        "p36_t8",
+        "p36_t9",
+        "p36_t10",
+        "p36_t11"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "güçsüzleşmek fiilinin mâzisi, muzârisi ve iki masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p36_g7_11"
+    },
+    {
+      "id": "p36_g7_11",
+      "tokenIds": [
+        "p36_t7",
+        "p36_t8",
+        "p36_t9",
+        "p36_t10",
+        "p36_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “güçsüzleşmek” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p36_g19_23",
+      "tokenIds": [
+        "p36_t19",
+        "p36_t20",
+        "p36_t21",
+        "p36_t22",
+        "p36_t23"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ilk iki kök harfi arasına vâv eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p36_g13_23"
+    },
+    {
+      "id": "p36_g1_6",
+      "tokenIds": [
+        "p36_t1",
+        "p36_t2",
+        "p36_t3",
+        "p36_t4",
+        "p36_t5",
+        "p36_t6"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p36_g13_23",
+      "tokenIds": [
+        "p36_t13",
+        "p36_t14",
+        "p36_t15",
+        "p36_t16",
+        "p36_t17",
+        "p36_t18",
+        "p36_t19",
+        "p36_t20",
+        "p36_t21",
+        "p36_t22",
+        "p36_t23"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin ilk iki kök harfi arasına vâv eklenmesiyle dört harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p36_g12_23"
+    },
+    {
+      "id": "p36_g12_23",
+      "tokenIds": [
+        "p36_t12",
+        "p36_t13",
+        "p36_t14",
+        "p36_t15",
+        "p36_t16",
+        "p36_t17",
+        "p36_t18",
+        "p36_t19",
+        "p36_t20",
+        "p36_t21",
+        "p36_t22",
+        "p36_t23"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

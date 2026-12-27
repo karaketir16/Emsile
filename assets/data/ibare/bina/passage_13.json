@@ -272,5 +272,133 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p13_g1_4",
+      "tokenIds": [
+        "p13_t1",
+        "p13_t2",
+        "p13_t3",
+        "p13_t4"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Altıncı babın mâzi ve muzâri kalıpları şunlardır.",
+      "explanation": "Bab adıyla konu açılır. Ardından verilen iki kalıptan ilki geçmiş zamanı, ikincisi muzâriyi gösterir."
+    },
+    {
+      "id": "p13_g1_2",
+      "tokenIds": [
+        "p13_t1",
+        "p13_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Altıncı bab",
+      "explanation": "Sıra sayısı الْبَابُ kelimesini niteler. İki kelime de belirli, tekil ve müzekkerdir.",
+      "parentId": "p13_g1_4"
+    },
+    {
+      "id": "p13_g3_4",
+      "tokenIds": [
+        "p13_t3",
+        "p13_t4"
+      ],
+      "type": "Vezin çifti",
+      "meaning": "Geçmiş zaman ve muzâri kalıpları",
+      "explanation": "ف، ع، ل kök harflerinin yerini tutar. Bu babda ع harfi iki zamanda da kesreli okunur.",
+      "parentId": "p13_g1_4"
+    },
+    {
+      "id": "p13_g5_7",
+      "tokenIds": [
+        "p13_t5",
+        "p13_t6",
+        "p13_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “zannetti, zannediyor” çiftidir.",
+      "explanation": "مَوْزُونُهُ içindeki هُ önceki kalıba döner. Kalıba yerleştirilen kökün ikinci harfi burada س harfidir."
+    },
+    {
+      "id": "p13_g6_7",
+      "tokenIds": [
+        "p13_t6",
+        "p13_t7"
+      ],
+      "type": "Örnek fiil çifti",
+      "meaning": "Zannetti, zannediyor",
+      "explanation": "حَسِبَ ile يَحْسِبُ kelimelerinde سِ aynı kalır.",
+      "parentId": "p13_g5_7"
+    },
+    {
+      "id": "p13_g8_16",
+      "tokenIds": [
+        "p13_t8",
+        "p13_t9",
+        "p13_t10",
+        "p13_t11",
+        "p13_t12",
+        "p13_t13",
+        "p13_t14",
+        "p13_t15",
+        "p13_t16"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babın ayırt edici özelliği, ikinci kök harfinin iki zamanda da kesreli olmasıdır.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan öbek bütünüyle onun haberi olur."
+    },
+    {
+      "id": "p13_g9_16",
+      "tokenIds": [
+        "p13_t9",
+        "p13_t10",
+        "p13_t11",
+        "p13_t12",
+        "p13_t13",
+        "p13_t14",
+        "p13_t15",
+        "p13_t16"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "İkinci kök harfinin iki zamanda da kesreli olması",
+      "explanation": "أَنْ muzâriyi nasb eder. يَكُونَ fiilinin ismi merfû, haberi mansub gelir.",
+      "parentId": "p13_g8_16"
+    },
+    {
+      "id": "p13_g11_12",
+      "tokenIds": [
+        "p13_t11",
+        "p13_t12"
+      ],
+      "type": "İzafet",
+      "meaning": "Fiilin orta kök harfi",
+      "explanation": "عَيْنُ, يَكُونَ fiilinin ismidir. فِعْلِهِ tamlayandır. Buradaki ayn harfi örnekteki س harfine karşılık gelir.",
+      "parentId": "p13_g9_16"
+    },
+    {
+      "id": "p13_g13_16",
+      "tokenIds": [
+        "p13_t13",
+        "p13_t14",
+        "p13_t15",
+        "p13_t16"
+      ],
+      "type": "Nâkıs fiilin haberi",
+      "meaning": "Mâzi ve muzâride kesreli",
+      "explanation": "Bir haber iki zaman için geçerlidir. Aynı harekeyi iki kelimede de ara.",
+      "parentId": "p13_g9_16"
+    },
+    {
+      "id": "p13_g14_16",
+      "tokenIds": [
+        "p13_t14",
+        "p13_t15",
+        "p13_t16"
+      ],
+      "type": "Câr-mecrûr ve atıf",
+      "meaning": "Mâzide ve muzâride",
+      "explanation": "فِي her iki isme de bağlanır. İkinci isim وَ ile ilkine bağlandığı için o da mecrûrdur.",
+      "parentId": "p13_g13_16"
+    }
   ]
 }

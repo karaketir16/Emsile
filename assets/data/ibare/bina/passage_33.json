@@ -112,5 +112,41 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p33_g3_4",
+      "tokenIds": [
+        "p33_t3",
+        "p33_t4"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "rubâî mücerred için",
+      "explanation": "Mücerred, lâm ile mecrûr olan rubâînin sıfatıdır.",
+      "parentId": "p33_g1_4"
+    },
+    {
+      "id": "p33_g5_7",
+      "tokenIds": [
+        "p33_t5",
+        "p33_t6",
+        "p33_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu da tek babdır.",
+      "explanation": "Hüve mübteda, bâbün haberdir."
+    },
+    {
+      "id": "p33_g1_4",
+      "tokenIds": [
+        "p33_t1",
+        "p33_t2",
+        "p33_t3",
+        "p33_t4"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bunlardan biri rubâî mücerred içindir.",
+      "explanation": "Minhâ önceki babların bütününe döner."
+    }
   ]
 }

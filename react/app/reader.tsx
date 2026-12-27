@@ -9,15 +9,8 @@ import {
   Minus,
   Plus,
 } from "lucide-react";
-import {
-  book,
-  fields,
-  passages,
-  verbCatalog,
-  group,
-  tableRoute,
-  babRoute,
-} from "./data";
+import { book, fields, passages } from "./data";
+import { sourcePage, wordLinks, type Phrase } from "./ibare";
 import { BookmarkButton, Complete, Heading } from "./ui";
 import { useStudy } from "./progress";
 import { WordTools, PassageNote, useNotebook } from "./notebook";
@@ -58,6 +51,7 @@ function useReaderSettings() {
 }
 
 type Passage = {
+  phrases?: Phrase[];
   title?: string;
   subtitle?: string;
   translation: string;
@@ -102,7 +96,9 @@ export function Reader({
         <Heading title="İbare" />
         <h2>{book.title}</h2>
         <p className="mb-6 mt-2">
-          Metin ve tahliller yapay zekâ ile hazırlanmıştır, yanlışlar olabilir.
+          Bir kelime seç. Terkip görünümünde önce kelime grubunu, ardından
+          cümledeki görevini incele. Metin ve tahliller yapay zekâ ile
+          hazırlanmıştır, yanlışlar olabilir.
         </p>
         <div className="card rows">
           {book.sections.map((s) => (
@@ -227,21 +223,25 @@ function Text({
   const notebook = useNotebook();
   const [content, setContent] = useState<Passage>();
   const [selected, select] = useState(0);
+  const [layer, setLayer] = useState<number | null>(null);
   const [open, setOpen] = useState(false);
   const panel = useRef<HTMLElement>(null);
   const detailsBox = useRef<HTMLDivElement>(null);
   const activeWord = useRef<HTMLButtonElement>(null);
   function showWord(i: number) {
+    setLayer((old) => (old === null ? null : 0));
     select(i);
     setOpen(true);
   }
   function closePanel() {
+    setLayer(null);
     setOpen(false);
     activeWord.current?.focus({ preventScroll: true });
   }
   useEffect(() => {
     if (!content) return;
     const match = content.tokens.findIndex((t) => t.id === tokenId);
+    setLayer(null);
     select(match >= 0 ? match : 0);
     setOpen(match >= 0);
   }, [content, tokenId]);
@@ -304,17 +304,15 @@ function Text({
   if (!content) return <p role="status">Pasaj yükleniyor…</p>;
   const token = content.tokens[selected];
   const analysis = token.analysis;
-  const verb = verbCatalog.find((v) => v.root === analysis.fields?.root);
-  function tableForWord() {
-    if (!verb) return;
-    for (const key of ["mazi", "muzari"]) {
-      const choices = group(key, "malum", verb.id);
-      const index = choices.items.findIndex(
-        (f) => f.arabic === token.arabic.normalize("NFKC"),
-      );
-      if (index >= 0) return tableRoute(key, choices.chosen, index, verb.id);
-    }
-    return tableRoute("mazi", "malum", 0, verb.id);
+  const links = wordLinks(token);
+  const groups = (content.phrases ?? [])
+    .filter((g) => g.tokenIds.includes(token.id))
+    .sort((a, b) => a.tokenIds.length - b.tokenIds.length);
+  const phrase = layer === null ? undefined : groups[layer];
+  const source = sourcePage(index + 1);
+  function changeLayer(next: number | null) {
+    setLayer(next);
+    if (detailsBox.current) detailsBox.current.scrollTop = 0;
   }
   const details = (
     <>
@@ -349,13 +347,15 @@ function Text({
           </div>
         ))}
       </dl>
-      {verb && (
+      {links && (
         <div className="flex gap-3 flex-wrap items-center">
-          <a className="outline" href={"#" + tableForWord()}>
-            Çekimleri gör
-          </a>
-          <a className="nextLink" href={"#" + babRoute(verb)}>
-            {verb.bab}. babı incele
+          {links.table && (
+            <a className="outline" href={"#" + links.table}>
+              Çekimleri gör
+            </a>
+          )}
+          <a className="nextLink" href={"#" + links.bab}>
+            {links.number}. babı incele
           </a>
         </div>
       )}
@@ -394,6 +394,7 @@ function Text({
                     : undefined
                 }
                 ref={i === selected ? activeWord : undefined}
+                data-group={phrase?.tokenIds.includes(t.id) || undefined}
                 aria-pressed={i === selected}
                 aria-controls="word-analysis"
                 onClick={() => showWord(i)}
@@ -435,6 +436,24 @@ function Text({
               </bdi>
             </p>
           )}
+          <div className={styles.source}>
+            Binâ · Basılı kaynak
+            {[
+              source,
+              ...([7, 19, 26, 32, 40, 51, 54, 56, 59, 61].includes(index + 1)
+                ? [source + 1]
+                : []),
+            ].map((number) => (
+              <a
+                key={number}
+                href={"/Emsile/passages/bina.pdf#page=" + number}
+                target="_blank"
+                rel="noreferrer"
+              >
+                s. {number} ↗
+              </a>
+            ))}
+          </div>
           <PassageNote number={index + 1} book={notebook} />
           {notebook.error && <p role="alert">{notebook.error}</p>}
         </article>
@@ -445,7 +464,9 @@ function Text({
           aria-label="Kelime tahlili"
         >
           <div className={styles.toolbar}>
-            <strong className="eyebrow">Kelime tahlili</strong>
+            <strong className="eyebrow">
+              {phrase ? "Terkip tahlili" : "Kelime tahlili"}
+            </strong>
             <div className={styles.nav} dir="rtl">
               <button
                 aria-label="Önceki kelime"
@@ -473,8 +494,58 @@ function Text({
               <X size={20} />
             </button>
           </div>
+          {!!groups.length && (
+            <div
+              className={styles.mode}
+              role="group"
+              aria-label="Tahlil görünümü"
+            >
+              <button aria-pressed={!phrase} onClick={() => changeLayer(null)}>
+                Kelime
+              </button>
+              <button aria-pressed={!!phrase} onClick={() => changeLayer(0)}>
+                Terkip · {groups.length}
+              </button>
+            </div>
+          )}
           <div ref={detailsBox} className={styles.details} aria-live="polite">
-            {details}
+            {phrase && layer !== null ? (
+              <section className={styles.group} aria-label="Terkip tahlili">
+                {groups.length > 1 && (
+                  <div className={styles.layers}>
+                    <button
+                      disabled={layer === 0}
+                      onClick={() => changeLayer(layer - 1)}
+                    >
+                      Daralt
+                    </button>
+                    <small>
+                      {layer + 1} / {groups.length}
+                    </small>
+                    <button
+                      disabled={layer === groups.length - 1}
+                      onClick={() => changeLayer(layer + 1)}
+                    >
+                      Genişlet
+                    </button>
+                  </div>
+                )}
+                <h3>{phrase.type}</h3>
+                <div dir="rtl" lang="ar">
+                  {content.tokens
+                    .filter((t) => phrase.tokenIds.includes(t.id))
+                    .map((t) => (
+                      <span key={t.id} data-current={token === t || undefined}>
+                        {studySpelling(t.arabic)}{" "}
+                      </span>
+                    ))}
+                </div>
+                <strong>{phrase.meaning}</strong>
+                <p>{phrase.explanation}</p>
+              </section>
+            ) : (
+              details
+            )}
           </div>
         </aside>
       </div>

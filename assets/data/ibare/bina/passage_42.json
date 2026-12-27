@@ -2,7 +2,7 @@
   "id": "passage_42",
   "order": 42,
   "orijinal_metin": "أنواع الرباعي المزيد وثلاثة منها لما زاد على الرباعي المجرد وهو على نوعين: النوع الأول: وهو ما زيد فيه حرف واحد على الرباعي المجرد وهو باب واحد",
-  "translation": "Rubâî mezîd çeşitleri: üç bab rubâî mücerred üzerine ziyade edilen fiiller içindir ve bu iki çeşittir. Birinci çeşit, rubâî mücerred üzerine bir harf ziyade edilen fiildir ve tek babdır.",
+  "translation": "Rubâî mücerrede harf eklenerek kurulan üç bab vardır. Bunlar iki türe ayrılır. Birinci tür, rubâî mücerrede tek harf eklenmesiyle oluşur ve bir babdan ibarettir.",
   "tokens": [
     {
       "id": "p42_t1",
@@ -420,6 +420,125 @@
           "irab": "Zamme ile merfû"
         }
       }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p42_g14_15",
+      "tokenIds": [
+        "p42_t14",
+        "p42_t15"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "birinci tür",
+      "explanation": "Sıra sayısı tür ismine uyar.",
+      "parentId": "p42_g14_24"
+    },
+    {
+      "id": "p42_g20_21",
+      "tokenIds": [
+        "p42_t20",
+        "p42_t21"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "bir tek harf",
+      "explanation": "Vâhidün, ilavenin bir harfle sınırlı olduğunu bildirir.",
+      "parentId": "p42_g18_24"
+    },
+    {
+      "id": "p42_g1_3",
+      "tokenIds": [
+        "p42_t1",
+        "p42_t2",
+        "p42_t3"
+      ],
+      "type": "İzafet",
+      "meaning": "Rubâî mezîdin çeşitleri",
+      "explanation": "Mezîd, rubâî kelimesinin sıfatıdır."
+    },
+    {
+      "id": "p42_g8_10",
+      "tokenIds": [
+        "p42_t8",
+        "p42_t9",
+        "p42_t10"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "rubâî mücerred üzerine",
+      "explanation": "Alâdan sonra gelen isim ve sıfat mecrûrdur.",
+      "parentId": "p42_g4_10"
+    },
+    {
+      "id": "p42_g11_13",
+      "tokenIds": [
+        "p42_t11",
+        "p42_t12",
+        "p42_t13"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu grup iki çeşittir.",
+      "explanation": "Alâ ve ardından gelen ikil isim haber görevindedir."
+    },
+    {
+      "id": "p42_g25_27",
+      "tokenIds": [
+        "p42_t25",
+        "p42_t26",
+        "p42_t27"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu tür tek babdır.",
+      "explanation": "Hüve zamiri birinci türe döner."
+    },
+    {
+      "id": "p42_g4_10",
+      "tokenIds": [
+        "p42_t4",
+        "p42_t5",
+        "p42_t6",
+        "p42_t7",
+        "p42_t8",
+        "p42_t9",
+        "p42_t10"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Üç bab dört harfli köke ek alan fiiller içindir.",
+      "explanation": "Mâdan sonra hangi fiillerin kastedildiği açıklanır."
+    },
+    {
+      "id": "p42_g18_24",
+      "tokenIds": [
+        "p42_t18",
+        "p42_t19",
+        "p42_t20",
+        "p42_t21",
+        "p42_t22",
+        "p42_t23",
+        "p42_t24"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Rubâî mücerrede bir harf ilave edilmiştir.",
+      "explanation": "Zîde meçhuldür. Harfün nâib-i fâildir.",
+      "parentId": "p42_g14_24"
+    },
+    {
+      "id": "p42_g14_24",
+      "tokenIds": [
+        "p42_t14",
+        "p42_t15",
+        "p42_t16",
+        "p42_t17",
+        "p42_t18",
+        "p42_t19",
+        "p42_t20",
+        "p42_t21",
+        "p42_t22",
+        "p42_t23",
+        "p42_t24"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci tür, dört harfli köke bir harf eklenen gruptur.",
+      "explanation": "Mâ ile başlayan bölüm birinci türü açıklar."
     }
   ]
 }

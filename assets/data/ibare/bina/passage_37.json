@@ -1,9 +1,38 @@
 {
   "id": "passage_37",
   "order": 37,
-  "orijinal_metin": "الباب الثاني: فَيْعَلَ يُفَيْعِلُ فَيْعَلَةً وَفِيعَالًا، موزونه بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وَبِيطَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء بين الفاء والعين وبناؤه للتعدية فقط نحو: بَيْطَرَ زيد القلم: أي شَقَّهُ",
-  "translation": "Mülhak rubâînin ikinci babı فَيْعَلَ يُفَيْعِلُ فَيْعَلَةً وَفِيعَالًا’dır. Mevzunu بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وَبِيطَارًا’dır. Alâmeti, mâzisinin fâ ile ayn arasında yâ ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir. “Zeyd kalemi yardı” buna örnektir.",
+  "orijinal_metin": "قال الباب الثاني: فَيْعَلَ يُفَيْعِلُ فَيْعَلَهً وفِيْعَالاً، موزونه بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وبِيْطَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء بين الفاء والعين وبناؤه للتعدية فقط نحو: بَيْطَرَ زيدٌ القلمَ: أي شقَهَ",
+  "translation": "Müellifin açıklamasına göre mülhak rubâînin ikinci babı فَيْعَلَ يُفَيْعِلُ فَيْعَلَةً وَفِيعَالًا’dır. Mevzunu بَيْطَرَ يُبَيْطِرُ بَيْطَرَةً وَبِيطَارًا’dır. Alâmeti, mâzisinin fâ ile ayn arasında yâ ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir. “Zeyd kalemi yardı” buna örnektir.",
+  "notes": [
+    {
+      "label": "İlhâk ve kök",
+      "text": "Binâ’nın فَيْعَلَ kalıbında yâ ilhâk harfidir. Asıl harfler ب ط ر olur. Sözlükte بَيْطَرَ biçimini بيطر maddesinde de bulabilirsin."
+    },
+    {
+      "label": "Baskı ve okuma",
+      "text": "10. sayfadaki ilk masdar kalıbı, بَيْطَرَةً örneğindeki gibi tâ-i merbûta ile فَيْعَلَةً okunur. Son kelime شَقَّهُ, “onu yardı” demektir."
+    }
+  ],
   "tokens": [
+    {
+      "id": "p37_t0",
+      "arabic": "قَالَ",
+      "printedArabic": "قال",
+      "gloss": "Müellif dedi ki",
+      "analysis": {
+        "kind": "Fiil",
+        "fields": {
+          "root": "ق و ل",
+          "baseForm": "قَالَ يَقُولُ",
+          "conjugation": "Fiil-i mâzi, malûm",
+          "person": "3. şahıs, müzekker, tekil",
+          "hiddenPronoun": "هُوَ",
+          "referent": "Sözü aktarılan müellif",
+          "irab": "Fetha üzere mebnî",
+          "syntax": "Sonraki cümle söylenen sözü bildirir (makûlü’l-kavl)."
+        }
+      }
+    },
     {
       "id": "p37_t1",
       "arabic": "الْبَابُ",
@@ -32,7 +61,7 @@
           "root": "ث ن ي",
           "wordForm": "Sıra sayısı, müfred, marife, sıfat",
           "role": "Sıfat",
-          "irab": "Zamme ile merfû",
+          "irab": "Son yâ üzerinde takdir edilen damme ile merfû",
           "pattern": "فَاعِل"
         }
       }
@@ -79,7 +108,8 @@
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "فَيْعَلَهً"
     },
     {
       "id": "p37_t6",
@@ -95,7 +125,8 @@
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وفِيْعَالاً"
     },
     {
       "id": "p37_t7",
@@ -123,7 +154,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ب ي ط ر",
+          "root": "ب ط ر",
           "bab": "Mülhak rubâî 2. bab",
           "pattern": "فَيْعَلَ",
           "transitivity": "Müteaddi",
@@ -131,7 +162,13 @@
           "person": "3. şahıs, müzekker, tekil",
           "presentForm": "يُبَيْطِرُ",
           "syntax": "Fiil ve haber"
-        }
+        },
+        "details": [
+          {
+            "label": "Binâ’ya göre",
+            "value": "Binâ’nın فَيْعَلَ kalıbında yâ ilhâk harfidir. Asıl harfler ب ط ر olur. Sözlükte بَيْطَرَ biçimini بيطر maddesinde de bulabilirsin."
+          }
+        ]
       }
     },
     {
@@ -141,7 +178,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ب ي ط ر",
+          "root": "ب ط ر",
           "pattern": "يُفَيْعِلُ",
           "bab": "Mülhak rubâî 2. bab",
           "conjugation": "Fiil-i muzâri, malûm",
@@ -158,7 +195,7 @@
       "analysis": {
         "kind": "Masdar",
         "fields": {
-          "root": "ب ي ط ر",
+          "root": "ب ط ر",
           "pattern": "فَيْعَلَة",
           "morphology": "Masdar",
           "wordForm": "Müfred, nekre, mansub",
@@ -170,18 +207,19 @@
       "id": "p37_t11",
       "arabic": "وَبِيطَارًا",
       "punctuation": "،",
-      "gloss": "Ve bîtâren",
+      "gloss": "Ve yarmak",
       "analysis": {
         "kind": "Bağlaç + masdar",
         "fields": {
-          "root": "ب ي ط ر",
+          "root": "ب ط ر",
           "pattern": "فِيعَال",
           "structure": "وَ atıf harfi, بِيطَارًا matûf masdardır.",
           "morphology": "Alternatif masdar",
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وبِيْطَارًا"
     },
     {
       "id": "p37_t12",
@@ -457,7 +495,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ب ي ط ر",
+          "root": "ب ط ر",
           "pattern": "فَيْعَلَ",
           "transitivity": "Müteaddi",
           "bab": "Mülhak rubâî 2. bab",
@@ -471,7 +509,7 @@
     {
       "id": "p37_t29",
       "arabic": "زَيْدٌ",
-      "printedArabic": "زيد",
+      "printedArabic": "زيدٌ",
       "gloss": "Zeyd",
       "analysis": {
         "kind": "Özel isim",
@@ -486,7 +524,7 @@
     {
       "id": "p37_t30",
       "arabic": "الْقَلَمَ",
-      "printedArabic": "القلم",
+      "printedArabic": "القلمَ",
       "punctuation": ":",
       "gloss": "Kalemi",
       "analysis": {
@@ -527,9 +565,212 @@
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "transitivity": "Müteaddi",
-          "irab": "شَقَّ fetha üzere mebni, هُ mahallen mansub mef'uldür."
+          "irab": "شَقَّ fetha üzere mebni, هُ mahallen mansub mef'uldür.",
+          "hiddenPronoun": "هُوَ (Zeyd)"
         }
-      }
+      },
+      "printedArabic": "شقَهَ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p37_g2_3",
+      "tokenIds": [
+        "p37_t1",
+        "p37_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "İkinci bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p37_g1_7"
+    },
+    {
+      "id": "p37_g18_19",
+      "tokenIds": [
+        "p37_t17",
+        "p37_t18"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p37_g17_19"
+    },
+    {
+      "id": "p37_g32_33",
+      "tokenIds": [
+        "p37_t31",
+        "p37_t32"
+      ],
+      "type": "Açıklama",
+      "meaning": "Yani onu yardı.",
+      "explanation": "Sonundaki hû zamiri kaleme döner."
+    },
+    {
+      "id": "p37_g17_19",
+      "tokenIds": [
+        "p37_t16",
+        "p37_t17",
+        "p37_t18"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p37_g14_24"
+    },
+    {
+      "id": "p37_g22_24",
+      "tokenIds": [
+        "p37_t21",
+        "p37_t22",
+        "p37_t23"
+      ],
+      "type": "Zarf grubu",
+      "meaning": "fâ ile ayn arasında",
+      "explanation": "Beyne yer zarfıdır. Vâv, ikinci harf adını ilkine bağlar.",
+      "parentId": "p37_g20_24"
+    },
+    {
+      "id": "p37_g25_27",
+      "tokenIds": [
+        "p37_t24",
+        "p37_t25",
+        "p37_t26"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Yalnız geçişli kullanılır.",
+      "explanation": "Fakat kelimesi anlamı geçişli kullanımla sınırlar."
+    },
+    {
+      "id": "p37_g29_31",
+      "tokenIds": [
+        "p37_t28",
+        "p37_t29",
+        "p37_t30"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd kalemi yardı.",
+      "explanation": "Zeyd fâil, kalem mansub mef‘ûldür.",
+      "parentId": "p37_g28_31"
+    },
+    {
+      "id": "p37_g4_7",
+      "tokenIds": [
+        "p37_t3",
+        "p37_t4",
+        "p37_t5",
+        "p37_t6"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve iki masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Vâv, ikinci masdarı birincisine bağlar.",
+      "parentId": "p37_g1_7"
+    },
+    {
+      "id": "p37_g9_12",
+      "tokenIds": [
+        "p37_t8",
+        "p37_t9",
+        "p37_t10",
+        "p37_t11"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "yarmak fiilinin mâzisi, muzârisi ve iki masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p37_g8_12"
+    },
+    {
+      "id": "p37_g28_31",
+      "tokenIds": [
+        "p37_t27",
+        "p37_t28",
+        "p37_t29",
+        "p37_t30"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd kalemi yardı.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p37_g8_12",
+      "tokenIds": [
+        "p37_t7",
+        "p37_t8",
+        "p37_t9",
+        "p37_t10",
+        "p37_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “yarmak” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p37_g20_24",
+      "tokenIds": [
+        "p37_t19",
+        "p37_t20",
+        "p37_t21",
+        "p37_t22",
+        "p37_t23"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ilk iki kök harfi arasına yâ eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p37_g14_24"
+    },
+    {
+      "id": "p37_g1_7",
+      "tokenIds": [
+        "p37_t0",
+        "p37_t1",
+        "p37_t2",
+        "p37_t3",
+        "p37_t4",
+        "p37_t5",
+        "p37_t6"
+      ],
+      "type": "Nakil cümlesi",
+      "meaning": "İkinci babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Kāle sözü aktarır. Ardından babın adı ve vezinleri sıralanır."
+    },
+    {
+      "id": "p37_g14_24",
+      "tokenIds": [
+        "p37_t13",
+        "p37_t14",
+        "p37_t15",
+        "p37_t16",
+        "p37_t17",
+        "p37_t18",
+        "p37_t19",
+        "p37_t20",
+        "p37_t21",
+        "p37_t22",
+        "p37_t23"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin ilk iki kök harfi arasına yâ eklenmesiyle dört harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p37_g13_24"
+    },
+    {
+      "id": "p37_g13_24",
+      "tokenIds": [
+        "p37_t12",
+        "p37_t13",
+        "p37_t14",
+        "p37_t15",
+        "p37_t16",
+        "p37_t17",
+        "p37_t18",
+        "p37_t19",
+        "p37_t20",
+        "p37_t21",
+        "p37_t22",
+        "p37_t23"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

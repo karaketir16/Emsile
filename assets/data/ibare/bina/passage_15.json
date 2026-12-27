@@ -446,5 +446,259 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p15_g1_8",
+      "tokenIds": [
+        "p15_t1",
+        "p15_t2",
+        "p15_t3",
+        "p15_t4",
+        "p15_t5",
+        "p15_t6",
+        "p15_t7",
+        "p15_t8"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Otuz beş babın on ikisi üç harfli köke ek yapılan fiillere ayrılır.",
+      "explanation": "وَ önceki altı baba yeni bir grup bağlar. لِمَا ile başlayan öbek on iki babın neye ayrıldığını açıklar."
+    },
+    {
+      "id": "p15_g1_4",
+      "tokenIds": [
+        "p15_t1",
+        "p15_t2",
+        "p15_t3",
+        "p15_t4"
+      ],
+      "type": "Sayı ve temyiz",
+      "meaning": "Bu bablardan on ikisi",
+      "explanation": "بَابًا sayıyı açıklayan tekil ve mansub temyizdir. مِنْهَا içindeki zamir otuz beş baba döner.",
+      "parentId": "p15_g1_8"
+    },
+    {
+      "id": "p15_g1_2",
+      "tokenIds": [
+        "p15_t1",
+        "p15_t2"
+      ],
+      "type": "Birleşik sayı",
+      "meaning": "On iki",
+      "explanation": "İki kelime birlikte tek sayı bildirir. İlk parçadaki elif merfû oluşuna işaret eder.",
+      "parentId": "p15_g1_4"
+    },
+    {
+      "id": "p15_g5_8",
+      "tokenIds": [
+        "p15_t5",
+        "p15_t6",
+        "p15_t7",
+        "p15_t8"
+      ],
+      "type": "Câr-mecrûr ve sıla",
+      "meaning": "Üç harfli yalın biçimi aşan fiillere ait",
+      "explanation": "لِ harf-i cer, مَا ism-i mevsûldür. Arkasındaki cümle hangi fiillerin kastedildiğini bildirir.",
+      "parentId": "p15_g1_8"
+    },
+    {
+      "id": "p15_g6_8",
+      "tokenIds": [
+        "p15_t6",
+        "p15_t7",
+        "p15_t8"
+      ],
+      "type": "Sıla cümlesi",
+      "meaning": "Üç kök harfinin üzerine çıkan",
+      "explanation": "زَادَ fiilinin gizli fâili, önceki مَا kelimesine döner.",
+      "parentId": "p15_g5_8"
+    },
+    {
+      "id": "p15_g7_8",
+      "tokenIds": [
+        "p15_t7",
+        "p15_t8"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Üç harfli biçim üzerine",
+      "explanation": "عَلَى harf-i cerri eklemenin hangi yapı üzerine yapıldığını gösterir.",
+      "parentId": "p15_g6_8"
+    },
+    {
+      "id": "p15_g9_11",
+      "tokenIds": [
+        "p15_t9",
+        "p15_t10",
+        "p15_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Sülâsî mezîd üç çeşittir.",
+      "explanation": "هُوَ zamiri önceki fiil grubunu gösterir. Sayı tamlaması onun haberidir."
+    },
+    {
+      "id": "p15_g10_11",
+      "tokenIds": [
+        "p15_t10",
+        "p15_t11"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "Üç çeşit",
+      "explanation": "ثَلَاثَةُ muzaf, أَنْوَاعٍ çoğul ve mecrûr muzafun ileyhtir.",
+      "parentId": "p15_g9_11"
+    },
+    {
+      "id": "p15_g12_18",
+      "tokenIds": [
+        "p15_t12",
+        "p15_t13",
+        "p15_t14",
+        "p15_t15",
+        "p15_t16",
+        "p15_t17",
+        "p15_t18"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci çeşit, üç kök harfine bir harf eklenmiş fiildir.",
+      "explanation": "النَّوْعُ الْأَوَّلُ konuyu açar. الْفِعْلُ ile başlayan nitelemeler bu çeşidi tanımlar."
+    },
+    {
+      "id": "p15_g12_13",
+      "tokenIds": [
+        "p15_t12",
+        "p15_t13"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci çeşit",
+      "explanation": "الْأَوَّلُ sıra bildirir ve النَّوْعُ kelimesini niteler.",
+      "parentId": "p15_g12_18"
+    },
+    {
+      "id": "p15_g14_18",
+      "tokenIds": [
+        "p15_t14",
+        "p15_t15",
+        "p15_t16",
+        "p15_t17",
+        "p15_t18"
+      ],
+      "type": "Sıfat öbeği",
+      "meaning": "Kökü üç harfli, bir harf eklenmiş fiil",
+      "explanation": "الْمَزِيدُ kelimesi ekleme yapıldığını bildirir. بِحَرْفٍ وَاحِدٍ ne kadar eklendiğini gösterir.",
+      "parentId": "p15_g12_18"
+    },
+    {
+      "id": "p15_g14_16",
+      "tokenIds": [
+        "p15_t14",
+        "p15_t15",
+        "p15_t16"
+      ],
+      "type": "Ardışık sıfatlar",
+      "meaning": "Sülâsî mezîd fiil",
+      "explanation": "İlk sıfat kök harflerinin sayısını, ikincisi ek harf bulunduğunu söyler.",
+      "parentId": "p15_g14_18"
+    },
+    {
+      "id": "p15_g17_18",
+      "tokenIds": [
+        "p15_t17",
+        "p15_t18"
+      ],
+      "type": "Câr-mecrûr ve sıfat",
+      "meaning": "Bir tek harfle",
+      "explanation": "وَاحِدٍ sıfatı حَرْفٍ kelimesiyle birlikte mecrûrdur.",
+      "parentId": "p15_g14_18"
+    },
+    {
+      "id": "p15_g19_26",
+      "tokenIds": [
+        "p15_t19",
+        "p15_t20",
+        "p15_t21",
+        "p15_t22",
+        "p15_t23",
+        "p15_t24",
+        "p15_t25",
+        "p15_t26"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu çeşitte üçlü köke bir harf eklenmiştir.",
+      "explanation": "هُوَ mübtedadır. Haberi, مَا ve onu açıklayan sıla cümlesidir."
+    },
+    {
+      "id": "p15_g20_26",
+      "tokenIds": [
+        "p15_t20",
+        "p15_t21",
+        "p15_t22",
+        "p15_t23",
+        "p15_t24",
+        "p15_t25",
+        "p15_t26"
+      ],
+      "type": "İsm-i mevsûl ve sıla",
+      "meaning": "Üçlü köküne bir harf eklenen fiil",
+      "explanation": "مَا ile başlayan yapıyı “eklenen” diye karşıla. فِيهِ içindeki zamir مَا kelimesine döner.",
+      "parentId": "p15_g19_26"
+    },
+    {
+      "id": "p15_g21_26",
+      "tokenIds": [
+        "p15_t21",
+        "p15_t22",
+        "p15_t23",
+        "p15_t24",
+        "p15_t25",
+        "p15_t26"
+      ],
+      "type": "Sıla cümlesi",
+      "meaning": "Üç kök harfine bir harf eklendi.",
+      "explanation": "زِيدَ meçhul fiildir. Eklenen miktarı gösteren حَرْفٌ burada nâib-i fâildir.",
+      "parentId": "p15_g20_26"
+    },
+    {
+      "id": "p15_g23_24",
+      "tokenIds": [
+        "p15_t23",
+        "p15_t24"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Bir tek harf",
+      "explanation": "حَرْفٌ nâib-i fâildir. وَاحِدٌ ona uyup merfû gelir.",
+      "parentId": "p15_g21_26"
+    },
+    {
+      "id": "p15_g25_26",
+      "tokenIds": [
+        "p15_t25",
+        "p15_t26"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Üçlü kök üzerine",
+      "explanation": "عَلَى harf-i cerrinden dolayı الثُّلَاثِيِّ kelimesi mecrûrdur.",
+      "parentId": "p15_g21_26"
+    },
+    {
+      "id": "p15_g27_29",
+      "tokenIds": [
+        "p15_t27",
+        "p15_t28",
+        "p15_t29"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu çeşit üç babdan oluşur.",
+      "explanation": "هُوَ az önce açıklanan çeşide döner. Sayı tamlaması bu çeşitteki bab sayısını bildirir."
+    },
+    {
+      "id": "p15_g28_29",
+      "tokenIds": [
+        "p15_t28",
+        "p15_t29"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "üç bab",
+      "explanation": "Sayı muzaftır. أَبْوَابٍ çoğul ve mecrûr gelerek neyin sayıldığını belirtir.",
+      "parentId": "p15_g27_29"
+    }
   ]
 }

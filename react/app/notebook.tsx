@@ -8,6 +8,7 @@ import {
   Trash2,
 } from "lucide-react";
 import { passages } from "./data";
+import { currentToken } from "./ibare";
 import { Heading } from "./ui";
 import styles from "./notebook.module.css";
 
@@ -33,7 +34,7 @@ function readNotes(): Notes {
     typeof parsed.notes !== "object"
   )
     throw Error("Defter okunamadı");
-  const words = parsed.words.filter(
+  const stored: Entry[] = parsed.words.filter(
     (w: Entry) =>
       w &&
       passages[w.passage - 1] &&
@@ -44,6 +45,18 @@ function readNotes(): Notes {
       (!w.root || typeof w.root === "string") &&
       levels.includes(w.status),
   );
+  const mapped = new Map<string, Entry>();
+  for (const w of stored) {
+    const id = currentToken(w.id);
+    const old = mapped.get(id);
+    const next = id === w.id ? w : { ...w, passage: 42, id };
+    if (old) {
+      next.note = [...new Set([old.note, w.note].filter(Boolean))].join("\n");
+      if (old.status === "Zorlanıyorum") next.status = old.status;
+    }
+    mapped.set(id, next);
+  }
+  const words = Array.from(mapped.values());
   const notes = Object.fromEntries(
     Object.entries(parsed.notes).filter(
       ([n, value]) => passages[Number(n) - 1] && typeof value === "string",
@@ -335,10 +348,34 @@ function Related({
 
 export function Notebook() {
   const book = useNotebook();
+  // A saved entry is a snapshot. Always display the latest study spelling
+  // and root, retaining the student's own notes, order and status.
+  const [index, setIndex] = useState<Map<string, Word>>();
+  const hasWords = book.words.length > 0;
+  useEffect(() => {
+    if (!hasWords) return;
+    const controller = new AbortController();
+    fetch("/Emsile/passages/words.json", { signal: controller.signal })
+      .then((r) => r.json())
+      .then((pages: Word[][]) =>
+        setIndex(new Map(pages.flat().map((w) => [w.id, w]))),
+      )
+      .catch(() => {}); // Keep the local snapshot if the book is unavailable.
+    return () => controller.abort();
+  }, [hasWords]);
   const [filter, setFilter] = useState("");
   const [showNotes, setShowNotes] = useState(false);
   const groups = new Map<string, Entry[]>();
-  for (const w of book.words) {
+  for (const saved of book.words) {
+    const current = index?.get(saved.id);
+    const w = current
+      ? {
+          ...saved,
+          root: current.root,
+          arabic: current.arabic,
+          gloss: current.gloss,
+        }
+      : saved;
     if (filter && w.status !== filter) continue;
     const root = w.root ?? "";
     if (!groups.has(root)) groups.set(root, []);

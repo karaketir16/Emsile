@@ -766,5 +766,437 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p30_g1_5",
+      "tokenIds": [
+        "p30_t1",
+        "p30_t2",
+        "p30_t3",
+        "p30_t4",
+        "p30_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İkinci babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "Üç harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p30_g1_2",
+      "tokenIds": [
+        "p30_t1",
+        "p30_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "İkinci bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p30_g1_5"
+    },
+    {
+      "id": "p30_g3_5",
+      "tokenIds": [
+        "p30_t3",
+        "p30_t4",
+        "p30_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p30_g1_5"
+    },
+    {
+      "id": "p30_g6_9",
+      "tokenIds": [
+        "p30_t6",
+        "p30_t7",
+        "p30_t8",
+        "p30_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “bol ot bitti” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p30_g7_9",
+      "tokenIds": [
+        "p30_t7",
+        "p30_t8",
+        "p30_t9"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "Bol ot bitti, bol ot bitiyor, bol ot bitmesi",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Mâzide şîn iki kez okunur. Aralarında vâv vardır.",
+      "parentId": "p30_g6_9"
+    },
+    {
+      "id": "p30_g10_30",
+      "tokenIds": [
+        "p30_t10",
+        "p30_t11",
+        "p30_t12",
+        "p30_t13",
+        "p30_t14",
+        "p30_t15",
+        "p30_t16",
+        "p30_t17",
+        "p30_t18",
+        "p30_t19",
+        "p30_t20",
+        "p30_t21",
+        "p30_t22",
+        "p30_t23",
+        "p30_t24",
+        "p30_t25",
+        "p30_t26",
+        "p30_t27",
+        "p30_t28",
+        "p30_t29",
+        "p30_t30"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin altı harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Mâzide şîn iki kez okunur. Aralarında vâv vardır."
+    },
+    {
+      "id": "p30_g11_30",
+      "tokenIds": [
+        "p30_t11",
+        "p30_t12",
+        "p30_t13",
+        "p30_t14",
+        "p30_t15",
+        "p30_t16",
+        "p30_t17",
+        "p30_t18",
+        "p30_t19",
+        "p30_t20",
+        "p30_t21",
+        "p30_t22",
+        "p30_t23",
+        "p30_t24",
+        "p30_t25",
+        "p30_t26",
+        "p30_t27",
+        "p30_t28",
+        "p30_t29",
+        "p30_t30"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin hemze eklenip ikinci kök harfi tekrarlanarak ve araya vâv konularak altı harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p30_g10_30"
+    },
+    {
+      "id": "p30_g14_16",
+      "tokenIds": [
+        "p30_t14",
+        "p30_t15",
+        "p30_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "altı harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p30_g11_30"
+    },
+    {
+      "id": "p30_g15_16",
+      "tokenIds": [
+        "p30_t15",
+        "p30_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "altı harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p30_g14_16"
+    },
+    {
+      "id": "p30_g17_20",
+      "tokenIds": [
+        "p30_t17",
+        "p30_t18",
+        "p30_t19",
+        "p30_t20"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Başına hemze eklenmesiyle",
+      "explanation": "بِزِيَادَةِ kelimesini izleyen harf adı, neyin eklendiğini bildirir. Konumu فِي أَوَّلِهِ gösterir.",
+      "parentId": "p30_g11_30"
+    },
+    {
+      "id": "p30_g17_18",
+      "tokenIds": [
+        "p30_t17",
+        "p30_t18"
+      ],
+      "type": "İzafet",
+      "meaning": "Bir hemze harfinin eklenmesiyle",
+      "explanation": "زِيَادَةِ masdardır. Tamlayan, eklenen harfin adıdır.",
+      "parentId": "p30_g17_20"
+    },
+    {
+      "id": "p30_g19_20",
+      "tokenIds": [
+        "p30_t19",
+        "p30_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Başında",
+      "explanation": "أَوَّلِ kelimesi فِي sebebiyle mecrûrdur. Sondaki zamir mâzi biçimine döner.",
+      "parentId": "p30_g17_20"
+    },
+    {
+      "id": "p30_g21_26",
+      "tokenIds": [
+        "p30_t21",
+        "p30_t22",
+        "p30_t23",
+        "p30_t24",
+        "p30_t25",
+        "p30_t26"
+      ],
+      "type": "Atıflı niteleme",
+      "meaning": "Ve orta kök harfiyle aynı cinsten bir harf",
+      "explanation": "İkinci şîn, kökün ortasındaki şînin tekrarıdır. Mâzi örneğinde iki şînin arasına vâv girer.",
+      "parentId": "p30_g11_30"
+    },
+    {
+      "id": "p30_g21_22",
+      "tokenIds": [
+        "p30_t21",
+        "p30_t22"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Ve başka bir harf",
+      "explanation": "آخَرَ, حَرْفٍ kelimesini niteler. Gayr-i munsarif olduğu için burada cer alâmeti fethadır.",
+      "parentId": "p30_g21_26"
+    },
+    {
+      "id": "p30_g23_26",
+      "tokenIds": [
+        "p30_t23",
+        "p30_t24",
+        "p30_t25",
+        "p30_t26"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Orta kök harfinin cinsinden",
+      "explanation": "مِنْ جِنْسِ sözü, eklenen harfin hangi harfle aynı olduğunu açıklar.",
+      "parentId": "p30_g21_26"
+    },
+    {
+      "id": "p30_g25_26",
+      "tokenIds": [
+        "p30_t25",
+        "p30_t26"
+      ],
+      "type": "İzafet",
+      "meaning": "Fiilin orta kök harfi",
+      "explanation": "عَيْنِ kökün ikinci harfidir. فِعْلِهِ kelimesi onu tamamlar.",
+      "parentId": "p30_g23_26"
+    },
+    {
+      "id": "p30_g27_30",
+      "tokenIds": [
+        "p30_t27",
+        "p30_t28",
+        "p30_t29",
+        "p30_t30"
+      ],
+      "type": "Ek harf ve yeri",
+      "meaning": "Araya vâv eklenmesi",
+      "explanation": "İki şîn arasında و bulunur. بَيْنَ ile başlayan ifade ekin yerini söyler.",
+      "parentId": "p30_g11_30"
+    },
+    {
+      "id": "p30_g28_30",
+      "tokenIds": [
+        "p30_t28",
+        "p30_t29",
+        "p30_t30"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "İkinci ve üçüncü kök harfleri arasında",
+      "explanation": "بَيْنَ yer bildirir. İlk harf adı muzafun ileyh, ikinci ad ona atfedilmiştir. Örnekte burada و bulunur.",
+      "parentId": "p30_g27_30"
+    },
+    {
+      "id": "p30_g31_33",
+      "tokenIds": [
+        "p30_t31",
+        "p30_t32",
+        "p30_t33"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab geçişsiz bir oluşun kuvvetini bildirir.",
+      "explanation": "بِنَاؤُهُ ile işlev sorusu açılır. لِ ile başlayan öbek, otların bolluğunu anlatır."
+    },
+    {
+      "id": "p30_g32_33",
+      "tokenIds": [
+        "p30_t32",
+        "p30_t33"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Geçişsiz fiilde mübalağa için",
+      "explanation": "مُبَالَغَةِ kelimesi لِ ile mecrûr, اللَّازِمِ kelimesi de onun tamlayanıdır.",
+      "parentId": "p30_g31_33"
+    },
+    {
+      "id": "p30_g34_44",
+      "tokenIds": [
+        "p30_t34",
+        "p30_t35",
+        "p30_t36",
+        "p30_t37",
+        "p30_t38",
+        "p30_t39",
+        "p30_t40",
+        "p30_t41",
+        "p30_t42",
+        "p30_t43",
+        "p30_t44"
+      ],
+      "type": "Gerekçe cümlesi",
+      "meaning": "Çünkü yerde ot bitmesi yalın fiille anlatılır.",
+      "explanation": "لِأَنَّهُ önceki kuralın gerekçesini başlatır. يُقَالُ söylenen örneği, إِذَا ise kullanım durumunu tanıtır."
+    },
+    {
+      "id": "p30_g36_37",
+      "tokenIds": [
+        "p30_t36",
+        "p30_t37"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Yer otlandı.",
+      "explanation": "الْأَرْضُ fâildir. عَشُبَ fiili otların miktarını belirtmez.",
+      "parentId": "p30_g34_44"
+    },
+    {
+      "id": "p30_g38_44",
+      "tokenIds": [
+        "p30_t38",
+        "p30_t39",
+        "p30_t40",
+        "p30_t41",
+        "p30_t42",
+        "p30_t43",
+        "p30_t44"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Yeryüzünde genel olarak ot bittiğinde",
+      "explanation": "إِذَا bu sözün hangi durumda söylendiğini açıklar. نَبَتَ bitkinin ortaya çıkmasını bildirir.",
+      "parentId": "p30_g34_44"
+    },
+    {
+      "id": "p30_g40_42",
+      "tokenIds": [
+        "p30_t40",
+        "p30_t41",
+        "p30_t42"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Yerin yüzeyinde",
+      "explanation": "عَلَى, وَجْهِ ismini mecrûr yapar. الْأَرْضِ onun tamlayanıdır.",
+      "parentId": "p30_g38_44"
+    },
+    {
+      "id": "p30_g41_42",
+      "tokenIds": [
+        "p30_t41",
+        "p30_t42"
+      ],
+      "type": "İzafet",
+      "meaning": "Yerin yüzü",
+      "explanation": "وَجْهِ kelimesi burada yüzey anlamındadır. الْأَرْضِ hangi yüzeyin kastedildiğini gösterir.",
+      "parentId": "p30_g40_42"
+    },
+    {
+      "id": "p30_g43_44",
+      "tokenIds": [
+        "p30_t43",
+        "p30_t44"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Genel olarak",
+      "explanation": "فِي الْجُمْلَةِ burada bir deyimdir. Vurgulanan şey ot bitmesidir, miktarı belirtilmez.",
+      "parentId": "p30_g38_44"
+    },
+    {
+      "id": "p30_g45_52",
+      "tokenIds": [
+        "p30_t45",
+        "p30_t46",
+        "p30_t47",
+        "p30_t48",
+        "p30_t49",
+        "p30_t50",
+        "p30_t51",
+        "p30_t52"
+      ],
+      "type": "Aktarma cümlesi",
+      "meaning": "Ot bollaştığında ise kuvvetlendirilmiş fiil kullanılır.",
+      "explanation": "وَيُقَالُ ikinci kullanımı ilkine bağlar. Aradaki anlam farkını كَثُرَ açıklar."
+    },
+    {
+      "id": "p30_g46_47",
+      "tokenIds": [
+        "p30_t46",
+        "p30_t47"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Yer bolca otlandı.",
+      "explanation": "اِعْشَوْشَبَ otun bol bittiğini anlatır. الْأَرْضُ yine fâildir.",
+      "parentId": "p30_g45_52"
+    },
+    {
+      "id": "p30_g48_52",
+      "tokenIds": [
+        "p30_t48",
+        "p30_t49",
+        "p30_t50",
+        "p30_t51",
+        "p30_t52"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Yeryüzünün bitkisi çoğaldığında",
+      "explanation": "إِذَا ile başlayan cümle ikinci fiilin kullanılma şartını gösterir.",
+      "parentId": "p30_g45_52"
+    },
+    {
+      "id": "p30_g49_52",
+      "tokenIds": [
+        "p30_t49",
+        "p30_t50",
+        "p30_t51",
+        "p30_t52"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Yeryüzündeki bitkiler çoğaldı.",
+      "explanation": "كَثُرَ fiilinin fâili نَبَاتُ kelimesidir. Devamındaki iki isim bu fâili tamamlar.",
+      "parentId": "p30_g48_52"
+    },
+    {
+      "id": "p30_g50_52",
+      "tokenIds": [
+        "p30_t50",
+        "p30_t51",
+        "p30_t52"
+      ],
+      "type": "Zincirleme izafet",
+      "meaning": "Yeryüzünde yetişen bitkiler",
+      "explanation": "نَبَاتُ önce وَجْهِ ismine bağlanır. وَجْهِ de الْأَرْضِ kelimesine izafe edilir.",
+      "parentId": "p30_g49_52"
+    },
+    {
+      "id": "p30_g51_52",
+      "tokenIds": [
+        "p30_t51",
+        "p30_t52"
+      ],
+      "type": "İzafet",
+      "meaning": "Yeryüzü",
+      "explanation": "وَجْهِ önceki kelimenin tamlayanı, الْأَرْضِ kelimesinin ise tamlananıdır.",
+      "parentId": "p30_g50_52"
+    }
   ]
 }

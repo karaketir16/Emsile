@@ -1,9 +1,34 @@
 {
   "id": "passage_41",
   "order": 41,
-  "orijinal_metin": "الباب السادس: فَعْلَى يُفَعْلِي فَعْلَيَةً وَفَعْلَاءً، موزونه: سَلْقَى يُسَلْقِي سَلْقَيَةً وَسَلْقَاءً، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء في آخره وبناؤه للازم فقط، نحو: سَلْقَى زيد: أي نام على قفاه، ويقال لهذه الستة الملحق بالرباعي ومعنى الإلحاق اتحاد المصدرين: أي الملحق به",
-  "translation": "Mülhak rubâînin altıncı babı فَعْلَى يُفَعْلِي فَعْلَيَةً وَفَعْلَاءً’dır. Mevzunu سَلْقَى يُسَلْقِي سَلْقَيَةً وَسَلْقَاءً’dır. Alâmeti, mâzisinin sonunda yâ ziyadesiyle dört harf üzere olmasıdır. Binası sadece lâzım içindir; misali “Zeyd sırtüstü yattı”dır. Bu altı bab rubâîye mülhaktır; ilhâk, mülhak ile mülhakun bih fiillerin masdarlarının vezinde bir olmasıdır.",
+  "orijinal_metin": "قال الباب السادس: فَعْلَى يُفَعْلِي فَعْلَيَةً وفَعْلاءً، موزونه: سَلْقَى يُسَلْقِي سَلْقَيَةً وسَلْقَاءً، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء في آخره وبناؤه للازم فقط، نحو: سَلْقَى زيدٌ: أي نام على قفاه، ويقال لهذه الستة الملحق بالرباعي ومعنى الإلحاق اتحاد المصدرين: أي الملحق به",
+  "translation": "Müellifin açıklamasına göre mülhak rubâînin altıncı babı فَعْلَى يُفَعْلِي فَعْلَيَةً وَفَعْلَاءً’dır. Mevzunu سَلْقَى يُسَلْقِي سَلْقَيَةً وَسَلْقَاءً’dır. Alâmeti, mâzisinin sonunda yâ ziyadesiyle dört harf üzere olmasıdır. Binası sadece lâzım içindir; misali “Zeyd sırtüstü yattı”dır. Bu altı bab rubâîye mülhaktır; ilhâk, mülhak ile mülhakun bih fiillerin masdarlarının vezinde bir olmasıdır.",
+  "notes": [
+    {
+      "label": "İlhâk ve kök",
+      "text": "Binâ’da سَلْقَى fiilinin asıl harfleri س ل ق, sondaki yâ ise ilhâk harfidir. Bu yâ, يُسَلْقِي biçiminde açıkça görülür."
+    }
+  ],
   "tokens": [
+    {
+      "id": "p41_t0",
+      "arabic": "قَالَ",
+      "printedArabic": "قال",
+      "gloss": "Müellif dedi ki",
+      "analysis": {
+        "kind": "Fiil",
+        "fields": {
+          "root": "ق و ل",
+          "baseForm": "قَالَ يَقُولُ",
+          "conjugation": "Fiil-i mâzi, malûm",
+          "person": "3. şahıs, müzekker, tekil",
+          "hiddenPronoun": "هُوَ",
+          "referent": "Sözü aktarılan müellif",
+          "irab": "Fetha üzere mebnî",
+          "syntax": "Sonraki cümle söylenen sözü bildirir (makûlü’l-kavl)."
+        }
+      }
+    },
     {
       "id": "p41_t1",
       "arabic": "الْبَابُ",
@@ -95,7 +120,8 @@
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وفَعْلاءً"
     },
     {
       "id": "p41_t7",
@@ -124,7 +150,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "س ل ق ي",
+          "root": "س ل ق",
           "bab": "Mülhak rubâî 6. bab",
           "pattern": "فَعْلَى",
           "transitivity": "Lazım",
@@ -132,7 +158,13 @@
           "person": "3. şahıs, müzekker, tekil",
           "presentForm": "يُسَلْقِي",
           "syntax": "Fiil ve haber"
-        }
+        },
+        "details": [
+          {
+            "label": "Binâ’ya göre",
+            "value": "Binâ’da سَلْقَى fiilinin asıl harfleri س ل ق, sondaki yâ ise ilhâk harfidir. Bu yâ, يُسَلْقِي biçiminde açıkça görülür."
+          }
+        ]
       }
     },
     {
@@ -142,7 +174,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "س ل ق ي",
+          "root": "س ل ق",
           "pattern": "يُفَعْلِي",
           "bab": "Mülhak rubâî 6. bab",
           "conjugation": "Fiil-i muzâri, malûm",
@@ -159,7 +191,7 @@
       "analysis": {
         "kind": "Masdar",
         "fields": {
-          "root": "س ل ق ي",
+          "root": "س ل ق",
           "pattern": "فَعْلَيَة",
           "morphology": "Masdar",
           "wordForm": "Müfred, nekre, mansub",
@@ -171,18 +203,19 @@
       "id": "p41_t11",
       "arabic": "وَسَلْقَاءً",
       "punctuation": "،",
-      "gloss": "Ve salqâen",
+      "gloss": "Ve sırtüstü yatmak",
       "analysis": {
         "kind": "Bağlaç + masdar",
         "fields": {
-          "root": "س ل ق ي",
+          "root": "س ل ق",
           "pattern": "فَعْلَاء",
           "structure": "وَ atıf harfi, سَلْقَاءً matûf masdardır.",
           "morphology": "Alternatif masdar",
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وسَلْقَاءً"
     },
     {
       "id": "p41_t12",
@@ -443,7 +476,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "س ل ق ي",
+          "root": "س ل ق",
           "bab": "Mülhak rubâî 6. bab",
           "pattern": "فَعْلَى",
           "transitivity": "Lazım",
@@ -457,7 +490,7 @@
     {
       "id": "p41_t28",
       "arabic": "زَيْدٌ",
-      "printedArabic": "زيد",
+      "printedArabic": "زيدٌ",
       "punctuation": ":",
       "gloss": "Zeyd",
       "analysis": {
@@ -497,7 +530,8 @@
           "person": "3. şahıs, müzekker, tekil",
           "transitivity": "Lazım",
           "presentForm": "يَنَامُ",
-          "syntax": "Fiil"
+          "syntax": "Fiil",
+          "hiddenPronoun": "هُوَ (Zeyd)"
         }
       }
     },
@@ -703,7 +737,7 @@
       "id": "p41_t43",
       "arabic": "الْمُلْحَقُ",
       "printedArabic": "الملحق",
-      "gloss": "Mülhak olan",
+      "gloss": "İlhâk edilen",
       "analysis": {
         "kind": "İsm-i mef‘ûl",
         "fields": {
@@ -712,25 +746,312 @@
           "pattern": "مُفْعَل",
           "morphology": "İsm-i mef‘ûl",
           "wordForm": "Müfred, marife",
-          "role": "Mübtedâ",
-          "irab": "Takdiren/zamme ile merfû"
-        }
+          "role": "Takdir edilen هُوَ mübtedâsının haberi",
+          "irab": "Zamme ile merfû"
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "الْمُلْحَقُ بِهِ, kendisine başka bir fiilin benzetildiği asıl kalıptır. Buradaki örnek دَحْرَجَ fiilidir."
+          }
+        ]
       }
     },
     {
       "id": "p41_t44",
       "arabic": "بِهِ",
       "printedArabic": "به",
-      "gloss": "Kendisine eklenen",
+      "gloss": "Kendisine",
       "analysis": {
         "kind": "Harf-i cer + zamir",
         "fields": {
-          "pronoun": "هُ: rubâî baba döner.",
+          "pronoun": "هِ rubâî baba döner.",
           "structure": "بِ harf-i cer, هِ muttasıl mecrûr zamirdir.",
           "role": "Mecrûr isim",
           "irab": "Mahallen mecrûr"
         }
       }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p41_g2_3",
+      "tokenIds": [
+        "p41_t1",
+        "p41_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Altıncı bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p41_g1_7"
+    },
+    {
+      "id": "p41_g18_19",
+      "tokenIds": [
+        "p41_t17",
+        "p41_t18"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p41_g17_19"
+    },
+    {
+      "id": "p41_g22_23",
+      "tokenIds": [
+        "p41_t21",
+        "p41_t22"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "sonunda",
+      "explanation": "Fî harf-i cer, âhir ise kendisinden sonraki zamire muzaf olan isimdir.",
+      "parentId": "p41_g20_23"
+    },
+    {
+      "id": "p41_g28_29",
+      "tokenIds": [
+        "p41_t27",
+        "p41_t28"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd sırtüstü yattı.",
+      "explanation": "Zeyd fâildir. Sonraki açıklama yatış biçimini açıklar.",
+      "parentId": "p41_g27_29"
+    },
+    {
+      "id": "p41_g32_33",
+      "tokenIds": [
+        "p41_t31",
+        "p41_t32"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ensesinin üzerine",
+      "explanation": "Alâ duruşu gösterir. Zamir daha önce adı geçen Zeyd’e döner.",
+      "parentId": "p41_g30_33"
+    },
+    {
+      "id": "p41_g35_36",
+      "tokenIds": [
+        "p41_t34",
+        "p41_t35"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "bu altısına",
+      "explanation": "İşaret ismi önceki altı baba döner.",
+      "parentId": "p41_g34_38"
+    },
+    {
+      "id": "p41_g39_40",
+      "tokenIds": [
+        "p41_t38",
+        "p41_t39"
+      ],
+      "type": "İzafet",
+      "meaning": "ilhâkın anlamı",
+      "explanation": "Ma‘nâ mübteda olup ilhâka muzaf olmuştur.",
+      "parentId": "p41_g39_45"
+    },
+    {
+      "id": "p41_g41_42",
+      "tokenIds": [
+        "p41_t40",
+        "p41_t41"
+      ],
+      "type": "İzafet",
+      "meaning": "iki masdarın uyuşması",
+      "explanation": "Tesniye olan ikinci isim mecrûr olduğu için yâ ile bitmiştir.",
+      "parentId": "p41_g39_45"
+    },
+    {
+      "id": "p41_g17_19",
+      "tokenIds": [
+        "p41_t16",
+        "p41_t17",
+        "p41_t18"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p41_g14_23"
+    },
+    {
+      "id": "p41_g24_26",
+      "tokenIds": [
+        "p41_t23",
+        "p41_t24",
+        "p41_t25"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Yalnız geçişsiz anlamdadır.",
+      "explanation": "Lâm ve mecrûru haber görevindedir."
+    },
+    {
+      "id": "p41_g27_29",
+      "tokenIds": [
+        "p41_t26",
+        "p41_t27",
+        "p41_t28"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd sırtüstü yattı.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p41_g43_45",
+      "tokenIds": [
+        "p41_t42",
+        "p41_t43",
+        "p41_t44"
+      ],
+      "type": "Açıklama",
+      "meaning": "yani kendisine ilhak edilen kalıp",
+      "explanation": "Bihî zamirini mülhakla birlikte oku.",
+      "parentId": "p41_g39_45"
+    },
+    {
+      "id": "p41_g4_7",
+      "tokenIds": [
+        "p41_t3",
+        "p41_t4",
+        "p41_t5",
+        "p41_t6"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve iki masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Vâv, ikinci masdarı birincisine bağlar.",
+      "parentId": "p41_g1_7"
+    },
+    {
+      "id": "p41_g9_12",
+      "tokenIds": [
+        "p41_t8",
+        "p41_t9",
+        "p41_t10",
+        "p41_t11"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "sırtüstü yatmak fiilinin mâzisi, muzârisi ve iki masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p41_g8_12"
+    },
+    {
+      "id": "p41_g20_23",
+      "tokenIds": [
+        "p41_t19",
+        "p41_t20",
+        "p41_t21",
+        "p41_t22"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "sona yâ eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p41_g14_23"
+    },
+    {
+      "id": "p41_g30_33",
+      "tokenIds": [
+        "p41_t29",
+        "p41_t30",
+        "p41_t31",
+        "p41_t32"
+      ],
+      "type": "Açıklama",
+      "meaning": "Yani sırtüstü yattı.",
+      "explanation": "Ey önceki örneğin anlamını daha açık bir ifadeyle verir."
+    },
+    {
+      "id": "p41_g8_12",
+      "tokenIds": [
+        "p41_t7",
+        "p41_t8",
+        "p41_t9",
+        "p41_t10",
+        "p41_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “sırtüstü yatmak” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p41_g34_38",
+      "tokenIds": [
+        "p41_t33",
+        "p41_t34",
+        "p41_t35",
+        "p41_t36",
+        "p41_t37"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bu altısına rubâîye mülhak denir.",
+      "explanation": "Yukālü meçhuldür. İsmin hangi gruba verildiğini lâm gösterir."
+    },
+    {
+      "id": "p41_g1_7",
+      "tokenIds": [
+        "p41_t0",
+        "p41_t1",
+        "p41_t2",
+        "p41_t3",
+        "p41_t4",
+        "p41_t5",
+        "p41_t6"
+      ],
+      "type": "Nakil cümlesi",
+      "meaning": "Altıncı babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Kāle sözü aktarır. Ardından babın adı ve vezinleri sıralanır."
+    },
+    {
+      "id": "p41_g39_45",
+      "tokenIds": [
+        "p41_t38",
+        "p41_t39",
+        "p41_t40",
+        "p41_t41",
+        "p41_t42",
+        "p41_t43",
+        "p41_t44"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İlhâk, iki masdarın vezince birleşmesidir.",
+      "explanation": "Eklenen kalıbın masdarını örnek alınan kalıbın masdarıyla karşılaştır."
+    },
+    {
+      "id": "p41_g14_23",
+      "tokenIds": [
+        "p41_t13",
+        "p41_t14",
+        "p41_t15",
+        "p41_t16",
+        "p41_t17",
+        "p41_t18",
+        "p41_t19",
+        "p41_t20",
+        "p41_t21",
+        "p41_t22"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin sona yâ eklenmesiyle dört harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p41_g13_23"
+    },
+    {
+      "id": "p41_g13_23",
+      "tokenIds": [
+        "p41_t12",
+        "p41_t13",
+        "p41_t14",
+        "p41_t15",
+        "p41_t16",
+        "p41_t17",
+        "p41_t18",
+        "p41_t19",
+        "p41_t20",
+        "p41_t21",
+        "p41_t22"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

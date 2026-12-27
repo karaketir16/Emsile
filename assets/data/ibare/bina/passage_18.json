@@ -416,5 +416,207 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p18_g1_5",
+      "tokenIds": [
+        "p18_t1",
+        "p18_t2",
+        "p18_t3",
+        "p18_t4",
+        "p18_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İkinci babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "Bir harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p18_g1_2",
+      "tokenIds": [
+        "p18_t1",
+        "p18_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "İkinci bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p18_g1_5"
+    },
+    {
+      "id": "p18_g3_5",
+      "tokenIds": [
+        "p18_t3",
+        "p18_t4",
+        "p18_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p18_g1_5"
+    },
+    {
+      "id": "p18_g6_9",
+      "tokenIds": [
+        "p18_t6",
+        "p18_t7",
+        "p18_t8",
+        "p18_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “sevindirdi” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p18_g7_9",
+      "tokenIds": [
+        "p18_t7",
+        "p18_t8",
+        "p18_t9"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "Sevindirdi, sevindiriyor, sevindirmek",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Ortadaki râ şeddeli okunur.",
+      "parentId": "p18_g6_9"
+    },
+    {
+      "id": "p18_g10_26",
+      "tokenIds": [
+        "p18_t10",
+        "p18_t11",
+        "p18_t12",
+        "p18_t13",
+        "p18_t14",
+        "p18_t15",
+        "p18_t16",
+        "p18_t17",
+        "p18_t18",
+        "p18_t19",
+        "p18_t20",
+        "p18_t21",
+        "p18_t22",
+        "p18_t23",
+        "p18_t24",
+        "p18_t25",
+        "p18_t26"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin dört harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Ortadaki râ şeddeli okunur."
+    },
+    {
+      "id": "p18_g11_26",
+      "tokenIds": [
+        "p18_t11",
+        "p18_t12",
+        "p18_t13",
+        "p18_t14",
+        "p18_t15",
+        "p18_t16",
+        "p18_t17",
+        "p18_t18",
+        "p18_t19",
+        "p18_t20",
+        "p18_t21",
+        "p18_t22",
+        "p18_t23",
+        "p18_t24",
+        "p18_t25",
+        "p18_t26"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin ortadaki râ tekrarlanarak dört harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p18_g10_26"
+    },
+    {
+      "id": "p18_g14_16",
+      "tokenIds": [
+        "p18_t14",
+        "p18_t15",
+        "p18_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p18_g11_26"
+    },
+    {
+      "id": "p18_g15_16",
+      "tokenIds": [
+        "p18_t15",
+        "p18_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p18_g14_16"
+    },
+    {
+      "id": "p18_g17_26",
+      "tokenIds": [
+        "p18_t17",
+        "p18_t18",
+        "p18_t19",
+        "p18_t20",
+        "p18_t21",
+        "p18_t22",
+        "p18_t23",
+        "p18_t24",
+        "p18_t25",
+        "p18_t26"
+      ],
+      "type": "Câr-mecrûr ve niteleme",
+      "meaning": "İlk iki kök harfinin arasına ikinci harfle aynı cinsten bir harf eklenmesiyle",
+      "explanation": "İlave edilen harf kökün ortasındaki râ ile aynıdır. İki râ yazıda tek şeddeli harf olur.",
+      "parentId": "p18_g11_26"
+    },
+    {
+      "id": "p18_g17_19",
+      "tokenIds": [
+        "p18_t17",
+        "p18_t18",
+        "p18_t19"
+      ],
+      "type": "İzafet ve sıfat",
+      "meaning": "Bir harf eklenmesiyle",
+      "explanation": "حَرْفٍ tamlayandır. وَاحِدٍ onu niteler ve onun gibi mecrûr olur.",
+      "parentId": "p18_g17_26"
+    },
+    {
+      "id": "p18_g20_22",
+      "tokenIds": [
+        "p18_t20",
+        "p18_t21",
+        "p18_t22"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "Birinci ve ikinci kök harfleri arasında",
+      "explanation": "بَيْنَ yer bildirir. İlk harf adı muzafun ileyh, ikinci ad ona atfedilmiştir. Örnekte burada ر bulunur.",
+      "parentId": "p18_g17_26"
+    },
+    {
+      "id": "p18_g23_26",
+      "tokenIds": [
+        "p18_t23",
+        "p18_t24",
+        "p18_t25",
+        "p18_t26"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Orta kök harfinin cinsinden",
+      "explanation": "مِنْ جِنْسِ sözü, eklenen harfin hangi harfle aynı olduğunu açıklar.",
+      "parentId": "p18_g17_26"
+    },
+    {
+      "id": "p18_g25_26",
+      "tokenIds": [
+        "p18_t25",
+        "p18_t26"
+      ],
+      "type": "İzafet",
+      "meaning": "Fiilin orta kök harfi",
+      "explanation": "عَيْنِ kökün ikinci harfidir. فِعْلِهِ kelimesi onu tamamlar.",
+      "parentId": "p18_g23_26"
+    }
   ]
 }

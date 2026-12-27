@@ -101,7 +101,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "bab": "Mülhak rubâî mezîd 1. bab",
           "pattern": "تَفَعْلَلَ",
           "conjugation": "Fiil-i mâzi, malûm",
@@ -118,7 +118,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "bab": "Mülhak rubâî mezîd 1. bab",
           "pattern": "يَتَفَعْلَلُ",
           "conjugation": "Fiil-i muzâri, malûm",
@@ -136,7 +136,7 @@
       "analysis": {
         "kind": "Masdar",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "pattern": "تَفَعْلُل",
           "morphology": "Masdar"
         }
@@ -495,7 +495,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "bab": "Mülhak rubâî mezîd 1. bab",
           "pattern": "تَفَعْلَلَ",
           "conjugation": "Fiil-i mâzi, malûm",
@@ -523,6 +523,226 @@
           "irab": "Zamme ile merfû"
         }
       }
+    }
+  ],
+  "notes": [
+    {
+      "label": "Kök ve ilhâk",
+      "text": "تَجَلْبَبَ fiilinde kök ج ل ب olur. İkinci ب, fiili تَدَحْرَجَ kalıbına uydurur. Baştaki ت ise mutâvaat bildirir."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p48_g1_2",
+      "tokenIds": [
+        "p48_t1",
+        "p48_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p48_g1_5"
+    },
+    {
+      "id": "p48_g15_16",
+      "tokenIds": [
+        "p48_t15",
+        "p48_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "beş harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p48_g14_16"
+    },
+    {
+      "id": "p48_g19_20",
+      "tokenIds": [
+        "p48_t19",
+        "p48_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başında",
+      "explanation": "Fî yer bildirir. Bitişik zamir mâzi biçimine döner.",
+      "parentId": "p48_g17_28"
+    },
+    {
+      "id": "p48_g27_28",
+      "tokenIds": [
+        "p48_t27",
+        "p48_t28"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "sonunda",
+      "explanation": "Fî harf-i cer, âhir ise kendisinden sonraki zamire muzaf olan isimdir.",
+      "parentId": "p48_g17_28"
+    },
+    {
+      "id": "p48_g29_30",
+      "tokenIds": [
+        "p48_t29",
+        "p48_t30"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu örnek geçişsiz kullanılır.",
+      "explanation": "Binâühû mübtedadır. Lâm ve ardından gelen isim haber görevindedir."
+    },
+    {
+      "id": "p48_g32_33",
+      "tokenIds": [
+        "p48_t32",
+        "p48_t33"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd cilbâb giydi.",
+      "explanation": "Burada kişinin kendisinde gerçekleşen durum anlatılır.",
+      "parentId": "p48_g31_33"
+    },
+    {
+      "id": "p48_g3_5",
+      "tokenIds": [
+        "p48_t3",
+        "p48_t4",
+        "p48_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Sondaki masdar işin adını bildirir.",
+      "parentId": "p48_g1_5"
+    },
+    {
+      "id": "p48_g7_9",
+      "tokenIds": [
+        "p48_t7",
+        "p48_t8",
+        "p48_t9"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "cilbâb giymek fiilinin mâzisi, muzârisi ve masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p48_g6_9"
+    },
+    {
+      "id": "p48_g14_16",
+      "tokenIds": [
+        "p48_t14",
+        "p48_t15",
+        "p48_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "beş harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p48_g11_28"
+    },
+    {
+      "id": "p48_g31_33",
+      "tokenIds": [
+        "p48_t31",
+        "p48_t32",
+        "p48_t33"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd cilbâb giydi.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p48_g6_9",
+      "tokenIds": [
+        "p48_t6",
+        "p48_t7",
+        "p48_t8",
+        "p48_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “cilbâb giymek” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p48_g1_5",
+      "tokenIds": [
+        "p48_t1",
+        "p48_t2",
+        "p48_t3",
+        "p48_t4",
+        "p48_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p48_g17_28",
+      "tokenIds": [
+        "p48_t17",
+        "p48_t18",
+        "p48_t19",
+        "p48_t20",
+        "p48_t21",
+        "p48_t22",
+        "p48_t23",
+        "p48_t24",
+        "p48_t25",
+        "p48_t26",
+        "p48_t27",
+        "p48_t28"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başa tâ eklenip son kök harfinin tekrarlanmasıyla",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p48_g11_28"
+    },
+    {
+      "id": "p48_g11_28",
+      "tokenIds": [
+        "p48_t11",
+        "p48_t12",
+        "p48_t13",
+        "p48_t14",
+        "p48_t15",
+        "p48_t16",
+        "p48_t17",
+        "p48_t18",
+        "p48_t19",
+        "p48_t20",
+        "p48_t21",
+        "p48_t22",
+        "p48_t23",
+        "p48_t24",
+        "p48_t25",
+        "p48_t26",
+        "p48_t27",
+        "p48_t28"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin başa tâ eklenip son kök harfinin tekrarlanmasıyla beş harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p48_g10_28"
+    },
+    {
+      "id": "p48_g10_28",
+      "tokenIds": [
+        "p48_t10",
+        "p48_t11",
+        "p48_t12",
+        "p48_t13",
+        "p48_t14",
+        "p48_t15",
+        "p48_t16",
+        "p48_t17",
+        "p48_t18",
+        "p48_t19",
+        "p48_t20",
+        "p48_t21",
+        "p48_t22",
+        "p48_t23",
+        "p48_t24",
+        "p48_t25",
+        "p48_t26",
+        "p48_t27",
+        "p48_t28"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin beş harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

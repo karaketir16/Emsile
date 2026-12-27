@@ -521,5 +521,168 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p59_g11_12",
+      "tokenIds": [
+        "p59_t11",
+        "p59_t12"
+      ],
+      "type": "Örnek",
+      "meaning": "Örneği medde",
+      "explanation": "Şedde iki dâlı birleştirir."
+    },
+    {
+      "id": "p59_g13_14",
+      "tokenIds": [
+        "p59_t13",
+        "p59_t14"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Aslı medede idi.",
+      "explanation": "Hû zamirinin hangi fiile döndüğüne bak."
+    },
+    {
+      "id": "p59_g26_27",
+      "tokenIds": [
+        "p59_t26",
+        "p59_t27"
+      ],
+      "type": "İzafet",
+      "meaning": "iki türdeş harften biri",
+      "explanation": "İkil isim muzafun ileyh olduğu için yâ ile mecrûrdur.",
+      "parentId": "p59_g24_29"
+    },
+    {
+      "id": "p59_g28_29",
+      "tokenIds": [
+        "p59_t28",
+        "p59_t29"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "diğerinin içine",
+      "explanation": "Fî ikinci harfe yönelişi gösterir.",
+      "parentId": "p59_g24_29"
+    },
+    {
+      "id": "p59_g8_10",
+      "tokenIds": [
+        "p59_t8",
+        "p59_t9",
+        "p59_t10"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "aynı cinsten",
+      "explanation": "Vâhid kelimesi cins kelimesini niteler.",
+      "parentId": "p59_g5_10"
+    },
+    {
+      "id": "p59_g16_18",
+      "tokenIds": [
+        "p59_t16",
+        "p59_t17",
+        "p59_t18"
+      ],
+      "type": "İzafet",
+      "meaning": "ilk dâlın harekesi",
+      "explanation": "El-ûlâ sıfatı dâlı niteler.",
+      "parentId": "p59_g15_18"
+    },
+    {
+      "id": "p59_g21_23",
+      "tokenIds": [
+        "p59_t21",
+        "p59_t22",
+        "p59_t23"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ikinci dâla",
+      "explanation": "Fî ile kendisine katılan harf belirtilir.",
+      "parentId": "p59_g19_23"
+    },
+    {
+      "id": "p59_g30_32",
+      "tokenIds": [
+        "p59_t30",
+        "p59_t31",
+        "p59_t32"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İdğam üç türlüdür.",
+      "explanation": "Hüve zamiri idğama döner."
+    },
+    {
+      "id": "p59_g15_18",
+      "tokenIds": [
+        "p59_t15",
+        "p59_t16",
+        "p59_t17",
+        "p59_t18"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "İlk dâlın harekesi kaldırıldı.",
+      "explanation": "Huzifet meçhuldür. Hareketü kelimesi nâib-i fâildir."
+    },
+    {
+      "id": "p59_g19_23",
+      "tokenIds": [
+        "p59_t19",
+        "p59_t20",
+        "p59_t21",
+        "p59_t22",
+        "p59_t23"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Sonra ilk dâl ikinci dâla katıldı.",
+      "explanation": "Sümme ikinci işlemin birinciden sonra geldiğini gösterir."
+    },
+    {
+      "id": "p59_g5_10",
+      "tokenIds": [
+        "p59_t5",
+        "p59_t6",
+        "p59_t7",
+        "p59_t8",
+        "p59_t9",
+        "p59_t10"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "İkinci ve üçüncü harf aynı cinstendir.",
+      "explanation": "Aynühû ve lâmühû birlikte iki konumu gösterir.",
+      "parentId": "p59_g1_10"
+    },
+    {
+      "id": "p59_g24_29",
+      "tokenIds": [
+        "p59_t24",
+        "p59_t25",
+        "p59_t26",
+        "p59_t27",
+        "p59_t28",
+        "p59_t29"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İdğam, iki türdeş harften birini diğerine katmaktır.",
+      "explanation": "İdhâl masdarı haber görevindedir."
+    },
+    {
+      "id": "p59_g1_10",
+      "tokenIds": [
+        "p59_t1",
+        "p59_t2",
+        "p59_t3",
+        "p59_t4",
+        "p59_t5",
+        "p59_t6",
+        "p59_t7",
+        "p59_t8",
+        "p59_t9",
+        "p59_t10"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Aynı ve lâmı aynı cinsten olan fiil mudâaftır.",
+      "explanation": "Ayn ve lâm kökün ikinci ve üçüncü harfini ifade eder."
+    }
   ]
 }

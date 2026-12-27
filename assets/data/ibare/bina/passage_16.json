@@ -322,5 +322,163 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p16_g1_5",
+      "tokenIds": [
+        "p16_t1",
+        "p16_t2",
+        "p16_t3",
+        "p16_t4",
+        "p16_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "Bir harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p16_g1_2",
+      "tokenIds": [
+        "p16_t1",
+        "p16_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p16_g1_5"
+    },
+    {
+      "id": "p16_g3_5",
+      "tokenIds": [
+        "p16_t3",
+        "p16_t4",
+        "p16_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p16_g1_5"
+    },
+    {
+      "id": "p16_g6_9",
+      "tokenIds": [
+        "p16_t6",
+        "p16_t7",
+        "p16_t8",
+        "p16_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “ikram etti” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p16_g7_9",
+      "tokenIds": [
+        "p16_t7",
+        "p16_t8",
+        "p16_t9"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "İkram etti, ikram ediyor, ikram etmek",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başa hemze getirilir.",
+      "parentId": "p16_g6_9"
+    },
+    {
+      "id": "p16_g10_20",
+      "tokenIds": [
+        "p16_t10",
+        "p16_t11",
+        "p16_t12",
+        "p16_t13",
+        "p16_t14",
+        "p16_t15",
+        "p16_t16",
+        "p16_t17",
+        "p16_t18",
+        "p16_t19",
+        "p16_t20"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin dört harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Başa hemze getirilir."
+    },
+    {
+      "id": "p16_g11_20",
+      "tokenIds": [
+        "p16_t11",
+        "p16_t12",
+        "p16_t13",
+        "p16_t14",
+        "p16_t15",
+        "p16_t16",
+        "p16_t17",
+        "p16_t18",
+        "p16_t19",
+        "p16_t20"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin başına hemze eklenerek dört harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p16_g10_20"
+    },
+    {
+      "id": "p16_g14_16",
+      "tokenIds": [
+        "p16_t14",
+        "p16_t15",
+        "p16_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p16_g11_20"
+    },
+    {
+      "id": "p16_g15_16",
+      "tokenIds": [
+        "p16_t15",
+        "p16_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p16_g14_16"
+    },
+    {
+      "id": "p16_g17_20",
+      "tokenIds": [
+        "p16_t17",
+        "p16_t18",
+        "p16_t19",
+        "p16_t20"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Başına hemze eklenmesiyle",
+      "explanation": "بِزِيَادَةِ kelimesini izleyen harf adı, neyin eklendiğini bildirir. Konumu فِي أَوَّلِهِ gösterir.",
+      "parentId": "p16_g11_20"
+    },
+    {
+      "id": "p16_g17_18",
+      "tokenIds": [
+        "p16_t17",
+        "p16_t18"
+      ],
+      "type": "İzafet",
+      "meaning": "Bir hemze harfinin eklenmesiyle",
+      "explanation": "زِيَادَةِ masdardır. Tamlayan, eklenen harfin adıdır.",
+      "parentId": "p16_g17_20"
+    },
+    {
+      "id": "p16_g19_20",
+      "tokenIds": [
+        "p16_t19",
+        "p16_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Başında",
+      "explanation": "أَوَّلِ kelimesi فِي sebebiyle mecrûrdur. Sondaki zamir mâzi biçimine döner.",
+      "parentId": "p16_g17_20"
+    }
   ]
 }

@@ -830,5 +830,331 @@
       "label": "Vezin düzeltmesi",
       "text": "اِقْشَعَرَّ örneğinde son harf şeddelidir. Bu nedenle mâzi vezninde şedde son lâma gelir. اِقْشِعْرَارًا masdarında iki râ ayrı okunduğu için vezinde de iki lâm ayrı yazılır."
     }
+  ],
+  "phrases": [
+    {
+      "id": "p46_g1_2",
+      "tokenIds": [
+        "p46_t1",
+        "p46_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "İkinci bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p46_g1_5"
+    },
+    {
+      "id": "p46_g15_16",
+      "tokenIds": [
+        "p46_t15",
+        "p46_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "altı harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p46_g14_16"
+    },
+    {
+      "id": "p46_g19_20",
+      "tokenIds": [
+        "p46_t19",
+        "p46_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başında",
+      "explanation": "Fî yer bildirir. Bitişik zamir mâzi biçimine döner.",
+      "parentId": "p46_g17_28"
+    },
+    {
+      "id": "p46_g27_28",
+      "tokenIds": [
+        "p46_t27",
+        "p46_t28"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "sonunda",
+      "explanation": "Fî harf-i cer, âhir ise kendisinden sonraki zamire muzaf olan isimdir.",
+      "parentId": "p46_g17_28"
+    },
+    {
+      "id": "p46_g35_36",
+      "tokenIds": [
+        "p46_t35",
+        "p46_t36"
+      ],
+      "type": "İzafet",
+      "meaning": "adamın teni",
+      "explanation": "İlk ismin harekesi cümledeki görevinden, ikincisininki izafetten gelir.",
+      "parentId": "p46_g34_36"
+    },
+    {
+      "id": "p46_g39_40",
+      "tokenIds": [
+        "p46_t39",
+        "p46_t40"
+      ],
+      "type": "İzafet",
+      "meaning": "teninin tüyleri",
+      "explanation": "Cild kelimesi kendisine bitişen zamire de muzaftır.",
+      "parentId": "p46_g37_42"
+    },
+    {
+      "id": "p46_g45_46",
+      "tokenIds": [
+        "p46_t45",
+        "p46_t46"
+      ],
+      "type": "İzafet",
+      "meaning": "adamın teni",
+      "explanation": "İlk ismin harekesi cümledeki görevinden, ikincisininki izafetten gelir.",
+      "parentId": "p46_g44_46"
+    },
+    {
+      "id": "p46_g49_50",
+      "tokenIds": [
+        "p46_t49",
+        "p46_t50"
+      ],
+      "type": "İzafet",
+      "meaning": "teninin tüyleri",
+      "explanation": "Cild kelimesi kendisine bitişen zamire de muzaftır.",
+      "parentId": "p46_g47_51"
+    },
+    {
+      "id": "p46_g3_5",
+      "tokenIds": [
+        "p46_t3",
+        "p46_t4",
+        "p46_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Sondaki masdar işin adını bildirir.",
+      "parentId": "p46_g1_5"
+    },
+    {
+      "id": "p46_g7_9",
+      "tokenIds": [
+        "p46_t7",
+        "p46_t8",
+        "p46_t9"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "ürpermek fiilinin mâzisi, muzârisi ve masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p46_g6_9"
+    },
+    {
+      "id": "p46_g14_16",
+      "tokenIds": [
+        "p46_t14",
+        "p46_t15",
+        "p46_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "altı harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p46_g11_28"
+    },
+    {
+      "id": "p46_g29_31",
+      "tokenIds": [
+        "p46_t29",
+        "p46_t30",
+        "p46_t31"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişsiz fiilin anlamını güçlendirir.",
+      "explanation": "Mübalağa masdarı lâzım kelimesine muzaf olmuştur."
+    },
+    {
+      "id": "p46_g34_36",
+      "tokenIds": [
+        "p46_t34",
+        "p46_t35",
+        "p46_t36"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Adamın teni ürperdi.",
+      "explanation": "Cildü fâil, er-racüli ise muzafun ileyhtir.",
+      "parentId": "p46_g32_42"
+    },
+    {
+      "id": "p46_g44_46",
+      "tokenIds": [
+        "p46_t44",
+        "p46_t45",
+        "p46_t46"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Adamın teni iyice ürperdi.",
+      "explanation": "Cildü fâil, er-racüli ise muzafun ileyhtir.",
+      "parentId": "p46_g43_51"
+    },
+    {
+      "id": "p46_g6_9",
+      "tokenIds": [
+        "p46_t6",
+        "p46_t7",
+        "p46_t8",
+        "p46_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “ürpermek” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p46_g1_5",
+      "tokenIds": [
+        "p46_t1",
+        "p46_t2",
+        "p46_t3",
+        "p46_t4",
+        "p46_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İkinci babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p46_g47_51",
+      "tokenIds": [
+        "p46_t47",
+        "p46_t48",
+        "p46_t49",
+        "p46_t50",
+        "p46_t51"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Tenindeki tüyler iyice dikildiğinde",
+      "explanation": "İnteşera fiilinin fâili şa‘ru kelimesidir.",
+      "parentId": "p46_g43_51"
+    },
+    {
+      "id": "p46_g37_42",
+      "tokenIds": [
+        "p46_t37",
+        "p46_t38",
+        "p46_t39",
+        "p46_t40",
+        "p46_t41",
+        "p46_t42"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Tenindeki tüyler hafifçe dikildiğinde",
+      "explanation": "İnteşera fiilinin fâili şa‘ru kelimesidir.",
+      "parentId": "p46_g32_42"
+    },
+    {
+      "id": "p46_g43_51",
+      "tokenIds": [
+        "p46_t43",
+        "p46_t44",
+        "p46_t45",
+        "p46_t46",
+        "p46_t47",
+        "p46_t48",
+        "p46_t49",
+        "p46_t50",
+        "p46_t51"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Belirgin dikilme için ikşa‘arra denir.",
+      "explanation": "Yukālü ile aktarılan örneği izâ ile başlayan açıklamaya bağla."
+    },
+    {
+      "id": "p46_g32_42",
+      "tokenIds": [
+        "p46_t32",
+        "p46_t33",
+        "p46_t34",
+        "p46_t35",
+        "p46_t36",
+        "p46_t37",
+        "p46_t38",
+        "p46_t39",
+        "p46_t40",
+        "p46_t41",
+        "p46_t42"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Hafif dikilme için kaş‘ara denir.",
+      "explanation": "Yukālü ile aktarılan örneği izâ ile başlayan açıklamaya bağla."
+    },
+    {
+      "id": "p46_g17_28",
+      "tokenIds": [
+        "p46_t17",
+        "p46_t18",
+        "p46_t19",
+        "p46_t20",
+        "p46_t21",
+        "p46_t22",
+        "p46_t23",
+        "p46_t24",
+        "p46_t25",
+        "p46_t26",
+        "p46_t27",
+        "p46_t28"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başa hemze eklenip son kök harfinin tekrarlanmasıyla",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p46_g11_28"
+    },
+    {
+      "id": "p46_g11_28",
+      "tokenIds": [
+        "p46_t11",
+        "p46_t12",
+        "p46_t13",
+        "p46_t14",
+        "p46_t15",
+        "p46_t16",
+        "p46_t17",
+        "p46_t18",
+        "p46_t19",
+        "p46_t20",
+        "p46_t21",
+        "p46_t22",
+        "p46_t23",
+        "p46_t24",
+        "p46_t25",
+        "p46_t26",
+        "p46_t27",
+        "p46_t28"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin başa hemze eklenip son kök harfinin tekrarlanmasıyla altı harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p46_g10_28"
+    },
+    {
+      "id": "p46_g10_28",
+      "tokenIds": [
+        "p46_t10",
+        "p46_t11",
+        "p46_t12",
+        "p46_t13",
+        "p46_t14",
+        "p46_t15",
+        "p46_t16",
+        "p46_t17",
+        "p46_t18",
+        "p46_t19",
+        "p46_t20",
+        "p46_t21",
+        "p46_t22",
+        "p46_t23",
+        "p46_t24",
+        "p46_t25",
+        "p46_t26",
+        "p46_t27",
+        "p46_t28"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin altı harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
+    }
   ]
 }

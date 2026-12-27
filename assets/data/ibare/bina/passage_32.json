@@ -723,7 +723,7 @@
         "kind": "Harf-i cer + zamir",
         "fields": {
           "pronoun": "هُ: Zeyd’e döner.",
-          "role": "Şibh-i cümle olarak kânenin haberi"
+          "role": "Câr ve mecrûr, كَانَ fiilinin öne alınmış haberi"
         }
       }
     },
@@ -828,13 +828,15 @@
       "id": "p32_t57",
       "arabic": "كَانَ",
       "printedArabic": "كان",
-      "gloss": "Vardı / bulunuyordu",
+      "gloss": "İdi",
       "analysis": {
         "kind": "Nâkıs fiil",
         "fields": {
           "root": "ك و ن",
           "conjugation": "Fiil-i mâzi, nâkıs fiil",
-          "person": "3. şahıs, müzekker, tekil"
+          "person": "3. şahıs, müzekker, tekil",
+          "hiddenPronoun": "هُوَ",
+          "referent": "كَانَ fiilinin ismi olan gizli zamir Zeyd’e döner."
         }
       }
     },
@@ -847,8 +849,8 @@
         "kind": "İsim/masdar",
         "fields": {
           "root": "ح م ر",
-          "role": "كَانَ fiilinin haberi/ismi",
-          "irab": "Mansub/merfû"
+          "role": "كَانَ fiilinin haberi",
+          "irab": "Fetha ile mansub"
         }
       }
     },
@@ -947,7 +949,8 @@
       "analysis": {
         "kind": "Harf-i cer + zamir",
         "fields": {
-          "pronoun": "هُ: Zeyd’e döner."
+          "pronoun": "هُ: Zeyd’e döner.",
+          "role": "Câr ve mecrûr, كَانَ fiilinin öne alınmış haberi"
         }
       }
     },
@@ -994,6 +997,382 @@
           "irab": "Kesra ile mecrûr"
         }
       }
+    }
+  ],
+  "notes": [
+    {
+      "label": "İ‘rab farkı",
+      "text": "Ortadaki örnekte baskıda كان حمرة yazıyor. Burada كَانَ حُمْرَةً okuyuşunu esas aldık. حُمْرَةً haber olduğu için mansubdur. Bazı nüshalarda bu örnek de diğer ikisi gibi كَانَ لَهُ حُمْرَةٌ şeklindedir. Bu okuyuşta haber لَهُ, kânenin merfû ismi ise حُمْرَةٌ olur."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p32_g1_2",
+      "tokenIds": [
+        "p32_t1",
+        "p32_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Dördüncü bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p32_g1_5"
+    },
+    {
+      "id": "p32_g15_16",
+      "tokenIds": [
+        "p32_t15",
+        "p32_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "altı harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p32_g14_16"
+    },
+    {
+      "id": "p32_g31_32",
+      "tokenIds": [
+        "p32_t31",
+        "p32_t32"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "sonunda",
+      "explanation": "Fî harf-i cer, âhir ise kendisinden sonraki zamire muzaf olan isimdir.",
+      "parentId": "p32_g17_32"
+    },
+    {
+      "id": "p32_g45_46",
+      "tokenIds": [
+        "p32_t45",
+        "p32_t46"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd kızardı.",
+      "explanation": "Zeyd fiilin açık fâilidir.",
+      "parentId": "p32_g43_52"
+    },
+    {
+      "id": "p32_g54_55",
+      "tokenIds": [
+        "p32_t54",
+        "p32_t55"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd iyice kızardı.",
+      "explanation": "Son harfin şeddeli oluşuna dikkat et.",
+      "parentId": "p32_g53_59"
+    },
+    {
+      "id": "p32_g61_62",
+      "tokenIds": [
+        "p32_t61",
+        "p32_t62"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd çok daha fazla kızardı.",
+      "explanation": "Zeyd merfû fâildir.",
+      "parentId": "p32_g60_68"
+    },
+    {
+      "id": "p32_g67_68",
+      "tokenIds": [
+        "p32_t67",
+        "p32_t68"
+      ],
+      "type": "İzafet",
+      "meaning": "mübalağanın artması",
+      "explanation": "İkinci isim ilk kelimenin ne bakımdan artış bildirdiğini açıklar.",
+      "parentId": "p32_g63_68"
+    },
+    {
+      "id": "p32_g3_5",
+      "tokenIds": [
+        "p32_t3",
+        "p32_t4",
+        "p32_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Sondaki masdar işin adını bildirir.",
+      "parentId": "p32_g1_5"
+    },
+    {
+      "id": "p32_g7_9",
+      "tokenIds": [
+        "p32_t7",
+        "p32_t8",
+        "p32_t9"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "çok kızarmak fiilinin mâzisi, muzârisi ve masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p32_g6_9"
+    },
+    {
+      "id": "p32_g14_16",
+      "tokenIds": [
+        "p32_t14",
+        "p32_t15",
+        "p32_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "altı harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p32_g11_32"
+    },
+    {
+      "id": "p32_g22_24",
+      "tokenIds": [
+        "p32_t22",
+        "p32_t23",
+        "p32_t24"
+      ],
+      "type": "Zarf grubu",
+      "meaning": "ayn ile lâm arasında",
+      "explanation": "Beyne iki sınırı gösterir. İkinci isim vâv ile ilkine atfedilir.",
+      "parentId": "p32_g17_32"
+    },
+    {
+      "id": "p32_g33_35",
+      "tokenIds": [
+        "p32_t33",
+        "p32_t34",
+        "p32_t35"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Lâzım fiilin anlamını kuvvetlendirir.",
+      "explanation": "Lâm, babın hangi amaçla kullanıldığını gösterir."
+    },
+    {
+      "id": "p32_g40_42",
+      "tokenIds": [
+        "p32_t40",
+        "p32_t41",
+        "p32_t42"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "if‘ilâl babından",
+      "explanation": "Min karşılaştırmanın ikinci tarafını gösterir.",
+      "parentId": "p32_g36_42"
+    },
+    {
+      "id": "p32_g6_9",
+      "tokenIds": [
+        "p32_t6",
+        "p32_t7",
+        "p32_t8",
+        "p32_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “çok kızarmak” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p32_g56_59",
+      "tokenIds": [
+        "p32_t56",
+        "p32_t57",
+        "p32_t58",
+        "p32_t59"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Kızarıklık belirginleştiğinde",
+      "explanation": "Bu okuyuşta humraten mansub haberdir.",
+      "parentId": "p32_g53_59"
+    },
+    {
+      "id": "p32_g1_5",
+      "tokenIds": [
+        "p32_t1",
+        "p32_t2",
+        "p32_t3",
+        "p32_t4",
+        "p32_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Dördüncü babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p32_g47_52",
+      "tokenIds": [
+        "p32_t47",
+        "p32_t48",
+        "p32_t49",
+        "p32_t50",
+        "p32_t51",
+        "p32_t52"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Onda genel olarak bir kızarıklık bulunduğunda",
+      "explanation": "Kânenin haberi lehû öne, ismi humratün sona gelmiştir.",
+      "parentId": "p32_g43_52"
+    },
+    {
+      "id": "p32_g63_68",
+      "tokenIds": [
+        "p32_t63",
+        "p32_t64",
+        "p32_t65",
+        "p32_t66",
+        "p32_t67",
+        "p32_t68"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Kızarıklığın derecesi daha da arttığında",
+      "explanation": "Lehû haber, humratün ise kânenin gecikmiş ismidir.",
+      "parentId": "p32_g60_68"
+    },
+    {
+      "id": "p32_g36_42",
+      "tokenIds": [
+        "p32_t36",
+        "p32_t37",
+        "p32_t38",
+        "p32_t39",
+        "p32_t40",
+        "p32_t41",
+        "p32_t42"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab, if‘ilâl babından daha kuvvetlidir.",
+      "explanation": "Eblağ ism-i tafdîldir. Min ile karşılaştırılan bab belirtilir."
+    },
+    {
+      "id": "p32_g53_59",
+      "tokenIds": [
+        "p32_t53",
+        "p32_t54",
+        "p32_t55",
+        "p32_t56",
+        "p32_t57",
+        "p32_t58",
+        "p32_t59"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Belirgin kızarıklık için ihmarra denir.",
+      "explanation": "İkinci örneği vâv ilkine bağlar."
+    },
+    {
+      "id": "p32_g60_68",
+      "tokenIds": [
+        "p32_t60",
+        "p32_t61",
+        "p32_t62",
+        "p32_t63",
+        "p32_t64",
+        "p32_t65",
+        "p32_t66",
+        "p32_t67",
+        "p32_t68"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Daha kuvvetli kızarıklık için ihmârra denir.",
+      "explanation": "Elifin eklenmesiyle oluşan üçüncü kalıbı önceki ikisiyle karşılaştır."
+    },
+    {
+      "id": "p32_g43_52",
+      "tokenIds": [
+        "p32_t43",
+        "p32_t44",
+        "p32_t45",
+        "p32_t46",
+        "p32_t47",
+        "p32_t48",
+        "p32_t49",
+        "p32_t50",
+        "p32_t51",
+        "p32_t52"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bir miktar kızarıklık için hamura denir.",
+      "explanation": "Li-enne gerekçeyi, yukālü aktarılan sözü bildirir."
+    },
+    {
+      "id": "p32_g17_32",
+      "tokenIds": [
+        "p32_t17",
+        "p32_t18",
+        "p32_t19",
+        "p32_t20",
+        "p32_t21",
+        "p32_t22",
+        "p32_t23",
+        "p32_t24",
+        "p32_t25",
+        "p32_t26",
+        "p32_t27",
+        "p32_t28",
+        "p32_t29",
+        "p32_t30",
+        "p32_t31",
+        "p32_t32"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başa hemze, ortaya elif, sona aynı cinsten bir harf eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p32_g11_32"
+    },
+    {
+      "id": "p32_g11_32",
+      "tokenIds": [
+        "p32_t11",
+        "p32_t12",
+        "p32_t13",
+        "p32_t14",
+        "p32_t15",
+        "p32_t16",
+        "p32_t17",
+        "p32_t18",
+        "p32_t19",
+        "p32_t20",
+        "p32_t21",
+        "p32_t22",
+        "p32_t23",
+        "p32_t24",
+        "p32_t25",
+        "p32_t26",
+        "p32_t27",
+        "p32_t28",
+        "p32_t29",
+        "p32_t30",
+        "p32_t31",
+        "p32_t32"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin başa hemze, ortaya elif, sona aynı cinsten bir harf eklenmesiyle altı harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p32_g10_32"
+    },
+    {
+      "id": "p32_g10_32",
+      "tokenIds": [
+        "p32_t10",
+        "p32_t11",
+        "p32_t12",
+        "p32_t13",
+        "p32_t14",
+        "p32_t15",
+        "p32_t16",
+        "p32_t17",
+        "p32_t18",
+        "p32_t19",
+        "p32_t20",
+        "p32_t21",
+        "p32_t22",
+        "p32_t23",
+        "p32_t24",
+        "p32_t25",
+        "p32_t26",
+        "p32_t27",
+        "p32_t28",
+        "p32_t29",
+        "p32_t30",
+        "p32_t31",
+        "p32_t32"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin altı harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

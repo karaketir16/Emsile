@@ -215,5 +215,54 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p35_g9_10",
+      "tokenIds": [
+        "p35_t9",
+        "p35_t10"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "bu altısına",
+      "explanation": "Lâm ile işaret ismi ve gösterilen sayı birlikte okunur.",
+      "parentId": "p35_g8_12"
+    },
+    {
+      "id": "p35_g1_3",
+      "tokenIds": [
+        "p35_t1",
+        "p35_t2",
+        "p35_t3"
+      ],
+      "type": "İzafet",
+      "meaning": "Rubâîye mülhak bablar",
+      "explanation": "Ebvâb çoğul isimdir. Ardındaki grup babların türünü belirtir."
+    },
+    {
+      "id": "p35_g4_7",
+      "tokenIds": [
+        "p35_t4",
+        "p35_t5",
+        "p35_t6",
+        "p35_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Altısı dahreceye mülhaktır.",
+      "explanation": "Minhâ, otuz beş babın içinden bir grup seçer."
+    },
+    {
+      "id": "p35_g8_12",
+      "tokenIds": [
+        "p35_t8",
+        "p35_t9",
+        "p35_t10",
+        "p35_t11",
+        "p35_t12"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bu altı baba rubâîye mülhak denir.",
+      "explanation": "Meçhul fiil, gruba verilen adı tanıtır."
+    }
   ]
 }

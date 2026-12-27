@@ -636,5 +636,244 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p34_g18_19",
+      "tokenIds": [
+        "p34_t18",
+        "p34_t19"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p34_g17_19"
+    },
+    {
+      "id": "p34_g22_23",
+      "tokenIds": [
+        "p34_t22",
+        "p34_t23"
+      ],
+      "type": "İzafet",
+      "meaning": "onun bütün harfleri",
+      "explanation": "Cemî‘ kelimesi hurûfa, hurûf da zamire muzaf olmuştur.",
+      "parentId": "p34_g20_24"
+    },
+    {
+      "id": "p34_g31_32",
+      "tokenIds": [
+        "p34_t31",
+        "p34_t32"
+      ],
+      "type": "İzafet",
+      "meaning": "geçişli fiil örneği",
+      "explanation": "İkinci kelime mecrûrdur.",
+      "parentId": "p34_g31_36"
+    },
+    {
+      "id": "p34_g40_41",
+      "tokenIds": [
+        "p34_t40",
+        "p34_t41"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd eğildi.",
+      "explanation": "Fiilin ardından yalnız fâil gelir.",
+      "parentId": "p34_g37_41"
+    },
+    {
+      "id": "p34_g1_3",
+      "tokenIds": [
+        "p34_t1",
+        "p34_t2",
+        "p34_t3"
+      ],
+      "type": "İzafet",
+      "meaning": "Rubâî mücerred babı",
+      "explanation": "Bâb kelimesi rubâîye muzaf, mücerred de rubâînin sıfatıdır.",
+      "parentId": "p34_g1_7"
+    },
+    {
+      "id": "p34_g17_19",
+      "tokenIds": [
+        "p34_t17",
+        "p34_t18",
+        "p34_t19"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p34_g14_24"
+    },
+    {
+      "id": "p34_g25_27",
+      "tokenIds": [
+        "p34_t25",
+        "p34_t26",
+        "p34_t27"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Çoğunlukla geçişlilik bildirir.",
+      "explanation": "Gāliben kullanım sıklığını açıklar."
+    },
+    {
+      "id": "p34_g28_30",
+      "tokenIds": [
+        "p34_t28",
+        "p34_t29",
+        "p34_t30"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "Bazen geçişsiz olur.",
+      "explanation": "Kad ihtimal bildirir. Lâzimen mansub haberdir."
+    },
+    {
+      "id": "p34_g34_36",
+      "tokenIds": [
+        "p34_t34",
+        "p34_t35",
+        "p34_t36"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd taşı yuvarladı.",
+      "explanation": "Zeyd fâil, taş ise doğrudan nesnedir.",
+      "parentId": "p34_g31_36"
+    },
+    {
+      "id": "p34_g4_7",
+      "tokenIds": [
+        "p34_t4",
+        "p34_t5",
+        "p34_t6",
+        "p34_t7"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve iki masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Vâv, ikinci masdarı birincisine bağlar.",
+      "parentId": "p34_g1_7"
+    },
+    {
+      "id": "p34_g9_12",
+      "tokenIds": [
+        "p34_t9",
+        "p34_t10",
+        "p34_t11",
+        "p34_t12"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "yuvarlamak fiilinin mâzisi, muzârisi ve iki masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p34_g8_12"
+    },
+    {
+      "id": "p34_g8_12",
+      "tokenIds": [
+        "p34_t8",
+        "p34_t9",
+        "p34_t10",
+        "p34_t11",
+        "p34_t12"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “yuvarlamak” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p34_g20_24",
+      "tokenIds": [
+        "p34_t20",
+        "p34_t21",
+        "p34_t22",
+        "p34_t23",
+        "p34_t24"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "bütün harflerinin aslî olması şartıyla",
+      "explanation": "Bâdan sonraki en ve fiil, şartı masdar anlamıyla verir.",
+      "parentId": "p34_g14_24"
+    },
+    {
+      "id": "p34_g37_41",
+      "tokenIds": [
+        "p34_t37",
+        "p34_t38",
+        "p34_t39",
+        "p34_t40",
+        "p34_t41"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişsiz kullanıma Zeyd’in eğilmesi örnek verilir.",
+      "explanation": "İkinci örneği vâv öncekine bağlar."
+    },
+    {
+      "id": "p34_g31_36",
+      "tokenIds": [
+        "p34_t31",
+        "p34_t32",
+        "p34_t33",
+        "p34_t34",
+        "p34_t35",
+        "p34_t36"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişli kullanımda Zeyd taşı yuvarladı.",
+      "explanation": "Misâl kelimesi izafetin ilk unsurudur."
+    },
+    {
+      "id": "p34_g1_7",
+      "tokenIds": [
+        "p34_t1",
+        "p34_t2",
+        "p34_t3",
+        "p34_t4",
+        "p34_t5",
+        "p34_t6",
+        "p34_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Rubâî mücerredin mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p34_g14_24",
+      "tokenIds": [
+        "p34_t14",
+        "p34_t15",
+        "p34_t16",
+        "p34_t17",
+        "p34_t18",
+        "p34_t19",
+        "p34_t20",
+        "p34_t21",
+        "p34_t22",
+        "p34_t23",
+        "p34_t24"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin bütün harflerinin aslî olması şartıyla dört harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p34_g13_24"
+    },
+    {
+      "id": "p34_g13_24",
+      "tokenIds": [
+        "p34_t13",
+        "p34_t14",
+        "p34_t15",
+        "p34_t16",
+        "p34_t17",
+        "p34_t18",
+        "p34_t19",
+        "p34_t20",
+        "p34_t21",
+        "p34_t22",
+        "p34_t23",
+        "p34_t24"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
+    }
   ]
 }

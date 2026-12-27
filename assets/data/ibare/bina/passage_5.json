@@ -312,5 +312,158 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p5_g1_4",
+      "tokenIds": [
+        "p5_t1",
+        "p5_t2",
+        "p5_t3",
+        "p5_t4"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İkinci babın mâzi ve muzâri kalıpları şunlardır.",
+      "explanation": "Bab adıyla konu açılır. Ardından verilen iki kalıptan ilki geçmiş zamanı, ikincisi muzâriyi gösterir."
+    },
+    {
+      "id": "p5_g1_2",
+      "tokenIds": [
+        "p5_t1",
+        "p5_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "İkinci bab",
+      "explanation": "Sıra sayısı الْبَابُ kelimesini niteler. İki kelime de belirli, tekil ve müzekkerdir.",
+      "parentId": "p5_g1_4"
+    },
+    {
+      "id": "p5_g3_4",
+      "tokenIds": [
+        "p5_t3",
+        "p5_t4"
+      ],
+      "type": "Vezin çifti",
+      "meaning": "Geçmiş zaman ve muzâri kalıpları",
+      "explanation": "ف، ع، ل kök harflerinin yerini tutar. Bu babda ع harfi mâzide fethalı, muzâride kesreli okunur.",
+      "parentId": "p5_g1_4"
+    },
+    {
+      "id": "p5_g5_7",
+      "tokenIds": [
+        "p5_t5",
+        "p5_t6",
+        "p5_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “vurdu, vuruyor” çiftidir.",
+      "explanation": "مَوْزُونُهُ içindeki هُ önceki kalıba döner. Kalıba yerleştirilen kökün ikinci harfi burada ر harfidir."
+    },
+    {
+      "id": "p5_g6_7",
+      "tokenIds": [
+        "p5_t6",
+        "p5_t7"
+      ],
+      "type": "Örnek fiil çifti",
+      "meaning": "Vurdu, vuruyor",
+      "explanation": "ضَرَبَ fiilindeki رَ, يَضْرِبُ biçiminde رِ olur.",
+      "parentId": "p5_g5_7"
+    },
+    {
+      "id": "p5_g8_18",
+      "tokenIds": [
+        "p5_t8",
+        "p5_t9",
+        "p5_t10",
+        "p5_t11",
+        "p5_t12",
+        "p5_t13",
+        "p5_t14",
+        "p5_t14b",
+        "p5_t15",
+        "p5_t16",
+        "p5_t16b"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babın ayırt edici özelliği, ikinci kök harfinin mâzide fethalı, muzâride kesreli olmasıdır.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan öbek bütünüyle onun haberi olur."
+    },
+    {
+      "id": "p5_g9_18",
+      "tokenIds": [
+        "p5_t9",
+        "p5_t10",
+        "p5_t11",
+        "p5_t12",
+        "p5_t13",
+        "p5_t14",
+        "p5_t14b",
+        "p5_t15",
+        "p5_t16",
+        "p5_t16b"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "İkinci kök harfinin mâzide fethalı, muzâride kesreli olması",
+      "explanation": "أَنْ muzâriyi nasb eder. يَكُونَ fiilinin ismi merfû, haberi mansub gelir.",
+      "parentId": "p5_g8_18"
+    },
+    {
+      "id": "p5_g11_12",
+      "tokenIds": [
+        "p5_t11",
+        "p5_t12"
+      ],
+      "type": "İzafet",
+      "meaning": "Fiilin orta kök harfi",
+      "explanation": "عَيْنُ, يَكُونَ fiilinin ismidir. فِعْلِهِ tamlayandır. Buradaki ayn harfi örnekteki ر harfine karşılık gelir.",
+      "parentId": "p5_g9_18"
+    },
+    {
+      "id": "p5_g13_15",
+      "tokenIds": [
+        "p5_t13",
+        "p5_t14",
+        "p5_t14b"
+      ],
+      "type": "Nâkıs fiilin haberi",
+      "meaning": "Mâzide fethalı",
+      "explanation": "İlk haber mansubdur. Hemen ardından gelen فِي, bu harekenin hangi zamanda görüldüğünü bildirir.",
+      "parentId": "p5_g9_18"
+    },
+    {
+      "id": "p5_g14_15",
+      "tokenIds": [
+        "p5_t14",
+        "p5_t14b"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Geçmiş zamanda",
+      "explanation": "فِي harf-i cerrinden sonra الْمَاضِي gelir. Son yâ üzerinde kesre takdir edilir.",
+      "parentId": "p5_g13_15"
+    },
+    {
+      "id": "p5_g16_18",
+      "tokenIds": [
+        "p5_t15",
+        "p5_t16",
+        "p5_t16b"
+      ],
+      "type": "Atıflı haber",
+      "meaning": "Muzâride kesreli",
+      "explanation": "وَ ilk habere ikinci bir özellik bağlar. Bu yüzden iki harekeyi anlatan kelimeler de mansubdur.",
+      "parentId": "p5_g9_18"
+    },
+    {
+      "id": "p5_g17_18",
+      "tokenIds": [
+        "p5_t16",
+        "p5_t16b"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Muzâri biçiminde",
+      "explanation": "الْمُضَارِعِ kelimesinin sonundaki kesre, başındaki فِي harf-i cerrindendir.",
+      "parentId": "p5_g16_18"
+    }
   ]
 }

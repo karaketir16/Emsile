@@ -538,5 +538,228 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p45_g1_2",
+      "tokenIds": [
+        "p45_t1",
+        "p45_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p45_g1_5"
+    },
+    {
+      "id": "p45_g15_16",
+      "tokenIds": [
+        "p45_t15",
+        "p45_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "altı harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p45_g14_16"
+    },
+    {
+      "id": "p45_g19_20",
+      "tokenIds": [
+        "p45_t19",
+        "p45_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başında",
+      "explanation": "Fî yer bildirir. Bitişik zamir mâzi biçimine döner.",
+      "parentId": "p45_g17_25"
+    },
+    {
+      "id": "p45_g30_31",
+      "tokenIds": [
+        "p45_t30",
+        "p45_t31"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Develeri topladım.",
+      "explanation": "Fâil, fiile bitişen tü zamiridir. Develer mansub nesnedir.",
+      "parentId": "p45_g29_34"
+    },
+    {
+      "id": "p45_g3_5",
+      "tokenIds": [
+        "p45_t3",
+        "p45_t4",
+        "p45_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Sondaki masdar işin adını bildirir.",
+      "parentId": "p45_g1_5"
+    },
+    {
+      "id": "p45_g7_9",
+      "tokenIds": [
+        "p45_t7",
+        "p45_t8",
+        "p45_t9"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "bir araya toplanmak fiilinin mâzisi, muzârisi ve masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p45_g6_9"
+    },
+    {
+      "id": "p45_g14_16",
+      "tokenIds": [
+        "p45_t14",
+        "p45_t15",
+        "p45_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "altı harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p45_g11_25"
+    },
+    {
+      "id": "p45_g26_28",
+      "tokenIds": [
+        "p45_t26",
+        "p45_t27",
+        "p45_t28"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab da mutâvaat bildirir.",
+      "explanation": "Eydan sözüyle daha önceki benzer kullanıma dönülür."
+    },
+    {
+      "id": "p45_g32_34",
+      "tokenIds": [
+        "p45_t32",
+        "p45_t33",
+        "p45_t34"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bunun üzerine o develer toplandı.",
+      "explanation": "İşaret ismi fâildir. El-ibilü hangi topluluğun kastedildiğini gösterir.",
+      "parentId": "p45_g29_34"
+    },
+    {
+      "id": "p45_g6_9",
+      "tokenIds": [
+        "p45_t6",
+        "p45_t7",
+        "p45_t8",
+        "p45_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “bir araya toplanmak” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p45_g22_25",
+      "tokenIds": [
+        "p45_t22",
+        "p45_t23",
+        "p45_t24",
+        "p45_t25"
+      ],
+      "type": "Zarf grubu",
+      "meaning": "ayn ile birinci lâm arasında",
+      "explanation": "Beyne iki sınırı gösterir. İkinci isim vâv ile ilkine atfedilir.",
+      "parentId": "p45_g17_25"
+    },
+    {
+      "id": "p45_g1_5",
+      "tokenIds": [
+        "p45_t1",
+        "p45_t2",
+        "p45_t3",
+        "p45_t4",
+        "p45_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p45_g29_34",
+      "tokenIds": [
+        "p45_t29",
+        "p45_t30",
+        "p45_t31",
+        "p45_t32",
+        "p45_t33",
+        "p45_t34"
+      ],
+      "type": "Bağlı fiil cümleleri",
+      "meaning": "Develeri bir araya getirdim, onlar da toplandı.",
+      "explanation": "İkinci fiil ilk eylemin sonucunu bildirir."
+    },
+    {
+      "id": "p45_g17_25",
+      "tokenIds": [
+        "p45_t17",
+        "p45_t18",
+        "p45_t19",
+        "p45_t20",
+        "p45_t21",
+        "p45_t22",
+        "p45_t23",
+        "p45_t24",
+        "p45_t25"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başa hemze ve ikinci kök harfinden sonra nûn eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p45_g11_25"
+    },
+    {
+      "id": "p45_g11_25",
+      "tokenIds": [
+        "p45_t11",
+        "p45_t12",
+        "p45_t13",
+        "p45_t14",
+        "p45_t15",
+        "p45_t16",
+        "p45_t17",
+        "p45_t18",
+        "p45_t19",
+        "p45_t20",
+        "p45_t21",
+        "p45_t22",
+        "p45_t23",
+        "p45_t24",
+        "p45_t25"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin başa hemze ve ikinci kök harfinden sonra nûn eklenmesiyle altı harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p45_g10_25"
+    },
+    {
+      "id": "p45_g10_25",
+      "tokenIds": [
+        "p45_t10",
+        "p45_t11",
+        "p45_t12",
+        "p45_t13",
+        "p45_t14",
+        "p45_t15",
+        "p45_t16",
+        "p45_t17",
+        "p45_t18",
+        "p45_t19",
+        "p45_t20",
+        "p45_t21",
+        "p45_t22",
+        "p45_t23",
+        "p45_t24",
+        "p45_t25"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin altı harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
+    }
   ]
 }

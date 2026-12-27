@@ -195,7 +195,7 @@ const lessons = [
     patternMasdars: ["فَوْعَلَةً", "فِيعَالًا"],
     group: "Mülhak rubâî",
     description:
-      "İlk iki kök harfi arasına vâv girer. Bu ekle fiil dört harfli kalıba uyar. Binâ’da bu bab lâzım fiiller arasında yer alır.",
+      "Binâ’nın çözümlemesinde kök ح ق ل olur. İlk iki kök harfi arasına vâv girince fiil dört harfli kalıba uyar. Bu örnek geçişsizdir.",
   },
   {
     number: 21,
@@ -321,7 +321,7 @@ const lessons = [
     patternMasdars: ["تَفَعْلُلًا"],
     group: "Tedahrece’ye mülhak",
     description:
-      "Başa tâ gelir ve son kök harfi tekrarlanır. 24. babdaki giydirme ile buradaki giyme anlamını karşılaştır.",
+      "ج ل ب kökünün son harfi olan bâ tekrarlanır. Başa tâ gelir. 24. babdaki giydirme ile buradaki giyme anlamını karşılaştır.",
   },
   {
     number: 30,
@@ -335,7 +335,7 @@ const lessons = [
     patternMasdars: ["تَفَوْعُلًا"],
     group: "Tedahrece’ye mülhak",
     description:
-      "Başa tâ gelir. İlk ve ikinci kök harfleri arasındaki vâv, fiili dört harfli kalıba uydurur. Metinde çorap giyme örneği vardır.",
+      "Binâ’nın kalıbında ج ر ب asıl harflerdir. Başa tâ, ilk iki kök harfi arasına vâv gelir. Sözlükte çorap anlamındaki kelimeyi جَوْرَب biçimiyle arayabilirsin.",
   },
   {
     number: 31,
@@ -349,7 +349,7 @@ const lessons = [
     patternMasdars: ["تَفَيْعُلًا"],
     group: "Tedahrece’ye mülhak",
     description:
-      "Başa tâ, ilk iki kök harfi arasına yâ gelir. Önceki babdaki vâv ile buradaki yâ aynı konumdadır.",
+      "ش ط ن kökünün başına tâ, ilk iki harfi arasına yâ gelir. Önceki babdaki vâv ile buradaki yâ aynı konumdadır.",
   },
   {
     number: 32,
@@ -359,11 +359,11 @@ const lessons = [
     present: "يَتَرَهْوَكُ",
     patternPast: "تَفَعْوَلَ",
     patternPresent: "يَتَفَعْوَلُ",
-    masdars: ["تَرَهُوكًا"],
-    patternMasdars: ["تَفَعُولًا"],
+    masdars: ["تَرَهْوُكًا"],
+    patternMasdars: ["تَفَعْوُلًا"],
     group: "Tedahrece’ye mülhak",
     description:
-      "Başa tâ, ikinci ve üçüncü kök harfleri arasına vâv gelir. Metinde kibirli yürüyüş örneğiyle anlatılır.",
+      "ر ه ك kökünün başına tâ, ikinci ve üçüncü harfleri arasına vâv gelir. Masdarda ه sâkin, و dammelidir.",
   },
   {
     number: 33,
@@ -377,7 +377,7 @@ const lessons = [
     patternMasdars: ["تَفَعْلِيًا"],
     group: "Tedahrece’ye mülhak",
     description:
-      "Başta tâ, sonda yâ ziyadesi vardır. Tâ mutâvaat bildirir. Fiili dört harfli kalıba uyduran ek, sondaki yâdır.",
+      "س ل ق kökünün başına tâ, sonuna yâ eklenir. Tâ mutâvaat bildirir. Fiili dört harfli kalıba uyduran ek, sondaki yâdır.",
   },
   {
     number: 34,
@@ -391,7 +391,7 @@ const lessons = [
     patternMasdars: ["اِفْعِنْلَالًا"],
     group: "İhranceme’ye mülhak",
     description:
-      "Başta hemze, ortada nûn ve sonda son kök harfinin tekrarı vardır. Binâ, göğsün ileri çıkıp belin içeri çekilmesiyle duruşun belirginleşmesini anlatır.",
+      "ق ع س kökünün son harfi sîndir. İkinci sîn ilhâk için eklenir. Başta hemze, ortada nûn bulunur. Binâ bu örnekte göğsün belirgin biçimde öne çıkmasını anlatır.",
   },
   {
     number: 35,
@@ -405,7 +405,7 @@ const lessons = [
     patternMasdars: ["اِفْعِنْلَاءً"],
     group: "İhranceme’ye mülhak",
     description:
-      "Başta hemze, ikinci ve üçüncü kök harfleri arasında nûn, sonda yâ vardır. Binâ’nın tashih notuna göre sondaki yâ, basılı açıklamada ayrıca belirtilmemiştir.",
+      "س ل ق kökünün başına hemze, ikinci ve üçüncü harfleri arasına nûn, sonuna yâ eklenir. Baskıda sondaki yâ eksik bırakılmıştır. 55. pasajdaki tashih notunu inceleyebilirsin.",
   },
 ];
 export const binaLessons = lessons.map((lesson) => ({

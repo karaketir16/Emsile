@@ -299,5 +299,117 @@
       "label": "Dipnot: اللازم",
       "text": "واللازم هو ما لم يتجاوز فعل الفاعل إلى المفعول بل وقع في نفسه"
     }
+  ],
+  "phrases": [
+    {
+      "id": "p4_g1_6",
+      "tokenIds": [
+        "p4_t1",
+        "p4_t2",
+        "p4_t3",
+        "p4_t4",
+        "p4_t5",
+        "p4_t6"
+      ],
+      "type": "Bağlı cümleler",
+      "meaning": "Bu babda geçişli kullanım yaygındır, geçişsiz örnekleri de vardır.",
+      "explanation": "غَالِبًا genel eğilimi bildirir. وَقَدْ ile başlayan ikinci cümle başka bir kullanıma yer açar."
+    },
+    {
+      "id": "p4_g1_3",
+      "tokenIds": [
+        "p4_t1",
+        "p4_t2",
+        "p4_t3"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab çoğunlukla geçişli fiiller için kullanılır.",
+      "explanation": "بِنَاؤُهُ mübteda, لِلتَّعْدِيَةِ haberi bildiren öbektir. غَالِبًا bu kullanımın yaygınlığını anlatır.",
+      "parentId": "p4_g1_6"
+    },
+    {
+      "id": "p4_g4_6",
+      "tokenIds": [
+        "p4_t4",
+        "p4_t5",
+        "p4_t6"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bazen de geçişsiz olur.",
+      "explanation": "قَدْ muzâriyle birlikte burada bir ihtimali bildirir. لَازِمًا, يَكُونُ fiilinin mansub haberidir.",
+      "parentId": "p4_g1_6"
+    },
+    {
+      "id": "p4_g7_12",
+      "tokenIds": [
+        "p4_t7",
+        "p4_t7b",
+        "p4_t8",
+        "p4_t9",
+        "p4_t10",
+        "p4_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişli fiile şu cümle örnektir. Zeyd Amr’a yardım etti.",
+      "explanation": "مِثَالُ ile başlayan tamlama konuyu bildirir. نَحْوُ ardından gelen cümleyi örnek olarak sunar."
+    },
+    {
+      "id": "p4_g7_8",
+      "tokenIds": [
+        "p4_t7",
+        "p4_t7b"
+      ],
+      "type": "İzafet",
+      "meaning": "Geçişli fiil örneği",
+      "explanation": "مِثَالُ muzaf, الْمُتَعَدِّي muzafun ileyhtir. İkinci kelime örneğin türünü söyler.",
+      "parentId": "p4_g7_12"
+    },
+    {
+      "id": "p4_g10_12",
+      "tokenIds": [
+        "p4_t9",
+        "p4_t10",
+        "p4_t11"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd Amr’a yardım etti.",
+      "explanation": "عَمْرًا Arapçada doğrudan mef‘ûldür. Türkçede “kime yardım etti?” diye sorarız.",
+      "parentId": "p4_g7_12"
+    },
+    {
+      "id": "p4_g13_17",
+      "tokenIds": [
+        "p4_t12",
+        "p4_t12b",
+        "p4_t13",
+        "p4_t14",
+        "p4_t15"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişsiz fiile şu cümle örnektir. Zeyd çıktı.",
+      "explanation": "وَ önceki örneğe yeni bir örnek bağlar. نَحْوُ örnek cümleyi başlatır."
+    },
+    {
+      "id": "p4_g13_14",
+      "tokenIds": [
+        "p4_t12",
+        "p4_t12b"
+      ],
+      "type": "İzafet",
+      "meaning": "Geçişsiz fiil örneği",
+      "explanation": "اللَّازِمِ kelimesi مِثَالُ ismini tamamlar. Sonundaki kesreyi önceki örneğin başlığıyla karşılaştır.",
+      "parentId": "p4_g13_17"
+    },
+    {
+      "id": "p4_g16_17",
+      "tokenIds": [
+        "p4_t14",
+        "p4_t15"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd çıktı.",
+      "explanation": "خَرَجَ bir yerden çıkmayı anlatır. زَيْدٌ eylemi yapandır.",
+      "parentId": "p4_g13_17"
+    }
   ]
 }

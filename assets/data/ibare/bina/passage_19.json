@@ -1,8 +1,15 @@
 {
   "id": "passage_19",
   "order": 19,
-  "orijinal_metin": "وبناؤه للتكثير وهو قد يكون في الفعل نحو: طَوَّفَ زيد الكعبة وقد يكون في الفاعل نحو: مَوَّتَ الإبل وقد يكون في المفعول نحو: غَلَّقَ زيد الباب",
+  "orijinal_metin": "وبناؤه للتكثير وهو قد يكون في الفعل نحو: طَوَّفَ زيدٌ الكعبةَ وقد يكون في الفاعل نحو: مَوَّتَ الإبلَ وقد يكون في المفعول نحو: غَلَّقَ زيدٌ البابَ",
   "translation": "Bu bab çokluk (teksir) bildirir. Çokluk bazen eylemdedir (Zeyd Kâbe’yi defalarca tavaf etti), bazen fâildedir (çok sayıda deve telef oldu), bazen de mef‘ûldedir (Zeyd birçok kapıyı kapattı).",
+  "notes": [
+    {
+      "label": "Baskı ve okuma",
+      "text": "Baskının 4. sayfasında الإبلَ yazıyor. Bu örnekte çokluk fâildedir. Telef olanlar develer olduğu için kelimeyi fâil olarak الْإِبِلُ okuyoruz."
+    }
+  ],
+  "editorialCorrection": "مَوَّتَ الْإِبِلُ",
   "tokens": [
     {
       "id": "p19_t1",
@@ -152,7 +159,7 @@
     {
       "id": "p19_t10",
       "arabic": "زَيْدٌ",
-      "printedArabic": "زيد",
+      "printedArabic": "زيدٌ",
       "gloss": "Zeyd",
       "analysis": {
         "kind": "Özel isim",
@@ -167,7 +174,7 @@
     {
       "id": "p19_t11",
       "arabic": "الْكَعْبَةَ",
-      "printedArabic": "الكعبة",
+      "printedArabic": "الكعبةَ",
       "gloss": "Kâbe’yi",
       "analysis": {
         "kind": "Özel isim",
@@ -285,7 +292,7 @@
     {
       "id": "p19_t18",
       "arabic": "الْإِبِلُ",
-      "printedArabic": "الإبل",
+      "printedArabic": "الإبلَ",
       "gloss": "Develer",
       "analysis": {
         "kind": "Cins isim",
@@ -294,7 +301,13 @@
           "irab": "Zamme ile merfû",
           "root": "أ ب ل",
           "wordForm": "Cemi veya cins isim"
-        }
+        },
+        "details": [
+          {
+            "label": "Baskı farkı",
+            "value": "Matbu metindeki son fetha, fâil konumuna göre damme ile düzeltildi."
+          }
+        ]
       }
     },
     {
@@ -404,7 +417,7 @@
     {
       "id": "p19_t25",
       "arabic": "زَيْدٌ",
-      "printedArabic": "زيد",
+      "printedArabic": "زيدٌ",
       "gloss": "Zeyd",
       "analysis": {
         "kind": "Özel isim",
@@ -419,7 +432,7 @@
     {
       "id": "p19_t26",
       "arabic": "الْبَابَ",
-      "printedArabic": "الباب",
+      "printedArabic": "البابَ",
       "gloss": "Kapıyı (burada kapıları)",
       "analysis": {
         "kind": "İsim",
@@ -436,6 +449,171 @@
           }
         ]
       }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p19_g1_2",
+      "tokenIds": [
+        "p19_t1",
+        "p19_t2"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab çokluk bildirir.",
+      "explanation": "بِنَاؤُهُ bu babın işlevini konu eder. لِلتَّكْثِيرِ bu işlevin çokluk olduğunu bildirir."
+    },
+    {
+      "id": "p19_g3_7",
+      "tokenIds": [
+        "p19_t3",
+        "p19_t4",
+        "p19_t5",
+        "p19_t6",
+        "p19_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu çokluk bazen eylemin kendisindedir.",
+      "explanation": "هُوَ zamiri teksire döner. Haber olarak gelen fiil cümlesi, çokluğun nerede görüldüğünü açıklar."
+    },
+    {
+      "id": "p19_g4_7",
+      "tokenIds": [
+        "p19_t4",
+        "p19_t5",
+        "p19_t6",
+        "p19_t7"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Çokluk bazen fiilde olur.",
+      "explanation": "Tavaf eden kişi ve tavaf edilen yer birer tanedir. Tekrarlanan şey eylemdir.",
+      "parentId": "p19_g3_7"
+    },
+    {
+      "id": "p19_g6_7",
+      "tokenIds": [
+        "p19_t6",
+        "p19_t7"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "işin kendisinde",
+      "explanation": "فِي ardından gelen ismi mecrûr yapar. Öbek, يَكُونُ fiilinin haberini oluşturur.",
+      "parentId": "p19_g4_7"
+    },
+    {
+      "id": "p19_g8_11",
+      "tokenIds": [
+        "p19_t8",
+        "p19_t9",
+        "p19_t10",
+        "p19_t11"
+      ],
+      "type": "Örnek cümle",
+      "meaning": "Tavafın tekrarlanması",
+      "explanation": "نَحْوُ ile başlayan bölüm, hemen önceki çokluk türünü somutlaştırır."
+    },
+    {
+      "id": "p19_g9_11",
+      "tokenIds": [
+        "p19_t9",
+        "p19_t10",
+        "p19_t11"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd Kâbe’yi defalarca tavaf etti.",
+      "explanation": "زَيْدٌ fâil, الْكَعْبَةَ mef‘ûldür. طَوَّفَ eylemin tekrarını gösterir.",
+      "parentId": "p19_g8_11"
+    },
+    {
+      "id": "p19_g12_15",
+      "tokenIds": [
+        "p19_t12",
+        "p19_t13",
+        "p19_t14",
+        "p19_t15"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Çokluk bazen fâilde olur.",
+      "explanation": "Çokluk, bu olayın başına geldiği develerin sayısındadır."
+    },
+    {
+      "id": "p19_g14_15",
+      "tokenIds": [
+        "p19_t14",
+        "p19_t15"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "işi yapanlarda",
+      "explanation": "فِي ardından gelen ismi mecrûr yapar. Öbek, يَكُونُ fiilinin haberini oluşturur.",
+      "parentId": "p19_g12_15"
+    },
+    {
+      "id": "p19_g16_18",
+      "tokenIds": [
+        "p19_t16",
+        "p19_t17",
+        "p19_t18"
+      ],
+      "type": "Örnek cümle",
+      "meaning": "Ölen develerin çokluğu",
+      "explanation": "نَحْوُ ile başlayan bölüm, hemen önceki çokluk türünü somutlaştırır."
+    },
+    {
+      "id": "p19_g17_18",
+      "tokenIds": [
+        "p19_t17",
+        "p19_t18"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Çok sayıda deve telef oldu.",
+      "explanation": "الْإِبِلُ merfû fâildir. مَوَّتَ fiili burada geçişsiz kullanılmıştır.",
+      "parentId": "p19_g16_18"
+    },
+    {
+      "id": "p19_g19_22",
+      "tokenIds": [
+        "p19_t19",
+        "p19_t20",
+        "p19_t21",
+        "p19_t22"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Çokluk bazen mef‘ûlde olur.",
+      "explanation": "Kapanan kapıların çokluğu kastedilir."
+    },
+    {
+      "id": "p19_g21_22",
+      "tokenIds": [
+        "p19_t21",
+        "p19_t22"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "işten etkilenenlerde",
+      "explanation": "فِي ardından gelen ismi mecrûr yapar. Öbek, يَكُونُ fiilinin haberini oluşturur.",
+      "parentId": "p19_g19_22"
+    },
+    {
+      "id": "p19_g23_26",
+      "tokenIds": [
+        "p19_t23",
+        "p19_t24",
+        "p19_t25",
+        "p19_t26"
+      ],
+      "type": "Örnek cümle",
+      "meaning": "Kapatılan kapıların çokluğu",
+      "explanation": "نَحْوُ ile başlayan bölüm, hemen önceki çokluk türünü somutlaştırır."
+    },
+    {
+      "id": "p19_g24_26",
+      "tokenIds": [
+        "p19_t24",
+        "p19_t25",
+        "p19_t26"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd birçok kapıyı kapattı.",
+      "explanation": "زَيْدٌ fâil, الْبَابَ mef‘ûldür. Metinde tekil yazılan kapı ismi, burada çokluk örneği olarak yorumlanır.",
+      "parentId": "p19_g23_26"
     }
   ]
 }

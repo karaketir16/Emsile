@@ -399,5 +399,199 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p20_g1_7",
+      "tokenIds": [
+        "p20_t1",
+        "p20_t2",
+        "p20_t3",
+        "p20_t4",
+        "p20_t5",
+        "p20_t6",
+        "p20_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Üçüncü babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "Bir harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p20_g1_2",
+      "tokenIds": [
+        "p20_t1",
+        "p20_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Üçüncü bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p20_g1_7"
+    },
+    {
+      "id": "p20_g3_7",
+      "tokenIds": [
+        "p20_t3",
+        "p20_t4",
+        "p20_t5",
+        "p20_t6",
+        "p20_t7"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve üç masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p20_g1_7"
+    },
+    {
+      "id": "p20_g5_7",
+      "tokenIds": [
+        "p20_t5",
+        "p20_t6",
+        "p20_t7"
+      ],
+      "type": "Atıflı masdar kalıpları",
+      "meaning": "Müfâ‘ale, fi‘âl ve fî‘âl",
+      "explanation": "Son iki kalıp وَ ile ilkine bağlanır. İkinci ve üçüncü kalıptaki kısa ve uzun i sesini karşılaştır.",
+      "parentId": "p20_g3_7"
+    },
+    {
+      "id": "p20_g8_13",
+      "tokenIds": [
+        "p20_t8",
+        "p20_t9",
+        "p20_t10",
+        "p20_t11",
+        "p20_t12",
+        "p20_t13"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “savaştı” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p20_g9_13",
+      "tokenIds": [
+        "p20_t9",
+        "p20_t10",
+        "p20_t11",
+        "p20_t12",
+        "p20_t13"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "Savaştı, savaşıyor, savaşmak",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Diğer üç biçim aynı eylemin masdarlarıdır.",
+      "parentId": "p20_g8_13"
+    },
+    {
+      "id": "p20_g11_13",
+      "tokenIds": [
+        "p20_t11",
+        "p20_t12",
+        "p20_t13"
+      ],
+      "type": "Atıflı masdarlar",
+      "meaning": "Savaşma anlamında üç masdar",
+      "explanation": "مُقَاتَلَةً ilk, قِتَالًا ikinci, قِيتَالًا üçüncü masdar kalıbına uyar.",
+      "parentId": "p20_g9_13"
+    },
+    {
+      "id": "p20_g14_25",
+      "tokenIds": [
+        "p20_t14",
+        "p20_t15",
+        "p20_t16",
+        "p20_t17",
+        "p20_t18",
+        "p20_t19",
+        "p20_t20",
+        "p20_t21",
+        "p20_t22",
+        "p20_t23",
+        "p20_t24",
+        "p20_t25"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin dört harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Kâftan sonra elif gelir."
+    },
+    {
+      "id": "p20_g15_25",
+      "tokenIds": [
+        "p20_t15",
+        "p20_t16",
+        "p20_t17",
+        "p20_t18",
+        "p20_t19",
+        "p20_t20",
+        "p20_t21",
+        "p20_t22",
+        "p20_t23",
+        "p20_t24",
+        "p20_t25"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin ilk kök harfinden sonra elif eklenerek dört harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p20_g14_25"
+    },
+    {
+      "id": "p20_g18_20",
+      "tokenIds": [
+        "p20_t18",
+        "p20_t19",
+        "p20_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p20_g15_25"
+    },
+    {
+      "id": "p20_g19_20",
+      "tokenIds": [
+        "p20_t19",
+        "p20_t20"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p20_g18_20"
+    },
+    {
+      "id": "p20_g21_25",
+      "tokenIds": [
+        "p20_t21",
+        "p20_t22",
+        "p20_t23",
+        "p20_t24",
+        "p20_t25"
+      ],
+      "type": "Câr-mecrûr ve zarf",
+      "meaning": "İlk iki kök harfinin arasına elif eklenmesiyle",
+      "explanation": "Kökün ilk harfi ق ile ikinci harfi ت arasında uzun â sesi duyulur.",
+      "parentId": "p20_g15_25"
+    },
+    {
+      "id": "p20_g21_22",
+      "tokenIds": [
+        "p20_t21",
+        "p20_t22"
+      ],
+      "type": "İzafet",
+      "meaning": "Elifin eklenmesiyle",
+      "explanation": "الْأَلِفِ kelimesi زِيَادَةِ masdarının tamlayanı olarak mecrûr gelir.",
+      "parentId": "p20_g21_25"
+    },
+    {
+      "id": "p20_g23_25",
+      "tokenIds": [
+        "p20_t23",
+        "p20_t24",
+        "p20_t25"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "Birinci ve ikinci kök harfleri arasında",
+      "explanation": "بَيْنَ yer bildirir. İlk harf adı muzafun ileyh, ikinci ad ona atfedilmiştir. Örnekte burada ا bulunur.",
+      "parentId": "p20_g21_25"
+    }
   ]
 }

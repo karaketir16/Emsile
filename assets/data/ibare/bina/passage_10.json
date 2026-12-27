@@ -303,5 +303,119 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p10_g1_7",
+      "tokenIds": [
+        "p10_t1",
+        "p10_t2",
+        "p10_t3",
+        "p10_t4",
+        "p10_t5",
+        "p10_t6",
+        "p10_t7"
+      ],
+      "type": "Bağlı cümleler",
+      "meaning": "Bu babda geçişli kullanım yaygındır, geçişsiz örnekleri de vardır.",
+      "explanation": "غَالِبًا genel eğilimi bildirir. وَقَدْ ile başlayan ikinci cümle başka bir kullanıma yer açar."
+    },
+    {
+      "id": "p10_g1_4",
+      "tokenIds": [
+        "p10_t1",
+        "p10_t2",
+        "p10_t3",
+        "p10_t4"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab da çoğunlukla geçişli fiiller için kullanılır.",
+      "explanation": "بِنَاؤُهُ mübteda, لِلتَّعْدِيَةِ haberi bildiren öbektir. غَالِبًا bu kullanımın yaygınlığını anlatır.",
+      "parentId": "p10_g1_7"
+    },
+    {
+      "id": "p10_g5_7",
+      "tokenIds": [
+        "p10_t5",
+        "p10_t6",
+        "p10_t7"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bazen de geçişsiz olur.",
+      "explanation": "قَدْ muzâriyle birlikte burada bir ihtimali bildirir. لَازِمًا, يَكُونُ fiilinin mansub haberidir.",
+      "parentId": "p10_g1_7"
+    },
+    {
+      "id": "p10_g8_13",
+      "tokenIds": [
+        "p10_t8",
+        "p10_t9",
+        "p10_t10",
+        "p10_t11",
+        "p10_t12",
+        "p10_t13"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişli fiile şu cümle örnektir. Zeyd meseleyi bildi.",
+      "explanation": "مِثَالُ ile başlayan tamlama konuyu bildirir. نَحْوُ ardından gelen cümleyi örnek olarak sunar."
+    },
+    {
+      "id": "p10_g8_9",
+      "tokenIds": [
+        "p10_t8",
+        "p10_t9"
+      ],
+      "type": "İzafet",
+      "meaning": "Geçişli fiil örneği",
+      "explanation": "مِثَالُ muzaf, الْمُتَعَدِّي muzafun ileyhtir. İkinci kelime örneğin türünü söyler.",
+      "parentId": "p10_g8_13"
+    },
+    {
+      "id": "p10_g11_13",
+      "tokenIds": [
+        "p10_t11",
+        "p10_t12",
+        "p10_t13"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd meseleyi bildi.",
+      "explanation": "الْمَسْأَلَةَ burada tek mef‘ûldür. عَلِمَ fiili bu cümlede bir şeyi bilmeyi anlatır.",
+      "parentId": "p10_g8_13"
+    },
+    {
+      "id": "p10_g14_18",
+      "tokenIds": [
+        "p10_t14",
+        "p10_t15",
+        "p10_t16",
+        "p10_t17",
+        "p10_t18"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişsiz fiile şu cümle örnektir. Zeyd korktu.",
+      "explanation": "وَ önceki örneğe yeni bir örnek bağlar. نَحْوُ örnek cümleyi başlatır."
+    },
+    {
+      "id": "p10_g14_15",
+      "tokenIds": [
+        "p10_t14",
+        "p10_t15"
+      ],
+      "type": "İzafet",
+      "meaning": "Geçişsiz fiil örneği",
+      "explanation": "اللَّازِمِ kelimesi مِثَالُ ismini tamamlar. Sonundaki kesreyi önceki örneğin başlığıyla karşılaştır.",
+      "parentId": "p10_g14_18"
+    },
+    {
+      "id": "p10_g17_18",
+      "tokenIds": [
+        "p10_t17",
+        "p10_t18"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd korktu.",
+      "explanation": "وَجِلَ bir duygu bildirir. زَيْدٌ korkuyu yaşayandır.",
+      "parentId": "p10_g14_18"
+    }
   ]
 }

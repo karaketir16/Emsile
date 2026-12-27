@@ -737,5 +737,183 @@
       "label": "Terim notu",
       "text": "Metin hemze ve taz‘îfi de bu kapsamda saymaktadır; standart sarf terminolojisinde hurûf-ı illet yalnız و، ا، ي’dir."
     }
+  ],
+  "phrases": [
+    {
+      "id": "p57_g3_4",
+      "tokenIds": [
+        "p57_t3",
+        "p57_t4"
+      ],
+      "type": "İzafet",
+      "meaning": "her fiil",
+      "explanation": "Küllü, ardından gelen ismin tümünü kapsar.",
+      "parentId": "p57_g1_6"
+    },
+    {
+      "id": "p57_g25_26",
+      "tokenIds": [
+        "p57_t25",
+        "p57_t26"
+      ],
+      "type": "Örnek",
+      "meaning": "nasara örneği",
+      "explanation": "Üç kök harfi de örnekte açıkça görülür."
+    },
+    {
+      "id": "p57_g16_18",
+      "tokenIds": [
+        "p57_t16",
+        "p57_t17",
+        "p57_t18"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "illet harflerinden",
+      "explanation": "Min bir kümenin içinden seçimi bildirir.",
+      "parentId": "p57_g7_18"
+    },
+    {
+      "id": "p57_g38_40",
+      "tokenIds": [
+        "p57_t38",
+        "p57_t39",
+        "p57_t40"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "illet harflerinden",
+      "explanation": "Min bir kümenin içinden seçimi bildirir.",
+      "parentId": "p57_g29_40"
+    },
+    {
+      "id": "p57_g41_44",
+      "tokenIds": [
+        "p57_t41",
+        "p57_t42",
+        "p57_t43",
+        "p57_t44"
+      ],
+      "type": "Örnek",
+      "meaning": "Vaade, kāle ve tağâ",
+      "explanation": "Üç örnekte illet sırasıyla başta, ortada ve sondadır."
+    },
+    {
+      "id": "p57_g10_14",
+      "tokenIds": [
+        "p57_t10",
+        "p57_t11",
+        "p57_t12",
+        "p57_t13",
+        "p57_t14"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "fâ, ayn ve lâmının karşılığında",
+      "explanation": "Üç ismi vâv birbirine bağlar. Bitişik zamirler fiile döner.",
+      "parentId": "p57_g7_18"
+    },
+    {
+      "id": "p57_g32_36",
+      "tokenIds": [
+        "p57_t32",
+        "p57_t33",
+        "p57_t34",
+        "p57_t35",
+        "p57_t36"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "fâ, ayn ve lâmının karşılığında",
+      "explanation": "Burada kökün üç konumu sayılır. Örneklerde illetin yerine dikkat et.",
+      "parentId": "p57_g29_40"
+    },
+    {
+      "id": "p57_g1_6",
+      "tokenIds": [
+        "p57_t1",
+        "p57_t2",
+        "p57_t3",
+        "p57_t4",
+        "p57_t5",
+        "p57_t6"
+      ],
+      "type": "Emir cümlesi",
+      "meaning": "Bil ki fiilin ilk türü sahihtir.",
+      "explanation": "Enne ile başlayan taksimin diğer kolu aşağıda mu‘tel ile gelir."
+    },
+    {
+      "id": "p57_g19_24",
+      "tokenIds": [
+        "p57_t19",
+        "p57_t20",
+        "p57_t21",
+        "p57_t22",
+        "p57_t23",
+        "p57_t24"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Metin vâv, yâ, elif, hemze ve taz‘îfi birlikte sayar.",
+      "explanation": "Bu tasnif için terim notunu oku. Yaygın kullanımda illet harfleri vâv, yâ ve eliftir."
+    },
+    {
+      "id": "p57_g7_18",
+      "tokenIds": [
+        "p57_t7",
+        "p57_t8",
+        "p57_t9",
+        "p57_t10",
+        "p57_t11",
+        "p57_t12",
+        "p57_t13",
+        "p57_t14",
+        "p57_t15",
+        "p57_t16",
+        "p57_t17",
+        "p57_t18"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu tanımda kök harflerinin hiçbirinde illet bulunmaz.",
+      "explanation": "Leyse olumsuzluk bildirir. Harfün onun gecikmiş ismidir."
+    },
+    {
+      "id": "p57_g29_40",
+      "tokenIds": [
+        "p57_t29",
+        "p57_t30",
+        "p57_t31",
+        "p57_t32",
+        "p57_t33",
+        "p57_t34",
+        "p57_t35",
+        "p57_t36",
+        "p57_t37",
+        "p57_t38",
+        "p57_t39",
+        "p57_t40"
+      ],
+      "type": "Tanım cümlesi",
+      "meaning": "Kök harflerinden birinin karşılığında illet harfi bulunur.",
+      "explanation": "Ellezîden sonra gelen sıla ilgili fiili tanımlar.",
+      "parentId": "p57_g27_40"
+    },
+    {
+      "id": "p57_g27_40",
+      "tokenIds": [
+        "p57_t27",
+        "p57_t28",
+        "p57_t29",
+        "p57_t30",
+        "p57_t31",
+        "p57_t32",
+        "p57_t33",
+        "p57_t34",
+        "p57_t35",
+        "p57_t36",
+        "p57_t37",
+        "p57_t38",
+        "p57_t39",
+        "p57_t40"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Diğer tür, kökünde illet harfi bulunan mu‘tel fiildir.",
+      "explanation": "İmmâ ilk ayrımın ikinci kolunu açar."
+    }
   ]
 }

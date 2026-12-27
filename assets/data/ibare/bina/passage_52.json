@@ -104,7 +104,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "س ل ق ي",
+          "root": "س ل ق",
           "bab": "Mülhak rubâî mezîd 5. bab",
           "pattern": "تَفَعْلَى",
           "transitivity": "Lazım",
@@ -121,7 +121,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "س ل ق ي",
+          "root": "س ل ق",
           "pattern": "يَتَفَعْلَى",
           "bab": "Mülhak rubâî mezîd 5. bab",
           "conjugation": "Fiil-i muzâri, malûm",
@@ -138,7 +138,7 @@
       "analysis": {
         "kind": "Masdar",
         "fields": {
-          "root": "س ل ق ي",
+          "root": "س ل ق",
           "pattern": "تَفَعْلِي",
           "wordForm": "Müfred, nekre ve mansub",
           "role": "Mef‘ûl-i mutlak (kendi fiilinin masdarı)",
@@ -427,7 +427,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "س ل ق ي",
+          "root": "س ل ق",
           "pattern": "تَفَعْلَى",
           "transitivity": "Lazım",
           "conjugation": "Fiil-i mâzi, malûm",
@@ -749,10 +749,10 @@
       "analysis": {
         "kind": "Fiil örneği",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "pattern": "تَفَعْلَلَ",
           "wordForm": "Fiil örneği",
-          "meaning": "Cilbab giydi"
+          "meaning": "Cilbâb giydi"
         }
       }
     },
@@ -1194,6 +1194,439 @@
           "irab": "Kesra ile mecrûr"
         }
       }
+    }
+  ],
+  "notes": [
+    {
+      "label": "Kök ve ilhâk",
+      "text": "تَسَلْقَى fiilinin asıl harfleri س ل ق olur. Sondaki ilhâk yâsı mâzide ى biçiminde yazılır. تَسَلْقِيًا masdarında ي görünür."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p52_g1_2",
+      "tokenIds": [
+        "p52_t1",
+        "p52_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Beşinci bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p52_g1_5"
+    },
+    {
+      "id": "p52_g15_16",
+      "tokenIds": [
+        "p52_t15",
+        "p52_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "beş harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p52_g14_16"
+    },
+    {
+      "id": "p52_g19_20",
+      "tokenIds": [
+        "p52_t19",
+        "p52_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başında",
+      "explanation": "Fî yer bildirir. Bitişik zamir mâzi biçimine döner.",
+      "parentId": "p52_g17_23"
+    },
+    {
+      "id": "p52_g22_23",
+      "tokenIds": [
+        "p52_t22",
+        "p52_t23"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "sonunda",
+      "explanation": "Fî harf-i cer, âhir ise kendisinden sonraki zamire muzaf olan isimdir.",
+      "parentId": "p52_g17_23"
+    },
+    {
+      "id": "p52_g24_25",
+      "tokenIds": [
+        "p52_t24",
+        "p52_t25"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu örnek geçişsiz kullanılır.",
+      "explanation": "Binâühû mübtedadır. Lâm ve ardından gelen isim haber görevindedir."
+    },
+    {
+      "id": "p52_g27_28",
+      "tokenIds": [
+        "p52_t27",
+        "p52_t28"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd sırtüstü yattı.",
+      "explanation": "Bu fiil tek başına yatış biçimini de bildirir.",
+      "parentId": "p52_g26_28"
+    },
+    {
+      "id": "p52_g31_32",
+      "tokenIds": [
+        "p52_t31",
+        "p52_t32"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ensesinin üzerine",
+      "explanation": "Alâ duruşu gösterir. Zamir daha önce adı geçen Zeyd’e döner.",
+      "parentId": "p52_g29_32"
+    },
+    {
+      "id": "p52_g35_36",
+      "tokenIds": [
+        "p52_t35",
+        "p52_t36"
+      ],
+      "type": "İzafet",
+      "meaning": "ilhâkın özü",
+      "explanation": "Hakîkate, ennenin ismidir. İlhâk kelimesi ona muzafun ileyhtir.",
+      "parentId": "p52_g33_44"
+    },
+    {
+      "id": "p52_g47_48",
+      "tokenIds": [
+        "p52_t43",
+        "p52_t44"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "tecelbebe fiilinde",
+      "explanation": "Fî örneğin hangi kelimede görüldüğünü bildirir.",
+      "parentId": "p52_g45_52"
+    },
+    {
+      "id": "p52_g51_52",
+      "tokenIds": [
+        "p52_t47",
+        "p52_t48"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "bâ harfinin tekrarıyla",
+      "explanation": "Tekrâr masdarı harf adına muzaf olmuştur.",
+      "parentId": "p52_g45_52"
+    },
+    {
+      "id": "p52_g56_57",
+      "tokenIds": [
+        "p52_t52",
+        "p52_t53"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "mutâvaat anlamı için",
+      "explanation": "Burada lâm amaç bildirir.",
+      "parentId": "p52_g53_61"
+    },
+    {
+      "id": "p52_g3_5",
+      "tokenIds": [
+        "p52_t3",
+        "p52_t4",
+        "p52_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Sondaki masdar işin adını bildirir.",
+      "parentId": "p52_g1_5"
+    },
+    {
+      "id": "p52_g7_9",
+      "tokenIds": [
+        "p52_t7",
+        "p52_t8",
+        "p52_t9"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "sırtüstü yatmak fiilinin mâzisi, muzârisi ve masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p52_g6_9"
+    },
+    {
+      "id": "p52_g14_16",
+      "tokenIds": [
+        "p52_t14",
+        "p52_t15",
+        "p52_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "beş harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p52_g11_23"
+    },
+    {
+      "id": "p52_g26_28",
+      "tokenIds": [
+        "p52_t26",
+        "p52_t27",
+        "p52_t28"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd sırtüstü yattı.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p52_g37_39",
+      "tokenIds": [
+        "p52_t37",
+        "p52_t38",
+        "p52_t39"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "bu mülhaklarda",
+      "explanation": "Hâzihi ardından gelen çoğul isme işaret eder.",
+      "parentId": "p52_g33_44"
+    },
+    {
+      "id": "p52_g42_44",
+      "tokenIds": [
+        "p52_t40b",
+        "p52_t40c",
+        "p52_t40d"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "tâ dışındaki bir harfin eklenmesiyle",
+      "explanation": "Ziyâde ve gayr kelimeleri ardışık izafet kurar.",
+      "parentId": "p52_g33_44"
+    },
+    {
+      "id": "p52_g66_68",
+      "tokenIds": [
+        "p52_t62",
+        "p52_t63",
+        "p52_t64"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "kelimenin başında",
+      "explanation": "Evvel kelimesi kelime ismine muzaf olmuştur.",
+      "parentId": "p52_g62_72"
+    },
+    {
+      "id": "p52_g77_79",
+      "tokenIds": [
+        "p52_t73",
+        "p52_t74",
+        "p52_t75"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Şerhu’l-Mufassal’da",
+      "explanation": "Şerh ile el-Mufassal bir izafet oluşturur.",
+      "parentId": "p52_g73_79"
+    },
+    {
+      "id": "p52_g6_9",
+      "tokenIds": [
+        "p52_t6",
+        "p52_t7",
+        "p52_t8",
+        "p52_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “sırtüstü yatmak” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p52_g29_32",
+      "tokenIds": [
+        "p52_t29",
+        "p52_t30",
+        "p52_t31",
+        "p52_t32"
+      ],
+      "type": "Açıklama",
+      "meaning": "Yani sırtüstü yattı.",
+      "explanation": "Ey önceki örneğin anlamını daha açık bir ifadeyle verir."
+    },
+    {
+      "id": "p52_g58_61",
+      "tokenIds": [
+        "p52_t54",
+        "p52_t55",
+        "p52_t56",
+        "p52_t57"
+      ],
+      "type": "Benzetme",
+      "meaning": "tedahrace fiilinde olduğu gibi",
+      "explanation": "Kemâ, iki örnekteki tânın görevini karşılaştırır.",
+      "parentId": "p52_g53_61"
+    },
+    {
+      "id": "p52_g69_72",
+      "tokenIds": [
+        "p52_t65",
+        "p52_t66",
+        "p52_t67",
+        "p52_t68"
+      ],
+      "type": "Atıf",
+      "meaning": "aksine ortasında ve sonunda",
+      "explanation": "İki bitişik zamir de kelimeye döner.",
+      "parentId": "p52_g62_72"
+    },
+    {
+      "id": "p52_g1_5",
+      "tokenIds": [
+        "p52_t1",
+        "p52_t2",
+        "p52_t3",
+        "p52_t4",
+        "p52_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Beşinci babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p52_g17_23",
+      "tokenIds": [
+        "p52_t17",
+        "p52_t18",
+        "p52_t19",
+        "p52_t20",
+        "p52_t21",
+        "p52_t22",
+        "p52_t23"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başa tâ ve sona yâ eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p52_g11_23"
+    },
+    {
+      "id": "p52_g73_79",
+      "tokenIds": [
+        "p52_t69",
+        "p52_t70",
+        "p52_t71",
+        "p52_t72",
+        "p52_t73",
+        "p52_t74",
+        "p52_t75"
+      ],
+      "type": "Kaynak bildirimi",
+      "meaning": "Şerhu’l-Mufassal’da açıklandığı üzere",
+      "explanation": "Surrıha meçhul fiildir. Eser adı fî ile verilir."
+    },
+    {
+      "id": "p52_g45_52",
+      "tokenIds": [
+        "p52_t41",
+        "p52_t42",
+        "p52_t43",
+        "p52_t44",
+        "p52_t45",
+        "p52_t46",
+        "p52_t47",
+        "p52_t48"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Tecelbebe örneğinde ilhâk bâ harfinin tekrarıyla gerçekleşir.",
+      "explanation": "İnnemâ asıl etkeni vurgular."
+    },
+    {
+      "id": "p52_g53_61",
+      "tokenIds": [
+        "p52_t49",
+        "p52_t50",
+        "p52_t51",
+        "p52_t52",
+        "p52_t53",
+        "p52_t54",
+        "p52_t55",
+        "p52_t56",
+        "p52_t57"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Tâ, tedahracede olduğu gibi mutâvaat anlamı için gelmiştir.",
+      "explanation": "Tâ mübtedadır. Dehalet ile başlayan cümle onu açıklar."
+    },
+    {
+      "id": "p52_g62_72",
+      "tokenIds": [
+        "p52_t58",
+        "p52_t59",
+        "p52_t60",
+        "p52_t61",
+        "p52_t62",
+        "p52_t63",
+        "p52_t64",
+        "p52_t65",
+        "p52_t66",
+        "p52_t67",
+        "p52_t68"
+      ],
+      "type": "Gerekçe cümlesi",
+      "meaning": "Çünkü ilhâk kelimenin ortasında veya sonunda gerçekleşir.",
+      "explanation": "Lâ ilk konumu dışlar. Bel diğer konumları belirtir."
+    },
+    {
+      "id": "p52_g33_44",
+      "tokenIds": [
+        "p52_t33",
+        "p52_t34",
+        "p52_t35",
+        "p52_t36",
+        "p52_t37",
+        "p52_t38",
+        "p52_t39",
+        "p52_t40",
+        "p52_t40a",
+        "p52_t40b",
+        "p52_t40c",
+        "p52_t40d"
+      ],
+      "type": "Açıklama cümlesi",
+      "meaning": "Bu grupta ilhâkı tâ dışındaki ek sağlar.",
+      "explanation": "İnnemâ, ilhâkı sağlayan harfi sınırlar."
+    },
+    {
+      "id": "p52_g11_23",
+      "tokenIds": [
+        "p52_t11",
+        "p52_t12",
+        "p52_t13",
+        "p52_t14",
+        "p52_t15",
+        "p52_t16",
+        "p52_t17",
+        "p52_t18",
+        "p52_t19",
+        "p52_t20",
+        "p52_t21",
+        "p52_t22",
+        "p52_t23"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin başa tâ ve sona yâ eklenmesiyle beş harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p52_g10_23"
+    },
+    {
+      "id": "p52_g10_23",
+      "tokenIds": [
+        "p52_t10",
+        "p52_t11",
+        "p52_t12",
+        "p52_t13",
+        "p52_t14",
+        "p52_t15",
+        "p52_t16",
+        "p52_t17",
+        "p52_t18",
+        "p52_t19",
+        "p52_t20",
+        "p52_t21",
+        "p52_t22",
+        "p52_t23"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin beş harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

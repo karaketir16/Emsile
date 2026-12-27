@@ -365,5 +365,170 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p21_g1_8",
+      "tokenIds": [
+        "p21_t1",
+        "p21_t2",
+        "p21_t3",
+        "p21_t4",
+        "p21_t5",
+        "p21_t6",
+        "p21_t7",
+        "p21_t8"
+      ],
+      "type": "Bağlı cümleler",
+      "meaning": "İş çoğu zaman karşılıklı, bazen tek taraflıdır.",
+      "explanation": "İlk cümledeki “iki kişi” ile ikinci cümledeki “tek kişi” ifadelerini karşılaştır."
+    },
+    {
+      "id": "p21_g1_5",
+      "tokenIds": [
+        "p21_t1",
+        "p21_t2",
+        "p21_t3",
+        "p21_t4",
+        "p21_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab çoğunlukla iki kişinin karşılıklı eylemini anlatır.",
+      "explanation": "غَالِبًا sözü bunun yaygın kullanım olduğunu anlatır. Eylemin taraflarını بَيْنَ ile başlayan öbek belirtir.",
+      "parentId": "p21_g1_8"
+    },
+    {
+      "id": "p21_g2_4",
+      "tokenIds": [
+        "p21_t2",
+        "p21_t3",
+        "p21_t4"
+      ],
+      "type": "Câr-mecrûr ve zarf",
+      "meaning": "İki kişi arasındaki ortaklık için",
+      "explanation": "لِ işlevi, بَيْنَ ise eyleme katılanların ilişkisini gösterir.",
+      "parentId": "p21_g1_5"
+    },
+    {
+      "id": "p21_g3_4",
+      "tokenIds": [
+        "p21_t3",
+        "p21_t4"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "İki kişi arasında",
+      "explanation": "بَيْنَ muzaf, kendisinden sonra gelen ikil isim muzafun ileyhtir. İkilde cer alâmeti yâdır.",
+      "parentId": "p21_g2_4"
+    },
+    {
+      "id": "p21_g6_8",
+      "tokenIds": [
+        "p21_t6",
+        "p21_t7",
+        "p21_t8"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bazen iş tek taraflı da olur.",
+      "explanation": "قَدْ ile muzâri, başka bir kullanıma işaret eder. لِلْوَاحِدِ bu defa tek tarafı gösterir.",
+      "parentId": "p21_g1_8"
+    },
+    {
+      "id": "p21_g9_16",
+      "tokenIds": [
+        "p21_t9",
+        "p21_t10",
+        "p21_t11",
+        "p21_t12",
+        "p21_t13",
+        "p21_t14",
+        "p21_t15",
+        "p21_t16"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Zeyd’in Amr ile savaşması karşılıklı eylem örneğidir.",
+      "explanation": "Önce söz konusu ilişki adlandırılır. نَحْوُ ile o ilişkiyi gösteren örnek verilir."
+    },
+    {
+      "id": "p21_g9_12",
+      "tokenIds": [
+        "p21_t9",
+        "p21_t10",
+        "p21_t11",
+        "p21_t12"
+      ],
+      "type": "İzafet ve zarf",
+      "meaning": "İki kişinin karşılıklı eylemine örnek",
+      "explanation": "مِثَالُ ve الْمُشَارَكَةِ tamlama kurar. بَيْنَ ile başlayan ifade ortaklığın taraflarını belirtir.",
+      "parentId": "p21_g9_16"
+    },
+    {
+      "id": "p21_g9_10",
+      "tokenIds": [
+        "p21_t9",
+        "p21_t10"
+      ],
+      "type": "İzafet",
+      "meaning": "Karşılıklı eylem örneği",
+      "explanation": "Örneğin türünü الْمُشَارَكَةِ kelimesi açıklar.",
+      "parentId": "p21_g9_12"
+    },
+    {
+      "id": "p21_g11_12",
+      "tokenIds": [
+        "p21_t11",
+        "p21_t12"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "İki kişinin arasında",
+      "explanation": "بَيْنَ muzaf, kendisinden sonra gelen ikil isim muzafun ileyhtir. İkilde cer alâmeti yâdır.",
+      "parentId": "p21_g9_12"
+    },
+    {
+      "id": "p21_g14_16",
+      "tokenIds": [
+        "p21_t14",
+        "p21_t15",
+        "p21_t16"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd Amr ile savaştı.",
+      "explanation": "زَيْدٌ fâil, عَمْرًا mef‘ûldür. İki kişi de savaşa katıldığı için Türkçede “Amr ile” deriz.",
+      "parentId": "p21_g9_16"
+    },
+    {
+      "id": "p21_g17_21",
+      "tokenIds": [
+        "p21_t17",
+        "p21_t18",
+        "p21_t19",
+        "p21_t20",
+        "p21_t21"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Tek taraflı kullanımın örneği bir bedduadır.",
+      "explanation": "Önceki örnekteki savaş anlamı ile buradaki dua kalıbını karşılaştır."
+    },
+    {
+      "id": "p21_g17_18",
+      "tokenIds": [
+        "p21_t17",
+        "p21_t18"
+      ],
+      "type": "İzafet",
+      "meaning": "Tek taraflı eylem örneği",
+      "explanation": "الْوَاحِدِ burada eylemi yapan tarafın tek olduğunu bildirir.",
+      "parentId": "p21_g17_21"
+    },
+    {
+      "id": "p21_g20_21",
+      "tokenIds": [
+        "p21_t20",
+        "p21_t21"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Allah onları kahretsin.",
+      "explanation": "Mâzi fiil burada beddua bildirir. هُمْ bitişik mef‘ûl, اللَّهُ ise ardından gelen açık fâildir.",
+      "parentId": "p21_g17_21"
+    }
   ]
 }

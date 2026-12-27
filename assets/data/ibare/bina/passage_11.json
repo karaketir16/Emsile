@@ -349,5 +349,159 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p11_g1_4",
+      "tokenIds": [
+        "p11_t1",
+        "p11_t2",
+        "p11_t3",
+        "p11_t4"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Beşinci babın mâzi ve muzâri kalıpları şunlardır.",
+      "explanation": "Bab adıyla konu açılır. Ardından verilen iki kalıptan ilki geçmiş zamanı, ikincisi muzâriyi gösterir."
+    },
+    {
+      "id": "p11_g1_2",
+      "tokenIds": [
+        "p11_t1",
+        "p11_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Beşinci bab",
+      "explanation": "Sıra sayısı الْبَابُ kelimesini niteler. İki kelime de belirli, tekil ve müzekkerdir.",
+      "parentId": "p11_g1_4"
+    },
+    {
+      "id": "p11_g3_4",
+      "tokenIds": [
+        "p11_t3",
+        "p11_t4"
+      ],
+      "type": "Vezin çifti",
+      "meaning": "Geçmiş zaman ve muzâri kalıpları",
+      "explanation": "ف، ع، ل kök harflerinin yerini tutar. Bu babda ع harfi iki zamanda da dammeli okunur.",
+      "parentId": "p11_g1_4"
+    },
+    {
+      "id": "p11_g5_7",
+      "tokenIds": [
+        "p11_t5",
+        "p11_t6",
+        "p11_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “güzel oldu, güzel oluyor” çiftidir.",
+      "explanation": "مَوْزُونُهُ içindeki هُ önceki kalıba döner. Kalıba yerleştirilen kökün ikinci harfi burada س harfidir."
+    },
+    {
+      "id": "p11_g6_7",
+      "tokenIds": [
+        "p11_t6",
+        "p11_t7"
+      ],
+      "type": "Örnek fiil çifti",
+      "meaning": "Güzel oldu, güzel oluyor",
+      "explanation": "حَسُنَ ile يَحْسُنُ kelimelerinde سُ aynı kalır.",
+      "parentId": "p11_g5_7"
+    },
+    {
+      "id": "p11_g8_16",
+      "tokenIds": [
+        "p11_t8",
+        "p11_t9",
+        "p11_t10",
+        "p11_t11",
+        "p11_t12",
+        "p11_t13",
+        "p11_t14",
+        "p11_t15",
+        "p11_t16"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babın ayırt edici özelliği, ikinci kök harfinin iki zamanda da dammeli olmasıdır.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan öbek bütünüyle onun haberi olur."
+    },
+    {
+      "id": "p11_g9_16",
+      "tokenIds": [
+        "p11_t9",
+        "p11_t10",
+        "p11_t11",
+        "p11_t12",
+        "p11_t13",
+        "p11_t14",
+        "p11_t15",
+        "p11_t16"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "İkinci kök harfinin iki zamanda da dammeli olması",
+      "explanation": "أَنْ muzâriyi nasb eder. يَكُونَ fiilinin ismi merfû, haberi mansub gelir.",
+      "parentId": "p11_g8_16"
+    },
+    {
+      "id": "p11_g11_12",
+      "tokenIds": [
+        "p11_t11",
+        "p11_t12"
+      ],
+      "type": "İzafet",
+      "meaning": "Fiilin orta kök harfi",
+      "explanation": "عَيْنُ, يَكُونَ fiilinin ismidir. فِعْلِهِ tamlayandır. Buradaki ayn harfi örnekteki س harfine karşılık gelir.",
+      "parentId": "p11_g9_16"
+    },
+    {
+      "id": "p11_g13_16",
+      "tokenIds": [
+        "p11_t13",
+        "p11_t14",
+        "p11_t15",
+        "p11_t16"
+      ],
+      "type": "Nâkıs fiilin haberi",
+      "meaning": "Mâzi ve muzâride dammeli",
+      "explanation": "Bir haber iki zaman için geçerlidir. Aynı harekeyi iki kelimede de ara.",
+      "parentId": "p11_g9_16"
+    },
+    {
+      "id": "p11_g14_16",
+      "tokenIds": [
+        "p11_t14",
+        "p11_t15",
+        "p11_t16"
+      ],
+      "type": "Câr-mecrûr ve atıf",
+      "meaning": "Mâzide ve muzâride",
+      "explanation": "فِي her iki isme de bağlanır. İkinci isim وَ ile ilkine bağlandığı için o da mecrûrdur.",
+      "parentId": "p11_g13_16"
+    },
+    {
+      "id": "p11_g17_21",
+      "tokenIds": [
+        "p11_t17",
+        "p11_t18",
+        "p11_t19",
+        "p11_t20",
+        "p11_t21"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab yalnız geçişsiz kullanım içindir.",
+      "explanation": "بِنَاؤُهُ mübtedadır. Ardından gelen fiil cümlesi bu babın kullanımını açıklar."
+    },
+    {
+      "id": "p11_g18_21",
+      "tokenIds": [
+        "p11_t18",
+        "p11_t19",
+        "p11_t20",
+        "p11_t21"
+      ],
+      "type": "Hasr",
+      "meaning": "Ancak lâzım olur.",
+      "explanation": "لَا ile إِلَّا bir araya gelerek anlamı sınırlar. لَازِمًا, يَكُونُ fiilinin haberidir.",
+      "parentId": "p11_g17_21"
+    }
   ]
 }

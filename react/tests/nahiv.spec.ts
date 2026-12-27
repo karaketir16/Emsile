@@ -107,7 +107,7 @@ test("Kırık mana, örnek cümle ve kelime tahlili birbiriyle uyumludur", () =>
   expect(word("p52_t24").analysis.fields?.root).toBe("ب ن ي");
   expect(word("p52_t25").analysis.fields?.root).toBe("ل ز م");
   expect(word("p52_t26").analysis.fields?.root).toBe("ن ح و");
-  expect(word("p61_t50").arabic).toBe("السَّبْعَةِ");
+  expect(word("p61_t50").arabic).toBe("السَّبْعَةُ");
   const examples = words.filter((t) => t.arabic === "مَوْزُونُهُ");
   expect(examples).toHaveLength(35);
   for (const t of examples) expect(t.gloss).toContain("örnek");

@@ -721,5 +721,356 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p25_g1_5",
+      "tokenIds": [
+        "p25_t1",
+        "p25_t2",
+        "p25_t3",
+        "p25_t4",
+        "p25_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Üçüncü babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "İki harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p25_g1_2",
+      "tokenIds": [
+        "p25_t1",
+        "p25_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Üçüncü bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p25_g1_5"
+    },
+    {
+      "id": "p25_g3_5",
+      "tokenIds": [
+        "p25_t3",
+        "p25_t4",
+        "p25_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p25_g1_5"
+    },
+    {
+      "id": "p25_g6_9",
+      "tokenIds": [
+        "p25_t6",
+        "p25_t7",
+        "p25_t8",
+        "p25_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “kızardı” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p25_g7_9",
+      "tokenIds": [
+        "p25_t7",
+        "p25_t8",
+        "p25_t9"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "Kızardı, kızarıyor, kızarmak",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başta hemze ve sonda şeddeli râ bulunur.",
+      "parentId": "p25_g6_9"
+    },
+    {
+      "id": "p25_g10_28",
+      "tokenIds": [
+        "p25_t10",
+        "p25_t11",
+        "p25_t12",
+        "p25_t13",
+        "p25_t14",
+        "p25_t15",
+        "p25_t16",
+        "p25_t17",
+        "p25_t18",
+        "p25_t19",
+        "p25_t20",
+        "p25_t21",
+        "p25_t22",
+        "p25_t23",
+        "p25_t24",
+        "p25_t25",
+        "p25_t26",
+        "p25_t27",
+        "p25_t28"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin beş harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Başta hemze ve sonda şeddeli râ bulunur."
+    },
+    {
+      "id": "p25_g11_28",
+      "tokenIds": [
+        "p25_t11",
+        "p25_t12",
+        "p25_t13",
+        "p25_t14",
+        "p25_t15",
+        "p25_t16",
+        "p25_t17",
+        "p25_t18",
+        "p25_t19",
+        "p25_t20",
+        "p25_t21",
+        "p25_t22",
+        "p25_t23",
+        "p25_t24",
+        "p25_t25",
+        "p25_t26",
+        "p25_t27",
+        "p25_t28"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin başa hemze getirilip son kök harfi tekrarlanarak beş harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p25_g10_28"
+    },
+    {
+      "id": "p25_g14_16",
+      "tokenIds": [
+        "p25_t14",
+        "p25_t15",
+        "p25_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "beş harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p25_g11_28"
+    },
+    {
+      "id": "p25_g15_16",
+      "tokenIds": [
+        "p25_t15",
+        "p25_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "beş harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p25_g14_16"
+    },
+    {
+      "id": "p25_g17_20",
+      "tokenIds": [
+        "p25_t17",
+        "p25_t18",
+        "p25_t19",
+        "p25_t20"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Başına hemze eklenmesiyle",
+      "explanation": "بِزِيَادَةِ kelimesini izleyen harf adı, neyin eklendiğini bildirir. Konumu فِي أَوَّلِهِ gösterir.",
+      "parentId": "p25_g11_28"
+    },
+    {
+      "id": "p25_g17_18",
+      "tokenIds": [
+        "p25_t17",
+        "p25_t18"
+      ],
+      "type": "İzafet",
+      "meaning": "Bir hemze harfinin eklenmesiyle",
+      "explanation": "زِيَادَةِ masdardır. Tamlayan, eklenen harfin adıdır.",
+      "parentId": "p25_g17_20"
+    },
+    {
+      "id": "p25_g19_20",
+      "tokenIds": [
+        "p25_t19",
+        "p25_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Başında",
+      "explanation": "أَوَّلِ kelimesi فِي sebebiyle mecrûrdur. Sondaki zamir mâzi biçimine döner.",
+      "parentId": "p25_g17_20"
+    },
+    {
+      "id": "p25_g21_28",
+      "tokenIds": [
+        "p25_t21",
+        "p25_t22",
+        "p25_t23",
+        "p25_t24",
+        "p25_t25",
+        "p25_t26",
+        "p25_t27",
+        "p25_t28"
+      ],
+      "type": "Atıflı niteleme",
+      "meaning": "Ve sona üçüncü kök harfiyle aynı bir harf eklenmesi",
+      "explanation": "وَحَرْفٍ önceki hemzeye bağlanır. Sondaki râ ikinci kez getirilir.",
+      "parentId": "p25_g11_28"
+    },
+    {
+      "id": "p25_g21_22",
+      "tokenIds": [
+        "p25_t21",
+        "p25_t22"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Ve başka bir harf",
+      "explanation": "آخَرَ, حَرْفٍ kelimesini niteler. Gayr-i munsarif olduğu için burada cer alâmeti fethadır.",
+      "parentId": "p25_g21_28"
+    },
+    {
+      "id": "p25_g23_26",
+      "tokenIds": [
+        "p25_t23",
+        "p25_t24",
+        "p25_t25",
+        "p25_t26"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Son kök harfinin cinsinden",
+      "explanation": "مِنْ جِنْسِ sözü, eklenen harfin hangi harfle aynı olduğunu açıklar.",
+      "parentId": "p25_g21_28"
+    },
+    {
+      "id": "p25_g25_26",
+      "tokenIds": [
+        "p25_t25",
+        "p25_t26"
+      ],
+      "type": "İzafet",
+      "meaning": "Fiilin son kök harfi",
+      "explanation": "لَامِ kökün üçüncü harfini gösterir. Burada râ harfidir.",
+      "parentId": "p25_g23_26"
+    },
+    {
+      "id": "p25_g27_28",
+      "tokenIds": [
+        "p25_t27",
+        "p25_t28"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Sonunda",
+      "explanation": "هِ zamirinin işaret ettiği mâzinin sonunda şeddeli râ vardır.",
+      "parentId": "p25_g21_28"
+    },
+    {
+      "id": "p25_g29_31",
+      "tokenIds": [
+        "p25_t29",
+        "p25_t30",
+        "p25_t31"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab geçişsiz bir oluşun kuvvetini bildirir.",
+      "explanation": "بِنَاؤُهُ ile işlev sorusu açılır. لِ ile başlayan öbek, rengin veya bir özelliğin belirginleşmesini anlatır."
+    },
+    {
+      "id": "p25_g30_31",
+      "tokenIds": [
+        "p25_t30",
+        "p25_t31"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Geçişsiz fiilde mübalağa için",
+      "explanation": "مُبَالَغَةِ kelimesi لِ ile mecrûr, اللَّازِمِ kelimesi de onun tamlayanıdır.",
+      "parentId": "p25_g29_31"
+    },
+    {
+      "id": "p25_g32_34",
+      "tokenIds": [
+        "p25_t32",
+        "p25_t33",
+        "p25_t34"
+      ],
+      "type": "Meçhul fiil cümlesi",
+      "meaning": "Renkleri ve kusurları anlatmak için kullanıldığı da söylenmiştir.",
+      "explanation": "قِيلَ sözü aktaran kişiyi belirtmez. لِ ile başlayan bölüm aktarılan görüşü açıklar."
+    },
+    {
+      "id": "p25_g33_34",
+      "tokenIds": [
+        "p25_t33",
+        "p25_t34"
+      ],
+      "type": "Câr-mecrûr ve atıf",
+      "meaning": "Renkler ve kusurlar için",
+      "explanation": "İkinci isim وَ ile ilkine bağlanır. İki çoğul isim de mecrûrdur.",
+      "parentId": "p25_g32_34"
+    },
+    {
+      "id": "p25_g35_39",
+      "tokenIds": [
+        "p25_t35",
+        "p25_t36",
+        "p25_t37",
+        "p25_t38",
+        "p25_t39"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Renk için şu örnek verilir. Zeyd kızardı.",
+      "explanation": "مِثَالُ ile başlayan tamlama konuyu bildirir. نَحْوُ sözü doğrudan örneğe bağlar."
+    },
+    {
+      "id": "p25_g35_36",
+      "tokenIds": [
+        "p25_t35",
+        "p25_t36"
+      ],
+      "type": "İzafet",
+      "meaning": "Renk örneği",
+      "explanation": "İkinci kelime مِثَالُ isminin tamlayanı olarak mecrûr gelir.",
+      "parentId": "p25_g35_39"
+    },
+    {
+      "id": "p25_g38_39",
+      "tokenIds": [
+        "p25_t38",
+        "p25_t39"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd kızardı.",
+      "explanation": "اِحْمَرَّ renk değişimini bildirir. زَيْدٌ merfû fâildir.",
+      "parentId": "p25_g35_39"
+    },
+    {
+      "id": "p25_g40_44",
+      "tokenIds": [
+        "p25_t40",
+        "p25_t41",
+        "p25_t42",
+        "p25_t43",
+        "p25_t44"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Kusur için şu örnek verilir. Zeyd tek gözlü oldu.",
+      "explanation": "مِثَالُ ile başlayan tamlama konuyu bildirir. نَحْوُ sözü doğrudan örneğe bağlar."
+    },
+    {
+      "id": "p25_g40_41",
+      "tokenIds": [
+        "p25_t40",
+        "p25_t41"
+      ],
+      "type": "İzafet",
+      "meaning": "Kusur örneği",
+      "explanation": "İkinci kelime مِثَالُ isminin tamlayanı olarak mecrûr gelir.",
+      "parentId": "p25_g40_44"
+    },
+    {
+      "id": "p25_g43_44",
+      "tokenIds": [
+        "p25_t43",
+        "p25_t44"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd tek gözlü oldu.",
+      "explanation": "اِعْوَرَّ burada gözle ilgili bir durumu anlatır. زَيْدٌ bu durumu yaşayan fâildir.",
+      "parentId": "p25_g40_44"
+    }
   ]
 }

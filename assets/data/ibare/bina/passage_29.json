@@ -1,8 +1,14 @@
 {
   "id": "passage_29",
   "order": 29,
-  "orijinal_metin": "الباب الأول: اِسْتَفْعَلَ يَسْتَفْعِلُ اِسْتِفْعَالًا موزونه: اِسْتَخْرَجَ يَسْتَخْرِجُ اِسْتِخْرَاجًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة والسين والتاء في أوله وبناؤه للتعدية غالباً وقد يكون لازماً مثال المتعدي نحو: اِسْتَخْرَجَ زيد المال ومثال اللازم نحو: اِسْتَحْجَرَ الطين وقيل لطلب الفعل نحو: اِسْتَغْفَرَ الله: أي اُطْلُبْ المغفرة من الله تعالى",
-  "translation": "Sülâsî mezîd üç harfli birinci babın vezni اِسْتَفْعَلَ يَسْتَفْعِلُ اِسْتِفْعَالًا, mevzunu اِسْتَخْرَجَ يَسْتَخْرِجُ اِسْتِخْرَاجًا’dır. Alâmeti, mâzisinin başında hemze, sîn ve tâ ziyadesiyle altı harf üzere olmasıdır. Binası çoğunlukla müteaddi, bazen lâzım fiiller içindir; ayrıca طلب الفعل, yani işi istemek manasına da gelebilir. Müteaddi örneği: Zeyd malı çıkardı. Lâzım örneği: Çamur taşlaştı. Fiili isteme anlamına örnek: Allah’tan mağfiret istedi; açıklaması “Yüce Allah’tan bağışlanma iste” şeklindedir.",
+  "orijinal_metin": "الباب الأول: اِسْتَفْعَلَ يَسْتَفْعِلُ اِسْتِفْعَالًا موزونه: اِسْتَخْرَجَ يَسْتَخْرِجُ اِسْتِخْرَاجًا، وعلامته أن يكون ماضيه على ستة أحرف بزيادة الهمزة والسين والتاء في أوله وبناؤه للتعدية غالباً وقد يكون لازماً مثال المتعدي نحو: اسْتَخْرَجَ زيدٌ المالَ ومثال اللازم نحو: اسْتَحْجَرَ الطينُ وقيل لطلب الفعل نحو: اسْتَغْفَرَ اللهَ: أي اطلب المغفرة من الله تعالى",
+  "translation": "Sülâsî mezîd üç harfli birinci babın vezni اِسْتَفْعَلَ يَسْتَفْعِلُ اِسْتِفْعَالًا, mevzunu اِسْتَخْرَجَ يَسْتَخْرِجُ اِسْتِخْرَاجًا’dır. Alâmeti, mâzisinin başında hemze, sîn ve tâ ziyadesiyle altı harf üzere olmasıdır. Bu bab çoğunlukla müteaddi, bazen de lâzımdır. Geçişli kullanıma “Zeyd malı çıkardı”, geçişsiz kullanıma “Çamur taşlaştı” örnektir. Bir işi isteme anlamı da taşıdığı söylenir. “Allah’tan mağfiret istedi” örneğinin ardından “Yüce Allah’tan bağışlanma iste” açıklaması gelir.",
+  "notes": [
+    {
+      "label": "Kip değişimi",
+      "text": "Baskıda اِسْتَغْفَرَ geçmiş zamanlı bir örnektir. Ardından gelen harekesiz اطلب burada اُطْلُبْ (iste) diye okunuyor. Açıklamada okuyucuya emirle sesleniliyor. Örneğin öznesi “o”, açıklamanın muhatabı “sen”dir."
+    }
+  ],
   "tokens": [
     {
       "id": "p29_t1",
@@ -491,12 +497,13 @@
           "person": "3. şahıs, müzekker, tekil",
           "transitivity": "Müteaddi"
         }
-      }
+      },
+      "printedArabic": "اسْتَخْرَجَ"
     },
     {
       "id": "p29_t33",
       "arabic": "زَيْدٌ",
-      "printedArabic": "زيد",
+      "printedArabic": "زيدٌ",
       "gloss": "Zeyd",
       "analysis": {
         "kind": "Özel isim",
@@ -509,7 +516,7 @@
     {
       "id": "p29_t34",
       "arabic": "الْمَالَ",
-      "printedArabic": "المال",
+      "printedArabic": "المالَ",
       "gloss": "Malı",
       "analysis": {
         "kind": "İsim",
@@ -581,12 +588,13 @@
           "person": "3. şahıs, müzekker, tekil",
           "transitivity": "Lazım"
         }
-      }
+      },
+      "printedArabic": "اسْتَحْجَرَ"
     },
     {
       "id": "p29_t39",
       "arabic": "الطِّينُ",
-      "printedArabic": "الطين",
+      "printedArabic": "الطينُ",
       "gloss": "Çamur",
       "analysis": {
         "kind": "İsim",
@@ -670,14 +678,16 @@
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "transitivity": "Müteaddi",
-          "meaning": "Bağışlanma talep etti."
+          "meaning": "Bağışlanma talep etti.",
+          "hiddenPronoun": "هُوَ"
         }
-      }
+      },
+      "printedArabic": "اسْتَغْفَرَ"
     },
     {
       "id": "p29_t45",
       "arabic": "اللَّهَ",
-      "printedArabic": "الله",
+      "printedArabic": "اللهَ",
       "punctuation": ":",
       "gloss": "Allah’tan",
       "analysis": {
@@ -713,8 +723,15 @@
           "person": "2. şahıs, müzekker, tekil",
           "hiddenPronoun": "أَنْتَ",
           "pattern": "اُفْعُلْ"
-        }
-      }
+        },
+        "details": [
+          {
+            "label": "Okuma tercihi",
+            "value": "Baskıdaki اطلب için burada emir okunuşu seçildi."
+          }
+        ]
+      },
+      "printedArabic": "اطلب"
     },
     {
       "id": "p29_t48",
@@ -771,6 +788,373 @@
           "meaning": "Yüceldi, yüce olsun"
         }
       }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p29_g1_5",
+      "tokenIds": [
+        "p29_t1",
+        "p29_t2",
+        "p29_t3",
+        "p29_t4",
+        "p29_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "Üç harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p29_g1_2",
+      "tokenIds": [
+        "p29_t1",
+        "p29_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p29_g1_5"
+    },
+    {
+      "id": "p29_g3_5",
+      "tokenIds": [
+        "p29_t3",
+        "p29_t4",
+        "p29_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p29_g1_5"
+    },
+    {
+      "id": "p29_g6_9",
+      "tokenIds": [
+        "p29_t6",
+        "p29_t7",
+        "p29_t8",
+        "p29_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “çıkardı” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p29_g7_9",
+      "tokenIds": [
+        "p29_t7",
+        "p29_t8",
+        "p29_t9"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "Çıkardı, çıkarıyor, çıkarmak",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Üç kök harfinden önce hemze, sîn ve tâ bulunur.",
+      "parentId": "p29_g6_9"
+    },
+    {
+      "id": "p29_g10_22",
+      "tokenIds": [
+        "p29_t10",
+        "p29_t11",
+        "p29_t12",
+        "p29_t13",
+        "p29_t14",
+        "p29_t15",
+        "p29_t16",
+        "p29_t17",
+        "p29_t18",
+        "p29_t19",
+        "p29_t20",
+        "p29_t21",
+        "p29_t22"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin altı harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Üç kök harfinden önce hemze, sîn ve tâ bulunur."
+    },
+    {
+      "id": "p29_g11_22",
+      "tokenIds": [
+        "p29_t11",
+        "p29_t12",
+        "p29_t13",
+        "p29_t14",
+        "p29_t15",
+        "p29_t16",
+        "p29_t17",
+        "p29_t18",
+        "p29_t19",
+        "p29_t20",
+        "p29_t21",
+        "p29_t22"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin başına hemze, sîn ve tâ getirilerek altı harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p29_g10_22"
+    },
+    {
+      "id": "p29_g14_16",
+      "tokenIds": [
+        "p29_t14",
+        "p29_t15",
+        "p29_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "altı harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p29_g11_22"
+    },
+    {
+      "id": "p29_g15_16",
+      "tokenIds": [
+        "p29_t15",
+        "p29_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "altı harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p29_g14_16"
+    },
+    {
+      "id": "p29_g17_22",
+      "tokenIds": [
+        "p29_t17",
+        "p29_t18",
+        "p29_t19",
+        "p29_t20",
+        "p29_t21",
+        "p29_t22"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Başa hemze, sîn ve tâ eklenmesiyle",
+      "explanation": "Harf adları زِيَادَةِ kelimesini tamamlar. فِي أَوَّلِهِ bu harflerin nerede yer aldığını gösterir.",
+      "parentId": "p29_g11_22"
+    },
+    {
+      "id": "p29_g18_20",
+      "tokenIds": [
+        "p29_t18",
+        "p29_t19",
+        "p29_t20"
+      ],
+      "type": "Atıf",
+      "meaning": "Hemze, sîn ve tâ",
+      "explanation": "İlk harf adı muzafun ileyhtir. وَ ile bağlanan diğer harf adları da mecrûr olur.",
+      "parentId": "p29_g17_22"
+    },
+    {
+      "id": "p29_g21_22",
+      "tokenIds": [
+        "p29_t21",
+        "p29_t22"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Mâzinin başında",
+      "explanation": "أَوَّلِ mecrûr isimdir. هِ zamirinin mâzi biçimine döndüğüne dikkat et.",
+      "parentId": "p29_g17_22"
+    },
+    {
+      "id": "p29_g23_28",
+      "tokenIds": [
+        "p29_t23",
+        "p29_t24",
+        "p29_t25",
+        "p29_t26",
+        "p29_t27",
+        "p29_t28"
+      ],
+      "type": "Bağlı cümleler",
+      "meaning": "Bu babda geçişli kullanım yaygındır, geçişsiz örnekleri de vardır.",
+      "explanation": "غَالِبًا genel eğilimi bildirir. وَقَدْ ile başlayan ikinci cümle başka bir kullanıma yer açar."
+    },
+    {
+      "id": "p29_g23_25",
+      "tokenIds": [
+        "p29_t23",
+        "p29_t24",
+        "p29_t25"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab çoğunlukla geçişli fiiller için kullanılır.",
+      "explanation": "بِنَاؤُهُ mübteda, لِلتَّعْدِيَةِ haberi bildiren öbektir. غَالِبًا bu kullanımın yaygınlığını anlatır.",
+      "parentId": "p29_g23_28"
+    },
+    {
+      "id": "p29_g26_28",
+      "tokenIds": [
+        "p29_t26",
+        "p29_t27",
+        "p29_t28"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bazen de geçişsiz olur.",
+      "explanation": "قَدْ muzâriyle birlikte burada bir ihtimali bildirir. لَازِمًا, يَكُونُ fiilinin mansub haberidir.",
+      "parentId": "p29_g23_28"
+    },
+    {
+      "id": "p29_g29_34",
+      "tokenIds": [
+        "p29_t29",
+        "p29_t30",
+        "p29_t31",
+        "p29_t32",
+        "p29_t33",
+        "p29_t34"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişli fiile şu cümle örnektir. Zeyd malı çıkardı.",
+      "explanation": "مِثَالُ ile başlayan tamlama konuyu bildirir. نَحْوُ ardından gelen cümleyi örnek olarak sunar."
+    },
+    {
+      "id": "p29_g29_30",
+      "tokenIds": [
+        "p29_t29",
+        "p29_t30"
+      ],
+      "type": "İzafet",
+      "meaning": "Geçişli fiil örneği",
+      "explanation": "مِثَالُ muzaf, الْمُتَعَدِّي muzafun ileyhtir. İkinci kelime örneğin türünü söyler.",
+      "parentId": "p29_g29_34"
+    },
+    {
+      "id": "p29_g32_34",
+      "tokenIds": [
+        "p29_t32",
+        "p29_t33",
+        "p29_t34"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd malı çıkardı.",
+      "explanation": "اِسْتَخْرَجَ fiilinin etkisi الْمَالَ kelimesiyle gösterilen nesneye ulaşır. زَيْدٌ ise fâildir.",
+      "parentId": "p29_g29_34"
+    },
+    {
+      "id": "p29_g35_39",
+      "tokenIds": [
+        "p29_t35",
+        "p29_t36",
+        "p29_t37",
+        "p29_t38",
+        "p29_t39"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişsiz fiile şu cümle örnektir. Çamur taşlaştı.",
+      "explanation": "وَ önceki örneğe yeni bir örnek bağlar. نَحْوُ örnek cümleyi başlatır."
+    },
+    {
+      "id": "p29_g35_36",
+      "tokenIds": [
+        "p29_t35",
+        "p29_t36"
+      ],
+      "type": "İzafet",
+      "meaning": "Geçişsiz fiil örneği",
+      "explanation": "اللَّازِمِ kelimesi مِثَالُ ismini tamamlar. Sonundaki kesreyi önceki örneğin başlığıyla karşılaştır.",
+      "parentId": "p29_g35_39"
+    },
+    {
+      "id": "p29_g38_39",
+      "tokenIds": [
+        "p29_t38",
+        "p29_t39"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Çamur taşlaştı.",
+      "explanation": "اِسْتَحْجَرَ durum değişikliği bildirir. الطِّينُ değişimi geçiren fâildir.",
+      "parentId": "p29_g35_39"
+    },
+    {
+      "id": "p29_g40_42",
+      "tokenIds": [
+        "p29_t40",
+        "p29_t41",
+        "p29_t42"
+      ],
+      "type": "Meçhul fiil cümlesi",
+      "meaning": "Fiili isteme manasına da geldiği söylenmiştir.",
+      "explanation": "قِيلَ meçhul bir aktarım fiilidir. لِ ile başlayan tamlama aktarılan görüşü özetler."
+    },
+    {
+      "id": "p29_g41_42",
+      "tokenIds": [
+        "p29_t41",
+        "p29_t42"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Eylemin gerçekleşmesini istemek için",
+      "explanation": "طَلَبِ muzaf, الْفِعْلِ muzafun ileyhtir. Baştaki lâm işlevi bildirir.",
+      "parentId": "p29_g40_42"
+    },
+    {
+      "id": "p29_g43_45",
+      "tokenIds": [
+        "p29_t43",
+        "p29_t44",
+        "p29_t45"
+      ],
+      "type": "Örnek cümle",
+      "meaning": "Bağışlanma talebi, isteme anlamına örnektir.",
+      "explanation": "نَحْوُ kelimesi, isteme anlamını gösteren fiil cümlesini tanıtır."
+    },
+    {
+      "id": "p29_g44_45",
+      "tokenIds": [
+        "p29_t44",
+        "p29_t45"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Allah’tan bağışlanma istedi.",
+      "explanation": "اِسْتَغْفَرَ bu okuyuşta mâzidir. Türkçede “Allah’tan” desek de Arapça cümlede اللَّهَ mansub mef‘ûldür.",
+      "parentId": "p29_g43_45"
+    },
+    {
+      "id": "p29_g46_51",
+      "tokenIds": [
+        "p29_t46",
+        "p29_t47",
+        "p29_t48",
+        "p29_t49",
+        "p29_t50",
+        "p29_t51"
+      ],
+      "type": "Açıklama cümlesi",
+      "meaning": "Yani yüce Allah’tan bağışlanma iste.",
+      "explanation": "أَيْ örneğin anlamını açar. Bu okuyuşta mâzi örneğini, muhataba yöneltilen bir emir izler."
+    },
+    {
+      "id": "p29_g47_48",
+      "tokenIds": [
+        "p29_t47",
+        "p29_t48"
+      ],
+      "type": "Emir ve mef‘ûl",
+      "meaning": "Bağışlanma iste.",
+      "explanation": "اُطْلُبْ muhataba yönelir. الْمَغْفِرَةَ istenen şeyi belirten mansub mef‘ûldür.",
+      "parentId": "p29_g46_51"
+    },
+    {
+      "id": "p29_g49_51",
+      "tokenIds": [
+        "p29_t49",
+        "p29_t50",
+        "p29_t51"
+      ],
+      "type": "Câr-mecrûr ve tazim",
+      "meaning": "Yüce Allah’tan",
+      "explanation": "مِنَ اللَّهِ isteğin kime yöneldiğini belirtir. تَعَالَى burada yüceltme ifadesidir.",
+      "parentId": "p29_g46_51"
+    },
+    {
+      "id": "p29_g49_50",
+      "tokenIds": [
+        "p29_t49",
+        "p29_t50"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Allah’tan",
+      "explanation": "مِنْ harf-i cerri Allah lafzını mecrûr yapar. Birleştirerek okurken nûn fetha alır.",
+      "parentId": "p29_g49_51"
     }
   ]
 }

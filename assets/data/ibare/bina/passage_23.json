@@ -678,5 +678,352 @@
       "label": "Dipnot: المطاوعة",
       "text": "ومعنى المطاوعة حصول أثر الشيء عن تعلق الفعل المتعدي"
     }
+  ],
+  "phrases": [
+    {
+      "id": "p23_g1_5",
+      "tokenIds": [
+        "p23_t1",
+        "p23_t2",
+        "p23_t3",
+        "p23_t4",
+        "p23_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "İki harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p23_g1_2",
+      "tokenIds": [
+        "p23_t1",
+        "p23_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p23_g1_5"
+    },
+    {
+      "id": "p23_g3_5",
+      "tokenIds": [
+        "p23_t3",
+        "p23_t4",
+        "p23_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p23_g1_5"
+    },
+    {
+      "id": "p23_g6_9",
+      "tokenIds": [
+        "p23_t6",
+        "p23_t7",
+        "p23_t8",
+        "p23_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “kırıldı” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p23_g7_9",
+      "tokenIds": [
+        "p23_t7",
+        "p23_t8",
+        "p23_t9"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "Kırıldı, kırılıyor, kırılmak",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başta vasıl hemzesi ile nûn vardır.",
+      "parentId": "p23_g6_9"
+    },
+    {
+      "id": "p23_g10_21",
+      "tokenIds": [
+        "p23_t10",
+        "p23_t11",
+        "p23_t12",
+        "p23_t13",
+        "p23_t14",
+        "p23_t15",
+        "p23_t16",
+        "p23_t17",
+        "p23_t18",
+        "p23_t19",
+        "p23_t20",
+        "p23_t21"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin beş harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Başta vasıl hemzesi ile nûn vardır."
+    },
+    {
+      "id": "p23_g11_21",
+      "tokenIds": [
+        "p23_t11",
+        "p23_t12",
+        "p23_t13",
+        "p23_t14",
+        "p23_t15",
+        "p23_t16",
+        "p23_t17",
+        "p23_t18",
+        "p23_t19",
+        "p23_t20",
+        "p23_t21"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin başına hemze ve nûn eklenerek beş harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p23_g10_21"
+    },
+    {
+      "id": "p23_g14_16",
+      "tokenIds": [
+        "p23_t14",
+        "p23_t15",
+        "p23_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "beş harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p23_g11_21"
+    },
+    {
+      "id": "p23_g15_16",
+      "tokenIds": [
+        "p23_t15",
+        "p23_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "beş harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p23_g14_16"
+    },
+    {
+      "id": "p23_g17_21",
+      "tokenIds": [
+        "p23_t17",
+        "p23_t18",
+        "p23_t19",
+        "p23_t20",
+        "p23_t21"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Başa hemze ve nûn eklenmesiyle",
+      "explanation": "Harf adları زِيَادَةِ kelimesini tamamlar. فِي أَوَّلِهِ bu harflerin nerede yer aldığını gösterir.",
+      "parentId": "p23_g11_21"
+    },
+    {
+      "id": "p23_g18_19",
+      "tokenIds": [
+        "p23_t18",
+        "p23_t19"
+      ],
+      "type": "Atıf",
+      "meaning": "Hemze ile nûn",
+      "explanation": "İlk harf adı muzafun ileyhtir. وَ ile bağlanan diğer harf adları da mecrûr olur.",
+      "parentId": "p23_g17_21"
+    },
+    {
+      "id": "p23_g20_21",
+      "tokenIds": [
+        "p23_t20",
+        "p23_t21"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Mâzinin başında",
+      "explanation": "أَوَّلِ mecrûr isimdir. هِ zamirinin mâzi biçimine döndüğüne dikkat et.",
+      "parentId": "p23_g17_21"
+    },
+    {
+      "id": "p23_g22_23",
+      "tokenIds": [
+        "p23_t22",
+        "p23_t23"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab mutâvaat bildirir.",
+      "explanation": "Geçişli bir eylemin etkisi, o eylemin nesnesinde ortaya çıkar. İkinci cümlenin fâilini ilk cümlenin mef‘ûlüyle karşılaştır."
+    },
+    {
+      "id": "p23_g24_29",
+      "tokenIds": [
+        "p23_t24",
+        "p23_t25",
+        "p23_t26",
+        "p23_t27",
+        "p23_t28",
+        "p23_t29"
+      ],
+      "type": "Örnek cümle",
+      "meaning": "Mutâvaat örneği olarak camın kırılması anlatılır.",
+      "explanation": "كَسَرْتُ ile اِنْكَسَرَ fiillerinin kökü aynıdır. İkinci fiil, camda ortaya çıkan değişimi anlatır."
+    },
+    {
+      "id": "p23_g25_29",
+      "tokenIds": [
+        "p23_t25",
+        "p23_t26",
+        "p23_t27",
+        "p23_t28",
+        "p23_t29"
+      ],
+      "type": "Bağlı fiil cümleleri",
+      "meaning": "Camı kırdım, o cam da kırıldı.",
+      "explanation": "فَ iki eylemi bağlar. Önce yapılan işi, sonra işin doğurduğu sonucu oku.",
+      "parentId": "p23_g24_29"
+    },
+    {
+      "id": "p23_g25_26",
+      "tokenIds": [
+        "p23_t25",
+        "p23_t26"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Camı kırdım.",
+      "explanation": "Fiilin sonundaki تُ işi yapanı, yani “ben”i gösterir. Ardından gelen mansub isim mef‘ûldür.",
+      "parentId": "p23_g25_29"
+    },
+    {
+      "id": "p23_g27_29",
+      "tokenIds": [
+        "p23_t27",
+        "p23_t28",
+        "p23_t29"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bunun üzerine o cam kırıldı.",
+      "explanation": "İşaret ismi fâil görevindedir. Onu izleyen isim, işaret edilen varlığı açıklar ve merfû gelir.",
+      "parentId": "p23_g25_29"
+    },
+    {
+      "id": "p23_g28_29",
+      "tokenIds": [
+        "p23_t28",
+        "p23_t29"
+      ],
+      "type": "İşaret ismi ve bedel",
+      "meaning": "O cam",
+      "explanation": "İşaret ismi ile ardından gelen belirli isim aynı varlığı gösterir. İlk cümledeki nesneyi hatırla.",
+      "parentId": "p23_g27_29"
+    },
+    {
+      "id": "p23_g30_41",
+      "tokenIds": [
+        "p23_t30",
+        "p23_t31",
+        "p23_t32",
+        "p23_t33",
+        "p23_t34",
+        "p23_t35",
+        "p23_t36",
+        "p23_t37",
+        "p23_t38",
+        "p23_t39",
+        "p23_t40",
+        "p23_t41"
+      ],
+      "type": "Gerekçe cümlesi",
+      "meaning": "Çünkü camın kırılması, ona yönelen kırma eyleminin sonucudur.",
+      "explanation": "إِنَّ’nin ismi اِنْكِسَارَ, haberi أَثَرٌ kelimesidir. حَصَلَ ile başlayan cümle bu etkinin nasıl doğduğunu açıklar."
+    },
+    {
+      "id": "p23_g31_32",
+      "tokenIds": [
+        "p23_t31",
+        "p23_t32"
+      ],
+      "type": "İzafet",
+      "meaning": "Camın kırılması",
+      "explanation": "اِنْكِسَارَ masdarı إِنَّ sebebiyle mansub, الزُّجَاجِ ona tamlayan olduğu için mecrûrdur.",
+      "parentId": "p23_g30_41"
+    },
+    {
+      "id": "p23_g33_41",
+      "tokenIds": [
+        "p23_t33",
+        "p23_t34",
+        "p23_t35",
+        "p23_t36",
+        "p23_t37",
+        "p23_t38",
+        "p23_t39",
+        "p23_t40",
+        "p23_t41"
+      ],
+      "type": "Haber ve sıfat cümlesi",
+      "meaning": "Geçişli olan kırma eyleminden doğan bir etki",
+      "explanation": "أَثَرٌ belirsiz bir isimdir. Ardındaki fiil cümlesi hangi etkinin kastedildiğini bildirir.",
+      "parentId": "p23_g30_41"
+    },
+    {
+      "id": "p23_g34_41",
+      "tokenIds": [
+        "p23_t34",
+        "p23_t35",
+        "p23_t36",
+        "p23_t37",
+        "p23_t38",
+        "p23_t39",
+        "p23_t40",
+        "p23_t41"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Geçişli kırma eyleminin cama yönelmesiyle meydana geldi.",
+      "explanation": "حَصَلَ fiilinin gizli fâili أَثَرٌ kelimesine döner. عَنْ ile başlayan bölüm kaynağı gösterir.",
+      "parentId": "p23_g33_41"
+    },
+    {
+      "id": "p23_g35_37",
+      "tokenIds": [
+        "p23_t35",
+        "p23_t36",
+        "p23_t37"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Kırma eyleminin yönelmesinden",
+      "explanation": "عَنْ ardından gelen تَعَلُّقِ masdarını mecrûr yapar. الْكَسْرِ onun tamlayanıdır.",
+      "parentId": "p23_g34_41"
+    },
+    {
+      "id": "p23_g38_41",
+      "tokenIds": [
+        "p23_t38",
+        "p23_t39",
+        "p23_t40",
+        "p23_t41"
+      ],
+      "type": "İsm-i mevsûl ve sıla",
+      "meaning": "Ki o geçişli fiildir",
+      "explanation": "الَّذِي ile yapılan açıklama الْكَسْرِ kelimesine döner. هُوَ bu bağı gösterir.",
+      "parentId": "p23_g34_41"
+    },
+    {
+      "id": "p23_g39_41",
+      "tokenIds": [
+        "p23_t39",
+        "p23_t40",
+        "p23_t41"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "O, geçişli fiildir.",
+      "explanation": "هُوَ mübteda, الْفِعْلُ haberdir. Son kelime haberin sıfatıdır.",
+      "parentId": "p23_g38_41"
+    },
+    {
+      "id": "p23_g40_41",
+      "tokenIds": [
+        "p23_t40",
+        "p23_t41"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Geçişli fiil",
+      "explanation": "الْمُتَعَدِّي belirli bir isim olan الْفِعْلُ kelimesini niteler.",
+      "parentId": "p23_g39_41"
+    }
   ]
 }

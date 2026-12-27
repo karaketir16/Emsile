@@ -66,5 +66,41 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p1_g1_4",
+      "tokenIds": [
+        "p1_t1",
+        "p1_t2",
+        "p1_t3",
+        "p1_t4"
+      ],
+      "type": "Fiil cümlesi (takdirî)",
+      "meaning": "Rahmân ve Rahîm olan Allah’ın adıyla başlarım.",
+      "explanation": "Başlama fiili sözde geçmez. بِسْمِ ifadesi, anlamdan çıkarılan أَبْدَأُ fiiline bağlanır."
+    },
+    {
+      "id": "p1_g1_2",
+      "tokenIds": [
+        "p1_t1",
+        "p1_t2"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Allah’ın adıyla",
+      "explanation": "بِ harfi اِسْم kelimesini mecrûr yapar. İsim, Allah lafzına izafe edilmiştir. Türkçede tamlayanı önce söyleriz.",
+      "parentId": "p1_g1_4"
+    },
+    {
+      "id": "p1_g3_4",
+      "tokenIds": [
+        "p1_t3",
+        "p1_t4"
+      ],
+      "type": "Ardışık sıfatlar",
+      "meaning": "Rahmân ve Rahîm",
+      "explanation": "Her iki sıfat da Allah lafzına bağlıdır. Sonlarındaki kesre mecrûr olan isme uyduklarını gösterir.",
+      "parentId": "p1_g1_4"
+    }
   ]
 }

@@ -1,9 +1,28 @@
 {
   "id": "passage_39",
   "order": 39,
-  "orijinal_metin": "الباب الرابع: فَعْيَلَ يُفَعْيِلُ فَعْيَلَةً وَفِعْيَالًا موزونه: عَثْيَرَ يُعَثْيِرُ عَثْيَرَةً وَعِثْيَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء بين العين واللام وبناؤه للازم نحو: عَثْيَرَ زيد: أي طلع",
-  "translation": "Mülhak rubâînin dördüncü babı فَعْيَلَ يُفَعْيِلُ فَعْيَلَةً وَفِعْيَالًا’dır. Mevzunu عَثْيَرَ يُعَثْيِرُ عَثْيَرَةً وَعِثْيَارًا’dır. Alâmeti, mâzisinin ayn ile lâm arasında yâ ziyadesiyle dört harf üzere olmasıdır. Binası lâzım içindir. “Zeyd çıktı” buna örnektir.",
+  "orijinal_metin": "قال الباب الرابع: فَعْيَلَ يُفَعْيِلُ فَعْيَلَةً وفِعْيَالاً موزونه: عَثْيَرَ يُعَثْيِرُ عَثْيَرَةً وعِثْيَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الياء بين العين واللام وبناؤه للازم نحو: عَثْيَرَ زيدٌ: أي طلع",
+  "translation": "Müellifin açıklamasına göre mülhak rubâînin dördüncü babı فَعْيَلَ يُفَعْيِلُ فَعْيَلَةً وَفِعْيَالًا’dır. Mevzunu عَثْيَرَ يُعَثْيِرُ عَثْيَرَةً وَعِثْيَارًا’dır. Alâmeti, mâzisinin ayn ile lâm arasında yâ ziyadesiyle dört harf üzere olmasıdır. Binası lâzım içindir. “Zeyd çıktı” buna örnektir.",
   "tokens": [
+    {
+      "id": "p39_t0",
+      "arabic": "قَالَ",
+      "printedArabic": "قال",
+      "gloss": "Müellif dedi ki",
+      "analysis": {
+        "kind": "Fiil",
+        "fields": {
+          "root": "ق و ل",
+          "baseForm": "قَالَ يَقُولُ",
+          "conjugation": "Fiil-i mâzi, malûm",
+          "person": "3. şahıs, müzekker, tekil",
+          "hiddenPronoun": "هُوَ",
+          "referent": "Sözü aktarılan müellif",
+          "irab": "Fetha üzere mebnî",
+          "syntax": "Sonraki cümle söylenen sözü bildirir (makûlü’l-kavl)."
+        }
+      }
+    },
     {
       "id": "p39_t1",
       "arabic": "الْبَابُ",
@@ -94,7 +113,8 @@
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وفِعْيَالاً"
     },
     {
       "id": "p39_t7",
@@ -170,7 +190,7 @@
       "id": "p39_t11",
       "arabic": "وَعِثْيَارًا",
       "punctuation": "،",
-      "gloss": "Ve ‘ithyâren",
+      "gloss": "Ve çıkmak",
       "analysis": {
         "kind": "Bağlaç + masdar",
         "fields": {
@@ -181,7 +201,8 @@
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وعِثْيَارًا"
     },
     {
       "id": "p39_t12",
@@ -456,7 +477,7 @@
     {
       "id": "p39_t28",
       "arabic": "زَيْدٌ",
-      "printedArabic": "زيد",
+      "printedArabic": "زيدٌ",
       "punctuation": ":",
       "gloss": "Zeyd",
       "analysis": {
@@ -496,9 +517,208 @@
           "person": "3. şahıs, müzekker, tekil",
           "transitivity": "Lazım",
           "presentForm": "يَطْلُعُ",
-          "syntax": "Fiil"
+          "syntax": "Fiil",
+          "hiddenPronoun": "هُوَ (Zeyd)"
         }
       }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p39_g2_3",
+      "tokenIds": [
+        "p39_t1",
+        "p39_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Dördüncü bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p39_g1_7"
+    },
+    {
+      "id": "p39_g18_19",
+      "tokenIds": [
+        "p39_t17",
+        "p39_t18"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p39_g17_19"
+    },
+    {
+      "id": "p39_g25_26",
+      "tokenIds": [
+        "p39_t24",
+        "p39_t25"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişsiz fiil bildirir.",
+      "explanation": "Lâm ve mecrûru haber görevindedir."
+    },
+    {
+      "id": "p39_g28_29",
+      "tokenIds": [
+        "p39_t27",
+        "p39_t28"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd çıktı.",
+      "explanation": "Fiilin ardından nesne beklenmez. Zeyd fâildir.",
+      "parentId": "p39_g27_29"
+    },
+    {
+      "id": "p39_g30_31",
+      "tokenIds": [
+        "p39_t29",
+        "p39_t30"
+      ],
+      "type": "Açıklama",
+      "meaning": "Yani ortaya çıktı.",
+      "explanation": "Ey önceki fiili daha bilinen bir fiille açıklar."
+    },
+    {
+      "id": "p39_g17_19",
+      "tokenIds": [
+        "p39_t16",
+        "p39_t17",
+        "p39_t18"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p39_g14_24"
+    },
+    {
+      "id": "p39_g22_24",
+      "tokenIds": [
+        "p39_t21",
+        "p39_t22",
+        "p39_t23"
+      ],
+      "type": "Zarf grubu",
+      "meaning": "ayn ile lâm arasında",
+      "explanation": "Beyne yer zarfıdır. Vâv, ikinci harf adını ilkine bağlar.",
+      "parentId": "p39_g20_24"
+    },
+    {
+      "id": "p39_g27_29",
+      "tokenIds": [
+        "p39_t26",
+        "p39_t27",
+        "p39_t28"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd çıktı.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p39_g4_7",
+      "tokenIds": [
+        "p39_t3",
+        "p39_t4",
+        "p39_t5",
+        "p39_t6"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve iki masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Vâv, ikinci masdarı birincisine bağlar.",
+      "parentId": "p39_g1_7"
+    },
+    {
+      "id": "p39_g9_12",
+      "tokenIds": [
+        "p39_t8",
+        "p39_t9",
+        "p39_t10",
+        "p39_t11"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "çıkmak fiilinin mâzisi, muzârisi ve iki masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p39_g8_12"
+    },
+    {
+      "id": "p39_g8_12",
+      "tokenIds": [
+        "p39_t7",
+        "p39_t8",
+        "p39_t9",
+        "p39_t10",
+        "p39_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “çıkmak” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p39_g20_24",
+      "tokenIds": [
+        "p39_t19",
+        "p39_t20",
+        "p39_t21",
+        "p39_t22",
+        "p39_t23"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ikinci ve üçüncü kök harfleri arasına yâ eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p39_g14_24"
+    },
+    {
+      "id": "p39_g1_7",
+      "tokenIds": [
+        "p39_t0",
+        "p39_t1",
+        "p39_t2",
+        "p39_t3",
+        "p39_t4",
+        "p39_t5",
+        "p39_t6"
+      ],
+      "type": "Nakil cümlesi",
+      "meaning": "Dördüncü babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Kāle sözü aktarır. Ardından babın adı ve vezinleri sıralanır."
+    },
+    {
+      "id": "p39_g14_24",
+      "tokenIds": [
+        "p39_t13",
+        "p39_t14",
+        "p39_t15",
+        "p39_t16",
+        "p39_t17",
+        "p39_t18",
+        "p39_t19",
+        "p39_t20",
+        "p39_t21",
+        "p39_t22",
+        "p39_t23"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin ikinci ve üçüncü kök harfleri arasına yâ eklenmesiyle dört harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p39_g13_24"
+    },
+    {
+      "id": "p39_g13_24",
+      "tokenIds": [
+        "p39_t12",
+        "p39_t13",
+        "p39_t14",
+        "p39_t15",
+        "p39_t16",
+        "p39_t17",
+        "p39_t18",
+        "p39_t19",
+        "p39_t20",
+        "p39_t21",
+        "p39_t22",
+        "p39_t23"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

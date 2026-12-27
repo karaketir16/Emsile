@@ -542,5 +542,269 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p24_g1_5",
+      "tokenIds": [
+        "p24_t1",
+        "p24_t2",
+        "p24_t3",
+        "p24_t4",
+        "p24_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İkinci babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "İki harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p24_g1_2",
+      "tokenIds": [
+        "p24_t1",
+        "p24_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "İkinci bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p24_g1_5"
+    },
+    {
+      "id": "p24_g3_5",
+      "tokenIds": [
+        "p24_t3",
+        "p24_t4",
+        "p24_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p24_g1_5"
+    },
+    {
+      "id": "p24_g6_9",
+      "tokenIds": [
+        "p24_t6",
+        "p24_t7",
+        "p24_t8",
+        "p24_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “toplandı” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p24_g7_9",
+      "tokenIds": [
+        "p24_t7",
+        "p24_t8",
+        "p24_t9"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "Toplandı, toplanıyor, toplanmak",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Başa hemze, cîmden sonra tâ gelir.",
+      "parentId": "p24_g6_9"
+    },
+    {
+      "id": "p24_g10_24",
+      "tokenIds": [
+        "p24_t10",
+        "p24_t11",
+        "p24_t12",
+        "p24_t13",
+        "p24_t14",
+        "p24_t15",
+        "p24_t16",
+        "p24_t17",
+        "p24_t18",
+        "p24_t19",
+        "p24_t20",
+        "p24_t21",
+        "p24_t22",
+        "p24_t23",
+        "p24_t24"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin beş harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Başa hemze, cîmden sonra tâ gelir."
+    },
+    {
+      "id": "p24_g11_24",
+      "tokenIds": [
+        "p24_t11",
+        "p24_t12",
+        "p24_t13",
+        "p24_t14",
+        "p24_t15",
+        "p24_t16",
+        "p24_t17",
+        "p24_t18",
+        "p24_t19",
+        "p24_t20",
+        "p24_t21",
+        "p24_t22",
+        "p24_t23",
+        "p24_t24"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin başına hemze, ilk kök harfinden sonra tâ getirilerek beş harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p24_g10_24"
+    },
+    {
+      "id": "p24_g14_16",
+      "tokenIds": [
+        "p24_t14",
+        "p24_t15",
+        "p24_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "beş harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p24_g11_24"
+    },
+    {
+      "id": "p24_g15_16",
+      "tokenIds": [
+        "p24_t15",
+        "p24_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "beş harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p24_g14_16"
+    },
+    {
+      "id": "p24_g17_20",
+      "tokenIds": [
+        "p24_t17",
+        "p24_t18",
+        "p24_t19",
+        "p24_t20"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Başına hemze eklenmesiyle",
+      "explanation": "بِزِيَادَةِ kelimesini izleyen harf adı, neyin eklendiğini bildirir. Konumu فِي أَوَّلِهِ gösterir.",
+      "parentId": "p24_g11_24"
+    },
+    {
+      "id": "p24_g17_18",
+      "tokenIds": [
+        "p24_t17",
+        "p24_t18"
+      ],
+      "type": "İzafet",
+      "meaning": "Bir hemze harfinin eklenmesiyle",
+      "explanation": "زِيَادَةِ masdardır. Tamlayan, eklenen harfin adıdır.",
+      "parentId": "p24_g17_20"
+    },
+    {
+      "id": "p24_g19_20",
+      "tokenIds": [
+        "p24_t19",
+        "p24_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Başında",
+      "explanation": "أَوَّلِ kelimesi فِي sebebiyle mecrûrdur. Sondaki zamir mâzi biçimine döner.",
+      "parentId": "p24_g17_20"
+    },
+    {
+      "id": "p24_g21_24",
+      "tokenIds": [
+        "p24_t21",
+        "p24_t22",
+        "p24_t23",
+        "p24_t24"
+      ],
+      "type": "Ek harf ve yeri",
+      "meaning": "Araya tâ eklenmesi",
+      "explanation": "ج ile م arasına ت gelir. بَيْنَ ile başlayan ifade ekin yerini söyler.",
+      "parentId": "p24_g11_24"
+    },
+    {
+      "id": "p24_g22_24",
+      "tokenIds": [
+        "p24_t22",
+        "p24_t23",
+        "p24_t24"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "Birinci ve ikinci kök harfleri arasında",
+      "explanation": "بَيْنَ yer bildirir. İlk harf adı muzafun ileyh, ikinci ad ona atfedilmiştir. Örnekte burada ت bulunur.",
+      "parentId": "p24_g21_24"
+    },
+    {
+      "id": "p24_g25_27",
+      "tokenIds": [
+        "p24_t25",
+        "p24_t26",
+        "p24_t27"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab da mutâvaat bildirir.",
+      "explanation": "Geçişli bir eylemin etkisi, o eylemin nesnesinde ortaya çıkar. İkinci cümlenin fâilini ilk cümlenin mef‘ûlüyle karşılaştır."
+    },
+    {
+      "id": "p24_g28_33",
+      "tokenIds": [
+        "p24_t28",
+        "p24_t29",
+        "p24_t30",
+        "p24_t31",
+        "p24_t32",
+        "p24_t33"
+      ],
+      "type": "Örnek cümle",
+      "meaning": "Mutâvaat örneği olarak develerin toplanması anlatılır.",
+      "explanation": "جَمَعْتُ ile اِجْتَمَعَ fiillerinin kökü aynıdır. İkinci fiil, develerin bir araya gelişini anlatır."
+    },
+    {
+      "id": "p24_g29_33",
+      "tokenIds": [
+        "p24_t29",
+        "p24_t30",
+        "p24_t31",
+        "p24_t32",
+        "p24_t33"
+      ],
+      "type": "Bağlı fiil cümleleri",
+      "meaning": "Develeri topladım, o develer da toplandı.",
+      "explanation": "فَ iki eylemi bağlar. Önce yapılan işi, sonra işin doğurduğu sonucu oku.",
+      "parentId": "p24_g28_33"
+    },
+    {
+      "id": "p24_g29_30",
+      "tokenIds": [
+        "p24_t29",
+        "p24_t30"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Develeri topladım.",
+      "explanation": "Fiilin sonundaki تُ işi yapanı, yani “ben”i gösterir. Ardından gelen mansub isim mef‘ûldür.",
+      "parentId": "p24_g29_33"
+    },
+    {
+      "id": "p24_g31_33",
+      "tokenIds": [
+        "p24_t31",
+        "p24_t32",
+        "p24_t33"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bunun üzerine o develer toplandı.",
+      "explanation": "İşaret ismi fâil görevindedir. Onu izleyen isim, işaret edilen varlığı açıklar ve merfû gelir.",
+      "parentId": "p24_g29_33"
+    },
+    {
+      "id": "p24_g32_33",
+      "tokenIds": [
+        "p24_t32",
+        "p24_t33"
+      ],
+      "type": "İşaret ismi ve bedel",
+      "meaning": "O develer",
+      "explanation": "İşaret ismi ile ardından gelen belirli isim aynı varlığı gösterir. İlk cümledeki nesneyi hatırla.",
+      "parentId": "p24_g31_33"
+    }
   ]
 }

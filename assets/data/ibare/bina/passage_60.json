@@ -1,8 +1,8 @@
 {
   "id": "passage_60",
   "order": 60,
-  "orijinal_metin": "النوع الأول: واجب: وهو أن يكون الحرفان المتجانسان متحركين أو يكون الحرف الأول ساكنا والحرف الثاني متحركا نحو: مَدَّ يَمُدُّ مَدًّا، النوع الثاني: جائز: وهو أن يكون الحرف الأول متحركا والحرف الثاني ساكنا بسكون عارض نحو: لَمْ يَمُدَّ، بحركات الدال الثانية أصله لَمْ يَمْدُدْ فنقلت حركة الدال الأولى إلى الميم ثم حركت الدال الثانية إما بالفتح أو بالضم أو بالكسر لكون سكونها عارضا، ثم أدغمت الدال الأولى فيها، فصار لَمْ يَمُدَّ بالإدغام، ويجوز لَمْ يَمْدُدْ بالفك، النوع الثالث: ممتنع: وهو أن يكون الأول متحركا، والثاني ساكنا بسكون أصلي نحو: مَدَدْتُ إلى مَدَدْنَ",
-  "translation": "İdğamın birinci türü vâciptir: iki cinsdaş harf harekeli olursa veya birinci harf sakin, ikinci harf harekeli olursa; örneği مَدَّ يَمُدُّ مَدًّا. İkinci tür câizdir: birinci cinsdaş harf harekeli, ikinci harf arızî sükûnla sakin olursa; örneği لَمْ يَمُدَّ. İkinci dâle verilebilen harekelere göre idğamlı şeklin üç farklı okunuşu vardır; kelimenin idğamsız aslı لَمْ يَمْدُدْ biçimindedir. Birinci dâlın harekesi mîme nakledildi, sonra ikinci dâl ya fetha, ya damme, ya kesra ile harekelendi; çünkü sükûnu arızîdir. Sonra birinci dâl ona idğam edildi ve idğamla لَمْ يَمُدَّ oldu. Çözerek لَمْ يَمْدُدْ da câizdir. Üçüncü tür mümteni‘dir: birinci harf harekeli, ikinci harf aslî sükûnla sakin olursa; örnekleri مَدَدْتُ şeklinden مَدَدْنَ şekline kadar uzanır.",
+  "orijinal_metin": "النوع الأول: واجب: وهو أن يكون الحرفان المتجانسان متحركين أو يكون الحرف الأول ساكناً والحرف الثاني متحركاً نحو: مَدَّ يَمُدُّ مَدًّا، النوع الثاني: جائز: وهو أن يكون الحرف الأول من المتجانسين متحركاً والحرف الثاني ساكناً بسكون عارض نحو: لَمْ يَمُدَّ، بحركات الدال الثانية أصله لَمْ يَمْدُدْ فنقلت حركة الدال الأولى إلى الميم ثم حركت الدال الثانية إما بالفتح أو بالضم أو بالكسر لكون سكونها عارضاً، ثم أدغمت الدال الأولى فيها، فصار لَمْ يَمُدَّ بالإدغام، ويجوز لَمْ يَمْدُدْ بالفك، النوع الثالث: ممتنع: وهو أن يكون الأول من المتجانسين متحركاً، والثاني ساكناً بسكون أصلي نحو: مَدَدْتُ إلى مَدَدْنَ",
+  "translation": "İdğamın ilk türü vâciptir. İki türdeş harf de harekeliyse veya birincisi sakin, ikincisi harekeliyse idğam gerekir. Örnekleri مَدَّ يَمُدُّ مَدًّا biçimleridir. İkinci tür câizdir. İki türdeş harften birincisi harekeli, ikincisi arızî bir sükûnla sakin olduğunda idğam yapılabilir. لَمْ يَمُدَّ buna örnektir. Asıl biçim لَمْ يَمْدُدْ şeklindedir. İlk dâlın harekesi mîme aktarılır. İkinci dâlın sükûnu geçici olduğundan bu harf fetha, damme veya kesra alabilir. İlk dâl ikinciye katılır ve fethalı okuyuşta لَمْ يَمُدَّ olur. İki dâlı ayırarak لَمْ يَمْدُدْ okumak da câizdir. Üçüncü tür mümteni‘dir. İki türdeş harften birincisi harekeli, ikincisi aslî bir sükûnla sakin olduğunda idğam yapılamaz. Örnekleri مَدَدْتُ biçiminden مَدَدْنَ biçimine kadar uzanır.",
   "tokens": [
     {
       "id": "p60_t1",
@@ -223,7 +223,7 @@
     {
       "id": "p60_t14",
       "arabic": "سَاكِنًا",
-      "printedArabic": "ساكنا",
+      "printedArabic": "ساكناً",
       "gloss": "Sakin",
       "analysis": {
         "kind": "Sıfat",
@@ -270,7 +270,7 @@
     {
       "id": "p60_t17",
       "arabic": "مُتَحَرِّكًا",
-      "printedArabic": "متحركا",
+      "printedArabic": "متحركاً",
       "gloss": "Harekeli",
       "analysis": {
         "kind": "İsm-i fâil",
@@ -487,9 +487,46 @@
       }
     },
     {
+      "id": "p60_t29a",
+      "arabic": "مِنَ",
+      "printedArabic": "من",
+      "gloss": "-den",
+      "analysis": {
+        "kind": "Harf-i cer",
+        "fields": {
+          "meaning": "İkisinden birini belirtir.",
+          "structure": "مِنْ, ardından gelen ال ile birlikte مِنَ diye okunur."
+        }
+      }
+    },
+    {
+      "id": "p60_t29b",
+      "arabic": "الْمُتَجَانِسَيْنِ",
+      "printedArabic": "المتجانسين",
+      "gloss": "İki türdeş harf",
+      "analysis": {
+        "kind": "İsm-i fâil",
+        "fields": {
+          "root": "ج ن س",
+          "derivedFrom": "تَجَانَسَ يَتَجَانَسُ",
+          "pattern": "مُتَفَاعِل",
+          "singular": "مُتَجَانِسٌ",
+          "wordForm": "Tesniye, müzekker, marife",
+          "role": "مِنْ ile mecrûr",
+          "irab": "Tesniye olduğu için yâ ile mecrûr"
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "الْأَوَّلُ مِنَ الْمُتَجَانِسَيْنِ “iki türdeş harften birincisi” demektir."
+          }
+        ]
+      }
+    },
+    {
       "id": "p60_t30",
       "arabic": "مُتَحَرِّكًا",
-      "printedArabic": "متحركا",
+      "printedArabic": "متحركاً",
       "gloss": "Harekeli",
       "analysis": {
         "kind": "İsm-i fâil",
@@ -537,7 +574,7 @@
     {
       "id": "p60_t33",
       "arabic": "سَاكِنًا",
-      "printedArabic": "ساكنا",
+      "printedArabic": "ساكناً",
       "gloss": "Sakin",
       "analysis": {
         "kind": "Sıfat",
@@ -1005,7 +1042,7 @@
     {
       "id": "p60_t41s",
       "arabic": "عَارِضًا",
-      "printedArabic": "عارضا",
+      "printedArabic": "عارضاً",
       "punctuation": "،",
       "gloss": "Arızî",
       "analysis": {
@@ -1349,9 +1386,46 @@
       }
     },
     {
+      "id": "p60_t56a",
+      "arabic": "مِنَ",
+      "printedArabic": "من",
+      "gloss": "-den",
+      "analysis": {
+        "kind": "Harf-i cer",
+        "fields": {
+          "meaning": "İkisinden birini belirtir.",
+          "structure": "مِنْ, ardından gelen ال ile birlikte مِنَ diye okunur."
+        }
+      }
+    },
+    {
+      "id": "p60_t56b",
+      "arabic": "الْمُتَجَانِسَيْنِ",
+      "printedArabic": "المتجانسين",
+      "gloss": "İki türdeş harf",
+      "analysis": {
+        "kind": "İsm-i fâil",
+        "fields": {
+          "root": "ج ن س",
+          "derivedFrom": "تَجَانَسَ يَتَجَانَسُ",
+          "pattern": "مُتَفَاعِل",
+          "singular": "مُتَجَانِسٌ",
+          "wordForm": "Tesniye, müzekker, marife",
+          "role": "مِنْ ile mecrûr",
+          "irab": "Tesniye olduğu için yâ ile mecrûr"
+        },
+        "details": [
+          {
+            "label": "Birlikte oku",
+            "value": "الْأَوَّلُ مِنَ الْمُتَجَانِسَيْنِ “iki türdeş harften birincisi” demektir."
+          }
+        ]
+      }
+    },
+    {
       "id": "p60_t57",
       "arabic": "مُتَحَرِّكًا",
-      "printedArabic": "متحركا",
+      "printedArabic": "متحركاً",
       "punctuation": "،",
       "gloss": "Harekeli",
       "analysis": {
@@ -1384,7 +1458,7 @@
     {
       "id": "p60_t59",
       "arabic": "سَاكِنًا",
-      "printedArabic": "ساكنا",
+      "printedArabic": "ساكناً",
       "gloss": "Sakin",
       "analysis": {
         "kind": "Sıfat",
@@ -1493,6 +1567,525 @@
           "pronoun": "نَ üçüncü çoğul müennes zamiridir (nûnü’n-nisve). Fiile bitişir ve fâil olarak mahallen merfûdur."
         }
       }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p60_g1_2",
+      "tokenIds": [
+        "p60_t1",
+        "p60_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci tür",
+      "explanation": "Sıra sayısı, belirli ismi niteler.",
+      "parentId": "p60_g1_3"
+    },
+    {
+      "id": "p60_g22_23",
+      "tokenIds": [
+        "p60_t22",
+        "p60_t23"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "İkinci tür",
+      "explanation": "Sıra sayısı, belirli ismi niteler.",
+      "parentId": "p60_g22_24"
+    },
+    {
+      "id": "p60_g79_80",
+      "tokenIds": [
+        "p60_t50",
+        "p60_t51"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Üçüncü tür",
+      "explanation": "Sıra sayısı, belirli ismi niteler.",
+      "parentId": "p60_g79_81"
+    },
+    {
+      "id": "p60_g7_8",
+      "tokenIds": [
+        "p60_t7",
+        "p60_t8"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "iki türdeş harf",
+      "explanation": "İsim ve sıfat birlikte ikil ve merfûdur.",
+      "parentId": "p60_g5_9"
+    },
+    {
+      "id": "p60_g12_13",
+      "tokenIds": [
+        "p60_t12",
+        "p60_t13"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "ilk harf",
+      "explanation": "El-evvelü sıra bildirir.",
+      "parentId": "p60_g10_17"
+    },
+    {
+      "id": "p60_g15_16",
+      "tokenIds": [
+        "p60_t15",
+        "p60_t16"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "ve ikinci harf",
+      "explanation": "Es-sânî sıfat görevindedir.",
+      "parentId": "p60_g10_17"
+    },
+    {
+      "id": "p60_g30_31",
+      "tokenIds": [
+        "p60_t29a",
+        "p60_t29b"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "iki türdeş harften",
+      "explanation": "İkil isim min ile mecrûrdur.",
+      "parentId": "p60_g28_31"
+    },
+    {
+      "id": "p60_g36_37",
+      "tokenIds": [
+        "p60_t34",
+        "p60_t35"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "geçici bir sükûnla",
+      "explanation": "Ârız, sükûnun sonradan ortaya çıktığını bildirir.",
+      "parentId": "p60_g26_37"
+    },
+    {
+      "id": "p60_g39_40",
+      "tokenIds": [
+        "p60_t37",
+        "p60_t38"
+      ],
+      "type": "Olumsuz fiil",
+      "meaning": "uzatmadı",
+      "explanation": "Lem muzâriye geçmiş zamanlı olumsuzluk anlamı katar.",
+      "parentId": "p60_g38_43"
+    },
+    {
+      "id": "p60_g51_52",
+      "tokenIds": [
+        "p60_t41e",
+        "p60_t41f"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "mîme",
+      "explanation": "İlâ harekenin taşındığı yeri gösterir.",
+      "parentId": "p60_g47_52"
+    },
+    {
+      "id": "p60_g55_56",
+      "tokenIds": [
+        "p60_t41i",
+        "p60_t41j"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "ikinci dâl",
+      "explanation": "Es-sâniye sıfatı, nitelenen isme uyar.",
+      "parentId": "p60_g53_65"
+    },
+    {
+      "id": "p60_g68_69",
+      "tokenIds": [
+        "p60_t41v",
+        "p60_t41w"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "ilk dâl",
+      "explanation": "Meçhul fiilin ardından gelen bu grup nâib-i fâildir.",
+      "parentId": "p60_g66_70"
+    },
+    {
+      "id": "p60_g86_87",
+      "tokenIds": [
+        "p60_t56a",
+        "p60_t56b"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "iki türdeş harften",
+      "explanation": "Min çifti belirtir.",
+      "parentId": "p60_g85_87"
+    },
+    {
+      "id": "p60_g91_92",
+      "tokenIds": [
+        "p60_t60",
+        "p60_t61"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "aslî sükûnla",
+      "explanation": "Aslî kelimesi sükûnu niteler.",
+      "parentId": "p60_g83_92"
+    },
+    {
+      "id": "p60_g1_3",
+      "tokenIds": [
+        "p60_t1",
+        "p60_t2",
+        "p60_t3"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci tür vâciptir.",
+      "explanation": "Tür adı mübteda, hüküm bildiren kelime haberdir."
+    },
+    {
+      "id": "p60_g22_24",
+      "tokenIds": [
+        "p60_t22",
+        "p60_t23",
+        "p60_t24"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İkinci tür câizdir.",
+      "explanation": "Tür adı mübteda, hüküm bildiren kelime haberdir."
+    },
+    {
+      "id": "p60_g79_81",
+      "tokenIds": [
+        "p60_t50",
+        "p60_t51",
+        "p60_t52"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Üçüncü tür mümteni‘dir.",
+      "explanation": "Tür adı mübteda, hüküm bildiren kelime haberdir."
+    },
+    {
+      "id": "p60_g41_43",
+      "tokenIds": [
+        "p60_t38a",
+        "p60_t38b",
+        "p60_t38c"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ikinci dâlın harekeleriyle",
+      "explanation": "Es-sâniye kelimesi dâlı niteler.",
+      "parentId": "p60_g38_43"
+    },
+    {
+      "id": "p60_g44_46",
+      "tokenIds": [
+        "p60_t39",
+        "p60_t40",
+        "p60_t41"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Aslı lem yemdüd biçimidir.",
+      "explanation": "İki dâlın ayrı yazıldığını gör."
+    },
+    {
+      "id": "p60_g48_50",
+      "tokenIds": [
+        "p60_t41b",
+        "p60_t41c",
+        "p60_t41d"
+      ],
+      "type": "İzafet",
+      "meaning": "ilk dâlın harekesi",
+      "explanation": "El-ûlâ sıfattır.",
+      "parentId": "p60_g47_52"
+    },
+    {
+      "id": "p60_g63_65",
+      "tokenIds": [
+        "p60_t41q",
+        "p60_t41r",
+        "p60_t41s"
+      ],
+      "type": "Sebep grubu",
+      "meaning": "sükûnu geçici olduğu için",
+      "explanation": "Başındaki lâm sebep bildirir. Ârızan, kevnin haberidir.",
+      "parentId": "p60_g53_65"
+    },
+    {
+      "id": "p60_g85_87",
+      "tokenIds": [
+        "p60_t56",
+        "p60_t56a",
+        "p60_t56b"
+      ],
+      "type": "Niteleme",
+      "meaning": "iki türdeş harften ilki",
+      "explanation": "El-evvelü burada yekûnenin ismidir.",
+      "parentId": "p60_g83_92"
+    },
+    {
+      "id": "p60_g18_21",
+      "tokenIds": [
+        "p60_t18",
+        "p60_t19",
+        "p60_t20",
+        "p60_t21"
+      ],
+      "type": "Örnek",
+      "meaning": "Medde, yemüddü, medden",
+      "explanation": "Mâzi, muzâri ve masdardaki şeddeyi karşılaştır."
+    },
+    {
+      "id": "p60_g28_31",
+      "tokenIds": [
+        "p60_t28",
+        "p60_t29",
+        "p60_t29a",
+        "p60_t29b"
+      ],
+      "type": "Niteleme",
+      "meaning": "iki türdeş harften ilki",
+      "explanation": "Min, el-evvel ile seçilen harfin ait olduğu çifti gösterir.",
+      "parentId": "p60_g26_37"
+    },
+    {
+      "id": "p60_g71_74",
+      "tokenIds": [
+        "p60_t42",
+        "p60_t43",
+        "p60_t44",
+        "p60_t45"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "İdğamla lem yemüdde oldu.",
+      "explanation": "Fâ önceki işlemlerin sonucunu belirtir."
+    },
+    {
+      "id": "p60_g75_78",
+      "tokenIds": [
+        "p60_t46",
+        "p60_t47",
+        "p60_t48",
+        "p60_t49"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "İki harfi çözerek lem yemdüd demek de mümkündür.",
+      "explanation": "Bi’l-fekk ifadesi harflerin ayrı okunduğunu gösterir."
+    },
+    {
+      "id": "p60_g93_96",
+      "tokenIds": [
+        "p60_t62",
+        "p60_t63",
+        "p60_t64",
+        "p60_t65"
+      ],
+      "type": "Örnek",
+      "meaning": "Mededtüden mededneye kadar",
+      "explanation": "Bu çekimlerde iki dâlın ayrı yazılışına dikkat et."
+    },
+    {
+      "id": "p60_g5_9",
+      "tokenIds": [
+        "p60_t5",
+        "p60_t6",
+        "p60_t7",
+        "p60_t8",
+        "p60_t9"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "iki türdeş harfin de hareketli olması",
+      "explanation": "Yekûnenin ismi elifle merfû, haberi yâ ile mansubdur.",
+      "parentId": "p60_g4_17"
+    },
+    {
+      "id": "p60_g66_70",
+      "tokenIds": [
+        "p60_t41t",
+        "p60_t41u",
+        "p60_t41v",
+        "p60_t41w",
+        "p60_t41x"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Sonra ilk dâl ikinciye katıldı.",
+      "explanation": "Fîhâdaki zamir ikinci dâla döner."
+    },
+    {
+      "id": "p60_g38_43",
+      "tokenIds": [
+        "p60_t36",
+        "p60_t37",
+        "p60_t38",
+        "p60_t38a",
+        "p60_t38b",
+        "p60_t38c"
+      ],
+      "type": "Örnek",
+      "meaning": "Lem yemüdde örneğinde son dâl farklı harekeler alabilir.",
+      "explanation": "Lem muzâriyi cezm eder. İdğamlı söyleyişte son dâlın harekesine dikkat et."
+    },
+    {
+      "id": "p60_g47_52",
+      "tokenIds": [
+        "p60_t41a",
+        "p60_t41b",
+        "p60_t41c",
+        "p60_t41d",
+        "p60_t41e",
+        "p60_t41f"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "İlk dâlın harekesi mîme taşındı.",
+      "explanation": "Nukılet meçhuldür. Hareketü nâib-i fâildir."
+    },
+    {
+      "id": "p60_g57_62",
+      "tokenIds": [
+        "p60_t41k",
+        "p60_t41l",
+        "p60_t41m",
+        "p60_t41n",
+        "p60_t41o",
+        "p60_t41p"
+      ],
+      "type": "Atıf",
+      "meaning": "ya fetha ya damme ya kesra ile",
+      "explanation": "Ev harfleri üç seçeneği birbirine bağlar.",
+      "parentId": "p60_g53_65"
+    },
+    {
+      "id": "p60_g10_17",
+      "tokenIds": [
+        "p60_t10",
+        "p60_t11",
+        "p60_t12",
+        "p60_t13",
+        "p60_t14",
+        "p60_t15",
+        "p60_t16",
+        "p60_t17"
+      ],
+      "type": "Atıf",
+      "meaning": "yahut ilk harfin sâkin, ikinci harfin hareketli olması",
+      "explanation": "Vâv, ikinci harfin durumunu ilkine bağlar.",
+      "parentId": "p60_g4_17"
+    },
+    {
+      "id": "p60_g83_92",
+      "tokenIds": [
+        "p60_t54",
+        "p60_t55",
+        "p60_t56",
+        "p60_t56a",
+        "p60_t56b",
+        "p60_t57",
+        "p60_t58",
+        "p60_t59",
+        "p60_t60",
+        "p60_t61"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "İki türdeş harften ilkinin hareketli, ikincisinin kalıcı olarak sâkin olması",
+      "explanation": "En ve fiil grubu hükmün şartını tarif eder.",
+      "parentId": "p60_g82_92"
+    },
+    {
+      "id": "p60_g82_92",
+      "tokenIds": [
+        "p60_t53",
+        "p60_t54",
+        "p60_t55",
+        "p60_t56",
+        "p60_t56a",
+        "p60_t56b",
+        "p60_t57",
+        "p60_t58",
+        "p60_t59",
+        "p60_t60",
+        "p60_t61"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İlk harf hareketli, ikincisi aslî sükûnla sâkindir.",
+      "explanation": "Bu durumda iki harf ayrı tutulur."
+    },
+    {
+      "id": "p60_g26_37",
+      "tokenIds": [
+        "p60_t26",
+        "p60_t27",
+        "p60_t28",
+        "p60_t29",
+        "p60_t29a",
+        "p60_t29b",
+        "p60_t30",
+        "p60_t31",
+        "p60_t32",
+        "p60_t33",
+        "p60_t34",
+        "p60_t35"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "ikinci harfin geçici olarak sâkin olması ve ilkinin harekesini koruması",
+      "explanation": "En ve fiil grubu, hüvenin haberidir.",
+      "parentId": "p60_g25_37"
+    },
+    {
+      "id": "p60_g25_37",
+      "tokenIds": [
+        "p60_t25",
+        "p60_t26",
+        "p60_t27",
+        "p60_t28",
+        "p60_t29",
+        "p60_t29a",
+        "p60_t29b",
+        "p60_t30",
+        "p60_t31",
+        "p60_t32",
+        "p60_t33",
+        "p60_t34",
+        "p60_t35"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İlk harf hareketli, ikincisi geçici sükûnla sâkindir.",
+      "explanation": "Bu durumda harfleri birleştirmek de ayırmak da mümkündür."
+    },
+    {
+      "id": "p60_g53_65",
+      "tokenIds": [
+        "p60_t41g",
+        "p60_t41h",
+        "p60_t41i",
+        "p60_t41j",
+        "p60_t41k",
+        "p60_t41l",
+        "p60_t41m",
+        "p60_t41n",
+        "p60_t41o",
+        "p60_t41p",
+        "p60_t41q",
+        "p60_t41r",
+        "p60_t41s"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Geçici sükûn sebebiyle ikinci dâla üç harekeden biri verildi.",
+      "explanation": "Hurriket meçhuldür. Ed-dâlü nâib-i fâildir."
+    },
+    {
+      "id": "p60_g4_17",
+      "tokenIds": [
+        "p60_t4",
+        "p60_t5",
+        "p60_t6",
+        "p60_t7",
+        "p60_t8",
+        "p60_t9",
+        "p60_t10",
+        "p60_t11",
+        "p60_t12",
+        "p60_t13",
+        "p60_t14",
+        "p60_t15",
+        "p60_t16",
+        "p60_t17"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İki harf de hareketli ya da ilki sâkin, ikincisi hareketlidir.",
+      "explanation": "Ev iki ayrı ihtimali bağlar. İkisinde de ikinci harf hareketlidir."
     }
   ]
 }

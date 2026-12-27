@@ -9,6 +9,7 @@ import {
   legacyFormCount,
 } from "./data";
 import { restoreSchedule, type Schedule } from "./schedule";
+import { currentPlace } from "./ibare";
 import type { Round } from "./practice";
 
 export type Progress = {
@@ -115,7 +116,8 @@ function resumeRound(round: Round | undefined, offset = legacyFormCount) {
 function restore(loaded: (Progress & { formCount?: number }) | null): Progress {
   if (!loaded || typeof loaded !== "object") return initial;
   const round = resumeRound(loaded.round, loaded.formCount);
-  const last = typeof loaded.last === "string" ? loaded.last : "";
+  const last = typeof loaded.last === "string" ? currentPlace(loaded.last) : "";
+  if (round) round.returnTo = currentPlace(round.returnTo);
   return {
     round,
     starterStep:
@@ -131,7 +133,13 @@ function restore(loaded: (Progress & { formCount?: number }) | null): Progress {
       ? loaded.read.filter((n) => isCount(n) && passages[n - 1])
       : [],
     saved: Array.isArray(loaded.saved)
-      ? loaded.saved.filter((place) => typeof place === "string")
+      ? [
+          ...new Set(
+            loaded.saved
+              .filter((place) => typeof place === "string")
+              .map(currentPlace),
+          ),
+        ]
       : [],
     correct: isCount(loaded.correct) ? loaded.correct : 0,
     attempts: isCount(loaded.attempts) ? loaded.attempts : 0,
@@ -160,7 +168,9 @@ export function useSession(refreshQuestions: (round: Round) => Round) {
       warn(true);
     }
     function navigate() {
-      const route = location.hash.slice(1) || "ana";
+      const hash = location.hash.slice(1) || "ana";
+      const route = currentPlace(hash);
+      if (hash !== route) history.replaceState(null, "", "#" + route);
       const [page, id] = route.split("/");
       if (
         (page === "dersler" && lessonIds.includes(id)) ||

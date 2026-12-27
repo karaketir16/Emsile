@@ -193,5 +193,113 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p22_g1_9",
+      "tokenIds": [
+        "p22_t1",
+        "p22_t2",
+        "p22_t3",
+        "p22_t4",
+        "p22_t5",
+        "p22_t6",
+        "p22_t7",
+        "p22_t8",
+        "p22_t9"
+      ],
+      "type": "Başlık ve açıklama",
+      "meaning": "İkinci çeşit, iki harf eklenen sülâsî mezîddir.",
+      "explanation": "Sıra sayısından sonra gelen هُوَ sözü, az önce adı verilen çeşide döner."
+    },
+    {
+      "id": "p22_g1_2",
+      "tokenIds": [
+        "p22_t1",
+        "p22_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "İkinci çeşit",
+      "explanation": "Sıra sayısı النَّوْعُ kelimesine uyar. Bu sıralama eklenen harf sayısını izler.",
+      "parentId": "p22_g1_9"
+    },
+    {
+      "id": "p22_g3_9",
+      "tokenIds": [
+        "p22_t3",
+        "p22_t4",
+        "p22_t5",
+        "p22_t6",
+        "p22_t7",
+        "p22_t8",
+        "p22_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu çeşitte üçlü köke iki harf eklenmiştir.",
+      "explanation": "هُوَ mübtedadır. Haberi, مَا ve onu açıklayan sıla cümlesidir.",
+      "parentId": "p22_g1_9"
+    },
+    {
+      "id": "p22_g4_9",
+      "tokenIds": [
+        "p22_t4",
+        "p22_t5",
+        "p22_t6",
+        "p22_t7",
+        "p22_t8",
+        "p22_t9"
+      ],
+      "type": "İsm-i mevsûl ve sıla",
+      "meaning": "Üçlü köküne iki harf eklenen fiil",
+      "explanation": "مَا ile başlayan yapıyı “eklenen” diye karşıla. فِيهِ içindeki zamir مَا kelimesine döner.",
+      "parentId": "p22_g3_9"
+    },
+    {
+      "id": "p22_g5_9",
+      "tokenIds": [
+        "p22_t5",
+        "p22_t6",
+        "p22_t7",
+        "p22_t8",
+        "p22_t9"
+      ],
+      "type": "Sıla cümlesi",
+      "meaning": "Üç kök harfine iki harf eklendi.",
+      "explanation": "زِيدَ meçhul fiildir. Eklenen miktarı gösteren حَرْفَانِ burada nâib-i fâildir.",
+      "parentId": "p22_g4_9"
+    },
+    {
+      "id": "p22_g8_9",
+      "tokenIds": [
+        "p22_t8",
+        "p22_t9"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Üçlü kök üzerine",
+      "explanation": "عَلَى harf-i cerrinden dolayı الثُّلَاثِيِّ kelimesi mecrûrdur.",
+      "parentId": "p22_g5_9"
+    },
+    {
+      "id": "p22_g10_12",
+      "tokenIds": [
+        "p22_t10",
+        "p22_t11",
+        "p22_t12"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu çeşit beş babdan oluşur.",
+      "explanation": "هُوَ az önce açıklanan çeşide döner. Sayı tamlaması bu çeşitteki bab sayısını bildirir."
+    },
+    {
+      "id": "p22_g11_12",
+      "tokenIds": [
+        "p22_t11",
+        "p22_t12"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "beş bab",
+      "explanation": "Sayı muzaftır. أَبْوَابٍ çoğul ve mecrûr gelerek neyin sayıldığını belirtir.",
+      "parentId": "p22_g10_12"
+    }
   ]
 }

@@ -4,6 +4,7 @@ import { extname, resolve, sep } from "node:path";
 
 const types = {
   ".png": "image/png",
+  ".pdf": "application/pdf",
   ".html": "text/html; charset=utf-8",
   ".css": "text/css",
   ".js": "text/javascript",

@@ -312,5 +312,158 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p3_g1_4",
+      "tokenIds": [
+        "p3_t1",
+        "p3_t2",
+        "p3_t3",
+        "p3_t4"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Birinci babın mâzi ve muzâri kalıpları şunlardır.",
+      "explanation": "Bab adıyla konu açılır. Ardından verilen iki kalıptan ilki geçmiş zamanı, ikincisi muzâriyi gösterir."
+    },
+    {
+      "id": "p3_g1_2",
+      "tokenIds": [
+        "p3_t1",
+        "p3_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Birinci bab",
+      "explanation": "Sıra sayısı الْبَابُ kelimesini niteler. İki kelime de belirli, tekil ve müzekkerdir.",
+      "parentId": "p3_g1_4"
+    },
+    {
+      "id": "p3_g3_4",
+      "tokenIds": [
+        "p3_t3",
+        "p3_t4"
+      ],
+      "type": "Vezin çifti",
+      "meaning": "Geçmiş zaman ve muzâri kalıpları",
+      "explanation": "ف، ع، ل kök harflerinin yerini tutar. Bu babda ع harfi mâzide fethalı, muzâride dammeli okunur.",
+      "parentId": "p3_g1_4"
+    },
+    {
+      "id": "p3_g5_7",
+      "tokenIds": [
+        "p3_t5",
+        "p3_t6",
+        "p3_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “yardım etti, yardım ediyor” çiftidir.",
+      "explanation": "مَوْزُونُهُ içindeki هُ önceki kalıba döner. Kalıba yerleştirilen kökün ikinci harfi burada ص harfidir."
+    },
+    {
+      "id": "p3_g6_7",
+      "tokenIds": [
+        "p3_t6",
+        "p3_t7"
+      ],
+      "type": "Örnek fiil çifti",
+      "meaning": "Yardım etti, yardım ediyor",
+      "explanation": "نَصَرَ fiilindeki صَ, يَنْصُرُ biçiminde صُ olur.",
+      "parentId": "p3_g5_7"
+    },
+    {
+      "id": "p3_g8_18",
+      "tokenIds": [
+        "p3_t8",
+        "p3_t9",
+        "p3_t10",
+        "p3_t11",
+        "p3_t12",
+        "p3_t13",
+        "p3_t14",
+        "p3_t14b",
+        "p3_t15",
+        "p3_t16",
+        "p3_t16b"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babın ayırt edici özelliği, ikinci kök harfinin mâzide fethalı, muzâride dammeli olmasıdır.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan öbek bütünüyle onun haberi olur."
+    },
+    {
+      "id": "p3_g9_18",
+      "tokenIds": [
+        "p3_t9",
+        "p3_t10",
+        "p3_t11",
+        "p3_t12",
+        "p3_t13",
+        "p3_t14",
+        "p3_t14b",
+        "p3_t15",
+        "p3_t16",
+        "p3_t16b"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "İkinci kök harfinin mâzide fethalı, muzâride dammeli olması",
+      "explanation": "أَنْ muzâriyi nasb eder. يَكُونَ fiilinin ismi merfû, haberi mansub gelir.",
+      "parentId": "p3_g8_18"
+    },
+    {
+      "id": "p3_g11_12",
+      "tokenIds": [
+        "p3_t11",
+        "p3_t12"
+      ],
+      "type": "İzafet",
+      "meaning": "Fiilin orta kök harfi",
+      "explanation": "عَيْنُ, يَكُونَ fiilinin ismidir. فِعْلِهِ tamlayandır. Buradaki ayn harfi örnekteki ص harfine karşılık gelir.",
+      "parentId": "p3_g9_18"
+    },
+    {
+      "id": "p3_g13_15",
+      "tokenIds": [
+        "p3_t13",
+        "p3_t14",
+        "p3_t14b"
+      ],
+      "type": "Nâkıs fiilin haberi",
+      "meaning": "Mâzide fethalı",
+      "explanation": "İlk haber mansubdur. Hemen ardından gelen فِي, bu harekenin hangi zamanda görüldüğünü bildirir.",
+      "parentId": "p3_g9_18"
+    },
+    {
+      "id": "p3_g14_15",
+      "tokenIds": [
+        "p3_t14",
+        "p3_t14b"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Geçmiş zamanda",
+      "explanation": "فِي harf-i cerrinden sonra الْمَاضِي gelir. Son yâ üzerinde kesre takdir edilir.",
+      "parentId": "p3_g13_15"
+    },
+    {
+      "id": "p3_g16_18",
+      "tokenIds": [
+        "p3_t15",
+        "p3_t16",
+        "p3_t16b"
+      ],
+      "type": "Atıflı haber",
+      "meaning": "Muzâride dammeli",
+      "explanation": "وَ ilk habere ikinci bir özellik bağlar. Bu yüzden iki harekeyi anlatan kelimeler de mansubdur.",
+      "parentId": "p3_g9_18"
+    },
+    {
+      "id": "p3_g17_18",
+      "tokenIds": [
+        "p3_t16",
+        "p3_t16b"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Muzâri biçiminde",
+      "explanation": "الْمُضَارِعِ kelimesinin sonundaki kesre, başındaki فِي harf-i cerrindendir.",
+      "parentId": "p3_g16_18"
+    }
   ]
 }

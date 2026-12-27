@@ -632,5 +632,273 @@
         ]
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p7_g1_4",
+      "tokenIds": [
+        "p7_t1",
+        "p7_t2",
+        "p7_t3",
+        "p7_t4"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Üçüncü babın mâzi ve muzâri kalıpları şunlardır.",
+      "explanation": "Bab adıyla konu açılır. Ardından verilen iki kalıptan ilki geçmiş zamanı, ikincisi muzâriyi gösterir."
+    },
+    {
+      "id": "p7_g1_2",
+      "tokenIds": [
+        "p7_t1",
+        "p7_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Üçüncü bab",
+      "explanation": "Sıra sayısı الْبَابُ kelimesini niteler. İki kelime de belirli, tekil ve müzekkerdir.",
+      "parentId": "p7_g1_4"
+    },
+    {
+      "id": "p7_g3_4",
+      "tokenIds": [
+        "p7_t3",
+        "p7_t4"
+      ],
+      "type": "Vezin çifti",
+      "meaning": "Geçmiş zaman ve muzâri kalıpları",
+      "explanation": "ف، ع، ل kök harflerinin yerini tutar. Bu babda ع harfi iki zamanda da fethalı okunur.",
+      "parentId": "p7_g1_4"
+    },
+    {
+      "id": "p7_g5_7",
+      "tokenIds": [
+        "p7_t5",
+        "p7_t6",
+        "p7_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “açtı, açıyor” çiftidir.",
+      "explanation": "مَوْزُونُهُ içindeki هُ önceki kalıba döner. Kalıba yerleştirilen kökün ikinci harfi burada ت harfidir."
+    },
+    {
+      "id": "p7_g6_7",
+      "tokenIds": [
+        "p7_t6",
+        "p7_t7"
+      ],
+      "type": "Örnek fiil çifti",
+      "meaning": "Açtı, açıyor",
+      "explanation": "فَتَحَ ile يَفْتَحُ kelimelerinde تَ aynı kalır.",
+      "parentId": "p7_g5_7"
+    },
+    {
+      "id": "p7_g8_16",
+      "tokenIds": [
+        "p7_t8",
+        "p7_t9",
+        "p7_t10",
+        "p7_t11",
+        "p7_t12",
+        "p7_t13",
+        "p7_t14",
+        "p7_t15",
+        "p7_t16"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babın ayırt edici özelliği, ikinci kök harfinin iki zamanda da fethalı olmasıdır.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan öbek bütünüyle onun haberi olur."
+    },
+    {
+      "id": "p7_g9_16",
+      "tokenIds": [
+        "p7_t9",
+        "p7_t10",
+        "p7_t11",
+        "p7_t12",
+        "p7_t13",
+        "p7_t14",
+        "p7_t15",
+        "p7_t16"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "İkinci kök harfinin iki zamanda da fethalı olması",
+      "explanation": "أَنْ muzâriyi nasb eder. يَكُونَ fiilinin ismi merfû, haberi mansub gelir.",
+      "parentId": "p7_g8_16"
+    },
+    {
+      "id": "p7_g11_12",
+      "tokenIds": [
+        "p7_t11",
+        "p7_t12"
+      ],
+      "type": "İzafet",
+      "meaning": "Fiilin orta kök harfi",
+      "explanation": "عَيْنُ, يَكُونَ fiilinin ismidir. فِعْلِهِ tamlayandır. Buradaki ayn harfi örnekteki ت harfine karşılık gelir.",
+      "parentId": "p7_g9_16"
+    },
+    {
+      "id": "p7_g13_16",
+      "tokenIds": [
+        "p7_t13",
+        "p7_t14",
+        "p7_t15",
+        "p7_t16"
+      ],
+      "type": "Nâkıs fiilin haberi",
+      "meaning": "Mâzi ve muzâride fethalı",
+      "explanation": "Bir haber iki zaman için geçerlidir. Aynı harekeyi iki kelimede de ara.",
+      "parentId": "p7_g9_16"
+    },
+    {
+      "id": "p7_g14_16",
+      "tokenIds": [
+        "p7_t14",
+        "p7_t15",
+        "p7_t16"
+      ],
+      "type": "Câr-mecrûr ve atıf",
+      "meaning": "Mâzide ve muzâride",
+      "explanation": "فِي her iki isme de bağlanır. İkinci isim وَ ile ilkine bağlandığı için o da mecrûrdur.",
+      "parentId": "p7_g13_16"
+    },
+    {
+      "id": "p7_g17_27",
+      "tokenIds": [
+        "p7_t17",
+        "p7_t18",
+        "p7_t19",
+        "p7_t20",
+        "p7_t21",
+        "p7_t22",
+        "p7_t23",
+        "p7_t24",
+        "p7_t25",
+        "p7_t26",
+        "p7_t27"
+      ],
+      "type": "Şart bildiren öbek",
+      "meaning": "İkinci veya üçüncü kök harfinin bir boğaz harfi olması şartıyla",
+      "explanation": "بِشَرْطِ önceki kuralı sınırlar. Örnekte فَتَحَ kelimesinin üçüncü harfi ح bu şartı karşılar."
+    },
+    {
+      "id": "p7_g18_27",
+      "tokenIds": [
+        "p7_t18",
+        "p7_t19",
+        "p7_t20",
+        "p7_t21",
+        "p7_t22",
+        "p7_t23",
+        "p7_t24",
+        "p7_t25",
+        "p7_t26",
+        "p7_t27"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Orta veya son kök harfinin boğaz harflerinden biri olması",
+      "explanation": "أَنْ يَكُونَ ile başlayan bölüm شَرْط kelimesinin tamlayanı gibi okunur.",
+      "parentId": "p7_g17_27"
+    },
+    {
+      "id": "p7_g20_23",
+      "tokenIds": [
+        "p7_t20",
+        "p7_t21",
+        "p7_t22",
+        "p7_t23"
+      ],
+      "type": "Atıf",
+      "meaning": "Fiilin ayn harfi veya lâm harfi",
+      "explanation": "أَوْ iki seçenekten birini bildirir. لَامُهُ, يَكُونَ fiilinin ismi olan عَيْنُ kelimesine bağlanır.",
+      "parentId": "p7_g18_27"
+    },
+    {
+      "id": "p7_g20_21",
+      "tokenIds": [
+        "p7_t20",
+        "p7_t21"
+      ],
+      "type": "İzafet",
+      "meaning": "Fiilin ikinci kök harfi",
+      "explanation": "عَيْنُ kelimesi muzaf, فِعْلِهِ muzafun ileyhtir. Örnekte bu harf ت harfidir.",
+      "parentId": "p7_g20_23"
+    },
+    {
+      "id": "p7_g24_27",
+      "tokenIds": [
+        "p7_t24",
+        "p7_t25",
+        "p7_t26",
+        "p7_t27"
+      ],
+      "type": "Nâkıs fiilin haberi",
+      "meaning": "Boğaz harflerinden biri",
+      "explanation": "وَاحِدًا, يَكُونَ fiilinin mansub haberidir. مِنْ hangi kümeden bir harf seçildiğini açıklar.",
+      "parentId": "p7_g18_27"
+    },
+    {
+      "id": "p7_g25_27",
+      "tokenIds": [
+        "p7_t25",
+        "p7_t26",
+        "p7_t27"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Boğaz harflerinden",
+      "explanation": "مِنْ harfi حُرُوفِ ismini mecrûr yapar. Sonraki isim de izafet sebebiyle mecrûrdur.",
+      "parentId": "p7_g24_27"
+    },
+    {
+      "id": "p7_g26_27",
+      "tokenIds": [
+        "p7_t26",
+        "p7_t27"
+      ],
+      "type": "İzafet",
+      "meaning": "Boğaz harfleri",
+      "explanation": "حُرُوفِ çoğul isimdir. الْحَلْقِ bu harflerin çıkış yerini bildirir.",
+      "parentId": "p7_g25_27"
+    },
+    {
+      "id": "p7_g28_35",
+      "tokenIds": [
+        "p7_t28",
+        "p7_t29",
+        "p7_t30",
+        "p7_t31",
+        "p7_t32",
+        "p7_t33",
+        "p7_t34",
+        "p7_t35"
+      ],
+      "type": "İsim cümlesi ve açıklama",
+      "meaning": "Bu altı harf hâ, hı, ayn, gayn, he ve hemzedir.",
+      "explanation": "Önce sayı söylenir. Ardından harfler tek tek sıralanarak bu sayı açıklanır."
+    },
+    {
+      "id": "p7_g28_29",
+      "tokenIds": [
+        "p7_t28",
+        "p7_t29"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bunlar altı tanedir.",
+      "explanation": "هِيَ mübteda, سِتَّةٌ haberdir. İnsan dışındaki varlıkların çoğuluna burada tekil müennes zamirle dönülür.",
+      "parentId": "p7_g28_35"
+    },
+    {
+      "id": "p7_g30_35",
+      "tokenIds": [
+        "p7_t30",
+        "p7_t31",
+        "p7_t32",
+        "p7_t33",
+        "p7_t34",
+        "p7_t35"
+      ],
+      "type": "Atıflı sıralama",
+      "meaning": "ح، خ، ع، غ، ه، ء",
+      "explanation": "İlk isimden sonra her yeni harf وَ ile bağlanır. Sıralama boyunca isimlerin sonundaki dammeyi izle.",
+      "parentId": "p7_g28_35"
+    }
   ]
 }

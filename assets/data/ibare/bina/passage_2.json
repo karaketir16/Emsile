@@ -197,5 +197,105 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p2_g1_7",
+      "tokenIds": [
+        "p2_t1",
+        "p2_t2",
+        "p2_t3",
+        "p2_t4",
+        "p2_t5",
+        "p2_t6",
+        "p2_t7"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bil ki sarfta otuz beş bab vardır.",
+      "explanation": "اِعْلَمْ tek kişiye yöneltilen emirdir. Ardından gelen أَنَّ ile başlayan bölüm, bilinmesi istenen bilgiyi verir."
+    },
+    {
+      "id": "p2_g2_7",
+      "tokenIds": [
+        "p2_t2",
+        "p2_t3",
+        "p2_t4",
+        "p2_t5",
+        "p2_t6",
+        "p2_t7"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Sarf bablarının sayısının otuz beş olduğunu",
+      "explanation": "أَنَّ ismini mansub, haberini merfû yapar. Bu yapıyı Türkçede “olduğunu” ile tek bir öbek hâlinde okuyabilirsin.",
+      "parentId": "p2_g1_7"
+    },
+    {
+      "id": "p2_g3_4",
+      "tokenIds": [
+        "p2_t3",
+        "p2_t4"
+      ],
+      "type": "İzafet",
+      "meaning": "Sarfın babları",
+      "explanation": "أَبْوَابَ muzaf ve أَنَّ’nin ismidir. التَّصْرِيفِ hangi bablardan söz edildiğini bildirir.",
+      "parentId": "p2_g2_7"
+    },
+    {
+      "id": "p2_g5_7",
+      "tokenIds": [
+        "p2_t5",
+        "p2_t6",
+        "p2_t7"
+      ],
+      "type": "Sayı ve temyiz",
+      "meaning": "Otuz beş bab",
+      "explanation": "بَابًا sayılan şeyi açıklar. On birden doksan dokuza kadar sayıların temyizi tekil ve mansub gelir.",
+      "parentId": "p2_g2_7"
+    },
+    {
+      "id": "p2_g5_6",
+      "tokenIds": [
+        "p2_t5",
+        "p2_t6"
+      ],
+      "type": "Atıflı sayı",
+      "meaning": "Otuz beş",
+      "explanation": "Önce birler, sonra وَ ile onlar söylenir. İki parça birlikte أَنَّ’nin haberidir.",
+      "parentId": "p2_g5_7"
+    },
+    {
+      "id": "p2_g8_11",
+      "tokenIds": [
+        "p2_t8",
+        "p2_t9",
+        "p2_t10",
+        "p2_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bunlardan altısı sülâsî mücerrede aittir.",
+      "explanation": "Önce altı babdan söz edilir, ardından لِ ile hangi fiil grubuna ayrıldıkları bildirilir."
+    },
+    {
+      "id": "p2_g8_9",
+      "tokenIds": [
+        "p2_t8",
+        "p2_t9"
+      ],
+      "type": "Mübteda ve açıklaması",
+      "meaning": "Onlardan altısı",
+      "explanation": "مِنْ bütünden bir kısmı seçer. هَا zamiri daha önce sayılan otuz beş baba döner.",
+      "parentId": "p2_g8_11"
+    },
+    {
+      "id": "p2_g10_11",
+      "tokenIds": [
+        "p2_t10",
+        "p2_t11"
+      ],
+      "type": "Câr-mecrûr ve sıfat",
+      "meaning": "Üç kök harfinden oluşan yalın fiile ait",
+      "explanation": "الثُّلَاثِيِّ üç kök harfini, الْمُجَرَّدِ bu harflere ek yapılmadığını anlatır. Sıfat da isim gibi mecrûrdur.",
+      "parentId": "p2_g8_11"
+    }
   ]
 }

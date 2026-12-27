@@ -103,7 +103,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ج و ر ب",
+          "root": "ج ر ب",
           "bab": "Mülhak rubâî mezîd 2. bab",
           "pattern": "تَفَوْعَلَ",
           "transitivity": "Lazım",
@@ -120,7 +120,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ج و ر ب",
+          "root": "ج ر ب",
           "pattern": "يَتَفَوْعَلُ",
           "bab": "Mülhak rubâî mezîd 2. bab",
           "conjugation": "Fiil-i muzâri, malûm",
@@ -137,7 +137,7 @@
       "analysis": {
         "kind": "Masdar",
         "fields": {
-          "root": "ج و ر ب",
+          "root": "ج ر ب",
           "pattern": "تَفَوْعُل",
           "wordForm": "Müfred, nekre ve mansub",
           "role": "Mef‘ûl-i mutlak (kendi fiilinin masdarı)",
@@ -436,7 +436,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ج و ر ب",
+          "root": "ج ر ب",
           "pattern": "تَفَوْعَلَ",
           "transitivity": "Lazım",
           "conjugation": "Fiil-i mâzi, malûm",
@@ -463,6 +463,215 @@
           "irab": "Zamme ile merfû"
         }
       }
+    }
+  ],
+  "notes": [
+    {
+      "label": "Kök ve ilhâk",
+      "text": "Sözlükte çorap anlamındaki جَوْرَب kelimesini dört harfle arayabilirsin. Binâ’nın تَفَوْعَلَ kalıbında ت ve و ziyadedir. Kök sorusunda kalıbın ف، ع، ل harflerine karşılık gelen ج ر ب aranır."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p49_g1_2",
+      "tokenIds": [
+        "p49_t1",
+        "p49_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "İkinci bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p49_g1_5"
+    },
+    {
+      "id": "p49_g15_16",
+      "tokenIds": [
+        "p49_t15",
+        "p49_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "beş harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p49_g14_16"
+    },
+    {
+      "id": "p49_g19_20",
+      "tokenIds": [
+        "p49_t19",
+        "p49_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başında",
+      "explanation": "Fî yer bildirir. Bitişik zamir mâzi biçimine döner.",
+      "parentId": "p49_g17_24"
+    },
+    {
+      "id": "p49_g25_26",
+      "tokenIds": [
+        "p49_t25",
+        "p49_t26"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu örnek geçişsiz kullanılır.",
+      "explanation": "Binâühû mübtedadır. Lâm ve ardından gelen isim haber görevindedir."
+    },
+    {
+      "id": "p49_g28_29",
+      "tokenIds": [
+        "p49_t28",
+        "p49_t29"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd çorap giydi.",
+      "explanation": "Arapça cümlede çorap için ayrı bir nesne yoktur. Bu anlam fiilin içindedir.",
+      "parentId": "p49_g27_29"
+    },
+    {
+      "id": "p49_g3_5",
+      "tokenIds": [
+        "p49_t3",
+        "p49_t4",
+        "p49_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Sondaki masdar işin adını bildirir.",
+      "parentId": "p49_g1_5"
+    },
+    {
+      "id": "p49_g7_9",
+      "tokenIds": [
+        "p49_t7",
+        "p49_t8",
+        "p49_t9"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "çorap giymek fiilinin mâzisi, muzârisi ve masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p49_g6_9"
+    },
+    {
+      "id": "p49_g14_16",
+      "tokenIds": [
+        "p49_t14",
+        "p49_t15",
+        "p49_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "beş harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p49_g11_24"
+    },
+    {
+      "id": "p49_g22_24",
+      "tokenIds": [
+        "p49_t22",
+        "p49_t23",
+        "p49_t24"
+      ],
+      "type": "Zarf grubu",
+      "meaning": "fâ ile ayn arasında",
+      "explanation": "Beyne iki sınırı gösterir. İkinci isim vâv ile ilkine atfedilir.",
+      "parentId": "p49_g17_24"
+    },
+    {
+      "id": "p49_g27_29",
+      "tokenIds": [
+        "p49_t27",
+        "p49_t28",
+        "p49_t29"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd çorap giydi.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p49_g6_9",
+      "tokenIds": [
+        "p49_t6",
+        "p49_t7",
+        "p49_t8",
+        "p49_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “çorap giymek” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p49_g1_5",
+      "tokenIds": [
+        "p49_t1",
+        "p49_t2",
+        "p49_t3",
+        "p49_t4",
+        "p49_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İkinci babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Önce kalıbın hangi gruba ait olduğunu, sonra çekim sırasını oku."
+    },
+    {
+      "id": "p49_g17_24",
+      "tokenIds": [
+        "p49_t17",
+        "p49_t18",
+        "p49_t19",
+        "p49_t20",
+        "p49_t21",
+        "p49_t22",
+        "p49_t23",
+        "p49_t24"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "başa tâ ve ilk kök harfinden sonra vâv eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p49_g11_24"
+    },
+    {
+      "id": "p49_g11_24",
+      "tokenIds": [
+        "p49_t11",
+        "p49_t12",
+        "p49_t13",
+        "p49_t14",
+        "p49_t15",
+        "p49_t16",
+        "p49_t17",
+        "p49_t18",
+        "p49_t19",
+        "p49_t20",
+        "p49_t21",
+        "p49_t22",
+        "p49_t23",
+        "p49_t24"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin başa tâ ve ilk kök harfinden sonra vâv eklenmesiyle beş harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p49_g10_24"
+    },
+    {
+      "id": "p49_g10_24",
+      "tokenIds": [
+        "p49_t10",
+        "p49_t11",
+        "p49_t12",
+        "p49_t13",
+        "p49_t14",
+        "p49_t15",
+        "p49_t16",
+        "p49_t17",
+        "p49_t18",
+        "p49_t19",
+        "p49_t20",
+        "p49_t21",
+        "p49_t22",
+        "p49_t23",
+        "p49_t24"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin beş harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

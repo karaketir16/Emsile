@@ -5,6 +5,7 @@ const book = JSON.parse(
   await readFile("../assets/data/ibare/bina.json", "utf8"),
 );
 await mkdir("public/passages", { recursive: true });
+await copyFile("../docs/البناء والأساس.pdf", "public/passages/bina.pdf");
 const index = [];
 for (const section of book.sections) {
   for (const file of section.passages) {

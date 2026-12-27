@@ -1118,5 +1118,394 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p56_g65_66",
+      "tokenIds": [
+        "p56_t65",
+        "p56_t66"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "bu kısımlara",
+      "explanation": "Lâm ile işaret ismi birlikte okunur.",
+      "parentId": "p56_g64_68"
+    },
+    {
+      "id": "p56_g67_68",
+      "tokenIds": [
+        "p56_t67",
+        "p56_t68"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "sekiz kısım",
+      "explanation": "Sayı, belirli çoğul ismin ardından gelerek onu niteler.",
+      "parentId": "p56_g64_68"
+    },
+    {
+      "id": "p56_g13_14",
+      "tokenIds": [
+        "p56_t13",
+        "p56_t14"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği kerume",
+      "explanation": "Üç kök harfi vardır. Ek, illet harfi, hemze veya kökte tekrar yoktur.",
+      "parentId": "p56_g9_14"
+    },
+    {
+      "id": "p56_g20_21",
+      "tokenIds": [
+        "p56_t20",
+        "p56_t21"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği vaade",
+      "explanation": "İlk harf olan vâv sebebiyle fiil misâldir.",
+      "parentId": "p56_g15_21"
+    },
+    {
+      "id": "p56_g26_27",
+      "tokenIds": [
+        "p56_t26",
+        "p56_t27"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği ekrame",
+      "explanation": "Baştaki hemze ektir. Sâlim olup olmadığına bakarken kökü esas al.",
+      "parentId": "p56_g22_27"
+    },
+    {
+      "id": "p56_g34_35",
+      "tokenIds": [
+        "p56_t34",
+        "p56_t35"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği ev‘ade",
+      "explanation": "Hemze eklenmiştir. Vâv, kökün ilk harfidir.",
+      "parentId": "p56_g28_35"
+    },
+    {
+      "id": "p56_g40_41",
+      "tokenIds": [
+        "p56_t40",
+        "p56_t41"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği dahrace",
+      "explanation": "Dört farklı kök harfine dikkat et.",
+      "parentId": "p56_g36_41"
+    },
+    {
+      "id": "p56_g54_55",
+      "tokenIds": [
+        "p56_t54",
+        "p56_t55"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği tedahrace",
+      "explanation": "Baştaki tâ ilavedir. Geriye dört kök harfi kalır.",
+      "parentId": "p56_g49_55"
+    },
+    {
+      "id": "p56_g62_63",
+      "tokenIds": [
+        "p56_t62",
+        "p56_t63"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği tevesvese",
+      "explanation": "Ek olan tâdan sonra aynı harf çifti tekrarlanır.",
+      "parentId": "p56_g56_63"
+    },
+    {
+      "id": "p56_g6_8",
+      "tokenIds": [
+        "p56_t6",
+        "p56_t7",
+        "p56_t8"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "bu bablarda",
+      "explanation": "Hâzihi bablara işaret eder.",
+      "parentId": "p56_g4_8"
+    },
+    {
+      "id": "p56_g10_12",
+      "tokenIds": [
+        "p56_t10",
+        "p56_t11",
+        "p56_t12"
+      ],
+      "type": "Niteleme",
+      "meaning": "sülâsî mücerred sâlim",
+      "explanation": "Önce kökün harf sayısını, sonra türünü oku.",
+      "parentId": "p56_g9_14"
+    },
+    {
+      "id": "p56_g23_25",
+      "tokenIds": [
+        "p56_t23",
+        "p56_t24",
+        "p56_t25"
+      ],
+      "type": "Niteleme",
+      "meaning": "sülâsî mezîd sâlim",
+      "explanation": "Önce kökün harf sayısını, sonra türünü oku.",
+      "parentId": "p56_g22_27"
+    },
+    {
+      "id": "p56_g37_39",
+      "tokenIds": [
+        "p56_t37",
+        "p56_t38",
+        "p56_t39"
+      ],
+      "type": "Niteleme",
+      "meaning": "rubâî mücerred sâlim",
+      "explanation": "Önce kökün harf sayısını, sonra türünü oku.",
+      "parentId": "p56_g36_41"
+    },
+    {
+      "id": "p56_g43_45",
+      "tokenIds": [
+        "p56_t43",
+        "p56_t44",
+        "p56_t45"
+      ],
+      "type": "Niteleme",
+      "meaning": "rubâî gayr-i sâlim",
+      "explanation": "Önce kökün harf sayısını, sonra türünü oku.",
+      "parentId": "p56_g42_48"
+    },
+    {
+      "id": "p56_g46_48",
+      "tokenIds": [
+        "p56_t46",
+        "p56_t47",
+        "p56_t48"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği vesvese ve zelzele",
+      "explanation": "Birinci ve üçüncü, ikinci ve dördüncü harfler aynıdır.",
+      "parentId": "p56_g42_48"
+    },
+    {
+      "id": "p56_g16_19",
+      "tokenIds": [
+        "p56_t16",
+        "p56_t17",
+        "p56_t18",
+        "p56_t19"
+      ],
+      "type": "Niteleme",
+      "meaning": "sülâsî mücerred gayr-i sâlim",
+      "explanation": "Önce kökün harf sayısını, sonra türünü oku.",
+      "parentId": "p56_g15_21"
+    },
+    {
+      "id": "p56_g50_53",
+      "tokenIds": [
+        "p56_t50",
+        "p56_t51",
+        "p56_t52",
+        "p56_t53"
+      ],
+      "type": "Niteleme",
+      "meaning": "rubâî mezîd sâlim",
+      "explanation": "Önce kökün harf sayısını, sonra türünü oku.",
+      "parentId": "p56_g49_55"
+    },
+    {
+      "id": "p56_g4_8",
+      "tokenIds": [
+        "p56_t4",
+        "p56_t5",
+        "p56_t6",
+        "p56_t7",
+        "p56_t8"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "bu bablarla sınırlı fiil",
+      "explanation": "Münhasır sıfatı, fiil kelimesini sınırlar.",
+      "parentId": "p56_g1_8"
+    },
+    {
+      "id": "p56_g64_68",
+      "tokenIds": [
+        "p56_t64",
+        "p56_t65",
+        "p56_t66",
+        "p56_t67",
+        "p56_t68"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bunlara sekiz kısım denir.",
+      "explanation": "Meçhul fiilden sonra önce adın kime verildiği, sonra adın kendisi gelir."
+    },
+    {
+      "id": "p56_g29_33",
+      "tokenIds": [
+        "p56_t29",
+        "p56_t30",
+        "p56_t31",
+        "p56_t32",
+        "p56_t33"
+      ],
+      "type": "Niteleme",
+      "meaning": "sülâsî mezîd gayr-i sâlim",
+      "explanation": "Önce kökün harf sayısını, sonra türünü oku.",
+      "parentId": "p56_g28_35"
+    },
+    {
+      "id": "p56_g57_61",
+      "tokenIds": [
+        "p56_t57",
+        "p56_t58",
+        "p56_t59",
+        "p56_t60",
+        "p56_t61"
+      ],
+      "type": "Niteleme",
+      "meaning": "rubâî mezîd gayr-i sâlim",
+      "explanation": "Önce kökün harf sayısını, sonra türünü oku.",
+      "parentId": "p56_g56_63"
+    },
+    {
+      "id": "p56_g9_14",
+      "tokenIds": [
+        "p56_t9",
+        "p56_t10",
+        "p56_t11",
+        "p56_t12",
+        "p56_t13",
+        "p56_t14"
+      ],
+      "type": "Taksim",
+      "meaning": "Fiil sülâsî mücerred sâlim olabilir.",
+      "explanation": "İmmâ, bölümleri tek tek sıralar. Üç kök harfi vardır. Ek, illet harfi, hemze veya kökte tekrar yoktur."
+    },
+    {
+      "id": "p56_g22_27",
+      "tokenIds": [
+        "p56_t22",
+        "p56_t23",
+        "p56_t24",
+        "p56_t25",
+        "p56_t26",
+        "p56_t27"
+      ],
+      "type": "Taksim",
+      "meaning": "Fiil sülâsî mezîd sâlim olabilir.",
+      "explanation": "İmmâ, bölümleri tek tek sıralar. Baştaki hemze ektir. Sâlim olup olmadığına bakarken kökü esas al."
+    },
+    {
+      "id": "p56_g36_41",
+      "tokenIds": [
+        "p56_t36",
+        "p56_t37",
+        "p56_t38",
+        "p56_t39",
+        "p56_t40",
+        "p56_t41"
+      ],
+      "type": "Taksim",
+      "meaning": "Fiil rubâî mücerred sâlim olabilir.",
+      "explanation": "İmmâ, bölümleri tek tek sıralar. Dört farklı kök harfine dikkat et."
+    },
+    {
+      "id": "p56_g15_21",
+      "tokenIds": [
+        "p56_t15",
+        "p56_t16",
+        "p56_t17",
+        "p56_t18",
+        "p56_t19",
+        "p56_t20",
+        "p56_t21"
+      ],
+      "type": "Taksim",
+      "meaning": "Fiil sülâsî mücerred gayr-i sâlim olabilir.",
+      "explanation": "İmmâ, bölümleri tek tek sıralar. İlk harf olan vâv sebebiyle fiil misâldir."
+    },
+    {
+      "id": "p56_g42_48",
+      "tokenIds": [
+        "p56_t42",
+        "p56_t43",
+        "p56_t44",
+        "p56_t45",
+        "p56_t46",
+        "p56_t47",
+        "p56_t48"
+      ],
+      "type": "Taksim",
+      "meaning": "Fiil rubâî gayr-i sâlim olabilir.",
+      "explanation": "İmmâ, bölümleri tek tek sıralar. Birinci ve üçüncü, ikinci ve dördüncü harfler aynıdır."
+    },
+    {
+      "id": "p56_g49_55",
+      "tokenIds": [
+        "p56_t49",
+        "p56_t50",
+        "p56_t51",
+        "p56_t52",
+        "p56_t53",
+        "p56_t54",
+        "p56_t55"
+      ],
+      "type": "Taksim",
+      "meaning": "Fiil rubâî mezîd sâlim olabilir.",
+      "explanation": "İmmâ, bölümleri tek tek sıralar. Baştaki tâ ilavedir. Geriye dört kök harfi kalır."
+    },
+    {
+      "id": "p56_g1_8",
+      "tokenIds": [
+        "p56_t1",
+        "p56_t2",
+        "p56_t3",
+        "p56_t4",
+        "p56_t5",
+        "p56_t6",
+        "p56_t7",
+        "p56_t8"
+      ],
+      "type": "Emir cümlesi",
+      "meaning": "Bu bablarda yer alan fiili tanı.",
+      "explanation": "İ‘lem emirdir. Enne ile başlayan bilgi, ardından sıralanan sekiz bölümle tamamlanır."
+    },
+    {
+      "id": "p56_g28_35",
+      "tokenIds": [
+        "p56_t28",
+        "p56_t29",
+        "p56_t30",
+        "p56_t31",
+        "p56_t32",
+        "p56_t33",
+        "p56_t34",
+        "p56_t35"
+      ],
+      "type": "Taksim",
+      "meaning": "Fiil sülâsî mezîd gayr-i sâlim olabilir.",
+      "explanation": "İmmâ, bölümleri tek tek sıralar. Hemze eklenmiştir. Vâv, kökün ilk harfidir."
+    },
+    {
+      "id": "p56_g56_63",
+      "tokenIds": [
+        "p56_t56",
+        "p56_t57",
+        "p56_t58",
+        "p56_t59",
+        "p56_t60",
+        "p56_t61",
+        "p56_t62",
+        "p56_t63"
+      ],
+      "type": "Taksim",
+      "meaning": "Fiil rubâî mezîd gayr-i sâlim olabilir.",
+      "explanation": "İmmâ, bölümleri tek tek sıralar. Ek olan tâdan sonra aynı harf çifti tekrarlanır."
+    }
   ]
 }

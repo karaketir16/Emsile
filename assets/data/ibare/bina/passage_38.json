@@ -1,9 +1,28 @@
 {
   "id": "passage_38",
   "order": 38,
-  "orijinal_metin": "الباب الثالث: فَعْوَلَ يُفَعْوِلُ فَعْوَلَةً وَفِعْوَالًا موزونه: جَهْوَرَ يُجَهْوِرُ جَهْوَرَةً وَجِهْوَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الواو بين العين واللام وبناؤه أيضاً للتعدية نحو: جَهْوَرَ زيد القرآن",
-  "translation": "Mülhak rubâînin üçüncü babı فَعْوَلَ يُفَعْوِلُ فَعْوَلَةً وَفِعْوَالًا’dır. Mevzunu جَهْوَرَ يُجَهْوِرُ جَهْوَرَةً وَجِهْوَارًا’dır. Alâmeti, mâzisinin ayn ile lâm arasında vâv ziyadesiyle dört harf üzere olmasıdır. Binası da müteaddilik içindir. “Zeyd Kur’an’ı sesli okudu” buna örnektir.",
+  "orijinal_metin": "قال الباب الثالث: فَعْوَلَ يُفَعْوِلُ فَعْوَلَةً وفِعْوَالاً موزونه: جَهْوَرَ يُجَهْوِرُ جَهْوَرَةً وجِهْوَارًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة الواو بين العين واللام وبناؤه أيضاً للتعدية نحو: جَهْوَرَ زيدٌ القرآنَ",
+  "translation": "Müellifin açıklamasına göre mülhak rubâînin üçüncü babı فَعْوَلَ يُفَعْوِلُ فَعْوَلَةً وَفِعْوَالًا’dır. Mevzunu جَهْوَرَ يُجَهْوِرُ جَهْوَرَةً وَجِهْوَارًا’dır. Alâmeti, mâzisinin ayn ile lâm arasında vâv ziyadesiyle dört harf üzere olmasıdır. Binası da müteaddilik içindir. “Zeyd Kur’an’ı sesli okudu” buna örnektir.",
   "tokens": [
+    {
+      "id": "p38_t0",
+      "arabic": "قَالَ",
+      "printedArabic": "قال",
+      "gloss": "Müellif dedi ki",
+      "analysis": {
+        "kind": "Fiil",
+        "fields": {
+          "root": "ق و ل",
+          "baseForm": "قَالَ يَقُولُ",
+          "conjugation": "Fiil-i mâzi, malûm",
+          "person": "3. şahıs, müzekker, tekil",
+          "hiddenPronoun": "هُوَ",
+          "referent": "Sözü aktarılan müellif",
+          "irab": "Fetha üzere mebnî",
+          "syntax": "Sonraki cümle söylenen sözü bildirir (makûlü’l-kavl)."
+        }
+      }
+    },
     {
       "id": "p38_t1",
       "arabic": "الْبَابُ",
@@ -94,7 +113,8 @@
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وفِعْوَالاً"
     },
     {
       "id": "p38_t7",
@@ -170,7 +190,7 @@
       "id": "p38_t11",
       "arabic": "وَجِهْوَارًا",
       "punctuation": "،",
-      "gloss": "Ve cihvâren",
+      "gloss": "Ve açıktan okumak",
       "analysis": {
         "kind": "Bağlaç + masdar",
         "fields": {
@@ -181,7 +201,8 @@
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وجِهْوَارًا"
     },
     {
       "id": "p38_t12",
@@ -470,7 +491,7 @@
     {
       "id": "p38_t29",
       "arabic": "زَيْدٌ",
-      "printedArabic": "زيد",
+      "printedArabic": "زيدٌ",
       "gloss": "Zeyd",
       "analysis": {
         "kind": "Özel isim",
@@ -485,7 +506,7 @@
     {
       "id": "p38_t30",
       "arabic": "الْقُرْآنَ",
-      "printedArabic": "القرآن",
+      "printedArabic": "القرآنَ",
       "gloss": "Kur’an’ı",
       "analysis": {
         "kind": "Özel isim",
@@ -497,6 +518,197 @@
           "irab": "Fetha ile mansub"
         }
       }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p38_g2_3",
+      "tokenIds": [
+        "p38_t1",
+        "p38_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Üçüncü bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p38_g1_7"
+    },
+    {
+      "id": "p38_g18_19",
+      "tokenIds": [
+        "p38_t17",
+        "p38_t18"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p38_g17_19"
+    },
+    {
+      "id": "p38_g17_19",
+      "tokenIds": [
+        "p38_t16",
+        "p38_t17",
+        "p38_t18"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p38_g14_24"
+    },
+    {
+      "id": "p38_g22_24",
+      "tokenIds": [
+        "p38_t21",
+        "p38_t22",
+        "p38_t23"
+      ],
+      "type": "Zarf grubu",
+      "meaning": "ayn ile lâm arasında",
+      "explanation": "Beyne yer zarfıdır. Vâv, ikinci harf adını ilkine bağlar.",
+      "parentId": "p38_g20_24"
+    },
+    {
+      "id": "p38_g25_27",
+      "tokenIds": [
+        "p38_t24",
+        "p38_t25",
+        "p38_t26"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu da geçişlilik bildirir.",
+      "explanation": "Eydan önceki babla ortak yönü gösterir."
+    },
+    {
+      "id": "p38_g29_31",
+      "tokenIds": [
+        "p38_t28",
+        "p38_t29",
+        "p38_t30"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd Kur’an’ı sesli okudu.",
+      "explanation": "Zeyd merfû fâil, Kur’an kelimesi mansub mef‘ûldür.",
+      "parentId": "p38_g28_31"
+    },
+    {
+      "id": "p38_g4_7",
+      "tokenIds": [
+        "p38_t3",
+        "p38_t4",
+        "p38_t5",
+        "p38_t6"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve iki masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Vâv, ikinci masdarı birincisine bağlar.",
+      "parentId": "p38_g1_7"
+    },
+    {
+      "id": "p38_g9_12",
+      "tokenIds": [
+        "p38_t8",
+        "p38_t9",
+        "p38_t10",
+        "p38_t11"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "sesli okumak fiilinin mâzisi, muzârisi ve iki masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p38_g8_12"
+    },
+    {
+      "id": "p38_g28_31",
+      "tokenIds": [
+        "p38_t27",
+        "p38_t28",
+        "p38_t29",
+        "p38_t30"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd Kur’an’ı sesli okudu.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p38_g8_12",
+      "tokenIds": [
+        "p38_t7",
+        "p38_t8",
+        "p38_t9",
+        "p38_t10",
+        "p38_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “sesli okumak” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p38_g20_24",
+      "tokenIds": [
+        "p38_t19",
+        "p38_t20",
+        "p38_t21",
+        "p38_t22",
+        "p38_t23"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ikinci ve üçüncü kök harfleri arasına vâv eklenmesiyle",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p38_g14_24"
+    },
+    {
+      "id": "p38_g1_7",
+      "tokenIds": [
+        "p38_t0",
+        "p38_t1",
+        "p38_t2",
+        "p38_t3",
+        "p38_t4",
+        "p38_t5",
+        "p38_t6"
+      ],
+      "type": "Nakil cümlesi",
+      "meaning": "Üçüncü babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Kāle sözü aktarır. Ardından babın adı ve vezinleri sıralanır."
+    },
+    {
+      "id": "p38_g14_24",
+      "tokenIds": [
+        "p38_t13",
+        "p38_t14",
+        "p38_t15",
+        "p38_t16",
+        "p38_t17",
+        "p38_t18",
+        "p38_t19",
+        "p38_t20",
+        "p38_t21",
+        "p38_t22",
+        "p38_t23"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin ikinci ve üçüncü kök harfleri arasına vâv eklenmesiyle dört harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p38_g13_24"
+    },
+    {
+      "id": "p38_g13_24",
+      "tokenIds": [
+        "p38_t12",
+        "p38_t13",
+        "p38_t14",
+        "p38_t15",
+        "p38_t16",
+        "p38_t17",
+        "p38_t18",
+        "p38_t19",
+        "p38_t20",
+        "p38_t21",
+        "p38_t22",
+        "p38_t23"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

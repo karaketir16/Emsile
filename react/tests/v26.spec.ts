@@ -79,7 +79,7 @@ test("Otomatik denetimin kapsamı ile hoca incelemesi ayırt edilir", async ({
   await panel.locator("summary").click();
   await panel.getByRole("link").click();
   await expect(page).toHaveURL(/#ibare\/46$/);
-  await expect(page.getByText("Tashihli okuma")).toBeVisible();
+  await expect(page.getByText("Tashihli okuma", { exact: true })).toBeVisible();
   await panel.locator("summary").click();
   await expect(panel).toContainText("46. pasaj");
 });

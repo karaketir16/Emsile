@@ -1535,5 +1535,446 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p58_g75_76",
+      "tokenIds": [
+        "p58_t75",
+        "p58_t76"
+      ],
+      "type": "Örnek",
+      "meaning": "Lefîf-i makrûn örneği · tavâ",
+      "explanation": "Örneği tanımla karşılaştır. İlletli konum orta ve son kök harfleridir."
+    },
+    {
+      "id": "p58_g62_63",
+      "tokenIds": [
+        "p58_t62",
+        "p58_t63"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Lefîf-i makrûn",
+      "explanation": "İki illet harfi yan yanadır.",
+      "parentId": "p58_g61_74"
+    },
+    {
+      "id": "p58_g91_92",
+      "tokenIds": [
+        "p58_t91",
+        "p58_t92"
+      ],
+      "type": "Örnek",
+      "meaning": "Lefîf-i mefrûk örneği · vekā",
+      "explanation": "Örneği tanımla karşılaştır. İlletli konum ilk ve son kök harfleridir."
+    },
+    {
+      "id": "p58_g78_79",
+      "tokenIds": [
+        "p58_t78",
+        "p58_t79"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Lefîf-i mefrûk",
+      "explanation": "İki illet harfinin arasına sahih bir harf girer.",
+      "parentId": "p58_g77_90"
+    },
+    {
+      "id": "p58_g1_3",
+      "tokenIds": [
+        "p58_t1",
+        "p58_t2",
+        "p58_t3"
+      ],
+      "type": "İzafet",
+      "meaning": "mu‘tel fiilin kısımları",
+      "explanation": "Aksâm muzaf, fiil muzafun ileyh, mu‘tel ise onun sıfatıdır."
+    },
+    {
+      "id": "p58_g55_57",
+      "tokenIds": [
+        "p58_t55",
+        "p58_t56",
+        "p58_t57"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "illet harflerinden",
+      "explanation": "Min, iki harfin hangi türden olduğunu bildirir.",
+      "parentId": "p58_g48_57"
+    },
+    {
+      "id": "p58_g58_60",
+      "tokenIds": [
+        "p58_t58",
+        "p58_t59",
+        "p58_t60"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Lefîf ikiye ayrılır.",
+      "explanation": "Alâdan sonra gelen ikil isim yâ ile mecrûrdur."
+    },
+    {
+      "id": "p58_g8_10",
+      "tokenIds": [
+        "p58_t8",
+        "p58_t9",
+        "p58_t10"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ilk kök harfinin karşılığında",
+      "explanation": "Mukābele kelimesinden sonraki harf adı kökteki konumu belirtir.",
+      "parentId": "p58_g7_14"
+    },
+    {
+      "id": "p58_g12_14",
+      "tokenIds": [
+        "p58_t12",
+        "p58_t13",
+        "p58_t14"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "illet harflerinden",
+      "explanation": "Hurûf kelimesi illet ismine muzaftır.",
+      "parentId": "p58_g7_14"
+    },
+    {
+      "id": "p58_g15_17",
+      "tokenIds": [
+        "p58_t15",
+        "p58_t16",
+        "p58_t17"
+      ],
+      "type": "Örnek",
+      "meaning": "Misâl örneği · vaade ve yesera",
+      "explanation": "Örneği tanımla karşılaştır. İlletli konum ilk kök harfidir."
+    },
+    {
+      "id": "p58_g23_25",
+      "tokenIds": [
+        "p58_t23",
+        "p58_t24",
+        "p58_t25"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "orta kök harfinin karşılığında",
+      "explanation": "Mukābele kelimesinden sonraki harf adı kökteki konumu belirtir.",
+      "parentId": "p58_g22_29"
+    },
+    {
+      "id": "p58_g27_29",
+      "tokenIds": [
+        "p58_t27",
+        "p58_t28",
+        "p58_t29"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "illet harflerinden",
+      "explanation": "Hurûf kelimesi illet ismine muzaftır.",
+      "parentId": "p58_g22_29"
+    },
+    {
+      "id": "p58_g30_32",
+      "tokenIds": [
+        "p58_t30",
+        "p58_t31",
+        "p58_t32"
+      ],
+      "type": "Örnek",
+      "meaning": "Ecvaf örneği · kāle ve kâle",
+      "explanation": "Örneği tanımla karşılaştır. İlletli konum orta kök harfidir."
+    },
+    {
+      "id": "p58_g38_40",
+      "tokenIds": [
+        "p58_t38",
+        "p58_t39",
+        "p58_t40"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "son kök harfinin karşılığında",
+      "explanation": "Mukābele kelimesinden sonraki harf adı kökteki konumu belirtir.",
+      "parentId": "p58_g37_44"
+    },
+    {
+      "id": "p58_g42_44",
+      "tokenIds": [
+        "p58_t42",
+        "p58_t43",
+        "p58_t44"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "illet harflerinden",
+      "explanation": "Hurûf kelimesi illet ismine muzaftır.",
+      "parentId": "p58_g37_44"
+    },
+    {
+      "id": "p58_g45_47",
+      "tokenIds": [
+        "p58_t45",
+        "p58_t46",
+        "p58_t47"
+      ],
+      "type": "Örnek",
+      "meaning": "Nâkıs örneği · gazâ ve ramâ",
+      "explanation": "Örneği tanımla karşılaştır. İlletli konum son kök harfidir."
+    },
+    {
+      "id": "p58_g72_74",
+      "tokenIds": [
+        "p58_t72",
+        "p58_t73",
+        "p58_t74"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "illet harflerinden",
+      "explanation": "Hurûf kelimesi illet ismine muzaftır.",
+      "parentId": "p58_g66_74"
+    },
+    {
+      "id": "p58_g88_90",
+      "tokenIds": [
+        "p58_t88",
+        "p58_t89",
+        "p58_t90"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "illet harflerinden",
+      "explanation": "Hurûf kelimesi illet ismine muzaftır.",
+      "parentId": "p58_g82_90"
+    },
+    {
+      "id": "p58_g67_70",
+      "tokenIds": [
+        "p58_t67",
+        "p58_t68",
+        "p58_t69",
+        "p58_t70"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "orta ve son kök harflerinin karşılığında",
+      "explanation": "Mukābele kelimesinden sonraki harf adı kökteki konumu belirtir.",
+      "parentId": "p58_g66_74"
+    },
+    {
+      "id": "p58_g83_86",
+      "tokenIds": [
+        "p58_t83",
+        "p58_t84",
+        "p58_t85",
+        "p58_t86"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ilk ve son kök harflerinin karşılığında",
+      "explanation": "Mukābele kelimesinden sonraki harf adı kökteki konumu belirtir.",
+      "parentId": "p58_g82_90"
+    },
+    {
+      "id": "p58_g7_14",
+      "tokenIds": [
+        "p58_t7",
+        "p58_t8",
+        "p58_t9",
+        "p58_t10",
+        "p58_t11",
+        "p58_t12",
+        "p58_t13",
+        "p58_t14"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "ilk konumda bir illet harfi bulunur.",
+      "explanation": "Öne geçen yer ifadesi haber, ardından gelen tekil isim ise yekûnunun ismidir.",
+      "parentId": "p58_g4_14"
+    },
+    {
+      "id": "p58_g22_29",
+      "tokenIds": [
+        "p58_t22",
+        "p58_t23",
+        "p58_t24",
+        "p58_t25",
+        "p58_t26",
+        "p58_t27",
+        "p58_t28",
+        "p58_t29"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "orta konumda bir illet harfi bulunur.",
+      "explanation": "Öne geçen yer ifadesi haber, ardından gelen tekil isim ise yekûnunun ismidir.",
+      "parentId": "p58_g18_29"
+    },
+    {
+      "id": "p58_g37_44",
+      "tokenIds": [
+        "p58_t37",
+        "p58_t38",
+        "p58_t39",
+        "p58_t40",
+        "p58_t41",
+        "p58_t42",
+        "p58_t43",
+        "p58_t44"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "son konumda bir illet harfi bulunur.",
+      "explanation": "Öne geçen yer ifadesi haber, ardından gelen tekil isim ise yekûnunun ismidir.",
+      "parentId": "p58_g33_44"
+    },
+    {
+      "id": "p58_g66_74",
+      "tokenIds": [
+        "p58_t66",
+        "p58_t67",
+        "p58_t68",
+        "p58_t69",
+        "p58_t70",
+        "p58_t71",
+        "p58_t72",
+        "p58_t73",
+        "p58_t74"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "orta ve son konumlarda iki illet harfi bulunur.",
+      "explanation": "Öne geçen yer ifadesi haber, ardından gelen ikil isim ise yekûnunun ismidir.",
+      "parentId": "p58_g61_74"
+    },
+    {
+      "id": "p58_g82_90",
+      "tokenIds": [
+        "p58_t82",
+        "p58_t83",
+        "p58_t84",
+        "p58_t85",
+        "p58_t86",
+        "p58_t87",
+        "p58_t88",
+        "p58_t89",
+        "p58_t90"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "ilk ve son konumlarda iki illet harfi bulunur.",
+      "explanation": "Öne geçen yer ifadesi haber, ardından gelen ikil isim ise yekûnunun ismidir.",
+      "parentId": "p58_g77_90"
+    },
+    {
+      "id": "p58_g48_57",
+      "tokenIds": [
+        "p58_t48",
+        "p58_t49",
+        "p58_t50",
+        "p58_t51",
+        "p58_t52",
+        "p58_t53",
+        "p58_t54",
+        "p58_t55",
+        "p58_t56",
+        "p58_t57"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İki illet harfi olan fiile lefîf denir.",
+      "explanation": "Harfâni ikil biçiminde olup yekûnunun ismidir."
+    },
+    {
+      "id": "p58_g4_14",
+      "tokenIds": [
+        "p58_t4",
+        "p58_t5",
+        "p58_t6",
+        "p58_t7",
+        "p58_t8",
+        "p58_t9",
+        "p58_t10",
+        "p58_t11",
+        "p58_t12",
+        "p58_t13",
+        "p58_t14"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Misâl fiilde ilk kök harfi illetlidir.",
+      "explanation": "İlletin yeri bu türü diğer türlerden ayırır."
+    },
+    {
+      "id": "p58_g18_29",
+      "tokenIds": [
+        "p58_t18",
+        "p58_t19",
+        "p58_t20",
+        "p58_t21",
+        "p58_t22",
+        "p58_t23",
+        "p58_t24",
+        "p58_t25",
+        "p58_t26",
+        "p58_t27",
+        "p58_t28",
+        "p58_t29"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Ecvaf fiilde orta kök harfi illetlidir.",
+      "explanation": "İlletin yeri bu türü diğer türlerden ayırır."
+    },
+    {
+      "id": "p58_g33_44",
+      "tokenIds": [
+        "p58_t33",
+        "p58_t34",
+        "p58_t35",
+        "p58_t36",
+        "p58_t37",
+        "p58_t38",
+        "p58_t39",
+        "p58_t40",
+        "p58_t41",
+        "p58_t42",
+        "p58_t43",
+        "p58_t44"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Nâkıs fiilde son kök harfi illetlidir.",
+      "explanation": "İlletin yeri bu türü diğer türlerden ayırır."
+    },
+    {
+      "id": "p58_g61_74",
+      "tokenIds": [
+        "p58_t61",
+        "p58_t62",
+        "p58_t63",
+        "p58_t64",
+        "p58_t65",
+        "p58_t66",
+        "p58_t67",
+        "p58_t68",
+        "p58_t69",
+        "p58_t70",
+        "p58_t71",
+        "p58_t72",
+        "p58_t73",
+        "p58_t74"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Lefîf-i makrûn fiilde orta ve son kök harfleri illetlidir.",
+      "explanation": "İlletin yeri bu türü diğer türlerden ayırır."
+    },
+    {
+      "id": "p58_g77_90",
+      "tokenIds": [
+        "p58_t77",
+        "p58_t78",
+        "p58_t79",
+        "p58_t80",
+        "p58_t81",
+        "p58_t82",
+        "p58_t83",
+        "p58_t84",
+        "p58_t85",
+        "p58_t86",
+        "p58_t87",
+        "p58_t88",
+        "p58_t89",
+        "p58_t90"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Lefîf-i mefrûk fiilde ilk ve son kök harfleri illetlidir.",
+      "explanation": "İlletin yeri bu türü diğer türlerden ayırır."
+    }
   ]
 }

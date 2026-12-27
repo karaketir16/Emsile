@@ -1,7 +1,7 @@
 import { babLessons, forms, passages, locationTitle, verbById } from "./data";
 
 const passageChecks =
-  "Kelime sırası, baskı metniyle eşleşme ve açık fâille gizli zamirin birlikte gösterilmesi denetlendi.";
+  "Kelime sırası, terkiplerin kapsadığı kelimeler ve açık fâil ile gizli zamir çakışmaları otomatik denetlendi. Tashihli okumalar için pasaj notlarına bakabilirsin.";
 const tableChecks =
   "Çekimlerin kimlikleri, Arapça yazımı ve tablodaki şahıs bilgileri otomatik olarak tarandı.";
 
@@ -12,7 +12,7 @@ export function ContentStatus({ route }: { route: string }) {
   const label = passage
     ? id + ". pasaj"
     : page === "ana"
-      ? "Emsile 2.6"
+      ? "Emsile 2.7"
       : id
         ? locationTitle(route)
         : "Emsile";

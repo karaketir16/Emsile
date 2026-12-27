@@ -293,5 +293,117 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p17_g1_6",
+      "tokenIds": [
+        "p17_t1",
+        "p17_t2",
+        "p17_t3",
+        "p17_t4",
+        "p17_t5",
+        "p17_t6"
+      ],
+      "type": "Bağlı cümleler",
+      "meaning": "Bu babda geçişli kullanım yaygındır, geçişsiz örnekleri de vardır.",
+      "explanation": "غَالِبًا genel eğilimi bildirir. وَقَدْ ile başlayan ikinci cümle başka bir kullanıma yer açar."
+    },
+    {
+      "id": "p17_g1_3",
+      "tokenIds": [
+        "p17_t1",
+        "p17_t2",
+        "p17_t3"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab çoğunlukla geçişli fiiller için kullanılır.",
+      "explanation": "بِنَاؤُهُ mübteda, لِلتَّعْدِيَةِ haberi bildiren öbektir. غَالِبًا bu kullanımın yaygınlığını anlatır.",
+      "parentId": "p17_g1_6"
+    },
+    {
+      "id": "p17_g4_6",
+      "tokenIds": [
+        "p17_t4",
+        "p17_t5",
+        "p17_t6"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bazen de geçişsiz olur.",
+      "explanation": "قَدْ muzâriyle birlikte burada bir ihtimali bildirir. لَازِمًا, يَكُونُ fiilinin mansub haberidir.",
+      "parentId": "p17_g1_6"
+    },
+    {
+      "id": "p17_g7_12",
+      "tokenIds": [
+        "p17_t7",
+        "p17_t8",
+        "p17_t9",
+        "p17_t10",
+        "p17_t11",
+        "p17_t12"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişli fiile şu cümle örnektir. Zeyd Amr’a ikram etti.",
+      "explanation": "مِثَالُ ile başlayan tamlama konuyu bildirir. نَحْوُ ardından gelen cümleyi örnek olarak sunar."
+    },
+    {
+      "id": "p17_g7_8",
+      "tokenIds": [
+        "p17_t7",
+        "p17_t8"
+      ],
+      "type": "İzafet",
+      "meaning": "Geçişli fiil örneği",
+      "explanation": "مِثَالُ muzaf, الْمُتَعَدِّي muzafun ileyhtir. İkinci kelime örneğin türünü söyler.",
+      "parentId": "p17_g7_12"
+    },
+    {
+      "id": "p17_g10_12",
+      "tokenIds": [
+        "p17_t10",
+        "p17_t11",
+        "p17_t12"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd Amr’a ikram etti.",
+      "explanation": "أَكْرَمَ fiilinde ikram eden زَيْدٌ, kendisine ikram edilen عَمْرًا kelimesidir.",
+      "parentId": "p17_g7_12"
+    },
+    {
+      "id": "p17_g13_17",
+      "tokenIds": [
+        "p17_t13",
+        "p17_t14",
+        "p17_t15",
+        "p17_t16",
+        "p17_t17"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Geçişsiz fiile şu cümle örnektir. Adam sabaha erişti.",
+      "explanation": "وَ önceki örneğe yeni bir örnek bağlar. نَحْوُ örnek cümleyi başlatır."
+    },
+    {
+      "id": "p17_g13_14",
+      "tokenIds": [
+        "p17_t13",
+        "p17_t14"
+      ],
+      "type": "İzafet",
+      "meaning": "Geçişsiz fiil örneği",
+      "explanation": "اللَّازِمِ kelimesi مِثَالُ ismini tamamlar. Sonundaki kesreyi önceki örneğin başlığıyla karşılaştır.",
+      "parentId": "p17_g13_17"
+    },
+    {
+      "id": "p17_g16_17",
+      "tokenIds": [
+        "p17_t16",
+        "p17_t17"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Adam sabaha erişti.",
+      "explanation": "أَصْبَحَ burada sabaha erişmek anlamında tam fiildir. الرَّجُلُ onun fâilidir.",
+      "parentId": "p17_g13_17"
+    }
   ]
 }

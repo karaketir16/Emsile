@@ -1,8 +1,14 @@
 {
   "id": "passage_61",
   "order": 61,
-  "orijinal_metin": "وإما مهموز وهو الذي يكون أحد حروفه الأصلية همزة نحو: أَخَذَ وسأل وقرأ، فإن كانت الهمزة في مقابلة فائه يسمى مهموز الفاء نحو: أَخَذَ وإن كانت الهمزة في مقابلة عينه يسمى مهموز العين نحو: سَأَلَ وإن كانت الهمزة في مقابلة لامه يسمى مهموز اللام نحو: قَرَأَ ويقال لهذه الأقسام السبعة يجمعها هذا البيت: صَحِيحِسْتْ مِثَالِسْتْ مُضَاعَفٌ... لَفِيفٌ نَاقِصٌ مَهْمُوزٌ أَجْوَفُ، والله ورسوله أعلم بالصواب، النهاية",
-  "translation": "Mehmûz fiil, asıl harflerinden biri hemze olan fiildir; örneği أَخَذَ, سَأَلَ ve قَرَأَ. Hemze fâ karşılığında olursa mehmûzü’l-fâ denir, örneği أَخَذَ. Ayn karşılığında olursa mehmûzü’l-ayn denir, örneği سَأَلَ. Lâm karşılığında olursa mehmûzü’l-lâm denir, örneği قَرَأَ. Bu yedi kısmı şu beyit toplar: sahih, misâl, mudâaf, lefîf, nâkıs, mehmûz ve ecvaf. Allah ve Resulü doğruyu daha iyi bilir. Bitiş.",
+  "orijinal_metin": "وإما مهموز وهو الذي يكون أحد حروفه الأصلية همزة نحو: أَخَذَ وسَأَلَ وقَرَأَ، فإن كانت الهمزة في مقابلة فائه يسمى مهموز الفاء نحو: أَخَذَ وإن كانت الهمزة في مقابلة عينه يسمى مهموز العين نحو: سَأَلَ وإن كانت الهمزة في مقابلة لامه يسمى مهموز اللام نحو: قَرَأَ ويقال لهذه الأقسامِ: الأقسامُ السبعةُ يجمعها هذا البيتُ: صَحِيْحَسْتُ مِثَالَسْتُ مُضَاعَفْ... لَفِيْفٌ نَاقِصٌ مَهْمُوزُ أَجْوَفْ، والله ورسوله أعلم بالصواب، النهاية",
+  "translation": "Mehmûz fiil, asıl harflerinden biri hemze olan fiildir; örneği أَخَذَ, سَأَلَ ve قَرَأَ. Hemze fâ karşılığında olursa mehmûzü’l-fâ denir, örneği أَخَذَ. Ayn karşılığında olursa mehmûzü’l-ayn denir, örneği سَأَلَ. Lâm karşılığında olursa mehmûzü’l-lâm denir, örneği قَرَأَ. Bu kısımlara “yedi kısım” denir. Şu beyit hepsini bir araya getirir. Sahih, misâl, mudâaf, lefîf, nâkıs, mehmûz ve ecvaf. Allah ve Resulü doğruyu daha iyi bilir. Bitiş.",
+  "notes": [
+    {
+      "label": "Beytin okunuşu",
+      "text": "18. sayfadaki harekeler korunmuştur. İlk iki terime Farsça است (‑dır) eklenir. مُضَاعَفْ ve أَجْوَفْ kelimelerinin sonundaki sükûn, mısra sonunda duruşu gösterir."
+    }
+  ],
   "tokens": [
     {
       "id": "p61_t1",
@@ -192,7 +198,7 @@
     {
       "id": "p61_t12",
       "arabic": "وَسَأَلَ",
-      "printedArabic": "وسأل",
+      "printedArabic": "وسَأَلَ",
       "gloss": "Ve sordu",
       "analysis": {
         "kind": "Bağlaç + fiil",
@@ -212,7 +218,7 @@
     {
       "id": "p61_t13",
       "arabic": "وَقَرَأَ",
-      "printedArabic": "وقرأ",
+      "printedArabic": "وقَرَأَ",
       "punctuation": "،",
       "gloss": "Ve okudu",
       "analysis": {
@@ -792,13 +798,18 @@
         "fields": {
           "conjugation": "Fiil-i muzâri, meçhûl",
           "person": "3. şahıs, müzekker, tekil",
-          "hiddenPronoun": "هُوَ",
           "root": "ق و ل",
           "baseForm": "قَالَ يَقُولُ",
           "pattern": "يُفْعَلُ",
           "irab": "Dammeli muzâri fiil",
           "syntax": "Atıf + fiil"
-        }
+        },
+        "details": [
+          {
+            "label": "Nâib-i fâil",
+            "value": "الْأَقْسَامُ السَّبْعَةُ (yedi kısım) sözü, bu kısımlara verilen addır."
+          }
+        ]
       }
     },
     {
@@ -820,7 +831,7 @@
     {
       "id": "p61_t49",
       "arabic": "الْأَقْسَامِ",
-      "printedArabic": "الأقسام",
+      "printedArabic": "الأقسامِ",
       "gloss": "Kısımlara",
       "analysis": {
         "kind": "İsim",
@@ -832,19 +843,43 @@
           "role": "هَذِهِ işaret isminden bedel",
           "irab": "Kesra ile mecrurdur."
         }
+      },
+      "punctuation": ":"
+    },
+    {
+      "id": "p61_t49a",
+      "arabic": "الْأَقْسَامُ",
+      "printedArabic": "الأقسامُ",
+      "gloss": "Kısımlar",
+      "analysis": {
+        "kind": "İsim",
+        "fields": {
+          "singular": "قِسْمٌ",
+          "root": "ق س م",
+          "pattern": "أَفْعَال",
+          "wordForm": "Cem-i mükesser, marife",
+          "role": "يُقَالُ fiilinin nâib-i fâili",
+          "irab": "Zamme ile merfû"
+        },
+        "details": [
+          {
+            "label": "Neden tekrarlandı?",
+            "value": "İlk الْأَقْسَامِ, “bu kısımlara” ifadesinde mecrûrdur. İkincisi, bu kısımlara verilen adı bildirir."
+          }
+        ]
       }
     },
     {
       "id": "p61_t50",
-      "arabic": "السَّبْعَةِ",
-      "printedArabic": "السبعة",
+      "arabic": "السَّبْعَةُ",
+      "printedArabic": "السبعةُ",
       "gloss": "Yedi",
       "analysis": {
         "kind": "Sayı",
         "fields": {
           "wordForm": "Sayı, marife",
-          "role": "الْأَقْسَامِ kelimesinin sıfatı",
-          "irab": "Kesra ile mecrurdur.",
+          "role": "الْأَقْسَامُ kelimesinin sıfatı",
+          "irab": "Zamme ile merfû",
           "numberType": "Asıl sayı"
         }
       }
@@ -893,7 +928,7 @@
     {
       "id": "p61_t53",
       "arabic": "الْبَيْتُ",
-      "printedArabic": "البيت",
+      "printedArabic": "البيتُ",
       "punctuation": ":",
       "gloss": "Beyit",
       "analysis": {
@@ -908,57 +943,57 @@
     },
     {
       "id": "p61_t54",
-      "arabic": "صَحِيحِسْتْ",
+      "arabic": "صَحِيْحَسْتُ",
       "gloss": "Sahihtir",
       "analysis": {
         "kind": "Farsça birleşik nazım parçası",
         "fields": {
-          "morphology": "Farsça birleşik kelime",
+          "morphology": "Arapça terim ve Farsça است bildirme sözü",
           "meaning": "Sahihtir",
-          "term": "Sahih fiil + Farsça ist"
+          "term": "Sahih fiil"
         }
       }
     },
     {
       "id": "p61_t55",
-      "arabic": "مِثَالِسْتْ",
+      "arabic": "مِثَالَسْتُ",
       "gloss": "Misâldir",
       "analysis": {
         "kind": "Farsça birleşik nazım parçası",
         "fields": {
-          "morphology": "Farsça birleşik kelime",
+          "morphology": "Arapça terim ve Farsça است bildirme sözü",
           "meaning": "Misâldir",
-          "term": "Misâl fiil + Farsça ist"
+          "term": "Misâl fiil"
         }
       }
     },
     {
       "id": "p61_t58",
-      "arabic": "مُضَاعَفٌ",
+      "arabic": "مُضَاعَفْ",
       "punctuation": "...",
       "gloss": "Mudâaf",
       "analysis": {
         "kind": "Nazım parçası",
         "fields": {
           "root": "ض ع ف",
-          "pattern": "مُفَعَّل",
+          "pattern": "مُفَاعَل",
           "wordForm": "İsm-i mef‘ûl, müfred, nekre",
-          "irab": "Zamme ile merfû",
-          "term": "Mudâaf fiil"
+          "term": "Mudâaf fiil",
+          "syntax": "Nazımda sayılan yedi terimden biri"
         }
       }
     },
     {
       "id": "p61_t59",
-      "arabic": "لَفِيفٌ",
+      "arabic": "لَفِيْفٌ",
       "gloss": "Lefîf",
       "analysis": {
         "kind": "Nazım parçası",
         "fields": {
           "root": "ل ف ف",
           "wordForm": "Müfred, nekre",
-          "irab": "Zamme ile merfû",
-          "term": "Lefîf fiil"
+          "term": "Lefîf fiil",
+          "syntax": "Nazımda sayılan yedi terimden biri"
         }
       }
     },
@@ -971,14 +1006,14 @@
         "fields": {
           "root": "ن ق ص",
           "wordForm": "Müfred, nekre",
-          "irab": "Zamme ile merfû",
-          "term": "Nâkıs fiil"
+          "term": "Nâkıs fiil",
+          "syntax": "Nazımda sayılan yedi terimden biri"
         }
       }
     },
     {
       "id": "p61_t61",
-      "arabic": "مَهْمُوزٌ",
+      "arabic": "مَهْمُوزُ",
       "gloss": "Mehmûz",
       "analysis": {
         "kind": "Nazım parçası",
@@ -986,14 +1021,14 @@
           "root": "ه م ز",
           "pattern": "مَفْعُول",
           "wordForm": "İsm-i mef‘ûl, müfred, nekre",
-          "irab": "Zamme ile merfû",
-          "term": "Mehmûz fiil"
+          "term": "Mehmûz fiil",
+          "syntax": "Nazımda sayılan yedi terimden biri"
         }
       }
     },
     {
       "id": "p61_t62",
-      "arabic": "أَجْوَفُ",
+      "arabic": "أَجْوَفْ",
       "punctuation": "،",
       "gloss": "Ecvaf",
       "analysis": {
@@ -1001,8 +1036,8 @@
         "fields": {
           "root": "ج و ف",
           "wordForm": "Müfred, nekre",
-          "irab": "Zamme ile merfû",
-          "term": "Ecvaf fiil"
+          "term": "Ecvaf fiil",
+          "syntax": "Nazımda sayılan yedi terimden biri"
         }
       }
     },
@@ -1088,6 +1123,376 @@
           "irab": "Zamme ile merfû"
         }
       }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p61_g48_49",
+      "tokenIds": [
+        "p61_t48",
+        "p61_t49"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "bu kısımlara",
+      "explanation": "Lâmın etkisiyle işaret isminden sonra gelen bedel mecrûrdur.",
+      "parentId": "p61_g47_51"
+    },
+    {
+      "id": "p61_g50_51",
+      "tokenIds": [
+        "p61_t49a",
+        "p61_t50"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "yedi kısım",
+      "explanation": "Sayı, önceki merfû isme uyar.",
+      "parentId": "p61_g47_51"
+    },
+    {
+      "id": "p61_g53_54",
+      "tokenIds": [
+        "p61_t52",
+        "p61_t53"
+      ],
+      "type": "İşaret grubu",
+      "meaning": "bu beyit",
+      "explanation": "Beyit, hâzâ ile işaret edilen şeyi açıklar.",
+      "parentId": "p61_g52_54"
+    },
+    {
+      "id": "p61_g62_63",
+      "tokenIds": [
+        "p61_t63",
+        "p61_t64"
+      ],
+      "type": "Atıf",
+      "meaning": "Allah ve Resulü",
+      "explanation": "İkinci isim vâv ile birinciye bağlanır.",
+      "parentId": "p61_g62_65"
+    },
+    {
+      "id": "p61_g23_24",
+      "tokenIds": [
+        "p61_t23",
+        "p61_t24"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği ehaze",
+      "explanation": "Hemze ilk kök harfindedir.",
+      "parentId": "p61_g14_24"
+    },
+    {
+      "id": "p61_g34_35",
+      "tokenIds": [
+        "p61_t34",
+        "p61_t35"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği seele",
+      "explanation": "Hemze orta kök harfindedir.",
+      "parentId": "p61_g25_35"
+    },
+    {
+      "id": "p61_g45_46",
+      "tokenIds": [
+        "p61_t45",
+        "p61_t46"
+      ],
+      "type": "Örnek",
+      "meaning": "örneği karaa",
+      "explanation": "Hemze son kök harfindedir.",
+      "parentId": "p61_g36_46"
+    },
+    {
+      "id": "p61_g6_8",
+      "tokenIds": [
+        "p61_t6",
+        "p61_t7",
+        "p61_t8"
+      ],
+      "type": "İzafet",
+      "meaning": "asıl harflerinden biri",
+      "explanation": "Asliyye harflerin köke ait olduğunu belirtir.",
+      "parentId": "p61_g5_9"
+    },
+    {
+      "id": "p61_g52_54",
+      "tokenIds": [
+        "p61_t51",
+        "p61_t52",
+        "p61_t53"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bu beyit onları bir araya getirir.",
+      "explanation": "Hâ nesne zamiri, hâzâ fâildir."
+    },
+    {
+      "id": "p61_g17_19",
+      "tokenIds": [
+        "p61_t17",
+        "p61_t18",
+        "p61_t19"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "ilk kök harfinin karşılığında",
+      "explanation": "Fî ile mukābele birlikte okunur.",
+      "parentId": "p61_g15_19"
+    },
+    {
+      "id": "p61_g20_22",
+      "tokenIds": [
+        "p61_t20",
+        "p61_t21",
+        "p61_t22"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "mehmûzü’l-fâ adı verilir",
+      "explanation": "Yüsemmâ meçhul fiildir. Ardındaki ad izafet biçimindedir.",
+      "parentId": "p61_g14_24"
+    },
+    {
+      "id": "p61_g28_30",
+      "tokenIds": [
+        "p61_t28",
+        "p61_t29",
+        "p61_t30"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "orta kök harfinin karşılığında",
+      "explanation": "Fî ile mukābele birlikte okunur.",
+      "parentId": "p61_g26_30"
+    },
+    {
+      "id": "p61_g31_33",
+      "tokenIds": [
+        "p61_t31",
+        "p61_t32",
+        "p61_t33"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "mehmûzü’l-ayn adı verilir",
+      "explanation": "Yüsemmâ meçhul fiildir. Ardındaki ad izafet biçimindedir.",
+      "parentId": "p61_g25_35"
+    },
+    {
+      "id": "p61_g39_41",
+      "tokenIds": [
+        "p61_t39",
+        "p61_t40",
+        "p61_t41"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "son kök harfinin karşılığında",
+      "explanation": "Fî ile mukābele birlikte okunur.",
+      "parentId": "p61_g37_41"
+    },
+    {
+      "id": "p61_g42_44",
+      "tokenIds": [
+        "p61_t42",
+        "p61_t43",
+        "p61_t44"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "mehmûzü’l-lâm adı verilir",
+      "explanation": "Yüsemmâ meçhul fiildir. Ardındaki ad izafet biçimindedir.",
+      "parentId": "p61_g36_46"
+    },
+    {
+      "id": "p61_g10_13",
+      "tokenIds": [
+        "p61_t10",
+        "p61_t11",
+        "p61_t12",
+        "p61_t13"
+      ],
+      "type": "Örnek",
+      "meaning": "Ehaze, seele ve karaa",
+      "explanation": "Hemzenin ilk, orta ve son konumlarını karşılaştır."
+    },
+    {
+      "id": "p61_g62_65",
+      "tokenIds": [
+        "p61_t63",
+        "p61_t64",
+        "p61_t65",
+        "p61_t66"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Allah ve Resulü doğrusunu daha iyi bilir.",
+      "explanation": "Bi’s-savâb, bilmenin hangi konuyla ilgili olduğunu açıklar.",
+      "parentId": "p61_g62_66"
+    },
+    {
+      "id": "p61_g5_9",
+      "tokenIds": [
+        "p61_t5",
+        "p61_t6",
+        "p61_t7",
+        "p61_t8",
+        "p61_t9"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "Asıl harflerinden biri hemzedir.",
+      "explanation": "Ehadü isim, hemzeten mansub haberdir.",
+      "parentId": "p61_g1_9"
+    },
+    {
+      "id": "p61_g47_51",
+      "tokenIds": [
+        "p61_t47",
+        "p61_t48",
+        "p61_t49",
+        "p61_t49a",
+        "p61_t50"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Bu kısımlara yedi kısım denir.",
+      "explanation": "İlk el-aksâm işaret isminden sonra, ikinci el-aksâm verilen adın başında gelir."
+    },
+    {
+      "id": "p61_g62_66",
+      "tokenIds": [
+        "p61_t63",
+        "p61_t64",
+        "p61_t65",
+        "p61_t66",
+        "p61_t67"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Allah ve Resulü doğruyu daha iyi bilir. Son.",
+      "explanation": "Vâv iki ismi birbirine bağlar. A‘lemü haber, en-nihâye ise bitiş kaydıdır."
+    },
+    {
+      "id": "p61_g15_19",
+      "tokenIds": [
+        "p61_t15",
+        "p61_t16",
+        "p61_t17",
+        "p61_t18",
+        "p61_t19"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "hemzenin ilk harfe karşılık gelmesi",
+      "explanation": "Hemze kânetin ismi, yer bildiren grup ise haberidir.",
+      "parentId": "p61_g14_24"
+    },
+    {
+      "id": "p61_g26_30",
+      "tokenIds": [
+        "p61_t26",
+        "p61_t27",
+        "p61_t28",
+        "p61_t29",
+        "p61_t30"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "hemzenin orta harfe karşılık gelmesi",
+      "explanation": "Hemze kânetin ismi, yer bildiren grup ise haberidir.",
+      "parentId": "p61_g25_35"
+    },
+    {
+      "id": "p61_g37_41",
+      "tokenIds": [
+        "p61_t37",
+        "p61_t38",
+        "p61_t39",
+        "p61_t40",
+        "p61_t41"
+      ],
+      "type": "Kâne ve haberi",
+      "meaning": "hemzenin son harfe karşılık gelmesi",
+      "explanation": "Hemze kânetin ismi, yer bildiren grup ise haberidir.",
+      "parentId": "p61_g36_46"
+    },
+    {
+      "id": "p61_g55_61",
+      "tokenIds": [
+        "p61_t54",
+        "p61_t55",
+        "p61_t58",
+        "p61_t59",
+        "p61_t60",
+        "p61_t61",
+        "p61_t62"
+      ],
+      "type": "Ezber beyti",
+      "meaning": "Sahih, misâl, mudâaf, lefîf, nâkıs, mehmûz ve ecvaf",
+      "explanation": "İlk iki adın sonundaki Farsça bildirme unsurunu terimlerden ayır."
+    },
+    {
+      "id": "p61_g1_9",
+      "tokenIds": [
+        "p61_t1",
+        "p61_t2",
+        "p61_t3",
+        "p61_t4",
+        "p61_t5",
+        "p61_t6",
+        "p61_t7",
+        "p61_t8",
+        "p61_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Kök harflerinden biri hemze olan fiil mehmûzdur.",
+      "explanation": "Ellezî ve sılası mehmûzun tarifini verir."
+    },
+    {
+      "id": "p61_g14_24",
+      "tokenIds": [
+        "p61_t14",
+        "p61_t15",
+        "p61_t16",
+        "p61_t17",
+        "p61_t18",
+        "p61_t19",
+        "p61_t20",
+        "p61_t21",
+        "p61_t22",
+        "p61_t23",
+        "p61_t24"
+      ],
+      "type": "Şart cümlesi",
+      "meaning": "Hemze ilk harfse fiile mehmûzü’l-fâ denir.",
+      "explanation": "İn şartı başlatır. Yüsemmâ ile adlandırma yapılır."
+    },
+    {
+      "id": "p61_g25_35",
+      "tokenIds": [
+        "p61_t25",
+        "p61_t26",
+        "p61_t27",
+        "p61_t28",
+        "p61_t29",
+        "p61_t30",
+        "p61_t31",
+        "p61_t32",
+        "p61_t33",
+        "p61_t34",
+        "p61_t35"
+      ],
+      "type": "Şart cümlesi",
+      "meaning": "Hemze orta harfse fiile mehmûzü’l-ayn denir.",
+      "explanation": "İn şartı başlatır. Yüsemmâ ile adlandırma yapılır."
+    },
+    {
+      "id": "p61_g36_46",
+      "tokenIds": [
+        "p61_t36",
+        "p61_t37",
+        "p61_t38",
+        "p61_t39",
+        "p61_t40",
+        "p61_t41",
+        "p61_t42",
+        "p61_t43",
+        "p61_t44",
+        "p61_t45",
+        "p61_t46"
+      ],
+      "type": "Şart cümlesi",
+      "meaning": "Hemze son harfse fiile mehmûzü’l-lâm denir.",
+      "explanation": "İn şartı başlatır. Yüsemmâ ile adlandırma yapılır."
     }
   ]
 }

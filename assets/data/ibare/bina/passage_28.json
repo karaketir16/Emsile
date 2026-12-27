@@ -202,5 +202,128 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p28_g1_10",
+      "tokenIds": [
+        "p28_t1",
+        "p28_t2",
+        "p28_t3",
+        "p28_t4",
+        "p28_t5",
+        "p28_t6",
+        "p28_t7",
+        "p28_t8",
+        "p28_t9",
+        "p28_t10"
+      ],
+      "type": "Başlık ve açıklama",
+      "meaning": "Üçüncü çeşit, üç harf eklenen sülâsî mezîddir.",
+      "explanation": "Sıra sayısından sonra gelen هُوَ sözü, az önce adı verilen çeşide döner."
+    },
+    {
+      "id": "p28_g1_2",
+      "tokenIds": [
+        "p28_t1",
+        "p28_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Üçüncü çeşit",
+      "explanation": "Sıra sayısı النَّوْعُ kelimesine uyar. Bu sıralama eklenen harf sayısını izler.",
+      "parentId": "p28_g1_10"
+    },
+    {
+      "id": "p28_g3_10",
+      "tokenIds": [
+        "p28_t3",
+        "p28_t4",
+        "p28_t5",
+        "p28_t6",
+        "p28_t7",
+        "p28_t8",
+        "p28_t9",
+        "p28_t10"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu çeşitte üçlü köke üç harf eklenmiştir.",
+      "explanation": "هُوَ mübtedadır. Haberi, مَا ve onu açıklayan sıla cümlesidir.",
+      "parentId": "p28_g1_10"
+    },
+    {
+      "id": "p28_g4_10",
+      "tokenIds": [
+        "p28_t4",
+        "p28_t5",
+        "p28_t6",
+        "p28_t7",
+        "p28_t8",
+        "p28_t9",
+        "p28_t10"
+      ],
+      "type": "İsm-i mevsûl ve sıla",
+      "meaning": "Üçlü köküne üç harf eklenen fiil",
+      "explanation": "مَا ile başlayan yapıyı “eklenen” diye karşıla. فِيهِ içindeki zamir مَا kelimesine döner.",
+      "parentId": "p28_g3_10"
+    },
+    {
+      "id": "p28_g5_10",
+      "tokenIds": [
+        "p28_t5",
+        "p28_t6",
+        "p28_t7",
+        "p28_t8",
+        "p28_t9",
+        "p28_t10"
+      ],
+      "type": "Sıla cümlesi",
+      "meaning": "Üç kök harfine üç harf eklendi.",
+      "explanation": "زِيدَ meçhul fiildir. Eklenen miktarı gösteren ثَلَاثَةُ burada nâib-i fâildir.",
+      "parentId": "p28_g4_10"
+    },
+    {
+      "id": "p28_g7_8",
+      "tokenIds": [
+        "p28_t7",
+        "p28_t8"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "Üç harf",
+      "explanation": "ثَلَاثَةُ merfûdur. Harfleri gösteren أَحْرُفٍ ise çoğul ve mecrûrdur.",
+      "parentId": "p28_g5_10"
+    },
+    {
+      "id": "p28_g9_10",
+      "tokenIds": [
+        "p28_t9",
+        "p28_t10"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Üçlü kök üzerine",
+      "explanation": "عَلَى harf-i cerrinden dolayı الثُّلَاثِيِّ kelimesi mecrûrdur.",
+      "parentId": "p28_g5_10"
+    },
+    {
+      "id": "p28_g11_13",
+      "tokenIds": [
+        "p28_t11",
+        "p28_t12",
+        "p28_t13"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu çeşit dört babdan oluşur.",
+      "explanation": "هُوَ az önce açıklanan çeşide döner. Sayı tamlaması bu çeşitteki bab sayısını bildirir."
+    },
+    {
+      "id": "p28_g12_13",
+      "tokenIds": [
+        "p28_t12",
+        "p28_t13"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört bab",
+      "explanation": "Sayı muzaftır. أَبْوَابٍ çoğul ve mecrûr gelerek neyin sayıldığını belirtir.",
+      "parentId": "p28_g11_13"
+    }
   ]
 }

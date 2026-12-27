@@ -1,9 +1,34 @@
 {
   "id": "passage_40",
   "order": 40,
-  "orijinal_metin": "الباب الخامس: فَعْلَلَ يُفَعْلِلُ فَعْلَلَةً وَفِعْلَالًا، موزونه جَلْبَبَ يُجَلْبِبُ جَلْبَبَةً وَجِلْبَابًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة حرف واحد من جنس لام فعله في آخره وبناؤه للتعدية فقط نحو: جَلْبَبَ زيد إذا لبس الجلباب",
-  "translation": "Mülhak rubâînin beşinci babı فَعْلَلَ يُفَعْلِلُ فَعْلَلَةً وَفِعْلَالًا’dır. Mevzunu جَلْبَبَ يُجَلْبِبُ جَلْبَبَةً وَجِلْبَابًا’dır. Alâmeti, mâzisinin sonunda lâmü’l-fiilin cinsinden bir harf ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir. Metinde Zeyd cilbâbını giydiğinde جَلْبَبَ زَيْدٌ denildiği belirtilir.",
+  "orijinal_metin": "قال الباب الخامس: فَعْلَلَ يُفَعْلِلُ فَعْلَلَةً وفِعْلالاً، موزونه جَلْبَبَ يُجَلْبِبُ جَلْبَبَةً وجِلْبَابًا، وعلامته أن يكون ماضيه على أربعة أحرف بزيادة حرف واحد من جنس لام فعله في آخره وبناؤه للتعدية فقط نحو: جَلْبَبَ زيدٌ إذا لبِسَ الجِلْبابَ",
+  "translation": "Müellifin açıklamasına göre mülhak rubâînin beşinci babı فَعْلَلَ يُفَعْلِلُ فَعْلَلَةً وَفِعْلَالًا’dır. Mevzunu جَلْبَبَ يُجَلْبِبُ جَلْبَبَةً وَجِلْبَابًا’dır. Alâmeti, mâzisinin sonunda lâmü’l-fiilin cinsinden bir harf ziyadesiyle dört harf üzere olmasıdır. Binası sadece müteaddi içindir. Metinde Zeyd cilbâbını giydiğinde جَلْبَبَ زَيْدٌ denildiği belirtilir.",
+  "notes": [
+    {
+      "label": "İlhâk ve kök",
+      "text": "Binâ’da جَلْبَبَ, ج ل ب kökünün son bâsı tekrarlanarak dört harfli kalıba uyar. Tekrarlanan bâ ilhâk harfidir."
+    }
+  ],
   "tokens": [
+    {
+      "id": "p40_t0",
+      "arabic": "قَالَ",
+      "printedArabic": "قال",
+      "gloss": "Müellif dedi ki",
+      "analysis": {
+        "kind": "Fiil",
+        "fields": {
+          "root": "ق و ل",
+          "baseForm": "قَالَ يَقُولُ",
+          "conjugation": "Fiil-i mâzi, malûm",
+          "person": "3. şahıs, müzekker, tekil",
+          "hiddenPronoun": "هُوَ",
+          "referent": "Sözü aktarılan müellif",
+          "irab": "Fetha üzere mebnî",
+          "syntax": "Sonraki cümle söylenen sözü bildirir (makûlü’l-kavl)."
+        }
+      }
+    },
     {
       "id": "p40_t1",
       "arabic": "الْبَابُ",
@@ -95,7 +120,8 @@
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وفِعْلالاً"
     },
     {
       "id": "p40_t7",
@@ -123,7 +149,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "bab": "Mülhak rubâî 5. bab",
           "pattern": "فَعْلَلَ",
           "transitivity": "Müteaddi",
@@ -131,7 +157,13 @@
           "person": "3. şahıs, müzekker, tekil",
           "presentForm": "يُجَلْبِبُ",
           "syntax": "Fiil ve haber"
-        }
+        },
+        "details": [
+          {
+            "label": "Binâ’ya göre",
+            "value": "Binâ’da جَلْبَبَ, ج ل ب kökünün son bâsı tekrarlanarak dört harfli kalıba uyar. Tekrarlanan bâ ilhâk harfidir."
+          }
+        ]
       }
     },
     {
@@ -141,7 +173,7 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "pattern": "يُفَعْلِلُ",
           "bab": "Mülhak rubâî 5. bab",
           "conjugation": "Fiil-i muzâri, malûm",
@@ -158,7 +190,7 @@
       "analysis": {
         "kind": "Masdar",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "pattern": "فَعْلَلَة",
           "morphology": "Masdar",
           "wordForm": "Müfred, nekre, mansub",
@@ -170,18 +202,19 @@
       "id": "p40_t11",
       "arabic": "وَجِلْبَابًا",
       "punctuation": "،",
-      "gloss": "Ve cilbâben",
+      "gloss": "Ve cilbâb giydirmek",
       "analysis": {
         "kind": "Bağlaç + masdar",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "pattern": "فِعْلَال",
           "structure": "وَ atıf harfi, جِلْبَابًا matûf masdardır.",
           "morphology": "Alternatif masdar",
           "wordForm": "Müfred, nekre, mansub",
           "irab": "Fetha ile mansub"
         }
-      }
+      },
+      "printedArabic": "وجِلْبَابًا"
     },
     {
       "id": "p40_t12",
@@ -519,10 +552,10 @@
       "analysis": {
         "kind": "Fiil",
         "fields": {
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "bab": "Mülhak rubâî 5. bab",
           "pattern": "فَعْلَلَ",
-          "transitivity": "Müteaddi",
+          "transitivity": "Bab geçişli olarak tanıtılır. Buradaki örnekte açık nesne yoktur.",
           "conjugation": "Fiil-i mâzi, malûm",
           "person": "3. şahıs, müzekker, tekil",
           "presentForm": "يُجَلْبِبُ",
@@ -539,7 +572,7 @@
     {
       "id": "p40_t33",
       "arabic": "زَيْدٌ",
-      "printedArabic": "زيد",
+      "printedArabic": "زيدٌ",
       "gloss": "Zeyd",
       "analysis": {
         "kind": "Özel isim",
@@ -555,7 +588,7 @@
       "id": "p40_t34",
       "arabic": "إِذَا",
       "printedArabic": "إذا",
-      "gloss": "Şöyle ki",
+      "gloss": "-dığı zaman",
       "analysis": {
         "kind": "Şart/tefsir zarfı",
         "fields": {
@@ -567,7 +600,7 @@
     {
       "id": "p40_t35",
       "arabic": "لَبِسَ",
-      "printedArabic": "لبس",
+      "printedArabic": "لبِسَ",
       "gloss": "Giydi",
       "analysis": {
         "kind": "Fiil",
@@ -577,25 +610,237 @@
           "person": "3. şahıs, müzekker, tekil",
           "transitivity": "Müteaddi",
           "presentForm": "يَلْبَسُ",
-          "syntax": "Fiil"
+          "syntax": "Fiil",
+          "hiddenPronoun": "هُوَ (Zeyd)"
         }
       }
     },
     {
       "id": "p40_t36",
       "arabic": "الْجِلْبَابَ",
-      "printedArabic": "الجلباب",
+      "printedArabic": "الجِلْبابَ",
       "gloss": "Cilbâbı",
       "analysis": {
         "kind": "İsim",
         "fields": {
           "role": "Mef‘ûlün bih",
-          "root": "ج ل ب ب",
+          "root": "ج ل ب",
           "wordForm": "Müfred, müzekker, marife",
           "syntax": "Mef‘ûlün bih",
           "irab": "Fetha ile mansub"
         }
       }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p40_g2_3",
+      "tokenIds": [
+        "p40_t1",
+        "p40_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Beşinci bab",
+      "explanation": "Sıra sayısı, belirli olan bab ismine belirlilik ve i‘rab bakımından uyar.",
+      "parentId": "p40_g1_7"
+    },
+    {
+      "id": "p40_g18_19",
+      "tokenIds": [
+        "p40_t17",
+        "p40_t18"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "dört harf",
+      "explanation": "Üçten ona kadar sayıların ardından sayılan isim çoğul ve mecrûr gelir.",
+      "parentId": "p40_g17_19"
+    },
+    {
+      "id": "p40_g27_28",
+      "tokenIds": [
+        "p40_t26",
+        "p40_t27"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "sonunda",
+      "explanation": "Fî harf-i cer, âhir ise kendisinden sonraki zamire muzaf olan isimdir.",
+      "parentId": "p40_g20_28"
+    },
+    {
+      "id": "p40_g33_34",
+      "tokenIds": [
+        "p40_t32",
+        "p40_t33"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd cilbâb giydi.",
+      "explanation": "Baskının örneğinde nesne sonraki açıklamada söylenir.",
+      "parentId": "p40_g32_34"
+    },
+    {
+      "id": "p40_g17_19",
+      "tokenIds": [
+        "p40_t16",
+        "p40_t17",
+        "p40_t18"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "dört harf üzere",
+      "explanation": "Alâ harf-i cerdir. Sayı muzaf, ardından gelen çoğul isim muzafun ileyhtir.",
+      "parentId": "p40_g14_28"
+    },
+    {
+      "id": "p40_g29_31",
+      "tokenIds": [
+        "p40_t28",
+        "p40_t29",
+        "p40_t30"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Burada yalnız geçişli kullanım anlatılır.",
+      "explanation": "Sondaki fakat sınırlama bildirir."
+    },
+    {
+      "id": "p40_g32_34",
+      "tokenIds": [
+        "p40_t31",
+        "p40_t32",
+        "p40_t33"
+      ],
+      "type": "Örnek",
+      "meaning": "Örnek kullanım · Zeyd cilbâb giydi.",
+      "explanation": "Nahvü kelimesinden sonra kuralı gösteren cümle gelir."
+    },
+    {
+      "id": "p40_g35_37",
+      "tokenIds": [
+        "p40_t34",
+        "p40_t35",
+        "p40_t36"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Cilbâbı giydiği zaman",
+      "explanation": "İzâ zamanı gösterir. Libise fiilinin nesnesi el-cilbâbdır."
+    },
+    {
+      "id": "p40_g4_7",
+      "tokenIds": [
+        "p40_t3",
+        "p40_t4",
+        "p40_t5",
+        "p40_t6"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Mâzi, muzâri ve iki masdar",
+      "explanation": "İlk iki kelime zaman bakımından ayrılır. Vâv, ikinci masdarı birincisine bağlar.",
+      "parentId": "p40_g1_7"
+    },
+    {
+      "id": "p40_g9_12",
+      "tokenIds": [
+        "p40_t8",
+        "p40_t9",
+        "p40_t10",
+        "p40_t11"
+      ],
+      "type": "Örnek dizisi",
+      "meaning": "cilbâb giymek fiilinin mâzisi, muzârisi ve iki masdarı",
+      "explanation": "Örnekte değişmeyen kök harflerini veznin fâ, ayn ve lâm harfleriyle karşılaştır.",
+      "parentId": "p40_g8_12"
+    },
+    {
+      "id": "p40_g8_12",
+      "tokenIds": [
+        "p40_t7",
+        "p40_t8",
+        "p40_t9",
+        "p40_t10",
+        "p40_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıbın örneği “cilbâb giymek” fiilidir.",
+      "explanation": "Mevzûnuhû ifadesindeki zamir az önceki vezne döner. Sonraki örnekler haberi oluşturur."
+    },
+    {
+      "id": "p40_g1_7",
+      "tokenIds": [
+        "p40_t0",
+        "p40_t1",
+        "p40_t2",
+        "p40_t3",
+        "p40_t4",
+        "p40_t5",
+        "p40_t6"
+      ],
+      "type": "Nakil cümlesi",
+      "meaning": "Beşinci babın mâzi, muzâri ve masdar kalıpları",
+      "explanation": "Kāle sözü aktarır. Ardından babın adı ve vezinleri sıralanır."
+    },
+    {
+      "id": "p40_g20_28",
+      "tokenIds": [
+        "p40_t19",
+        "p40_t20",
+        "p40_t21",
+        "p40_t22",
+        "p40_t23",
+        "p40_t24",
+        "p40_t25",
+        "p40_t26",
+        "p40_t27"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "son kök harfinin tekrarıyla",
+      "explanation": "Bâ harfi, harf sayısının nasıl oluştuğunu açıklayan ziyâde masdarının başındadır.",
+      "parentId": "p40_g14_28"
+    },
+    {
+      "id": "p40_g14_28",
+      "tokenIds": [
+        "p40_t13",
+        "p40_t14",
+        "p40_t15",
+        "p40_t16",
+        "p40_t17",
+        "p40_t18",
+        "p40_t19",
+        "p40_t20",
+        "p40_t21",
+        "p40_t22",
+        "p40_t23",
+        "p40_t24",
+        "p40_t25",
+        "p40_t26",
+        "p40_t27"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzisinin son kök harfinin tekrarıyla dört harfli olması",
+      "explanation": "En, muzâriyi nasb eder. Mâdîhi, yekûnenin ismidir. Harf sayısını bildiren kısım haber görevindedir.",
+      "parentId": "p40_g13_28"
+    },
+    {
+      "id": "p40_g13_28",
+      "tokenIds": [
+        "p40_t12",
+        "p40_t13",
+        "p40_t14",
+        "p40_t15",
+        "p40_t16",
+        "p40_t17",
+        "p40_t18",
+        "p40_t19",
+        "p40_t20",
+        "p40_t21",
+        "p40_t22",
+        "p40_t23",
+        "p40_t24",
+        "p40_t25",
+        "p40_t26",
+        "p40_t27"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı, mâzisinin dört harfli oluşundan tanırız.",
+      "explanation": "Alâmet kelimesi mübtedadır. Ardından gelen en ve fiil grubu haber görevindedir."
     }
   ]
 }

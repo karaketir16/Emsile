@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowRight, BookOpen, Check, Delete } from "lucide-react";
 import { passages } from "./data";
 import { savedWords } from "./notebook";
+import { currentToken } from "./ibare";
 import { useStudy } from "./progress";
 import {
   dueIds,
@@ -48,9 +49,9 @@ function loadCards(): Cards {
       if (!card || !modeKeys.includes(card.mode)) continue;
       const checked = restoreSchedule({ 0: card })[0];
       // Older cards were keyed by token alone. Keep their mode, due date and level.
-      const id = key.split(":")[0];
-      if (checked)
-        cards[cardKey(id, card.mode)] = { ...checked, mode: card.mode };
+      const id = cardKey(currentToken(key.split(":")[0]), card.mode);
+      if (checked && (!cards[id] || checked.due < cards[id].due))
+        cards[id] = { ...checked, mode: card.mode };
     }
   } catch {
     // Reading and the current round still work when browser storage is unavailable.

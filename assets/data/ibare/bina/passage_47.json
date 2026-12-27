@@ -117,5 +117,41 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p47_g6_7",
+      "tokenIds": [
+        "p47_t6",
+        "p47_t7"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "tedahrace kalıbına ilhak edilenler için",
+      "explanation": "Örnek fiil burada bir kalıbın adı olarak kullanılmıştır.",
+      "parentId": "p47_g4_7"
+    },
+    {
+      "id": "p47_g1_3",
+      "tokenIds": [
+        "p47_t1",
+        "p47_t2",
+        "p47_t3"
+      ],
+      "type": "İzafet",
+      "meaning": "Rubâî mezîdin mülhakları",
+      "explanation": "İlk ismi arkasından gelen isim grubuyla birlikte oku."
+    },
+    {
+      "id": "p47_g4_7",
+      "tokenIds": [
+        "p47_t4",
+        "p47_t5",
+        "p47_t6",
+        "p47_t7"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu grupta tedahrace kalıbına bağlanan beş bab vardır.",
+      "explanation": "Lâm harfi, babların hangi kalıba ilhak edildiğini gösterir."
+    }
   ]
 }

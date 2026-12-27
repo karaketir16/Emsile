@@ -57,5 +57,29 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p12_g1_3",
+      "tokenIds": [
+        "p12_t1",
+        "p12_t2",
+        "p12_t3"
+      ],
+      "type": "Örnek cümle",
+      "meaning": "Geçişsiz kullanıma örnek olarak “Zeyd güzel oldu” denir.",
+      "explanation": "نَحْوُ önceki kuralı örneğe bağlar. Cümlede Zeyd’in durumunu bildirmek için bir nesne gerekmez."
+    },
+    {
+      "id": "p12_g2_3",
+      "tokenIds": [
+        "p12_t2",
+        "p12_t3"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Zeyd güzel oldu.",
+      "explanation": "حَسُنَ mâzi fiil, زَيْدٌ sonundaki dammeyle merfû fâildir.",
+      "parentId": "p12_g1_3"
+    }
   ]
 }

@@ -666,5 +666,333 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p31_g1_5",
+      "tokenIds": [
+        "p31_t1",
+        "p31_t2",
+        "p31_t3",
+        "p31_t4",
+        "p31_t5"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Üçüncü babın mâzi, muzâri ve masdar kalıpları veriliyor.",
+      "explanation": "Üç harf eklenen fiillerin kendi içinde sıralandığına dikkat et."
+    },
+    {
+      "id": "p31_g1_2",
+      "tokenIds": [
+        "p31_t1",
+        "p31_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "Üçüncü bab",
+      "explanation": "الْبَابُ isimdir. Hemen ardından gelen sıra sayısı bu isme uyan sıfattır.",
+      "parentId": "p31_g1_5"
+    },
+    {
+      "id": "p31_g3_5",
+      "tokenIds": [
+        "p31_t3",
+        "p31_t4",
+        "p31_t5"
+      ],
+      "type": "Vezin dizisi",
+      "meaning": "Geçmiş zaman, muzâri ve masdar kalıbı",
+      "explanation": "Önce mâzi ile muzâriyi ayır. Sonra zamanı ve şahsı gösteren ekleri taşımayan masdarı bul.",
+      "parentId": "p31_g1_5"
+    },
+    {
+      "id": "p31_g6_9",
+      "tokenIds": [
+        "p31_t6",
+        "p31_t7",
+        "p31_t8",
+        "p31_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu kalıba “çok hızlı yürüdü” fiilinin çekimi örnek verilir.",
+      "explanation": "مَوْزُونُهُ ifadesi önceki kalıba döner. Kök harflerini hem çekimli fiillerde hem masdarda bul."
+    },
+    {
+      "id": "p31_g7_9",
+      "tokenIds": [
+        "p31_t7",
+        "p31_t8",
+        "p31_t9"
+      ],
+      "type": "Fiil ve masdar",
+      "meaning": "Çok hızlı yürüdü, çok hızlı yürüyor, çok hızlı yürümek",
+      "explanation": "İlk iki biçim kişiye ve zamana bağlıdır. Üçüncü biçim eylemin adıdır. Vâvın üzerindeki şedde iki vâvı gösterir.",
+      "parentId": "p31_g6_9"
+    },
+    {
+      "id": "p31_g10_24",
+      "tokenIds": [
+        "p31_t10",
+        "p31_t11",
+        "p31_t12",
+        "p31_t13",
+        "p31_t14",
+        "p31_t15",
+        "p31_t16",
+        "p31_t17",
+        "p31_t18",
+        "p31_t19",
+        "p31_t20",
+        "p31_t21",
+        "p31_t22",
+        "p31_t23",
+        "p31_t24"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu babı mâzinin altı harfli oluşu ve ek harflerin yeriyle tanırız.",
+      "explanation": "عَلَامَتُهُ mübtedadır. أَنْ ile başlayan bölüm, babı nasıl tanıyacağımızı haber verir. Vâvın üzerindeki şedde iki vâvı gösterir."
+    },
+    {
+      "id": "p31_g11_24",
+      "tokenIds": [
+        "p31_t11",
+        "p31_t12",
+        "p31_t13",
+        "p31_t14",
+        "p31_t15",
+        "p31_t16",
+        "p31_t17",
+        "p31_t18",
+        "p31_t19",
+        "p31_t20",
+        "p31_t21",
+        "p31_t22",
+        "p31_t23",
+        "p31_t24"
+      ],
+      "type": "Masdar-ı müevvel",
+      "meaning": "Mâzinin başa hemze ve kökün son iki harfi arasına iki vâv eklenerek altı harfli olması",
+      "explanation": "أَنْ, يَكُونَ fiilini nasb eder. مَاضِيهِ onun ismidir. عَلَى ile başlayan öbek haber görevindedir.",
+      "parentId": "p31_g10_24"
+    },
+    {
+      "id": "p31_g14_16",
+      "tokenIds": [
+        "p31_t14",
+        "p31_t15",
+        "p31_t16"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "altı harf üzere",
+      "explanation": "عَلَى kendisinden sonra gelen sayıyı mecrûr yapar. Bu sayı mâzinin eklerle birlikte kaç harften oluştuğunu bildirir.",
+      "parentId": "p31_g11_24"
+    },
+    {
+      "id": "p31_g15_16",
+      "tokenIds": [
+        "p31_t15",
+        "p31_t16"
+      ],
+      "type": "Sayı tamlaması",
+      "meaning": "altı harf",
+      "explanation": "أَحْرُفٍ neyin sayıldığını belirtir. Sayı tamlamasının ikinci ögesi olduğu için çoğul ve mecrûrdur.",
+      "parentId": "p31_g14_16"
+    },
+    {
+      "id": "p31_g17_20",
+      "tokenIds": [
+        "p31_t17",
+        "p31_t18",
+        "p31_t19",
+        "p31_t20"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Başına hemze eklenmesiyle",
+      "explanation": "بِزِيَادَةِ kelimesini izleyen harf adı, neyin eklendiğini bildirir. Konumu فِي أَوَّلِهِ gösterir.",
+      "parentId": "p31_g11_24"
+    },
+    {
+      "id": "p31_g17_18",
+      "tokenIds": [
+        "p31_t17",
+        "p31_t18"
+      ],
+      "type": "İzafet",
+      "meaning": "Bir hemze harfinin eklenmesiyle",
+      "explanation": "زِيَادَةِ masdardır. Tamlayan, eklenen harfin adıdır.",
+      "parentId": "p31_g17_20"
+    },
+    {
+      "id": "p31_g19_20",
+      "tokenIds": [
+        "p31_t19",
+        "p31_t20"
+      ],
+      "type": "Câr-mecrûr",
+      "meaning": "Başında",
+      "explanation": "أَوَّلِ kelimesi فِي sebebiyle mecrûrdur. Sondaki zamir mâzi biçimine döner.",
+      "parentId": "p31_g17_20"
+    },
+    {
+      "id": "p31_g21_24",
+      "tokenIds": [
+        "p31_t21",
+        "p31_t22",
+        "p31_t23",
+        "p31_t24"
+      ],
+      "type": "Ek harf ve yeri",
+      "meaning": "Araya iki vâv eklenmesi",
+      "explanation": "İki vâv şedde ile yazılır. بَيْنَ ile başlayan ifade ekin yerini söyler.",
+      "parentId": "p31_g11_24"
+    },
+    {
+      "id": "p31_g22_24",
+      "tokenIds": [
+        "p31_t22",
+        "p31_t23",
+        "p31_t24"
+      ],
+      "type": "Zarf ve izafet",
+      "meaning": "İkinci ve üçüncü kök harfleri arasında",
+      "explanation": "بَيْنَ yer bildirir. İlk harf adı muzafun ileyh, ikinci ad ona atfedilmiştir. Örnekte burada وّ bulunur.",
+      "parentId": "p31_g21_24"
+    },
+    {
+      "id": "p31_g25_28",
+      "tokenIds": [
+        "p31_t25",
+        "p31_t26",
+        "p31_t27",
+        "p31_t28"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu bab da geçişsiz bir oluşun kuvvetini bildirir.",
+      "explanation": "بِنَاؤُهُ ile işlev sorusu açılır. لِ ile başlayan öbek, yürüyüşün hızını anlatır."
+    },
+    {
+      "id": "p31_g27_28",
+      "tokenIds": [
+        "p31_t27",
+        "p31_t28"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Geçişsiz fiilde mübalağa için",
+      "explanation": "مُبَالَغَةِ kelimesi لِ ile mecrûr, اللَّازِمِ kelimesi de onun tamlayanıdır.",
+      "parentId": "p31_g25_28"
+    },
+    {
+      "id": "p31_g29_36",
+      "tokenIds": [
+        "p31_t29",
+        "p31_t30",
+        "p31_t31",
+        "p31_t32",
+        "p31_t33",
+        "p31_t34",
+        "p31_t35",
+        "p31_t36"
+      ],
+      "type": "Gerekçe cümlesi",
+      "meaning": "Çünkü develerin hızlı yürümesi yalın fiille ifade edilir.",
+      "explanation": "لِأَنَّهُ ile açıklama başlar. يُقَالُ kelimesinden sonra söylenen örnek gelir."
+    },
+    {
+      "id": "p31_g31_32",
+      "tokenIds": [
+        "p31_t31",
+        "p31_t32"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Develer hızlı yürüdü.",
+      "explanation": "جَلَذَ yalın mâzi fiildir. الْإِبِلُ develeri topluca bildirir ve merfû fâildir.",
+      "parentId": "p31_g29_36"
+    },
+    {
+      "id": "p31_g33_36",
+      "tokenIds": [
+        "p31_t33",
+        "p31_t34",
+        "p31_t35",
+        "p31_t36"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Hızlı bir yürüyüşle gittiklerinde",
+      "explanation": "إِذَا olayın gerçekleştiği durumu açar. بِسُرْعَةٍ yürüyüşün nasıl olduğunu söyler.",
+      "parentId": "p31_g29_36"
+    },
+    {
+      "id": "p31_g34_35",
+      "tokenIds": [
+        "p31_t34",
+        "p31_t35"
+      ],
+      "type": "Fiil ve mef‘ûl-i mutlak",
+      "meaning": "Yürüyüp gittiler.",
+      "explanation": "سَيْرًا, سَارَ fiilinin kendi masdarıdır. Aynı eylemi adlandırır ve mansub gelir.",
+      "parentId": "p31_g33_36"
+    },
+    {
+      "id": "p31_g37_44",
+      "tokenIds": [
+        "p31_t37",
+        "p31_t38",
+        "p31_t39",
+        "p31_t40",
+        "p31_t41",
+        "p31_t42",
+        "p31_t43",
+        "p31_t44"
+      ],
+      "type": "Aktarma cümlesi",
+      "meaning": "Develer daha da hızlandığında ikinci fiil söylenir.",
+      "explanation": "وَيُقَالُ ikinci örneği ilkine bağlar. Aynı yürüyüşte hızın derecesi değişir."
+    },
+    {
+      "id": "p31_g38_39",
+      "tokenIds": [
+        "p31_t38",
+        "p31_t39"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Develer çok hızlı yürüdü.",
+      "explanation": "اِجْلَوَّذَ fiili yürüyüşteki hız artışını vurgular. الْإِبِلُ yine fâildir.",
+      "parentId": "p31_g37_44"
+    },
+    {
+      "id": "p31_g40_44",
+      "tokenIds": [
+        "p31_t40",
+        "p31_t41",
+        "p31_t42",
+        "p31_t43",
+        "p31_t44"
+      ],
+      "type": "Zaman cümlesi",
+      "meaning": "Yürüyüşlerinin hızı arttığında",
+      "explanation": "إِذَا sözü ikinci örneğin kullanım durumunu gösterir. Son iki kelimeyi önceki بِسُرْعَةٍ ile karşılaştır.",
+      "parentId": "p31_g37_44"
+    },
+    {
+      "id": "p31_g41_42",
+      "tokenIds": [
+        "p31_t41",
+        "p31_t42"
+      ],
+      "type": "Fiil ve mef‘ûl-i mutlak",
+      "meaning": "Yürüdüler.",
+      "explanation": "سَيْرًا, سَارَ fiilinin masdarıdır. Ardından gelen öbek bu yürüyüşü nitelendirir.",
+      "parentId": "p31_g40_44"
+    },
+    {
+      "id": "p31_g43_44",
+      "tokenIds": [
+        "p31_t43",
+        "p31_t44"
+      ],
+      "type": "Câr-mecrûr ve izafet",
+      "meaning": "Daha yüksek bir hızla",
+      "explanation": "زِيَادَةِ artışı bildirir. سُرْعَةٍ ise artan şeyin hız olduğunu açıklar.",
+      "parentId": "p31_g40_44"
+    }
   ]
 }

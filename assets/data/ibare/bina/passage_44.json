@@ -172,5 +172,59 @@
         }
       }
     }
+  ],
+  "phrases": [
+    {
+      "id": "p44_g1_2",
+      "tokenIds": [
+        "p44_t1",
+        "p44_t2"
+      ],
+      "type": "Sıfat tamlaması",
+      "meaning": "ikinci tür",
+      "explanation": "Sıra sayısı türü niteler.",
+      "parentId": "p44_g1_9"
+    },
+    {
+      "id": "p44_g10_11",
+      "tokenIds": [
+        "p44_t10",
+        "p44_t11"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "Bu tür iki babdır.",
+      "explanation": "İkil biçimdeki haber iki bab bulunduğunu gösterir."
+    },
+    {
+      "id": "p44_g5_9",
+      "tokenIds": [
+        "p44_t5",
+        "p44_t6",
+        "p44_t7",
+        "p44_t8",
+        "p44_t9"
+      ],
+      "type": "Fiil cümlesi",
+      "meaning": "Dört harfli köke iki harf eklendi.",
+      "explanation": "Harfâni nâib-i fâildir. İkil olduğu için elif ile merfûdur.",
+      "parentId": "p44_g1_9"
+    },
+    {
+      "id": "p44_g1_9",
+      "tokenIds": [
+        "p44_t1",
+        "p44_t2",
+        "p44_t3",
+        "p44_t4",
+        "p44_t5",
+        "p44_t6",
+        "p44_t7",
+        "p44_t8",
+        "p44_t9"
+      ],
+      "type": "İsim cümlesi",
+      "meaning": "İkinci tür, rubâîye iki harf eklenen gruptur.",
+      "explanation": "Mâ ile başlayan kısım tanımı verir."
+    }
   ]
 }

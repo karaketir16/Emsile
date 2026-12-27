@@ -19,7 +19,9 @@ test("7–35. babların vezinleri ve örnekleri Binâ pasajlarıyla eşleşir", 
     expect(split).toBeGreaterThan(0);
     const join = (masdars: string[]) =>
       masdars.map((item, i) => (i ? "وَ" + item : item));
-    expect(words.slice(lesson.passage === 34 ? 3 : 2, split)).toEqual([
+    expect(
+      words.slice(split - 2 - lesson.patternMasdars.length, split),
+    ).toEqual([
       lesson.patternPast,
       lesson.patternPresent,
       ...join(lesson.patternMasdars),

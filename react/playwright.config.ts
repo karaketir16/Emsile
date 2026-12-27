@@ -17,6 +17,7 @@ export default defineConfig({
   projects: [
     {
       name: "phone",
+      testIgnore: "**/verbs.spec.ts",
       use: {
         viewport: { width: 360, height: 800 },
         isMobile: true,

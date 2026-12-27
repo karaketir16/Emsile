@@ -1,4 +1,63 @@
 import { test, expect } from "@playwright/test";
+import { forms } from "../app/data";
+
+test("Fiil, çekim seçimi ve yer imi sayfa geçişlerinde korunur", async ({
+  page,
+}) => {
+  await page.goto("./#cekimler/mazi/malum/0");
+  await page.getByLabel("Fiil", { exact: true }).selectOption("fataha");
+  await expect(page.locator(".meaning [lang=ar]")).toHaveText("فَتَحَ");
+  await page.getByLabel("Çekim grubu").selectOption("muzari");
+  await expect(page.locator(".meaning [lang=ar]")).toHaveText("يَفْتَحُ");
+  await page.getByRole("button", { name: "Kaydet", exact: true }).click();
+  await page.getByLabel("Kaydedilenler").click();
+  await page.locator(".rows").getByText("يَفْتَحُ", { exact: true }).click();
+  await expect(page.getByLabel("Fiil", { exact: true })).toHaveValue("fataha");
+  await page.getByRole("link", { name: "Çoktan seçmeli" }).click();
+  await expect(
+    page.locator(".setup").getByLabel("Fiil", { exact: true }),
+  ).toHaveValue("fataha");
+  await expect(page.getByLabel("Çekim grubu")).toHaveValue("muzari");
+});
+
+test("Yeni fiiller eklenince eski zamir turunun hücreleri taşınır", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    const order = Array.from({ length: 14 }, (_, i) => 339 + i);
+    localStorage.setItem(
+      "emsile:progress:1",
+      JSON.stringify({
+        last: "pratik/tablo",
+        round: {
+          returnTo: "",
+          category: "zamirler",
+          voice: "independent",
+          mode: "tablo",
+          title: "Ayrı zamirler",
+          order,
+          cursor: 0,
+          answers: order.slice(0, 5),
+          errors: 0,
+          matchType: "meaning",
+          placed: { 339: 339 },
+          questions: [],
+        },
+      }),
+    );
+  });
+  await page.goto("./#pratik/tablo");
+  await expect(page.locator(".pool button")).toHaveCount(13);
+  await expect(page.locator("td button:disabled")).toContainText("هُمْ");
+  await expect
+    .poll(() =>
+      page.evaluate(
+        () =>
+          JSON.parse(localStorage.getItem("emsile:progress:1")!).round.order[0],
+      ),
+    )
+    .toBe(forms.length);
+});
 
 test("Harekesiz arama, kelimeye gitme ve yer imi", async ({ page }) => {
   await page.goto("./#ara");

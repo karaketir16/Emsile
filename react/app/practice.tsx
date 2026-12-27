@@ -1,6 +1,7 @@
 import { useState } from "react";
 import {
   ArrowRight,
+  CalendarClock,
   Check,
   ChevronRight,
   ListChecks,
@@ -12,6 +13,8 @@ import {
   modes,
   entries,
   categoryById,
+  availableCategories,
+  verbById,
   group,
   forms,
   labelVoice,
@@ -21,6 +24,12 @@ import {
 import { Heading, Segments } from "./ui";
 import { Filter, Grid } from "./sarf";
 import { useStudy } from "./progress";
+import {
+  dueIds,
+  formatReviewDate,
+  nextReviewDate,
+  recordAnswer,
+} from "./schedule";
 
 const quizLength = 10;
 
@@ -41,12 +50,14 @@ const all = [
       id: forms.length + i,
       label: p.labelTr,
       category: "zamirler",
+      verb: "",
       voice: p.kind,
       broken: false,
     })),
 ];
 
 export type Round = {
+  verb?: string;
   returnTo: string;
   category: string;
   voice: string;
@@ -69,7 +80,7 @@ export type Round = {
   }[];
 };
 function isQuiz(mode: string | undefined) {
-  return mode === "secim" || mode === "tekrar";
+  return mode === "secim" || mode === "tekrar" || mode === "aralikli";
 }
 export function finished(round: Round) {
   return isQuiz(round.mode)
@@ -97,6 +108,7 @@ function question(form: Form, items: Form[]) {
 
 function formDetails(form: Form) {
   const category = categoryById(form.category);
+  const verb = verbById(form.verb);
   const person = { first: "1. şahıs", second: "2. şahıs", third: "3. şahıs" }[
     form.person
   ];
@@ -105,6 +117,7 @@ function formDetails(form: Form) {
     form.number
   ];
   return [
+    `${verb.bab}. bab`,
     category.title,
     !category.noun && labelVoice(form.voice),
     person,
@@ -124,41 +137,60 @@ function hint(form: Form) {
   return "Tekil bir karşılık ara. Kelimenin sonundaki harekeye dikkat et.";
 }
 
-function practiceTitle(id: string, voice: string, kind: string) {
+function practiceTitle(id: string, voice: string, kind: string, past: string) {
   if (kind === "attached") return "Bitişik zamirler";
   if (kind === "independent") return "Ayrı zamirler";
   const category = categoryById(id);
-  return category.noun
-    ? category.title
-    : category.title + " · " + labelVoice(voice);
+  return [past, category.title, !category.noun && labelVoice(voice)]
+    .filter(Boolean)
+    .join(" · ");
 }
 export function Practice({
   mode,
   category,
   voice,
+  verb,
 }: {
   mode?: string;
   category?: string;
   voice?: string;
+  verb?: string;
 }) {
   const { progress, update } = useStudy();
-  const [id, setId] = useState(categoryById(category).id);
-  const [v, setVoice] = useState(voice);
-  const [kind, setKind] = useState("forms");
+  const previous = progress.round;
+  const matching = mode === "eslestir";
+  const review = mode === "tekrar";
+  const spaced = mode === "aralikli";
+  const quiz = isQuiz(mode);
+  const due = dueIds(progress.schedule);
+  const next = nextReviewDate(progress.schedule);
+  const round =
+    previous &&
+    previous.mode === mode &&
+    (!category || previous.category === category) &&
+    (!voice || previous.voice === voice) &&
+    (!(verb || category) || (previous.verb ?? "nasara") === (verb ?? "nasara"))
+      ? previous
+      : undefined;
+  const [verbId, setVerbId] = useState(verb ?? round?.verb);
+  const selectedVerb = verbById(verbId);
+  const [id, setId] = useState(() => {
+    const categories = availableCategories(selectedVerb.id);
+    return (
+      categories.find((c) => c.id === (category ?? round?.category)) ??
+      categories[0]
+    ).id;
+  });
+  const [v, setVoice] = useState(voice ?? round?.voice);
+  const [kind, setKind] = useState(
+    round?.category === "zamirler" ? round.voice : "forms",
+  );
   const [broken, setBroken] = useState(true);
   const [matchType, setMatch] = useState("meaning");
   const [choice, choose] = useState<number>();
   const [feedback, say] = useState("");
   const game = modes.find((m) => m.id === mode);
-  const previous = progress.round;
-  const round =
-    previous &&
-    previous.mode === mode &&
-    (!category || previous.category === category) &&
-    (!voice || previous.voice === voice)
-      ? previous
-      : undefined;
-  const icons = [ListChecks, Shuffle, Grid2X2, ListRestart];
+  const icons = [ListChecks, Shuffle, Grid2X2, ListRestart, CalendarClock];
   if (!game)
     return (
       <>
@@ -166,6 +198,20 @@ export function Practice({
         <div className="card rows">
           {modes.map(({ id, name, desc }, i) => {
             const Icon = icons[i];
+            let description = desc;
+            if (id === "aralikli") {
+              if (due.length)
+                description = `Bugün ${due.length} çekim seni bekliyor.`;
+              else if (next)
+                description = `Sonraki tekrar ${formatReviewDate(next)}.`;
+            } else if (id === "tekrar" && progress.review.length) {
+              description =
+                progress.review.length + " çekim tekrarını bekliyor.";
+            }
+            if (previous?.mode === id) {
+              if (!finished(previous)) description = "Kaldığın yerden devam et";
+              else if (id !== "aralikli") description = "Sonucu gör";
+            }
             return (
               <a key={id} href={"#pratik/" + id} className="muRow">
                 <div className="tile">
@@ -173,15 +219,7 @@ export function Practice({
                 </div>
                 <div className="flex-1">
                   <h3>{name}</h3>
-                  <p>
-                    {previous?.mode === id
-                      ? finished(previous)
-                        ? "Sonucu gör"
-                        : "Kaldığın yerden devam et"
-                      : id === "tekrar" && progress.review.length
-                        ? progress.review.length + " çekim tekrarını bekliyor."
-                        : desc}
-                  </p>
+                  <p>{description}</p>
                 </div>
                 <ChevronRight />
               </a>
@@ -190,15 +228,37 @@ export function Practice({
         </div>
       </>
     );
-  const matching = mode === "eslestir";
-  const review = mode === "tekrar";
-  const quiz = isQuiz(mode);
   const pronoun = !matching && !quiz && kind !== "forms";
-  const { chosen, items } = group(id, v);
+  const { chosen, items } = group(id, v, selectedVerb.id);
   const pool = pronoun
     ? all.filter((f) => f.category === "zamirler" && f.voice === kind)
     : items.filter((f) => broken || !f.broken);
   const heading = <Heading title={game.name} back="pratik" label="Pratik" />;
+  if (spaced && !round && !due.length)
+    return (
+      <>
+        {heading}
+        <section className="card setup">
+          <CalendarClock size={30} />
+          <h2>
+            {next ? "Bugünkü tekrarların tamamlandı" : "İlk tekrarını planla"}
+          </h2>
+          <p>
+            {next
+              ? `Sonraki tekrarın ${formatReviewDate(next)}.`
+              : "Çoktan seçmeli bir soru çöz. Çalıştığın çekim yarın burada görünecek."}
+          </p>
+          <p>
+            Doğru yanıtlarla tekrar aralığı 1, 3, 7, 14 ve 30 güne çıkar. Yanlış
+            yanıtladığın çekimi ertesi gün tekrar görürsün.
+          </p>
+          <a className="primary" href="#pratik/secim">
+            Çoktan seçmeli çalış
+            <ArrowRight size={17} />
+          </a>
+        </section>
+      </>
+    );
   if (review && !round && !progress.review.length)
     return (
       <>
@@ -217,23 +277,27 @@ export function Practice({
       </>
     );
   function start() {
-    const order = review
-      ? shuffle(progress.review).slice(0, quizLength)
-      : shuffle(matching ? entries.map((_, i) => i) : pool.map((f) => f.id));
-    const title = review
-      ? "Yanlışlarım"
-      : matching
-        ? "Emsile-i Muhtelife"
-        : practiceTitle(id, chosen, kind);
+    const order = spaced
+      ? due.slice(0, quizLength)
+      : review
+        ? shuffle(progress.review).slice(0, quizLength)
+        : shuffle(matching ? entries.map((_, i) => i) : pool.map((f) => f.id));
+    const title =
+      review || spaced
+        ? game!.name
+        : matching
+          ? "Emsile-i Muhtelife"
+          : practiceTitle(id, chosen, kind, selectedVerb.past);
     const questions = quiz
       ? order
           .slice(0, quizLength)
           .map((n) => {
             const form = forms[n];
             // A review can span several groups, even when it contains just one form.
-            const choices = review
-              ? group(form.category, form.voice).items
-              : pool;
+            const choices =
+              review || spaced
+                ? group(form.category, form.voice, form.verb).items
+                : pool;
             return question(form, choices);
           })
           .filter((q) => q.options.length > 1)
@@ -243,6 +307,7 @@ export function Practice({
         ? (previous?.returnTo ?? "")
         : progress.last,
       category: pronoun ? "zamirler" : id,
+      verb: selectedVerb.id,
       voice: pronoun ? kind : chosen,
       mode: game!.id,
       title,
@@ -255,7 +320,7 @@ export function Practice({
       placed: {},
     };
     update({ round, last: "pratik/" + mode });
-    if (category) location.replace("#pratik/" + mode);
+    if (category || verb) location.replace("#pratik/" + mode);
     say("");
     choose(undefined);
   }
@@ -265,7 +330,16 @@ export function Practice({
         {heading}
         <section className="card setup">
           <p>{game.desc}</p>
-          {review ? (
+          {spaced ? (
+            <>
+              <h2>Bugün {due.length} çekim</h2>
+              <p>
+                Bu turda {Math.min(quizLength, due.length)} soru çözeceksin. İlk
+                denemede hatırladığın çekimleri daha seyrek, zorlandıklarını
+                yarın yeniden göreceksin.
+              </p>
+            </>
+          ) : review ? (
             <p>
               Listende {progress.review.length} çekim var. Bu turda{" "}
               {Math.min(quizLength, progress.review.length)} soru çözeceksin.
@@ -299,6 +373,15 @@ export function Practice({
                   <Filter
                     category={id}
                     voice={v}
+                    verb={selectedVerb.id}
+                    onVerbChange={(nextVerb) => {
+                      const categories = availableCategories(nextVerb);
+                      const category =
+                        categories.find((c) => c.id === id) ?? categories[0];
+                      setVerbId(nextVerb);
+                      setId(category.id);
+                      setVoice(group(category.id, chosen, nextVerb).chosen);
+                    }}
                     onChange={(c, v) => {
                       setId(c);
                       setVoice(v);
@@ -354,6 +437,23 @@ export function Practice({
           <p>
             {round.title} · {total} doğru · {errors} hata
           </p>
+          {quiz && next && !due.length && (
+            <p>Sonraki tekrarın {formatReviewDate(next)}.</p>
+          )}
+          {spaced && !due.length && (
+            <p>Bugün için planlanan tüm çekimleri tamamladın.</p>
+          )}
+          {quiz &&
+            due.length > 0 &&
+            (spaced ? (
+              <button className="primary" onClick={start}>
+                Kalan çekimleri çalış ({due.length})<ArrowRight size={17} />
+              </button>
+            ) : (
+              <a className="outline" href="#pratik/aralikli">
+                Bugünkü tekrarları çalış ({due.length})<ArrowRight size={17} />
+              </a>
+            ))}
           {review && !progress.review.length && (
             <p>Tekrar listendeki tüm çekimleri doğru yanıtladın.</p>
           )}
@@ -363,13 +463,13 @@ export function Practice({
               <ArrowRight size={17} />
             </button>
           )}
-          {mode === "secim" && progress.review.length > 0 && (
+          {(mode === "secim" || spaced) && progress.review.length > 0 && (
             <a className="primary" href="#pratik/tekrar">
               Yanlışlarımı çalış ({progress.review.length})
               <ArrowRight size={17} />
             </a>
           )}
-          {review ? (
+          {review || spaced ? (
             <a className="outline" href="#pratik">
               Pratiğe dön
             </a>
@@ -391,6 +491,7 @@ export function Practice({
       attempts: progress.attempts + 1,
       correct: progress.correct + Number(ok),
       review: reviewIds,
+      ...(quiz && { schedule: recordAnswer(progress.schedule, form.id, ok) }),
       round: { ...round!, ...patch, errors: errors + Number(!ok) },
       last: "pratik/" + mode,
     });
@@ -448,7 +549,7 @@ export function Practice({
           {round.title} · {count} / {total}
         </strong>
         <button className="outline" onClick={reset}>
-          {review ? "Turu bitir" : "Konuyu değiştir"}
+          {review || spaced ? "Turu bitir" : "Konuyu değiştir"}
         </button>
       </div>
       <progress value={count} max={total} />
@@ -500,6 +601,12 @@ export function Practice({
             <>
               <p className="rounded-xl bg-emerald-50 p-3 text-sm text-emerald-950">
                 {formDetails(form)}
+                {progress.schedule[form.id] && (
+                  <span className="block">
+                    Sonraki tekrar{" "}
+                    {formatReviewDate(progress.schedule[form.id].due)}
+                  </span>
+                )}
                 {review && (
                   <span className="block">
                     Bu çekim tekrar listenden çıktı.

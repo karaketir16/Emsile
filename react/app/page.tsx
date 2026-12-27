@@ -11,6 +11,8 @@ import {
   House,
   Search,
   ListRestart,
+  CalendarCheck,
+  Layers,
   ChartNoAxesColumn,
   ScrollText,
 } from "lucide-react";
@@ -22,7 +24,11 @@ import {
   rules,
   group,
   categoryById,
+  lessonIds,
+  verbById,
 } from "./data";
+import { Babs } from "./babs";
+import { dueIds, nextReviewDate, formatReviewDate } from "./schedule";
 import { Study, useStudy, useSession } from "./progress";
 import { Library } from "./library";
 import { Lessons, Tables } from "./sarf";
@@ -58,7 +64,18 @@ const areas = [
 const nav = [{ id: "ana", title: "Ana sayfa", icon: House }, ...areas];
 
 function subtitle(route: string) {
-  const [page, id, voice] = route.split("/");
+  const [page, id, voice, , verbId] = route.split("/");
+  if (page === "bablar") {
+    const verb = verbById(id);
+    return (
+      <>
+        <bdi lang="ar">
+          {verb.past} – {verb.present}
+        </bdi>{" "}
+        · {verb.meaning}
+      </>
+    );
+  }
   if (page === "ibare")
     return passages[Number(id) - 1]?.section + " · " + id + ". pasaj";
   if (page === "dersler")
@@ -69,10 +86,17 @@ function subtitle(route: string) {
     if (id === "zamirler")
       return voice === "attached" ? "Bitişik zamirler" : "Ayrı zamirler";
     const category = categoryById(id);
-    return category.noun
-      ? "İsim çekimleri"
-      : "Çekim tablosu · " +
-          (group(category.id, voice).chosen === "mechul" ? "Meçhul" : "Malum");
+    return category.noun ? (
+      "İsim çekimleri"
+    ) : (
+      <>
+        <bdi lang="ar">{verbById(verbId).past}</bdi> · {verbById(verbId).bab}.
+        bab ·{" "}
+        {group(category.id, voice, verbById(verbId).id).chosen === "mechul"
+          ? "Meçhul"
+          : "Malum"}
+      </>
+    );
   }
   return "Alıştırmayı sürdür.";
 }
@@ -82,31 +106,46 @@ function Home() {
   const result = last.startsWith("pratik/") && p.round && finished(p.round);
   const [page, id] = last.split("/");
   const activeRound = page === "pratik" ? p.round : undefined;
-  const completedLesson = page === "dersler" && p.lessons.includes(id);
+  const lessonId = page === "bablar" ? last : id;
+  const completedLesson =
+    (page === "dersler" || page === "bablar") && p.lessons.includes(lessonId);
   const completedReading = page === "ibare" && p.read.includes(Number(id));
-  const sequence = ["muhtelife", ...categories.map((c) => c.id)];
+  const sequence = lessonIds;
   const nextLesson = completedLesson
     ? sequence
-        .slice(sequence.indexOf(id) + 1)
+        .slice(sequence.indexOf(lessonId) + 1)
         .find((c) => !p.lessons.includes(c))
     : undefined;
   const nextReading = completedReading
     ? passages.findIndex((_, i) => i >= Number(id) && !p.read.includes(i + 1))
     : -1;
   const next = nextLesson
-    ? "dersler/" + nextLesson
+    ? nextLesson.startsWith("bablar/")
+      ? nextLesson
+      : "dersler/" + nextLesson
     : nextReading >= 0
       ? "ibare/" + (nextReading + 1)
       : undefined;
   const [day, setDay] = useState(0);
   useEffect(() => {
-    const now = new Date();
-    setDay(
-      Math.floor(
-        Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000,
-      ),
-    );
+    function refreshDay() {
+      const now = new Date();
+      setDay(
+        Math.floor(
+          Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000,
+        ),
+      );
+    }
+    refreshDay();
+    const timer = window.setInterval(refreshDay, 60000);
+    window.addEventListener("focus", refreshDay);
+    return () => {
+      clearInterval(timer);
+      window.removeEventListener("focus", refreshDay);
+    };
   }, []);
+  const due = dueIds(p.schedule).length;
+  const scheduled = nextReviewDate(p.schedule);
   const i = day % entries.length;
   const word = entries[i];
   return (
@@ -138,6 +177,30 @@ function Home() {
           )}
         </div>
       </section>
+      <div className="studyShortcuts">
+        <a href="#bablar">
+          <Layers />
+          <div>
+            <strong>Altı bab</strong>
+            <p>Mâzi ve muzâriyi karşılaştır</p>
+          </div>
+          <ArrowRight size={17} />
+        </a>
+        <a href="#pratik/aralikli">
+          <CalendarCheck />
+          <div>
+            <strong>Aralıklı tekrar</strong>
+            <p>
+              {due
+                ? "Bugün " + due + " çekim hazır"
+                : scheduled
+                  ? "Sonraki tekrar · " + formatReviewDate(scheduled)
+                  : "İlk soruyla planını başlat"}
+            </p>
+          </div>
+          <ArrowRight size={17} />
+        </a>
+      </div>
       {p.review.length > 0 && (
         <a className="reviewLink" href="#pratik/tekrar">
           <ListRestart size={22} />
@@ -231,7 +294,7 @@ function Home() {
 export default function Page() {
   const session = useSession();
   const { route } = session;
-  const [page, id, sub, cell] = route.split("/");
+  const [page, id, sub, cell, verb] = route.split("/");
   return (
     <Study.Provider value={session}>
       <header>
@@ -246,7 +309,11 @@ export default function Page() {
             {nav.map(({ id, title, icon: Icon }) => (
               <a
                 key={id}
-                aria-current={page === id ? "page" : undefined}
+                aria-current={
+                  (page === "bablar" ? "dersler" : page) === id
+                    ? "page"
+                    : undefined
+                }
                 href={"#" + id}
               >
                 <Icon size={18} strokeWidth={1.8} />
@@ -271,14 +338,22 @@ export default function Page() {
             saklanacak.
           </p>
         )}
-        {page === "dersler" ? (
+        {page === "bablar" ? (
+          <Babs id={id} />
+        ) : page === "dersler" ? (
           <Lessons id={id} />
         ) : page === "cekimler" ? (
-          <Tables id={id} voice={sub} cell={Number(cell)} />
+          <Tables id={id} voice={sub} cell={Number(cell)} verb={verb} />
         ) : page === "ibare" ? (
           <Reader index={Number(id) - 1} tokenId={sub} />
         ) : page === "pratik" ? (
-          <Practice key={route} mode={id} category={sub} voice={cell} />
+          <Practice
+            key={route}
+            mode={id}
+            category={sub}
+            voice={cell}
+            verb={verb}
+          />
         ) : page === "ara" || page === "kayit" ? (
           <Library savedOnly={page === "kayit"} />
         ) : (

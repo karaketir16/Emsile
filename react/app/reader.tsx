@@ -9,7 +9,7 @@ import {
   Minus,
   Plus,
 } from "lucide-react";
-import { book, fields, passages } from "./data";
+import { book, fields, passages, verbs, group, tableRoute } from "./data";
 import { BookmarkButton, Complete, Heading } from "./ui";
 import { useStudy } from "./progress";
 import styles from "./reader.module.css";
@@ -292,6 +292,18 @@ function Text({
   if (!content) return <p role="status">Pasaj yükleniyor…</p>;
   const token = content.tokens[selected];
   const analysis = token.analysis;
+  const verb = verbs.find((v) => v.root === analysis.fields?.root);
+  function tableForWord() {
+    if (!verb) return;
+    for (const key of ["mazi", "muzari"]) {
+      const choices = group(key, "malum", verb.id);
+      const index = choices.items.findIndex(
+        (f) => f.arabic === token.arabic.normalize("NFKC"),
+      );
+      if (index >= 0) return tableRoute(key, choices.chosen, index, verb.id);
+    }
+    return tableRoute("mazi", "malum", 0, verb.id);
+  }
   const details = (
     <>
       <span lang="ar" dir="rtl">
@@ -313,17 +325,15 @@ function Text({
           </div>
         ))}
       </dl>
-      {analysis.fields?.root === "ن ص ر" && (
-        <a
-          className="outline"
-          href={
-            token.arabic.includes("يَنْصُر")
-              ? "#cekimler/muzari"
-              : "#cekimler/mazi"
-          }
-        >
-          Çekimleri gör
-        </a>
+      {verb && (
+        <div className="flex gap-3 flex-wrap items-center">
+          <a className="outline" href={"#" + tableForWord()}>
+            Çekimleri gör
+          </a>
+          <a className="nextLink" href={"#bablar/" + verb.id}>
+            {verb.bab}. babı incele
+          </a>
+        </div>
       )}
     </>
   );

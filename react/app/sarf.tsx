@@ -9,6 +9,10 @@ import {
   rules,
   entries,
   type Form,
+  verbs,
+  verbById,
+  availableCategories,
+  tableRoute,
 } from "./data";
 import { Heading, Segments, Complete, BookmarkButton } from "./ui";
 import { useStudy } from "./progress";
@@ -21,13 +25,26 @@ export function Lessons({ id }: { id?: string }) {
     return (
       <>
         <Heading title="Dersler" />
-        <a href="#dersler/muhtelife" className="card feature">
-          <div>
-            <h2>Emsile-i Muhtelife</h2>
-            <p>24 sîga ve Türkçe anlamları</p>
-          </div>
-          {lessons.includes("muhtelife") ? <CheckCircle2 /> : <ArrowRight />}
-        </a>
+        <div className="courseLinks">
+          <a href="#dersler/muhtelife" className="card feature">
+            <div>
+              <h2>Emsile-i Muhtelife</h2>
+              <p>24 sîga ve Türkçe anlamları</p>
+            </div>
+            {lessons.includes("muhtelife") ? <CheckCircle2 /> : <ArrowRight />}
+          </a>
+          <a href="#bablar" className="card feature">
+            <div>
+              <h2>Sülâsî mücerred</h2>
+              <p>Altı babın vezinleri ve örnek fiilleri</p>
+            </div>
+            {verbs.every((v) => lessons.includes("bablar/" + v.id)) ? (
+              <CheckCircle2 />
+            ) : (
+              <ArrowRight />
+            )}
+          </a>
+        </div>
         <h2 className="sectionTitle">Emsile-i Muttaride</h2>
         <div className="lessonList">
           {categories.map((c, i) => (
@@ -131,20 +148,37 @@ export function Filter({
   category,
   voice,
   onChange,
+  verb = "nasara",
+  onVerbChange,
 }: {
   category: string;
   voice?: string;
   onChange: (id: string, v?: string) => void;
+  verb?: string;
+  onVerbChange?: (id: string) => void;
 }) {
-  const { voices, chosen } = group(category, voice);
+  const { voices, chosen } = group(category, voice, verb);
   return (
     <div className="filters">
+      {onVerbChange && (
+        <select
+          aria-label="Fiil"
+          value={verb}
+          onChange={(e) => onVerbChange(e.target.value)}
+        >
+          {verbs.map((v) => (
+            <option key={v.id} value={v.id}>
+              {v.bab}. bab · {v.past} · {v.meaning}
+            </option>
+          ))}
+        </select>
+      )}
       <select
         aria-label="Çekim grubu"
         value={category}
         onChange={(e) => onChange(e.target.value)}
       >
-        {categories.map((c) => (
+        {availableCategories(verb).map((c) => (
           <option key={c.id} value={c.id}>
             {c.title}
           </option>
@@ -249,27 +283,51 @@ export function Tables({
   id,
   voice,
   cell,
+  verb,
 }: {
   id?: string;
   voice?: string;
   cell: number;
+  verb?: string;
 }) {
   const zamir = id === "zamirler";
-  const category = categoryById(id);
-  const { items, chosen } = group(category.id, voice);
+  const current = verbById(verb);
+  const category =
+    availableCategories(current.id).find((c) => c.id === id) ?? categories[0];
+  const { items, chosen } = group(category.id, voice, current.id);
   const kind = voice === "attached" ? "attached" : "independent";
   const data = pronouns.filter(
     (p) => p.kind === kind && !(p.person === "first" && p.number === "dual"),
   );
   const selected = zamir ? (data[cell] ?? data[0]) : (items[cell] ?? items[0]);
-  const base =
-    "cekimler/" + (zamir ? "zamirler/" + kind : category.id + "/" + chosen);
+  const route = (pos: number) =>
+    zamir
+      ? "cekimler/zamirler/" + kind + "/" + pos
+      : tableRoute(category.id, chosen, pos, current.id);
+  function changeTable(nextVerb: string, categoryId: string, voice?: string) {
+    const target =
+      availableCategories(nextVerb).find((c) => c.id === categoryId) ??
+      categories[0];
+    const next = group(target.id, voice ?? chosen, nextVerb);
+    const pos = next.items.findIndex(
+      (f) =>
+        f.person === selected.person &&
+        f.gender === selected.gender &&
+        f.number === selected.number,
+    );
+    location.hash = tableRoute(
+      target.id,
+      next.chosen,
+      Math.max(0, pos),
+      nextVerb,
+    );
+  }
   function button(f: Form | (typeof data)[number]) {
     const pos = "labelTr" in f ? data.indexOf(f) : items.indexOf(f);
     return (
       <a
         aria-current={selected === f ? "true" : undefined}
-        href={"#" + base + "/" + pos}
+        href={"#" + route(pos)}
       >
         <span lang="ar" dir="rtl">
           {f.arabic}
@@ -282,7 +340,7 @@ export function Tables({
     <>
       <Heading title="Çekimler">
         <BookmarkButton
-          place={base + "/" + (Number.isInteger(cell) ? cell : 0)}
+          place={route((zamir ? data : items)[cell] ? cell : 0)}
         />
       </Heading>
       <div className="actions">
@@ -311,17 +369,9 @@ export function Tables({
         <Filter
           category={category.id}
           voice={chosen}
-          onChange={(c, v) => {
-            const next = group(c, v ?? chosen);
-            const pos = next.items.findIndex(
-              (f) =>
-                f.person === selected.person &&
-                f.gender === selected.gender &&
-                f.number === selected.number,
-            );
-            location.hash =
-              "cekimler/" + c + "/" + next.chosen + "/" + Math.max(0, pos);
-          }}
+          verb={current.id}
+          onVerbChange={(v) => changeTable(v, category.id)}
+          onChange={(c, v) => changeTable(current.id, c, v)}
         />
       )}
       <section className="card meaning" aria-live="polite">
@@ -336,6 +386,15 @@ export function Tables({
           </strong>
           <p>{selected.meaning}</p>
         </div>
+        {!zamir && (
+          <a
+            className="babLink"
+            href={"#bablar/" + current.id}
+            aria-label={current.bab + ". babı incele"}
+          >
+            {current.bab}. bab <ArrowRight size={14} />
+          </a>
+        )}
       </section>
       {zamir ? (
         <Grid items={data} render={button} />
@@ -354,8 +413,14 @@ export function Tables({
             Ders anlatımı
           </a>
           <a
+            className="outline"
+            href={["#pratik/secim", category.id, chosen, current.id].join("/")}
+          >
+            Çoktan seçmeli
+          </a>
+          <a
             className="primary"
-            href={"#pratik/tablo/" + category.id + "/" + chosen}
+            href={["#pratik/tablo", category.id, chosen, current.id].join("/")}
           >
             Tabloyu doldur
             <ArrowRight size={17} />

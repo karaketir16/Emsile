@@ -152,7 +152,7 @@ test("kaydedilmiş tur ve yeni konu seçimi", async ({ page }) => {
 });
 test("bütün çekim hücreleri ve pasaj dosyaları", async ({ page, request }) => {
   test.setTimeout(90000);
-  expect(forms).toHaveLength(339);
+  expect(forms.filter((f) => f.verb === "nasara")).toHaveLength(339);
   for (const c of categories) {
     for (const v of group(c.id).voices) {
       await page.goto("./#cekimler/" + c.id + "/" + v);

@@ -6,7 +6,9 @@ Mobil öncelikli Arapça sarf çalışma uygulaması.
 
 ## Web uygulaması
 
-React ve Next.js sürümü `react/` dizininde. İbare okuyucuda Arapça kelime, kök ve Türkçe anlam arayabilir, okuma ayarlarını değiştirebilir ve yanlış cevapladığınız çekimleri tekrar çalışabilirsiniz. İlerleme ve yer imleri tarayıcıda saklanır.
+React ve Next.js sürümü `react/` dizininde. [Altı babı karşılaştırabilir](https://karaketir16.github.io/Emsile/#bablar), örnek fiillerin çekimlerini çalışabilir ve ibare okuyucuda Arapça kelime, kök veya Türkçe anlam arayabilirsiniz. İlerleme, tekrar tarihleri ve yer imleri tarayıcıda saklanır.
+
+Çoktan seçmeli sorularla başlayan [aralıklı tekrar](https://karaketir16.github.io/Emsile/#pratik/aralikli) planı, doğru yanıtlarla 1, 3, 7, 14 ve 30 günlük aralıklarla ilerler. Yanlış cevaplanan çekimler ertesi gün yeniden sorulur.
 
 Node.js 24 ile proje kökünden çalıştırın.
 

@@ -9,6 +9,9 @@ import {
   pronouns,
   labelVoice,
   rules,
+  verbs,
+  availableCategories,
+  tableRoute,
 } from "./data";
 import { Heading, BookmarkButton } from "./ui";
 import { useStudy } from "./progress";
@@ -27,6 +30,18 @@ const lessons: Result[] = [
     title: "Emsile-i Muhtelife",
     description: "24 sîga ve Türkçe anlamları",
   },
+  {
+    place: "bablar",
+    title: "Altı bab",
+    description: "Sülâsî mücerred fiiller ve vezinleri",
+  },
+  ...verbs.map((v) => ({
+    place: "bablar/" + v.id,
+    title: v.bab + ". bab · " + v.meaning,
+    description: v.patternPast + " – " + v.patternPresent,
+    arabic: v.past + " – " + v.present,
+    root: v.root.replaceAll(" ", ""),
+  })),
   ...categories.map((c, i) => ({
     place: "dersler/" + c.id,
     title: c.title,
@@ -34,14 +49,20 @@ const lessons: Result[] = [
     arabic: entries[i].arabic,
   })),
 ];
-const tables: Result[] = categories.flatMap((c) =>
-  group(c.id).voices.flatMap((voice) =>
-    group(c.id, voice).items.map((form, i) => ({
-      place: ["cekimler", c.id, voice, i].join("/"),
-      title: c.title + (c.noun ? "" : " · " + labelVoice(voice)),
-      description: form.label + " · " + form.meaning,
-      arabic: form.arabic,
-    })),
+const tables: Result[] = verbs.flatMap((verb) =>
+  availableCategories(verb.id).flatMap((c) =>
+    group(c.id, undefined, verb.id).voices.flatMap((voice) =>
+      group(c.id, voice, verb.id).items.map((form, i) => ({
+        place: tableRoute(c.id, voice, i, verb.id),
+        title:
+          c.title +
+          (c.noun
+            ? ""
+            : " · " + labelVoice(voice) + " · " + verb.bab + ". bab"),
+        description: form.label + " · " + form.meaning,
+        arabic: form.arabic,
+      })),
+    ),
   ),
 );
 for (const kind of ["independent", "attached"]) {

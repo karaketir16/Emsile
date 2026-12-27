@@ -1,8 +1,18 @@
 import { createContext, useContext, useEffect, useState } from "react";
-import { categories, entries, forms, modes, passages, pronouns } from "./data";
+import {
+  entries,
+  forms,
+  modes,
+  passages,
+  pronouns,
+  lessonIds,
+  legacyFormCount,
+} from "./data";
+import { restoreSchedule, type Schedule } from "./schedule";
 import type { Round } from "./practice";
 
 export type Progress = {
+  schedule: Schedule;
   round?: Round;
   last: string;
   lessons: string[];
@@ -13,6 +23,7 @@ export type Progress = {
   review: number[];
 };
 const initial: Progress = {
+  schedule: {},
   last: "",
   lessons: [],
   read: [],
@@ -49,7 +60,7 @@ function validRound(round?: Round) {
               .length
           : 0);
   if (!round.order.every((id) => isCount(id) && id < max)) return false;
-  if (round.mode === "secim" || round.mode === "tekrar") {
+  if (["secim", "tekrar", "aralikli"].includes(round.mode)) {
     return (
       round.questions.length > 0 &&
       round.cursor <= round.questions.length &&
@@ -72,17 +83,43 @@ function validRound(round?: Round) {
   return Object.values(round.placed).every((n) => round.order.includes(n));
 }
 
-function restore(loaded: Progress | null): Progress {
+// Pronouns follow verbs in the table pool. Translate both sides of each placement.
+function resumeRound(round: Round | undefined, offset = legacyFormCount) {
+  if (!validRound(round)) return undefined;
+  if (
+    !round ||
+    round.mode !== "tablo" ||
+    round.category !== "zamirler" ||
+    offset === forms.length
+  )
+    return round;
+  if (!isCount(offset)) return undefined;
+  const shift = (id: number) => id - offset + forms.length;
+  if (round.order.some((id) => id < offset)) return undefined;
+  const moved = {
+    ...round,
+    order: round.order.map(shift),
+    answers: round.answers.map(shift),
+    placed: Object.fromEntries(
+      Object.entries(round.placed).map(([slot, id]) => [
+        shift(Number(slot)),
+        shift(id),
+      ]),
+    ),
+  };
+  return validRound(moved) ? moved : undefined;
+}
+
+function restore(loaded: (Progress & { formCount?: number }) | null): Progress {
   if (!loaded || typeof loaded !== "object") return initial;
-  const round = validRound(loaded.round) ? loaded.round : undefined;
+  const round = resumeRound(loaded.round, loaded.formCount);
   const last = typeof loaded.last === "string" ? loaded.last : "";
   return {
     round,
+    schedule: restoreSchedule(loaded.schedule),
     last: last.startsWith("pratik/") && !round ? "" : last,
     lessons: Array.isArray(loaded.lessons)
-      ? loaded.lessons.filter(
-          (id) => id === "muhtelife" || categories.some((c) => c.id === id),
-        )
+      ? loaded.lessons.filter((id) => lessonIds.includes(id))
       : [],
     read: Array.isArray(loaded.read)
       ? loaded.read.filter((n) => isCount(n) && passages[n - 1])
@@ -118,8 +155,8 @@ export function useSession() {
       const route = location.hash.slice(1) || "ana";
       const [page, id] = route.split("/");
       if (
-        (page === "dersler" &&
-          (id === "muhtelife" || categories.some((c) => c.id === id))) ||
+        (page === "dersler" && lessonIds.includes(id)) ||
+        (page === "bablar" && lessonIds.includes(route)) ||
         (page === "ibare" && passages[Number(id) - 1]) ||
         page === "cekimler"
       ) {
@@ -137,7 +174,10 @@ export function useSession() {
   useEffect(() => {
     if (ready)
       try {
-        localStorage.setItem(key, JSON.stringify(progress));
+        localStorage.setItem(
+          key,
+          JSON.stringify({ ...progress, formCount: forms.length }),
+        );
       } catch {
         warn(true);
       }

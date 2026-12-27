@@ -9,6 +9,61 @@
 .controls {
   margin: 20px 0;
 }
+.controls h2,
+.group h2 {
+  font-size: clamp(21px, 3vw, 26px);
+}
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.progress progress {
+  width: min(30vw, 180px);
+}
+.filter {
+  flex: 1;
+  min-width: min(260px, 100%);
+}
+.group {
+  margin-top: 26px;
+}
+.group h2 {
+  margin-bottom: 14px;
+}
+.group small {
+  overflow-wrap: anywhere;
+}
+.masdar {
+  width: 100%;
+}
+.masdar > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: center;
+  border-top: 1px solid var(--edge);
+  padding: 8px 0;
+}
+.check {
+  margin-top: 18px;
+  padding: clamp(16px, 3vw, 24px);
+}
+.check .options {
+  margin-top: 16px;
+}
+.check p {
+  margin-top: 12px;
+}
+.check [aria-pressed="true"]:enabled {
+  background: #f9e9e1;
+  color: #813c1d;
+}
+.check [aria-pressed="true"]:disabled {
+  color: var(--green);
+  background: var(--active);
+}
 .controls button {
   white-space: nowrap;
 }
@@ -163,6 +218,13 @@
   }
 }
 @media (max-width: 480px) {
+  .check [lang="ar"],
+  .masdar [lang="ar"] {
+    font-size: clamp(19px, 5.8vw, 24px);
+  }
+  .check .options {
+    gap: 5px;
+  }
   .controls {
     justify-content: space-between;
     gap: 8px;

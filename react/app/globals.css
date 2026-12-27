@@ -249,7 +249,12 @@ main.shell {
   gap: 18px;
 }
 .studyShortcuts {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   margin-top: 20px;
+}
+.studyShortcuts a:nth-child(2) {
+  background: var(--surface);
+  border-color: var(--edge);
 }
 .studyShortcuts a {
   display: flex;

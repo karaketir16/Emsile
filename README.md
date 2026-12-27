@@ -6,7 +6,9 @@ Mobil öncelikli Arapça sarf çalışma uygulaması.
 
 ## Web uygulaması
 
-React ve Next.js sürümü `react/` dizininde. [Altı babı karşılaştırabilir](https://karaketir16.github.io/Emsile/#bablar), örnek fiillerin çekimlerini çalışabilir ve ibare okuyucuda Arapça kelime, kök veya Türkçe anlam arayabilirsiniz. İlerleme, tekrar tarihleri ve yer imleri tarayıcıda saklanır.
+React ve Next.js sürümü `react/` dizininde. [Binâ’nın 35 babını](https://karaketir16.github.io/Emsile/#bablar) karşılaştırabilir ve [100 fiillik katalogda](https://karaketir16.github.io/Emsile/#fiiller) kök, anlam, bab veya fiil türüne göre arama yapabilirsiniz. Her fiilde malum mâzi ve muzâri tabloları bulunur. Özel çekimli yedi örnekte ilgili kuralı tablonun yanında okuyabilirsiniz.
+
+[İbare alıştırmalarını](https://karaketir16.github.io/Emsile/#metin) tüm kitaptan, tek bir pasajdan veya [kelime defterinizden](https://karaketir16.github.io/Emsile/#defter) başlatabilirsiniz. Notlar, ilerleme ve tekrar tarihleri aynı cihazdaki tarayıcıda saklanır. İlk çevrimiçi yüklemeden sonra görünüm ayarlarında “Çevrimdışı kullanıma hazır” mesajını kontrol edin. Sesli okuma için cihazın Arapça ses desteği gerekir.
 
 Çoktan seçmeli sorularla başlayan [aralıklı tekrar](https://karaketir16.github.io/Emsile/#pratik/aralikli) planı, doğru yanıtlarla 1, 3, 7, 14 ve 30 günlük aralıklarla ilerler. Yanlış cevaplanan çekimler ertesi gün yeniden sorulur.
 
@@ -20,7 +22,7 @@ npm run dev
 
 [Geliştirme sunucusu](http://localhost:3000/Emsile/) açıldıktan sonra uygulamayı kullanabilirsiniz. Statik sürüm için `npm run build`, yerel Chrome testleri için `npm test` ve [statik önizleme](http://127.0.0.1:4173/Emsile/) için `npm run preview` kullanın.
 
-GitHub Pages iş akışı içerik doğrulaması, derleme ve tarayıcı testleri geçince `react/out` dizinini yayımlar. Pasajlar ve arama dizini derleme sırasında ortak JSON kaynaklarından hazırlanır. Çekim motoru güncellenirse kökte `flutter pub get` çalıştırdıktan sonra `react/` dizininden `dart scripts/export.dart` ile `forms.json` dosyasını yenileyin.
+GitHub Pages iş akışı içerik doğrulaması, derleme ve tarayıcı testleri geçince `react/out` dizinini yayımlar. Pasajlar, arama dizini ve çevrimdışı dosya listesi derleme sırasında hazırlanır. Flutter’daki نصر çekimleri güncellenirse kökte `flutter pub get` çalıştırdıktan sonra `react/` dizininden `dart scripts/export.dart` ile `forms.json` dosyasını yenileyin.
 
 ## Flutter ekran görüntüleri
 

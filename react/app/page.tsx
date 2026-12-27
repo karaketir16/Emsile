@@ -13,6 +13,7 @@ import {
   ListRestart,
   CalendarCheck,
   Layers,
+  LibraryBig,
   NotebookPen,
   ChartNoAxesColumn,
   ScrollText,
@@ -27,8 +28,10 @@ import {
   categoryById,
   lessonIds,
   verbById,
+  babLessons,
 } from "./data";
 import { Babs } from "./babs";
+import { VerbList } from "./verb-list";
 import { dueIds, nextReviewDate, formatReviewDate } from "./schedule";
 import { Study, useStudy, useSession } from "./progress";
 import { Library } from "./library";
@@ -70,7 +73,8 @@ const nav = [{ id: "ana", title: "Ana sayfa", icon: House }, ...areas];
 function subtitle(route: string) {
   const [page, id, voice, , verbId] = route.split("/");
   if (page === "bablar") {
-    const verb = verbById(id);
+    const verb = babLessons.find((b) => b.id === id);
+    if (!verb) return "Binâ’nın 35 babı";
     return (
       <>
         <bdi lang="ar">
@@ -186,8 +190,16 @@ function Home() {
         <a href="#bablar">
           <Layers />
           <div>
-            <strong>Altı bab</strong>
-            <p>Mâzi ve muzâriyi karşılaştır</p>
+            <strong>35 bab</strong>
+            <p>Vezinleri karşılaştır</p>
+          </div>
+          <ArrowRight size={17} />
+        </a>
+        <a href="#fiiller">
+          <LibraryBig />
+          <div>
+            <strong>100 fiil</strong>
+            <p>Kök ve çekim ara</p>
           </div>
           <ArrowRight size={17} />
         </a>
@@ -308,6 +320,13 @@ export default function Page() {
   const session = useSession();
   const { route } = session;
   const [page, id, sub, cell, verb] = route.split("/");
+  const section =
+    (
+      { bablar: "dersler", fiiller: "cekimler", metin: "pratik" } as Record<
+        string,
+        string
+      >
+    )[page] ?? page;
   return (
     <Study.Provider value={session}>
       <header>
@@ -322,15 +341,7 @@ export default function Page() {
             {nav.map(({ id, title, icon: Icon }) => (
               <a
                 key={id}
-                aria-current={
-                  (page === "bablar"
-                    ? "dersler"
-                    : page === "metin"
-                      ? "pratik"
-                      : page) === id
-                    ? "page"
-                    : undefined
-                }
+                aria-current={section === id ? "page" : undefined}
                 href={"#" + id}
               >
                 <Icon size={18} strokeWidth={1.8} />
@@ -364,7 +375,9 @@ export default function Page() {
             saklanacak.
           </p>
         )}
-        {page === "defter" ? (
+        {page === "fiiller" ? (
+          <VerbList key={id} bab={Number(id)} />
+        ) : page === "defter" ? (
           <Notebook />
         ) : page === "metin" ? (
           <TextPractice key={id} source={id} />

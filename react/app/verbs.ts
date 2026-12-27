@@ -1,11 +1,12 @@
 import data from "../forms.json";
+import { regularEntries } from "./regular";
 
 type Template = (typeof data.forms)[number];
 type Turkish = {
   stem: string;
   past: string;
   present: string;
-  high: "ı" | "i" | "u";
+  high: "ı" | "i" | "u" | "ü";
   beforeVowel?: string;
 };
 
@@ -105,7 +106,7 @@ export const verbs = [
 type Verb = (typeof verbs)[number];
 
 // Reuse the original paradigm's slots, particles and inflectional endings.
-// Only these sound, triliteral verb stems are productive across the six examples.
+// Reuse only the sound triliteral verb categories across the six patterns.
 const regular = new Set([
   "mazi",
   "muzari",
@@ -148,9 +149,10 @@ function arabic(verb: Verb, slot: (typeof paradigm)[number]) {
   } else if (slot.imperative) {
     stem = (verb.patternPresent === "يَفْعُلُ" ? "اُ" : "اِ") + stem;
   }
-  // Final nūn merges with the feminine plural or first-person plural nūn (حَسُنَّ، حَسُنَّا).
+  // Merge identical radicals at the suffix boundary (حَسُنَّا، سَكَتُّ).
   return (slot.prefix + stem + slot.suffix)
     .replace("نْن", "نّ")
+    .replace("تْت", "تّ")
     .normalize("NFKC");
 }
 
@@ -158,8 +160,9 @@ function conjugate(word: Turkish, form: Template) {
   const { person, number, category } = form;
   const singular = number === "singular";
   const { stem, high } = word;
-  const low = high === "i" ? "e" : "a";
-  const unrounded = high === "i" ? "i" : "ı";
+  const front = high === "i" || high === "ü";
+  const low = front ? "e" : "a";
+  const unrounded = front ? "i" : "ı";
   const negative = stem + "m" + low;
   const thirdPlural = person === "third" && number === "plural";
 
@@ -226,18 +229,57 @@ function meaning(word: Turkish, form: Template) {
   return subject + " " + conjugate(word, form) + ".";
 }
 
-export const extraForms: (Template & { verb: string })[] = [];
-for (const verb of verbs) {
-  // The application already ships the complete نصر dataset, including its non-verb forms.
-  if (verb.id === "nasara") continue;
-  for (const slot of paradigm) {
-    const gloss = slot.passive ? verb.passive : verb.active;
-    if (!gloss) continue;
-    extraForms.push({
-      ...slot.form,
-      verb: verb.id,
-      arabic: arabic(verb, slot),
-      meaning: meaning(gloss, slot.form),
-    });
+function generateForms(examples: Verb[]): (Template & { verb: string })[] {
+  const forms: (Template & { verb: string })[] = [];
+  for (const verb of examples) {
+    for (const slot of paradigm) {
+      const gloss = slot.passive ? verb.passive : verb.active;
+      if (!gloss) continue;
+      forms.push({
+        ...slot.form,
+        verb: verb.id,
+        arabic: arabic(verb, slot),
+        meaning: meaning(gloss, slot.form),
+      });
+    }
   }
+  return forms;
 }
+
+// The complete نصر dataset already includes the non-verb forms.
+export const extraForms = generateForms(verbs.slice(1));
+
+function turkish(past: string, present: string): Turkish {
+  // Strip -DI from the past. For verbs such as gitmek/gidiyor, the present
+  // gives the softened stem for gidin. Vowel-final stems instead take -y-.
+  const stem = past.slice(0, -2);
+  const high = past.slice(-1);
+  if (high !== "ı" && high !== "i" && high !== "u" && high !== "ü")
+    throw new Error("Geçersiz geçmiş zaman: " + past);
+  const beforeVowel = /[aeıioöuü]$/.test(stem)
+    ? stem + "y"
+    : present.slice(0, -4);
+  return { stem, high, past, present, beforeVowel };
+}
+
+export const regularVerbs = regularEntries.map(
+  ([id, root, bab, past, present, passive]) => {
+    const pattern = verbs[bab - 1];
+    const active = turkish(past, present);
+    const infinitive = active.stem + (/[iü]$/.test(past) ? "mek" : "mak");
+    return {
+      ...example(
+        id,
+        bab,
+        root,
+        infinitive,
+        pattern.patternPast,
+        pattern.patternPresent,
+        active,
+        passive ? turkish(...passive) : undefined,
+      ),
+      kind: "Sahih-i sâlim",
+    };
+  },
+);
+export const regularForms = generateForms(regularVerbs);

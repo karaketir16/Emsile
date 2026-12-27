@@ -1,0 +1,75 @@
+.filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+}
+.filters select {
+  min-width: 0;
+  width: 100%;
+}
+.list {
+  overflow: hidden;
+}
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) 1fr 1fr 1fr 20px;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 12px 24px;
+}
+.row + :is(a, div) {
+  border-top: 1px solid var(--edge);
+}
+.row > :first-child {
+  text-align: left;
+}
+.row:first-child {
+  background: var(--panel);
+  font-size: 14px;
+  font-weight: 600;
+}
+.row small {
+  display: block;
+  color: var(--muted);
+  margin-top: 3px;
+}
+a.row:hover {
+  background: var(--tint);
+}
+.row [lang="ar"] {
+  color: var(--green);
+  font-size: 29px;
+}
+.row [lang="ar"]:last-of-type {
+  font-size: 23px;
+  color: var(--muted);
+}
+@media (max-width: 760px) {
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .filters div {
+    grid-column: 1/-1;
+  }
+  .filters select {
+    padding: 9px;
+    font-size: 14px;
+  }
+  .row {
+    padding: 12px;
+    grid-template-columns: minmax(0, 1.5fr) 1fr 1fr 16px;
+    gap: 6px;
+    font-size: 15px;
+  }
+  .row > :nth-child(4) {
+    display: none;
+  }
+  .row [lang="ar"] {
+    font-size: 25px;
+  }
+  .row small {
+    font-size: 12px;
+  }
+}

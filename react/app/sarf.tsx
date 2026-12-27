@@ -9,7 +9,9 @@ import {
   rules,
   entries,
   type Form,
-  verbs,
+  verbCatalog,
+  babLessons,
+  babRoute,
   verbById,
   availableCategories,
   tableRoute,
@@ -35,10 +37,10 @@ export function Lessons({ id }: { id?: string }) {
           </a>
           <a href="#bablar" className="card feature">
             <div>
-              <h2>Sülâsî mücerred</h2>
-              <p>Altı babın vezinleri ve örnek fiilleri</p>
+              <h2>Binâ’nın 35 babı</h2>
+              <p>Vezinler, örnek fiiller ve kaynak pasajlar</p>
             </div>
-            {verbs.every((v) => lessons.includes("bablar/" + v.id)) ? (
+            {babLessons.every((v) => lessons.includes("bablar/" + v.id)) ? (
               <CheckCircle2 />
             ) : (
               <ArrowRight />
@@ -166,7 +168,7 @@ export function Filter({
           value={verb}
           onChange={(e) => onVerbChange(e.target.value)}
         >
-          {verbs.map((v) => (
+          {verbCatalog.map((v) => (
             <option key={v.id} value={v.id}>
               {v.bab}. bab · {v.past} · {v.meaning}
             </option>
@@ -339,9 +341,16 @@ export function Tables({
   return (
     <>
       <Heading title="Çekimler">
-        <BookmarkButton
-          place={route((zamir ? data : items)[cell] ? cell : 0)}
-        />
+        <div className="flex items-center gap-2">
+          {!zamir && (
+            <a className="nextLink" href="#fiiller">
+              Fiil seç <ArrowRight size={16} />
+            </a>
+          )}
+          <BookmarkButton
+            place={route((zamir ? data : items)[cell] ? cell : 0)}
+          />
+        </div>
       </Heading>
       <div className="actions">
         <Segments
@@ -389,13 +398,19 @@ export function Tables({
         {!zamir && (
           <a
             className="babLink"
-            href={"#bablar/" + current.id}
+            href={"#" + babRoute(current)}
             aria-label={current.bab + ". babı incele"}
           >
             {current.bab}. bab <ArrowRight size={14} />
           </a>
         )}
       </section>
+      {!zamir && current.explanation && (
+        <details className="card verbNote">
+          <summary>{current.kind} · Çekim kuralı</summary>
+          <p>{current.explanation}</p>
+        </details>
+      )}
       {zamir ? (
         <Grid items={data} render={button} />
       ) : (

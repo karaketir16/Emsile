@@ -3,14 +3,49 @@ import verb from "../../assets/data/verbs/nasara.json";
 import book from "../../assets/data/ibare/bina.json";
 import data from "../forms.json";
 import lessons from "../lessons.json";
-import { extraForms, verbs } from "./verbs";
+import { extraForms, verbs, regularForms, regularVerbs } from "./verbs";
+import { irregularForms, irregularVerbs } from "./irregular";
+import { binaLessons } from "./bina";
 export { verbs };
+export type CatalogVerb = Pick<
+  (typeof verbs)[number],
+  | "id"
+  | "root"
+  | "bab"
+  | "meaning"
+  | "past"
+  | "present"
+  | "patternPast"
+  | "patternPresent"
+  | "passage"
+> & { kind: string; explanation?: string };
+export const verbCatalog: CatalogVerb[] = [
+  ...verbs.map((v) => ({ ...v, kind: "Sahih-i sâlim" })),
+  ...regularVerbs,
+  ...irregularVerbs,
+];
+const verbIndex = new Map(verbCatalog.map((v) => [v.id, v]));
 export const verbById = (id?: string) =>
-  verbs.find((v) => v.id === id) ?? verbs[0];
+  verbIndex.get(id ?? "") ?? verbCatalog[0];
+export const babRoute = (v: CatalogVerb) => "bablar/" + verbs[v.bab - 1].id;
+export const babLessons = [
+  ...verbs.map((v) => ({
+    id: v.id,
+    number: v.bab,
+    title: v.bab + ". bab",
+    past: v.past,
+    present: v.present,
+    meaning: v.meaning,
+    patternPast: v.patternPast,
+    patternPresent: v.patternPresent,
+    passage: v.passage,
+  })),
+  ...binaLessons,
+];
 export const lessonIds = [
   "muhtelife",
   ...data.categories.map((c) => c.id),
-  ...verbs.map((v) => "bablar/" + v.id),
+  ...babLessons.map((v) => "bablar/" + v.id),
 ];
 
 export const { pronouns } = catalog;
@@ -22,10 +57,12 @@ export const rules: Record<
   { summary: string; text: string; passive: string | null }
 > = lessons.rules;
 export const legacyFormCount = data.forms.length;
-// Form IDs are persisted in saved rounds. Append new verb groups after the original 339.
+// IDs persist in rounds and review schedules. Only append to this ordering.
 export const forms = [
   ...data.forms.map((f) => ({ ...f, verb: "nasara" })),
   ...extraForms,
+  ...regularForms,
+  ...irregularForms,
 ].map((form, id) => ({
   ...form,
   id,
@@ -41,18 +78,25 @@ export const passages = book.sections.flatMap((section) =>
 export { book };
 export const categoryById = (id?: string) =>
   categories.find((c) => c.id === id) ?? categories[0];
-const byVerb = new Map(
-  verbs.map((v) => [v.id, forms.filter((f) => f.verb === v.id)]),
-);
+const byVerb = new Map<string, Map<string, Map<string, Form[]>>>();
+for (const form of forms) {
+  const groups =
+    byVerb.get(form.verb) ?? new Map<string, Map<string, Form[]>>();
+  const voices = groups.get(form.category) ?? new Map<string, Form[]>();
+  const items = voices.get(form.voice) ?? [];
+  items.push(form);
+  voices.set(form.voice, items);
+  groups.set(form.category, voices);
+  byVerb.set(form.verb, groups);
+}
 export function availableCategories(verb: string) {
-  const collection = byVerb.get(verb) ?? [];
-  return categories.filter((c) => collection.some((f) => f.category === c.id));
+  return categories.filter((c) => byVerb.get(verb)?.has(c.id));
 }
 export function group(category: string, voice?: string, verb = "nasara") {
-  const all = (byVerb.get(verb) ?? []).filter((f) => f.category === category);
-  const voices = Array.from(new Set(all.map((f) => f.voice)));
+  const all = byVerb.get(verb)?.get(category);
+  const voices = Array.from(all?.keys() ?? []);
   const chosen = voices.find((v) => v === voice) ?? voices[0];
-  return { voices, chosen, items: all.filter((f) => f.voice === chosen) };
+  return { voices, chosen, items: all?.get(chosen) ?? [] };
 }
 export function tableRoute(
   category: string,
@@ -68,7 +112,7 @@ export function locationTitle(place: string) {
   const [page, id] = place.split("/");
   switch (page) {
     case "bablar":
-      return id ? verbById(id).bab + ". Bab" : "Altı bab";
+      return babLessons.find((b) => b.id === id)?.title ?? "Binâ’nın 35 babı";
     case "dersler":
       return id === "muhtelife" ? "Emsile-i Muhtelife" : categoryById(id).title;
     case "ibare":

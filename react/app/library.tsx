@@ -9,7 +9,8 @@ import {
   pronouns,
   labelVoice,
   rules,
-  verbs,
+  verbCatalog,
+  babLessons,
   availableCategories,
   tableRoute,
 } from "./data";
@@ -32,15 +33,18 @@ const lessons: Result[] = [
   },
   {
     place: "bablar",
-    title: "Altı bab",
-    description: "Sülâsî mücerred fiiller ve vezinleri",
+    title: "Binâ’nın 35 babı",
+    description: "Fiiller ve vezinleri",
   },
-  ...verbs.map((v) => ({
+  ...babLessons.map((v) => ({
     place: "bablar/" + v.id,
-    title: v.bab + ". bab · " + v.meaning,
-    description: v.patternPast + " – " + v.patternPresent,
+    title: v.number <= 6 ? v.title + " · " + v.meaning : v.title,
+    description:
+      v.patternPast +
+      " – " +
+      v.patternPresent +
+      ("group" in v ? " · " + v.group : ""),
     arabic: v.past + " – " + v.present,
-    root: v.root.replaceAll(" ", ""),
   })),
   ...categories.map((c, i) => ({
     place: "dersler/" + c.id,
@@ -49,35 +53,43 @@ const lessons: Result[] = [
     arabic: entries[i].arabic,
   })),
 ];
-const tables: Result[] = verbs.flatMap((verb) =>
-  availableCategories(verb.id).flatMap((c) =>
-    group(c.id, undefined, verb.id).voices.flatMap((voice) =>
-      group(c.id, voice, verb.id).items.map((form, i) => ({
-        place: tableRoute(c.id, voice, i, verb.id),
-        title:
-          c.title +
-          (c.noun
-            ? ""
-            : " · " + labelVoice(voice) + " · " + verb.bab + ". bab"),
-        description: form.label + " · " + form.meaning,
-        arabic: form.arabic,
-      })),
+let cachedTables: Result[] | undefined;
+function tableResults() {
+  if (cachedTables) return cachedTables;
+  const tables: Result[] = verbCatalog.flatMap((verb) =>
+    availableCategories(verb.id).flatMap((c) =>
+      group(c.id, undefined, verb.id).voices.flatMap((voice) =>
+        group(c.id, voice, verb.id).items.map((form, i) => ({
+          place: tableRoute(c.id, voice, i, verb.id),
+          title:
+            c.title +
+            (c.noun
+              ? ""
+              : " · " + labelVoice(voice) + " · " + verb.bab + ". bab"),
+          description: form.label + " · " + form.meaning,
+          root: verb.root.replaceAll(" ", ""),
+          arabic: form.arabic,
+        })),
+      ),
     ),
-  ),
-);
-for (const kind of ["independent", "attached"]) {
-  pronouns
-    .filter(
-      (p) => p.kind === kind && !(p.person === "first" && p.number === "dual"),
-    )
-    .forEach((p, i) => {
-      tables.push({
-        place: "cekimler/zamirler/" + kind + "/" + i,
-        title: kind === "independent" ? "Ayrı zamirler" : "Bitişik zamirler",
-        description: p.labelTr + " · " + p.meaning,
-        arabic: p.arabic,
+  );
+  for (const kind of ["independent", "attached"]) {
+    pronouns
+      .filter(
+        (p) =>
+          p.kind === kind && !(p.person === "first" && p.number === "dual"),
+      )
+      .forEach((p, i) => {
+        tables.push({
+          place: "cekimler/zamirler/" + kind + "/" + i,
+          title: kind === "independent" ? "Ayrı zamirler" : "Bitişik zamirler",
+          description: p.labelTr + " · " + p.meaning,
+          arabic: p.arabic,
+        });
       });
-    });
+  }
+  cachedTables = tables;
+  return tables;
 }
 const chapters = passages.map((p, i) => ({
   place: "ibare/" + (i + 1),
@@ -96,7 +108,7 @@ function wordResults(index: Word[][]) {
   );
 }
 
-function clean(input: string) {
+export function clean(input: string) {
   return input
     .toLocaleLowerCase("tr")
     .normalize("NFKD")
@@ -104,17 +116,32 @@ function clean(input: string) {
     .replaceAll("ı", "i")
     .trim();
 }
+const normalized = new WeakMap<
+  Result,
+  { arabic: string; title: string; details: string; root: string }
+>();
 function matches(results: Result[], q: string) {
   if (!q) return results;
   const primary: Result[] = [],
     secondary: Result[] = [];
+  const rootQuery = q.replaceAll(" ", "");
   for (const r of results) {
-    const arabic = clean(r.arabic ?? "");
-    if (arabic === q || clean(r.title) === q) primary.push(r);
+    let item = normalized.get(r);
+    if (!item) {
+      item = {
+        arabic: clean(r.arabic ?? ""),
+        title: clean(r.title),
+        details: clean(r.description),
+        root: clean(r.root ?? ""),
+      };
+      normalized.set(r, item);
+    }
+    if (item.arabic === q || item.title === q) primary.push(r);
     else if (
-      arabic.includes(q) ||
-      clean(r.title + " " + r.description).includes(q) ||
-      clean(r.root ?? "") === q.replaceAll(" ", "")
+      item.arabic.includes(q) ||
+      item.title.includes(q) ||
+      item.details.includes(q) ||
+      item.root === rootQuery
     )
       secondary.push(r);
   }
@@ -188,7 +215,7 @@ export function Library({ savedOnly }: { savedOnly: boolean }) {
   }, [needsWords, words.length]);
 
   if (savedOnly) {
-    const contents = [...lessons, ...tables, ...chapters, ...words];
+    const contents = [...lessons, ...tableResults(), ...chapters, ...words];
     return (
       <>
         <Heading title="Kaydedilenler" />
@@ -218,12 +245,12 @@ export function Library({ savedOnly }: { savedOnly: boolean }) {
     {
       name: "Çekimler",
       items: q
-        ? matches(tables, q)
+        ? matches(tableResults(), q)
         : [
             {
-              place: "cekimler",
-              title: "Fiil ve isimler",
-              description: "Çekim tabloları",
+              place: "fiiller",
+              title: "100 fiil",
+              description: "Kökler, fiil türleri ve çekim tabloları",
             },
             {
               place: "cekimler/zamirler",

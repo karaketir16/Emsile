@@ -9,7 +9,15 @@ import {
   Minus,
   Plus,
 } from "lucide-react";
-import { book, fields, passages, verbs, group, tableRoute } from "./data";
+import {
+  book,
+  fields,
+  passages,
+  verbCatalog,
+  group,
+  tableRoute,
+  babRoute,
+} from "./data";
 import { BookmarkButton, Complete, Heading } from "./ui";
 import { useStudy } from "./progress";
 import { WordTools, PassageNote, useNotebook } from "./notebook";
@@ -296,7 +304,7 @@ function Text({
   if (!content) return <p role="status">Pasaj yükleniyor…</p>;
   const token = content.tokens[selected];
   const analysis = token.analysis;
-  const verb = verbs.find((v) => v.root === analysis.fields?.root);
+  const verb = verbCatalog.find((v) => v.root === analysis.fields?.root);
   function tableForWord() {
     if (!verb) return;
     for (const key of ["mazi", "muzari"]) {
@@ -346,7 +354,7 @@ function Text({
           <a className="outline" href={"#" + tableForWord()}>
             Çekimleri gör
           </a>
-          <a className="nextLink" href={"#bablar/" + verb.id}>
+          <a className="nextLink" href={"#" + babRoute(verb)}>
             {verb.bab}. babı incele
           </a>
         </div>

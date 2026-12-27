@@ -4,13 +4,14 @@ export default defineConfig({
   workers: 1,
   testDir: "./tests",
   use: {
-    baseURL: "http://127.0.0.1:4173/Emsile/",
-    channel: "chrome",
+    baseURL: "http://127.0.0.1:4174/Emsile/",
+    channel: process.env.CI ? undefined : "chrome",
     locale: "tr-TR",
   },
   webServer: {
     command: "node scripts/serve.mjs",
-    url: "http://127.0.0.1:4173/Emsile/",
+    env: { EMSILE_PORT: "4174" },
+    url: "http://127.0.0.1:4174/Emsile/",
     reuseExistingServer: false,
   },
   projects: [

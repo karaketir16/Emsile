@@ -3,5 +3,8 @@ out/
 *.tsbuildinfo
 next-env.d.ts
 public/passages/
+public/icons/
+public/favicon.png
+public/manifest.json
 test-results/
 playwright-report/

@@ -10,7 +10,7 @@ import {
   Grid2X2,
   House,
   Search,
-  ChevronRight,
+  ListRestart,
   ChartNoAxesColumn,
   ScrollText,
 } from "lucide-react";
@@ -24,7 +24,7 @@ import {
   categoryById,
 } from "./data";
 import { Study, useStudy, useSession } from "./progress";
-import { Heading, BookmarkButton } from "./ui";
+import { Library } from "./library";
 import { Lessons, Tables } from "./sarf";
 import { Reader } from "./reader";
 import { Practice, finished } from "./practice";
@@ -52,7 +52,7 @@ const areas = [
     id: "pratik",
     title: "Pratik",
     icon: Feather,
-    desc: "Üç farklı alıştırmayla öğrendiklerini pekiştir.",
+    desc: "Alıştırma yap, zorlandığın çekimleri tekrar et.",
   },
 ];
 const nav = [{ id: "ana", title: "Ana sayfa", icon: House }, ...areas];
@@ -74,12 +74,30 @@ function subtitle(route: string) {
       : "Çekim tablosu · " +
           (group(category.id, voice).chosen === "mechul" ? "Meçhul" : "Malum");
   }
-  return "Alıştırmana kaldığın yerden devam et.";
+  return "Alıştırmayı sürdür.";
 }
 function Home() {
   const { progress: p } = useStudy();
   const last = p.last || "dersler/muhtelife";
   const result = last.startsWith("pratik/") && p.round && finished(p.round);
+  const [page, id] = last.split("/");
+  const activeRound = page === "pratik" ? p.round : undefined;
+  const completedLesson = page === "dersler" && p.lessons.includes(id);
+  const completedReading = page === "ibare" && p.read.includes(Number(id));
+  const sequence = ["muhtelife", ...categories.map((c) => c.id)];
+  const nextLesson = completedLesson
+    ? sequence
+        .slice(sequence.indexOf(id) + 1)
+        .find((c) => !p.lessons.includes(c))
+    : undefined;
+  const nextReading = completedReading
+    ? passages.findIndex((_, i) => i >= Number(id) && !p.read.includes(i + 1))
+    : -1;
+  const next = nextLesson
+    ? "dersler/" + nextLesson
+    : nextReading >= 0
+      ? "ibare/" + (nextReading + 1)
+      : undefined;
   const [day, setDay] = useState(0);
   useEffect(() => {
     const now = new Date();
@@ -104,14 +122,32 @@ function Home() {
           <p>
             {result
               ? p.round?.title + " çalışmasını tamamladın."
-              : subtitle(last)}
+              : activeRound
+                ? activeRound.title
+                : subtitle(last)}
           </p>
           <a className="gold" href={"#" + last}>
             {result ? "Sonucu gör" : p.last ? "Devam et" : "Derse başla"}
             <ArrowRight size={18} />
           </a>
+          {next && (
+            <a className="nextStudy" href={"#" + next}>
+              {nextLesson ? "Sonraki ders" : "Sonraki pasaj"}
+              <ArrowRight size={16} />
+            </a>
+          )}
         </div>
       </section>
+      {p.review.length > 0 && (
+        <a className="reviewLink" href="#pratik/tekrar">
+          <ListRestart size={22} />
+          <span>
+            <strong>Yanlışlarım</strong> · {p.review.length} çekim
+          </span>
+          <span className="ml-auto font-semibold">Tekrar et</span>
+          <ArrowRight size={17} />
+        </a>
+      )}
       <h2 className="sectionTitle">Çalışma alanları</h2>
       <div className="areas">
         {areas.map(({ id, title, desc, icon: Icon }) => (
@@ -133,19 +169,35 @@ function Home() {
             <ChartNoAxesColumn size={21} />
             İlerlemem
           </h3>
-          <div className="flex justify-between gap-2">
+          <div className="metrics">
             {[
-              [p.lessons.length, "Tamamlanan ders"],
-              [p.read.length, "Okunan pasaj"],
-              [
-                p.attempts ? p.correct + " / " + p.attempts : "0",
-                "Doğru cevap",
-              ],
-            ].map(([num, label]) => (
-              <div key={label}>
-                <b>{num}</b>
+              {
+                done: p.lessons.length,
+                total: sequence.length,
+                label: "Ders",
+                route: "dersler",
+              },
+              {
+                done: p.read.length,
+                total: passages.length,
+                label: "Pasaj",
+                route: "ibare",
+              },
+              {
+                done: p.correct,
+                total: p.attempts,
+                label: "Doğru cevap",
+                route: "pratik",
+              },
+            ].map(({ done, total, label, route }) => (
+              <a key={label} href={"#" + route}>
                 <p>{label}</p>
-              </div>
+                <b>
+                  {done}
+                  {total > 0 && <small> / {total}</small>}
+                </b>
+                <progress aria-label={label} max={total || 1} value={done} />
+              </a>
             ))}
           </div>
         </section>
@@ -176,72 +228,6 @@ function Home() {
     </>
   );
 }
-function Library({ savedOnly }: { savedOnly: boolean }) {
-  const {
-    progress: { saved },
-  } = useStudy();
-  const [query, setQuery] = useState("");
-  const items = savedOnly
-    ? saved
-    : [
-        "dersler/muhtelife",
-        "cekimler/zamirler",
-        ...categories.map((c) => "dersler/" + c.id),
-        ...passages.map((p, i) => "ibare/" + (i + 1)),
-      ];
-  const filtered = items.filter((place) => {
-    const [page, id] = place.split("/");
-    const arabic =
-      page === "dersler"
-        ? entries[categories.findIndex((c) => c.id === id)]?.arabic
-        : "";
-    const clean = (s: string) =>
-      s.toLocaleLowerCase("tr").normalize("NFKD").replace(/\p{M}/gu, "");
-    return clean(
-      locationTitle(place) + " " + subtitle(place) + " " + (arabic || ""),
-    ).includes(clean(query.trim()));
-  });
-  return (
-    <>
-      <Heading title={savedOnly ? "Kaydedilenler" : "Ara"} />
-      {!savedOnly && (
-        <input
-          type="search"
-          className="mb-5 w-full"
-          autoFocus
-          placeholder="Ders, sîga veya bab ara"
-          aria-label="Ders, sîga veya bab ara"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
-      )}
-      <div className="card rows">
-        {filtered.length ? (
-          filtered.map((place) => (
-            <div key={place} className="flex items-center gap-3">
-              <a className="flex-1" href={"#" + place}>
-                <strong>{locationTitle(place)}</strong>
-                <p>{subtitle(place)}</p>
-              </a>
-              {savedOnly ? (
-                <BookmarkButton place={place} />
-              ) : (
-                <ChevronRight size={18} />
-              )}
-            </div>
-          ))
-        ) : (
-          <p>
-            {savedOnly
-              ? "Derslerde ve pasajlarda yer imi simgesine dokunarak buraya kaydedebilirsin."
-              : "Sonuç bulunamadı."}
-          </p>
-        )}
-      </div>
-    </>
-  );
-}
-
 export default function Page() {
   const session = useSession();
   const { route } = session;
@@ -290,7 +276,7 @@ export default function Page() {
         ) : page === "cekimler" ? (
           <Tables id={id} voice={sub} cell={Number(cell)} />
         ) : page === "ibare" ? (
-          <Reader index={Number(id) - 1} />
+          <Reader index={Number(id) - 1} tokenId={sub} />
         ) : page === "pratik" ? (
           <Practice key={route} mode={id} category={sub} voice={cell} />
         ) : page === "ara" || page === "kayit" ? (

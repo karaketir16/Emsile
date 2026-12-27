@@ -839,9 +839,7 @@ progress {
   .daily [lang="ar"] {
     font-size: 30px;
   }
-  .overview > div > div {
-    flex: 1;
-  }
+
   .heading {
     margin-bottom: 16px;
   }
@@ -946,25 +944,106 @@ progress {
 .broken a {
   scroll-margin-top: 125px;
 }
-dialog.analysis {
-  position: fixed;
-  inset: auto 0 0;
-  margin: 0 auto;
-  width: min(100%, 600px);
-  max-width: 100%;
-  max-height: 70dvh;
-  border-radius: 22px 22px 0 0;
-  color: var(--ink);
-  padding: 25px 24px calc(25px + env(safe-area-inset-bottom));
+
+.nextStudy {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #fff4dd;
+  font-size: 14px;
+  font-weight: 600;
+  margin-left: 18px;
+  padding-block: 10px;
 }
-dialog.analysis::backdrop {
-  background: #062d2666;
+.reviewLink {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f5ecd8;
+  color: #714c19;
+  border: 1px solid #e4d4b1;
+  padding: 14px 20px;
+  border-radius: 14px;
 }
-body:has(dialog[open]) {
+.reviewLink:hover {
+  background: #f4e4c2;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7%;
+}
+.metrics small {
+  font:
+    500 15px "DM Sans Variable",
+    sans-serif;
+  color: var(--muted);
+}
+.metrics progress {
+  height: 6px;
+  border-radius: 6px;
   overflow: hidden;
+  margin-top: 8px;
+  border: 0;
+  background: #e7ebe2;
 }
-@media (max-width: 820px) {
-  aside.analysis {
-    display: none;
+.metrics progress::-webkit-progress-bar {
+  background: #e7ebe2;
+}
+.metrics progress::-webkit-progress-value {
+  background: var(--green);
+}
+.metrics a:hover p,
+.nextStudy:hover {
+  text-decoration: underline;
+}
+.searchTabs {
+  display: flex;
+  gap: 6px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.searchTabs button {
+  font-weight: 600;
+  color: #53665e;
+  padding: 9px 15px;
+  border-radius: 9px;
+}
+.searchTabs button:hover {
+  background: #e8ece5;
+}
+.searchTabs button[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+}
+.rows a [lang="ar"] {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 620px) {
+  .metrics {
+    gap: 10px;
+  }
+  .metrics small {
+    font-size: 13px;
+  }
+  .metrics b {
+    font-size: 22px;
+  }
+  .nextStudy {
+    font-size: 13px;
+    margin-left: 10px;
+  }
+  .reviewLink {
+    font-size: 14px;
+    gap: 7px;
+    padding: 13px 12px;
+  }
+  .searchTabs button {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .rows a [lang="ar"] {
+    font-size: 23px;
   }
 }

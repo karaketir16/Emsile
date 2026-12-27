@@ -1,4 +1,4 @@
-name: Deploy Flutter Web to GitHub Pages
+name: Deploy Emsile to GitHub Pages
 
 on:
   push:
@@ -19,34 +19,32 @@ concurrency:
 
 jobs:
   build:
-    name: Build Flutter Web
+    name: Build and test React
     runs-on: ubuntu-latest
-    env:
-      BASE_HREF: /${{ github.event.repository.name }}/
+    defaults:
+      run:
+        working-directory: react
     steps:
       - name: Checkout kodu
         uses: actions/checkout@v4
 
-      - name: Flutter kur
-        uses: subosito/flutter-action@v2
+      - uses: actions/setup-node@v4
         with:
-          flutter-version: '3.41.2'
-          channel: 'stable'
-          cache: true
-
-      - name: Bağımlılıkları yükle
-        run: flutter pub get
-
-      - name: Web için build al
-        run: flutter build web --release --base-href "$BASE_HREF"
-
-      - name: Base path'i doğrula
-        run: grep -F "<base href=\"$BASE_HREF\">" build/web/index.html
+          node-version: 24
+          cache: npm
+          cache-dependency-path: react/package-lock.json
+      - name: İçerik doğrulama
+        working-directory: .
+        run: node scripts/validate-seed-data.js
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
 
       - name: GitHub Pages artifact yükle
         uses: actions/upload-pages-artifact@v3
         with:
-          path: build/web
+          path: react/out
 
   deploy:
     name: GitHub Pages'e Deploy Et

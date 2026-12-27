@@ -1,10 +1,26 @@
-# Emsile Flutter
+# Emsile
 
 Mobil öncelikli Arapça sarf çalışma uygulaması.
 
 🌐 **Canlı Demo (Web):** [karaketir16.github.io/Emsile](https://karaketir16.github.io/Emsile/)
 
-## Ekran Görüntüleri
+## Web uygulaması
+
+React ve Next.js sürümü `react/` dizininde. İbare okuyucuda Arapça kelime, kök ve Türkçe anlam arayabilir, okuma ayarlarını değiştirebilir ve yanlış cevapladığınız çekimleri tekrar çalışabilirsiniz. İlerleme ve yer imleri tarayıcıda saklanır.
+
+Node.js 24 ile proje kökünden çalıştırın.
+
+```bash
+cd react
+npm ci
+npm run dev
+```
+
+[Geliştirme sunucusu](http://localhost:3000/Emsile/) açıldıktan sonra uygulamayı kullanabilirsiniz. Statik sürüm için `npm run build`, yerel Chrome testleri için `npm test` ve [statik önizleme](http://127.0.0.1:4173/Emsile/) için `npm run preview` kullanın.
+
+GitHub Pages iş akışı içerik doğrulaması, derleme ve tarayıcı testleri geçince `react/out` dizinini yayımlar. Pasajlar ve arama dizini derleme sırasında ortak JSON kaynaklarından hazırlanır. Çekim motoru güncellenirse kökte `flutter pub get` çalıştırdıktan sonra `react/` dizininden `dart scripts/export.dart` ile `forms.json` dosyasını yenileyin.
+
+## Flutter ekran görüntüleri
 
 Uygulamanın temel öğrenme ve alıştırma akışları:
 
@@ -39,9 +55,9 @@ assets/data/catalog.json
 assets/data/verbs/nasara.json
 ```
 
-`نصر` fiilinin düzenli çekimleri çalışma anında `MuttarideGenerator` tarafından üretilir.
+Flutter uygulamasında `نصر` fiilinin düzenli çekimleri çalışma anında `MuttarideGenerator` tarafından üretilir.
 
-## Çalıştırma
+## Flutter uygulamasını çalıştırma
 
 ```bash
 flutter pub get
@@ -56,7 +72,7 @@ flutter run -d web-server
 
 Terminalde gösterilen yerel adresi istediğiniz tarayıcıda açabilirsiniz.
 
-## Kontroller
+## Flutter ve içerik kontrolleri
 
 ```bash
 dart format lib test

@@ -5,6 +5,7 @@ import {
   ChevronRight,
   ListChecks,
   Grid2X2,
+  ListRestart,
   Shuffle,
 } from "lucide-react";
 import {
@@ -20,6 +21,8 @@ import {
 import { Heading, Segments } from "./ui";
 import { Filter, Grid } from "./sarf";
 import { useStudy } from "./progress";
+
+const quizLength = 10;
 
 function shuffle<T>(values: T[]) {
   const copy = [...values];
@@ -54,17 +57,22 @@ export type Round = {
   answers: number[];
   errors: number;
   answered?: boolean;
+  wrongAnswer?: string;
   matchType: string;
   placed: Record<number, number>;
   questions: {
+    formId?: number;
     prompt: string;
     options: string[];
     answer: string;
     arabic: boolean;
   }[];
 };
+function isQuiz(mode: string | undefined) {
+  return mode === "secim" || mode === "tekrar";
+}
 export function finished(round: Round) {
-  return round.mode === "secim"
+  return isQuiz(round.mode)
     ? round.cursor === round.questions.length
     : Object.keys(round.placed).length === round.order.length;
 }
@@ -79,11 +87,50 @@ function question(form: Form, items: Form[]) {
     new Set(items.map((f) => f[to]).filter((s) => !valid.has(s))),
   );
   return {
+    formId: form.id,
     prompt: form[from],
     answer: form[to],
     arabic,
     options: shuffle([form[to], ...shuffle(wrong).slice(0, 4)]),
   };
+}
+
+function formDetails(form: Form) {
+  const category = categoryById(form.category);
+  const person = { first: "1. şahıs", second: "2. şahıs", third: "3. şahıs" }[
+    form.person
+  ];
+  const gender = { masculine: "Müzekker", feminine: "Müennes" }[form.gender];
+  const number = { singular: "Tekil", dual: "İkil", plural: "Çoğul" }[
+    form.number
+  ];
+  return [
+    category.title,
+    !category.noun && labelVoice(form.voice),
+    person,
+    gender,
+    form.broken ? "Kırık çoğul" : number,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+}
+
+function hint(form: Form) {
+  if (form.broken) return "Kırık çoğulda kelimenin iç yapısı değişir.";
+  if (form.number === "dual")
+    return "Bu biçim tam iki kişiyi veya varlığı anlatır.";
+  if (form.number === "plural")
+    return "Çoğul bir karşılık ara. Kelimenin sonundaki eklere dikkat et.";
+  return "Tekil bir karşılık ara. Kelimenin sonundaki harekeye dikkat et.";
+}
+
+function practiceTitle(id: string, voice: string, kind: string) {
+  if (kind === "attached") return "Bitişik zamirler";
+  if (kind === "independent") return "Ayrı zamirler";
+  const category = categoryById(id);
+  return category.noun
+    ? category.title
+    : category.title + " · " + labelVoice(voice);
 }
 export function Practice({
   mode,
@@ -111,7 +158,7 @@ export function Practice({
     (!voice || previous.voice === voice)
       ? previous
       : undefined;
-  const icons = [ListChecks, Shuffle, Grid2X2];
+  const icons = [ListChecks, Shuffle, Grid2X2, ListRestart];
   if (!game)
     return (
       <>
@@ -131,7 +178,9 @@ export function Practice({
                       ? finished(previous)
                         ? "Sonucu gör"
                         : "Kaldığın yerden devam et"
-                      : desc}
+                      : id === "tekrar" && progress.review.length
+                        ? progress.review.length + " çekim tekrarını bekliyor."
+                        : desc}
                   </p>
                 </div>
                 <ChevronRight />
@@ -142,29 +191,51 @@ export function Practice({
       </>
     );
   const matching = mode === "eslestir";
-  const quiz = mode === "secim";
+  const review = mode === "tekrar";
+  const quiz = isQuiz(mode);
   const pronoun = !matching && !quiz && kind !== "forms";
   const { chosen, items } = group(id, v);
   const pool = pronoun
     ? all.filter((f) => f.category === "zamirler" && f.voice === kind)
     : items.filter((f) => broken || !f.broken);
   const heading = <Heading title={game.name} back="pratik" label="Pratik" />;
-  function start() {
-    const order = shuffle(
-      matching ? entries.map((_, i) => i) : pool.map((f) => f.id),
+  if (review && !round && !progress.review.length)
+    return (
+      <>
+        {heading}
+        <section className="card setup">
+          <h2>Tekrar listen boş</h2>
+          <p>
+            Çoktan seçmeli sorularda yanlış yanıtladığın çekimler burada
+            birikir.
+          </p>
+          <a className="primary" href="#pratik/secim">
+            Çoktan seçmeli çalış
+            <ArrowRight size={17} />
+          </a>
+        </section>
+      </>
     );
-    const title = matching
-      ? "Emsile-i Muhtelife"
-      : pronoun
-        ? kind === "attached"
-          ? "Bitişik zamirler"
-          : "Ayrı zamirler"
-        : categoryById(id).title +
-          (categoryById(id).noun ? "" : " · " + labelVoice(chosen));
+  function start() {
+    const order = review
+      ? shuffle(progress.review).slice(0, quizLength)
+      : shuffle(matching ? entries.map((_, i) => i) : pool.map((f) => f.id));
+    const title = review
+      ? "Yanlışlarım"
+      : matching
+        ? "Emsile-i Muhtelife"
+        : practiceTitle(id, chosen, kind);
     const questions = quiz
       ? order
-          .slice(0, 10)
-          .map((n) => question(all[n], pool))
+          .slice(0, quizLength)
+          .map((n) => {
+            const form = forms[n];
+            // A review can span several groups, even when it contains just one form.
+            const choices = review
+              ? group(form.category, form.voice).items
+              : pool;
+            return question(form, choices);
+          })
           .filter((q) => q.options.length > 1)
       : [];
     const round = {
@@ -194,7 +265,13 @@ export function Practice({
         {heading}
         <section className="card setup">
           <p>{game.desc}</p>
-          {matching ? (
+          {review ? (
+            <p>
+              Listende {progress.review.length} çekim var. Bu turda{" "}
+              {Math.min(quizLength, progress.review.length)} soru çözeceksin.
+              Doğru yanıtladığın çekimler listeden çıkar.
+            </p>
+          ) : matching ? (
             <Segments
               options={[
                 ["meaning", "Anlam"],
@@ -277,22 +354,57 @@ export function Practice({
           <p>
             {round.title} · {total} doğru · {errors} hata
           </p>
-          <button className="primary" onClick={reset}>
-            Yeni çalışma
-          </button>
+          {review && !progress.review.length && (
+            <p>Tekrar listendeki tüm çekimleri doğru yanıtladın.</p>
+          )}
+          {review && progress.review.length > 0 && (
+            <button className="primary" onClick={start}>
+              Tekrara devam et ({progress.review.length})
+              <ArrowRight size={17} />
+            </button>
+          )}
+          {mode === "secim" && progress.review.length > 0 && (
+            <a className="primary" href="#pratik/tekrar">
+              Yanlışlarımı çalış ({progress.review.length})
+              <ArrowRight size={17} />
+            </a>
+          )}
+          {review ? (
+            <a className="outline" href="#pratik">
+              Pratiğe dön
+            </a>
+          ) : (
+            <button className="primary" onClick={reset}>
+              Yeni çalışma
+            </button>
+          )}
         </section>
       </>
     );
-  function score(ok: boolean, patch: Partial<Round> = {}) {
+  function score(
+    ok: boolean,
+    patch: Partial<Round> = {},
+    reviewIds = progress.review,
+  ) {
     say(ok ? "Doğru!" : "Tekrar dene.");
     update({
       attempts: progress.attempts + 1,
       correct: progress.correct + Number(ok),
+      review: reviewIds,
       round: { ...round!, ...patch, errors: errors + Number(!ok) },
       last: "pratik/" + mode,
     });
   }
   const q = questions[cursor];
+  // Quizzes saved before review support stored the form id only in the shuffled order.
+  const form = forms[q?.formId ?? order[cursor]];
+  function answer(option: string) {
+    const ok = option === q.answer;
+    let ids = progress.review;
+    if (ok && review) ids = ids.filter((id) => id !== form.id);
+    if (!ok && !ids.includes(form.id)) ids = [...ids, form.id];
+    score(ok, { answered: ok, wrongAnswer: ok ? undefined : option }, ids);
+  }
   const five = order.slice(cursor, cursor + 5);
   function pair(right: number) {
     if (choice === undefined) return;
@@ -336,17 +448,19 @@ export function Practice({
           {round.title} · {count} / {total}
         </strong>
         <button className="outline" onClick={reset}>
-          Konuyu değiştir
+          {review ? "Turu bitir" : "Konuyu değiştir"}
         </button>
       </div>
       <progress value={count} max={total} />
       <div className="feedback" role="status">
         {feedback ||
-          (answered
-            ? "Doğru!"
-            : matching
-              ? "Önce sîgayı, sonra karşılığını seç."
-              : "")}
+          (round.wrongAnswer
+            ? "Tekrar dene."
+            : answered
+              ? "Doğru!"
+              : matching
+                ? "Önce sîgayı, sonra karşılığını seç."
+                : "")}
       </div>
       {quiz ? (
         <div className="card quiz">
@@ -358,35 +472,53 @@ export function Practice({
           <h2 lang={q.arabic ? "ar" : "tr"} dir="auto">
             {q.prompt}
           </h2>
+          {round.wrongAnswer && (
+            <p className="text-sm text-amber-900" aria-live="polite">
+              <strong>İpucu</strong> · {hint(form)}{" "}
+              {!review && "Yanlışlarım listene eklendi."}
+            </p>
+          )}
           {q.options.map((option) => (
             <button
               key={option}
               className="outline"
               aria-pressed={answered && option === q.answer}
               disabled={answered}
-              onClick={() => {
-                const ok = q.answer === option;
-                score(ok, { answered: ok });
-              }}
+              onClick={() => answer(option)}
             >
               <span lang={q.arabic ? "tr" : "ar"} dir="auto">
                 {option}
               </span>
+              {option === round.wrongAnswer && (
+                <span className="text-red-800" aria-hidden>
+                  ×
+                </span>
+              )}
             </button>
           ))}
           {answered && (
-            <button
-              className="primary mt-4"
-              onClick={() => {
-                update({
-                  round: { ...round, cursor: cursor + 1, answered: false },
-                });
-                say("");
-              }}
-            >
-              {cursor + 1 === total ? "Sonucu gör" : "Sonraki soru"}
-              <ArrowRight size={17} />
-            </button>
+            <>
+              <p className="rounded-xl bg-emerald-50 p-3 text-sm text-emerald-950">
+                {formDetails(form)}
+                {review && (
+                  <span className="block">
+                    Bu çekim tekrar listenden çıktı.
+                  </span>
+                )}
+              </p>
+              <button
+                className="primary mt-4"
+                onClick={() => {
+                  update({
+                    round: { ...round, cursor: cursor + 1, answered: false },
+                  });
+                  say("");
+                }}
+              >
+                {cursor + 1 === total ? "Sonucu gör" : "Sonraki soru"}
+                <ArrowRight size={17} />
+              </button>
+            </>
           )}
         </div>
       ) : matching ? (

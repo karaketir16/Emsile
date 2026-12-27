@@ -13,7 +13,7 @@ async function fits(page: Page) {
 }
 async function capture(page: Page, path: string) {
   await expect(async () => {
-    await page.screenshot({ path });
+    await page.screenshot({ path, animations: "disabled" });
   }).toPass({ timeout: 5000 });
 }
 test.beforeEach(async ({ page }) => {
@@ -134,7 +134,10 @@ test("tabloyu doldur", async ({ page }, info) => {
 test("kaydedilmiş tur ve yeni konu seçimi", async ({ page }) => {
   await page.locator(".area.cekimler").click();
   await page.getByText("Tabloyu doldur", { exact: true }).click();
-  await page.getByLabel("Çekim grubu").selectOption("ismFail");
+  await page
+    .locator(".setup")
+    .getByLabel("Çekim grubu")
+    .selectOption("ismFail");
   await page.getByLabel("Kırık çoğulları dahil et").uncheck();
   await page.getByText("Başla", { exact: true }).click();
   await expect(page.locator(".pool button")).toHaveCount(6);

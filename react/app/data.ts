@@ -65,4 +65,9 @@ export const modes = [
     name: "Tabloyu doldur",
     desc: "Çekimleri seçerek veya sürükleyerek doğru hücrelere yerleştir.",
   },
+  {
+    id: "tekrar",
+    name: "Yanlışlarım",
+    desc: "Önceki sorularda zorlandığın çekimleri tekrar et.",
+  },
 ];

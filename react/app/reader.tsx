@@ -1,8 +1,50 @@
-import { useState, useEffect, useRef } from "react";
-import { ArrowLeft, ArrowRight, ChevronRight, Check, X } from "lucide-react";
+import { useState, useEffect, useRef, type CSSProperties } from "react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  Check,
+  X,
+  Minus,
+  Plus,
+} from "lucide-react";
 import { book, fields, passages } from "./data";
 import { BookmarkButton, Complete, Heading } from "./ui";
 import { useStudy } from "./progress";
+import styles from "./reader.module.css";
+
+const settingsKey = "emsile:reader:1";
+const defaults = { vowels: true, gloss: false, translation: false, scale: 1 };
+const scales = [0.85, 1, 1.15, 1.3, 1.45];
+
+function useReaderSettings() {
+  const [settings, setSettings] = useState(defaults);
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(settingsKey) ?? "null");
+      if (!saved) return;
+      setSettings({
+        vowels: saved.vowels !== false,
+        gloss: saved.gloss === true,
+        translation: saved.translation === true,
+        scale: scales.includes(saved.scale) ? saved.scale : defaults.scale,
+      });
+    } catch {
+      // Reading also works with browser storage disabled.
+    }
+  }, []);
+  function change(patch: Partial<typeof defaults>) {
+    const next = { ...settings, ...patch };
+    setSettings(next);
+    try {
+      localStorage.setItem(settingsKey, JSON.stringify(next));
+    } catch {
+      // Keep the current settings in memory.
+    }
+  }
+  return { settings, change };
+}
 
 type Passage = {
   title?: string;
@@ -24,13 +66,25 @@ type Passage = {
   }[];
 };
 
-export function Reader({ index }: { index: number }) {
+// Follow the sarf tables' tanwin spelling in study mode. In print mode the
+// original placement and the book's own vowels must survive verbatim.
+function studySpelling(word: string) {
+  return word.replaceAll("ًا", "اً");
+}
+
+export function Reader({
+  index,
+  tokenId,
+}: {
+  index: number;
+  tokenId?: string;
+}) {
   const {
     progress: { read },
   } = useStudy();
-  const [vowels, setVowels] = useState(true);
-  const [gloss, setGloss] = useState(false);
-  const [translation, setTranslation] = useState(false);
+  const { settings, change } = useReaderSettings();
+  const { vowels, gloss, translation, scale } = settings;
+  const sizeIndex = scales.indexOf(scale);
   if (!passages[index])
     return (
       <>
@@ -69,9 +123,11 @@ export function Reader({ index }: { index: number }) {
         back="ibare"
         label={book.shortTitle}
       >
-        <BookmarkButton place={"ibare/" + number} />
+        <BookmarkButton
+          place={"ibare/" + number + (tokenId ? "/" + tokenId : "")}
+        />
       </Heading>
-      <div className="actions">
+      <div className={styles.controls}>
         <select
           aria-label="Pasaj"
           value={number}
@@ -83,37 +139,53 @@ export function Reader({ index }: { index: number }) {
             </option>
           ))}
         </select>
-        <div className="flex gap-2 flex-wrap">
+        <div
+          className={styles.sizing}
+          role="group"
+          aria-label="Arapça yazı boyutu"
+        >
+          <button
+            aria-label="Yazıyı küçült"
+            disabled={sizeIndex === 0}
+            onClick={() => change({ scale: scales[sizeIndex - 1] })}
+          >
+            <Minus size={16} />
+          </button>
+          <span aria-live="polite">%{Math.round(scale * 100)}</span>
+          <button
+            aria-label="Yazıyı büyüt"
+            disabled={sizeIndex === scales.length - 1}
+            onClick={() => change({ scale: scales[sizeIndex + 1] })}
+          >
+            <Plus size={16} />
+          </button>
+        </div>
+        <div className={styles.toggles}>
           <button
             className="outline"
             aria-pressed={vowels}
-            onClick={() => setVowels(!vowels)}
+            title="Kitaptaki eksik harekeleri tamamla"
+            onClick={() => change({ vowels: !vowels })}
           >
             Harekeler
           </button>
           <button
             className="outline"
             aria-pressed={gloss}
-            onClick={() => setGloss(!gloss)}
+            onClick={() => change({ gloss: !gloss })}
           >
             Kırık mana
           </button>
           <button
             className="outline"
             aria-pressed={translation}
-            onClick={() => setTranslation(!translation)}
+            onClick={() => change({ translation: !translation })}
           >
             Tercüme
           </button>
         </div>
       </div>
-      <Text
-        key={index}
-        index={index}
-        vowels={vowels}
-        gloss={gloss}
-        translation={translation}
-      />
+      <Text key={index} index={index} tokenId={tokenId} settings={settings} />
       <div className="actions">
         {index > 0 && (
           <a className="nextLink" href={"#ibare/" + index}>
@@ -133,23 +205,58 @@ export function Reader({ index }: { index: number }) {
 }
 function Text({
   index,
-  vowels,
-  gloss,
-  translation,
+  tokenId,
+  settings,
 }: {
   index: number;
-  vowels: boolean;
-  gloss: boolean;
-  translation: boolean;
+  tokenId?: string;
+  settings: typeof defaults;
 }) {
+  const { vowels, gloss, translation, scale } = settings;
   const [content, setContent] = useState<Passage>();
   const [selected, select] = useState(0);
-  const sheet = useRef<HTMLDialogElement>(null);
+  const [open, setOpen] = useState(false);
+  const panel = useRef<HTMLElement>(null);
+  const detailsBox = useRef<HTMLDivElement>(null);
+  const activeWord = useRef<HTMLButtonElement>(null);
   function showWord(i: number) {
     select(i);
-    if (window.matchMedia("(max-width:820px)").matches)
-      sheet.current?.showModal();
+    setOpen(true);
   }
+  function closePanel() {
+    setOpen(false);
+    activeWord.current?.focus({ preventScroll: true });
+  }
+  useEffect(() => {
+    if (!content) return;
+    const match = content.tokens.findIndex((t) => t.id === tokenId);
+    select(match >= 0 ? match : 0);
+    setOpen(match >= 0);
+  }, [content, tokenId]);
+  useEffect(() => {
+    if (!open) return;
+    if (detailsBox.current) detailsBox.current.scrollTop = 0;
+    const active = activeWord.current;
+    const analysisPanel = panel.current;
+    if (!active || !analysisPanel) return;
+    function revealWord() {
+      if (!active?.isConnected || !analysisPanel) return;
+      const word = active.getBoundingClientRect();
+      const lowerEdge =
+        getComputedStyle(analysisPanel).position === "fixed"
+          ? analysisPanel.getBoundingClientRect().top
+          : window.innerHeight;
+      if (word.top < 10 || word.bottom > lowerEdge - 10) {
+        window.scrollBy(
+          0,
+          word.top - Math.max(10, (lowerEdge - word.height) / 2),
+        );
+      }
+    }
+    revealWord();
+    document.fonts.addEventListener("loadingdone", revealWord);
+    return () => document.fonts.removeEventListener("loadingdone", revealWord);
+  }, [open, selected, scale, vowels, gloss]);
   const [error, setError] = useState(false);
   const [retry, refresh] = useState(0);
   useEffect(() => {
@@ -187,9 +294,8 @@ function Text({
   const analysis = token.analysis;
   const details = (
     <>
-      <div className="eyebrow">Kelime tahlili</div>
       <span lang="ar" dir="rtl">
-        {token.arabic}
+        {studySpelling(token.arabic)}
       </span>
       <h3>{token.gloss}</h3>
       <p>{analysis.kind}</p>
@@ -223,19 +329,45 @@ function Text({
   );
   return (
     <>
-      <div className="reader">
+      <div
+        className={`reader ${styles.reader} ${open ? styles.open : ""}`}
+        onKeyDown={(e) => {
+          if (e.key === "Escape" && open) closePanel();
+        }}
+      >
         <article className="card reading">
           {content.title && <h3>{content.title}</h3>}
           {content.subtitle && <p>{content.subtitle}</p>}
-          <div className="passage" dir="rtl">
+          <div
+            className={`passage ${styles.passage}`}
+            dir="rtl"
+            style={{ "--scale": scale } as CSSProperties}
+          >
             {content.tokens.map((t, i) => (
               <button
                 key={t.id}
+                ref={i === selected ? activeWord : undefined}
                 aria-pressed={i === selected}
+                aria-controls="word-analysis"
                 onClick={() => showWord(i)}
+                onKeyDown={(event) => {
+                  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight")
+                    return;
+                  event.preventDefault();
+                  const target =
+                    event.key === "ArrowLeft"
+                      ? event.currentTarget.nextElementSibling
+                      : event.currentTarget.previousElementSibling;
+                  if (target instanceof HTMLButtonElement) {
+                    target.focus({ preventScroll: true });
+                    showWord(i + (event.key === "ArrowLeft" ? 1 : -1));
+                  }
+                }}
               >
-                <span lang="ar">
-                  {vowels ? t.arabic : (t.printedArabic ?? t.arabic)}
+                <span lang="ar" dir="rtl">
+                  {vowels
+                    ? studySpelling(t.arabic)
+                    : (t.printedArabic ?? t.arabic)}
                   {t.punctuation}
                 </span>
                 {gloss && <small dir="ltr">{t.gloss}</small>}
@@ -250,26 +382,45 @@ function Text({
           ))}
           {content.editorialCorrection && <p>{content.editorialCorrection}</p>}
         </article>
-        <aside className="card analysis" aria-live="polite">
-          {details}
-        </aside>
-        <dialog
-          className="card analysis"
-          ref={sheet}
+        <aside
+          className={`card analysis ${styles.panel}`}
+          id="word-analysis"
+          ref={panel}
           aria-label="Kelime tahlili"
-          onClick={(e) => {
-            if (e.target === e.currentTarget) sheet.current?.close();
-          }}
         >
-          <button
-            className="iconBtn absolute right-3 top-3"
-            aria-label="Kapat"
-            onClick={() => sheet.current?.close()}
-          >
-            <X size={20} />
-          </button>
-          {details}
-        </dialog>
+          <div className={styles.toolbar}>
+            <strong className="eyebrow">Kelime tahlili</strong>
+            <div className={styles.nav} dir="rtl">
+              <button
+                aria-label="Önceki kelime"
+                disabled={selected === 0}
+                onClick={() => showWord(selected - 1)}
+              >
+                <ChevronRight size={20} />
+              </button>
+              <span dir="ltr">
+                {selected + 1} / {content.tokens.length}
+              </span>
+              <button
+                aria-label="Sonraki kelime"
+                disabled={selected === content.tokens.length - 1}
+                onClick={() => showWord(selected + 1)}
+              >
+                <ChevronLeft size={20} />
+              </button>
+            </div>
+            <button
+              className={styles.close}
+              aria-label="Kapat"
+              onClick={closePanel}
+            >
+              <X size={20} />
+            </button>
+          </div>
+          <div ref={detailsBox} className={styles.details} aria-live="polite">
+            {details}
+          </div>
+        </aside>
       </div>
       <div className="mt-5">
         <Complete passage={index + 1} />

@@ -15,6 +15,7 @@ const transient = [
   "emsile:text-round:1",
   "emsile:ibare-round:1",
   "emsile:memory:1",
+  "emsile:sarf-round:1",
 ];
 const fields = Object.keys(keys) as (keyof typeof keys)[];
 export const maxBytes = 20 * 1024 * 1024;

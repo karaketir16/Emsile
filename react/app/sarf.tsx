@@ -467,6 +467,21 @@ export function Tables({
           <a className="outline" href={"#dersler/" + category.id}>
             Ders anlatımı
           </a>
+          {(category.id === "mazi" || category.id === "muzari") && (
+            <a
+              className="outline"
+              href={
+                "#sarf/" +
+                current.id +
+                "/" +
+                (current.id === "akhadha" && selected.arabic === "آخُذُ"
+                  ? "ben"
+                  : category.id)
+              }
+            >
+              Sarf Laboratuvarı
+            </a>
+          )}
           <a
             className="outline"
             href={["#pratik/secim", category.id, chosen, current.id].join("/")}

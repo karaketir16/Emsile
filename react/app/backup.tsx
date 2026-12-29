@@ -139,9 +139,9 @@ export function Backup() {
                   Bu tarayıcıdaki Emsile kayıtlarının tamamı yedekle
                   değiştirilecek.
                 </strong>{" "}
-                Yedekte bulunmayan kayıtlar ile yarım kalan metin, ibare ve
-                ezber turları silinecek. Önce mevcut yedeğini indir ve diğer
-                Emsile sekmelerini kapat.
+                Yedekte bulunmayan kayıtlar ile yarım kalan metin, ibare, ezber
+                ve laboratuvar turları silinecek. Önce mevcut yedeğini indir ve
+                diğer Emsile sekmelerini kapat.
               </p>
               <div className="flex flex-wrap gap-3">
                 <button className="primary" disabled={busy} onClick={restore}>

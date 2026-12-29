@@ -25,6 +25,7 @@ import { useStudy } from "./progress";
 import { WordTools, PassageNote, useNotebook } from "./notebook";
 import { ReadingControls } from "./reading-controls";
 import { Report } from "./about";
+import { labForWord } from "./sarf-lab-data";
 import { textRoundHref } from "./text-round";
 import notebookStyles from "./notebook.module.css";
 import styles from "./reader.module.css";
@@ -351,6 +352,9 @@ function Text({
     ? "#ibare-pratik/" + drill + "/" + (index + 1)
     : textRoundHref();
   const analysis = token.analysis;
+  const lab = analysis.fields?.conjugation
+    ? labForWord(token.arabic)
+    : undefined;
   const links = wordLinks(token);
   const groups = groupsFor(content, token.id);
   const phrase = layer === null ? undefined : groups[layer];
@@ -390,6 +394,11 @@ function Text({
         inReader
       />
       <WordFields analysis={analysis} />
+      {lab && (
+        <a className="nextLink" href={"#sarf/" + lab}>
+          Sarf Laboratuvarı <ArrowRight size={16} />
+        </a>
+      )}
       {links && (
         <div className="flex gap-3 flex-wrap items-center">
           {links.table && (

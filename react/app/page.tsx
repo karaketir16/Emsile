@@ -17,6 +17,7 @@ import {
   NotebookPen,
   ChartNoAxesColumn,
   ScrollText,
+  FlaskConical,
 } from "lucide-react";
 import {
   categories,
@@ -44,6 +45,8 @@ import { Backup } from "./backup";
 import { Plan, PlanLink } from "./plan";
 import { PassagePractice } from "./passage-practice";
 import { textRoundHref } from "./text-round";
+import { SarfLab } from "./sarf-lab";
+import { readLabRound } from "./sarf-lab-quiz";
 import { Preferences } from "./preferences";
 import { Notebook } from "./notebook";
 import { TextPractice, dueWordCount } from "./text-practice";
@@ -166,6 +169,7 @@ function Home() {
   const i = day % entries.length;
   const word = entries[i];
   const resumeText = day ? textRoundHref() : undefined;
+  const labRound = day ? readLabRound() : undefined;
   return (
     <>
       <section className="hero">
@@ -200,7 +204,24 @@ function Home() {
           )}
         </div>
       </section>
-      <PlanLink />
+      <div className="homeTools">
+        <PlanLink />
+        <a href={labRound ? "#sarf/sina" : "#sarf"}>
+          <FlaskConical size={22} />
+          <span>
+            <strong>Sarf Laboratuvarı</strong>
+            <small>
+              {labRound
+                ? "Tura dön · Soru " +
+                  (labRound.step + 1) +
+                  " / " +
+                  labRound.ids.length
+                : "Kökten kelimeye adım adım"}
+            </small>
+          </span>
+          <ArrowRight size={18} />
+        </a>
+      </div>
       {resumeText && (
         <a className="reviewLink" href={resumeText}>
           <NotebookPen size={20} />
@@ -346,6 +367,7 @@ export default function Page() {
         fiiller: "cekimler",
         metin: "pratik",
         "ibare-pratik": "pratik",
+        sarf: "cekimler",
         plan: "ana",
       } as Record<string, string>
     )[page] ?? page;
@@ -397,7 +419,9 @@ export default function Page() {
             saklanacak.
           </p>
         )}
-        {page === "plan" ? (
+        {page === "sarf" ? (
+          <SarfLab key={route} route={route} />
+        ) : page === "plan" ? (
           <Plan />
         ) : page === "yedek" ? (
           <Backup />
@@ -438,6 +462,7 @@ export default function Page() {
           "metin",
           "ibare",
           "ibare-pratik",
+          "sarf",
           "pratik",
         ].includes(page) &&
           id && (

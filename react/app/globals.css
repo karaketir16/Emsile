@@ -242,6 +242,42 @@ main.shell {
 .hero p [lang="ar"] {
   font-size: 23px;
 }
+.homeTools {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 18px;
+}
+.homeTools > a:last-child {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 18px;
+  border-radius: 16px;
+  padding: 14px 20px;
+  background: var(--sand);
+  color: var(--bronze);
+}
+.homeTools > a:last-child small {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+}
+.homeTools > a:last-child svg:last-child {
+  margin-left: auto;
+}
+.homeTools > a:hover strong {
+  text-decoration: underline;
+}
+@media (max-width: 700px) {
+  .homeTools {
+    grid-template-columns: 100%;
+  }
+  .homeTools > a:last-child {
+    padding: 12px;
+    gap: 9px;
+    margin-top: 10px;
+  }
+}
 .studyShortcuts,
 .courseLinks {
   display: grid;

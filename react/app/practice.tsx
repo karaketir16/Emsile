@@ -6,6 +6,7 @@ import {
   Check,
   ChevronRight,
   ListChecks,
+  Layers,
   Grid2X2,
   ListRestart,
   Shuffle,
@@ -405,6 +406,16 @@ export function Practice({
             <div className="flex-1">
               <h3>İ‘rab, terkip ve mahfuzat</h3>
               <p>İbarelerde cümle yapısı ve ezber çalış.</p>
+            </div>
+            <ChevronRight />
+          </a>
+          <a href="#sarf/sina" className="muRow">
+            <div className="tile">
+              <Layers />
+            </div>
+            <div className="flex-1">
+              <h3>Sarf Laboratuvarı</h3>
+              <p>Beş soruda kelimelerin nasıl oluştuğunu bul.</p>
             </div>
             <ChevronRight />
           </a>

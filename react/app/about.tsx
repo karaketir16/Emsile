@@ -5,6 +5,10 @@ import styles from "./about.module.css";
 
 const releases = [
   [
+    "2.13",
+    "Sarf Laboratuvarı’nda 100 fiilin mâzi ve muzâri biçimlerini adım adım inceleyebilir, beş soruluk turda kendini sınayabilirsin.",
+  ],
+  [
     "2.12",
     "61 pasaj için i‘rab, terkip ve kademeli mahfuzat çalışmaları eklendi.",
   ],

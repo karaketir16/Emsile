@@ -76,7 +76,7 @@ test("Yedek yalnızca onaydan sonra defteri, turu, tekrarları ve ayarları geri
   await page.evaluate(() => {
     for (const key of Object.keys(localStorage))
       if (key.startsWith("emsile:")) localStorage.removeItem(key);
-    for (const id of ["text-round", "ibare-round", "memory"])
+    for (const id of ["text-round", "ibare-round", "memory", "sarf-round"])
       localStorage.setItem("emsile:" + id + ":1", "current");
   });
   await upload(page, file);

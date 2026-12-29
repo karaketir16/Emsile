@@ -6,6 +6,8 @@ Mobil öncelikli Arapça sarf çalışma uygulaması.
 
 ## Web uygulaması
 
+[Sarf Laboratuvarı](https://karaketir16.github.io/Emsile/#sarf) 100 fiilin mâzi ve muzârisini, birinci tekil şahısla bir hemze örneğini ve iki iftiâl örneğini içerir. Kök harfine dokunarak kalıptaki yerini bulun. **Değişimi gör** ile takdirî biçimden kullanılan biçime geçin. Beş soruluk turda i‘lâl, idğam, ibdâl, hazif ve kalıba yerleştirme çalışılır. Cevaplar gelişim haritasına kaydedilir. Yarım kalan laboratuvar turu aynı tarayıcıda sürdürülür ve yedek geri yüklenirken temizlenir.
+
 [Günlük çalışma](https://karaketir16.github.io/Emsile/#plan) ekranında Temel, Sarf veya İbare rotasını seçebilirsiniz. Üç adımlı plan yaklaşık 10 dakika için hazırlanmıştır. Son yedi günün soru sayıları ve her konudaki son 20 sorunun ilk denemeleri gösterilir. Önceki sürümlerde tutulan toplam puanlar korunur. Yeni konu istatistikleri V2.11 ile başlar.
 
 [İ‘rab, terkip ve mahfuzat](https://karaketir16.github.io/Emsile/#ibare-pratik) bölümünde her pasajın bir i‘rab ve bir terkip sorusu bulunur. Terkipte kelimeleri hangi sırayla seçtiğiniz önemli değildir. Tahlili açtıktan sonra **Soruya dön** ile çözümünüze ulaşabilirsiniz. Mahfuzatta önce metni okuyun, kelimeleri aşamalı olarak gizleyin ve her bölümde eksik kelimeyi hatırlamayı deneyin.

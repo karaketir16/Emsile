@@ -8,6 +8,7 @@ import {
   NotebookPen,
 } from "lucide-react";
 import { useStudy, type Progress } from "./progress";
+import { demoIds, type Rule } from "./sarf-lab-data";
 import {
   categories,
   labelVoice,
@@ -70,6 +71,7 @@ function topicLink(key: string, n: number) {
   if (kind === "form") return "pratik/secim/" + item + "/" + voice + "/" + verb;
   if (kind === "grammar") return "ibare-pratik/" + item + "/" + n;
   if (kind === "word") return "metin/mod-" + item;
+  if (kind === "lab") return "sarf/" + demoIds[item as Rule];
   return item === "starter" ? "dersler/baslangic" : "pratik/" + item;
 }
 function topicTitle(key: string) {
@@ -136,7 +138,9 @@ function recommendations(p: Progress, day: StudyDay, track: Track) {
       link:
         track === "İbare"
           ? "metin/" + passage
-          : "pratik/secim/" + (track === "Sarf" ? "muzari" : "mazi") + "/malum",
+          : track === "Sarf"
+            ? "sarf/sina"
+            : "pratik/secim/mazi/malum",
       done: day.total >= count,
     },
   ];
@@ -329,6 +333,7 @@ export function Plan() {
                 ["form:", "Çekim"],
                 ["word:", "Kelime"],
                 ["grammar:", "İbare"],
+                ["lab:", "Laboratuvar"],
                 ["practice:", "Diğer"],
               ].map(([value, label]) => (
                 <button

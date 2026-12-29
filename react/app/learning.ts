@@ -27,6 +27,11 @@ export const labels: Record<string, string> = {
   "grammar:irab": "İ‘rab",
   "grammar:terkip": "Terkip",
   "grammar:mahfuzat": "Mahfuzat",
+  "lab:ilal": "Laboratuvar · İ‘lâl",
+  "lab:hazif": "Laboratuvar · Hazif",
+  "lab:ibdal": "Laboratuvar · İbdâl",
+  "lab:idgam": "Laboratuvar · İdğam",
+  "lab:kalip": "Laboratuvar · Kalıba yerleştirme",
 };
 export function validTopic(topic: string) {
   if (Object.hasOwn(labels, topic)) return true;

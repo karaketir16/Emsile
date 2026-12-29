@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { recordAttempt } from "./learning";
 import { useStudy } from "./progress";
 import styles from "./mahfuzat.module.css";
@@ -159,6 +159,14 @@ export function Mahfuzat({
   const heading = useRef<HTMLHeadingElement>(null);
   const [saveFailed, setSaveFailed] = useState(false);
   const { part, stage, round, hints, answers } = state;
+  // Move focus with the new step, before a learner can focus a word in it.
+  const previous = useRef({ part, stage });
+  useLayoutEffect(() => {
+    if (previous.current.stage !== stage || previous.current.part !== part) {
+      previous.current = { part, stage };
+      heading.current?.focus();
+    }
+  }, [part, stage]);
   const words = parts[part];
   const quiz = questions(round);
   const { target, answer, choices } = quiz[part];
@@ -175,8 +183,6 @@ export function Mahfuzat({
     } catch {
       setSaveFailed(true);
     }
-    if (next.stage !== stage || next.part !== part)
-      requestAnimationFrame(() => heading.current?.focus());
   }
 
   function choose(index: number) {

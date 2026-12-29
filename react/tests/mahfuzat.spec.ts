@@ -20,7 +20,9 @@ test("İpuçları ve ilk cevap yenilemede korunur, tekrar yeni soru açar", asyn
   const blanks = area.getByRole("button", { name: /kelimeyi aç/ });
   await button(page, "Bazı kelimeleri gizle").click();
   await expect(blanks).toHaveCount(2);
+  await expect(area.getByRole("heading", { name: "Hatırla" })).toBeFocused();
   await button(page, "2. kelimeyi aç").press("Enter");
+  await expect(blanks).toHaveCount(1);
   await page.reload();
   await expect(blanks).toHaveCount(1);
   await expect(area).toContainText("اللّٰهِ");

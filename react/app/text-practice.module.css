@@ -186,3 +186,15 @@
     min-width: 36px;
   }
 }
+
+.recap {
+  list-style: none;
+  padding: 0;
+}
+.recap li {
+  padding: 8px;
+  border-bottom: 1px solid var(--edge);
+}
+.recap bdi {
+  font-size: 23px;
+}

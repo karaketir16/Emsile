@@ -5,6 +5,7 @@ import { useStudy } from "./progress";
 import { recordAnswer } from "./schedule";
 import { Heading, BookmarkButton } from "./ui";
 import styles from "./starter.module.css";
+import { recordStudy, recordAttempt } from "./learning";
 
 const past = group("mazi").items[0];
 const present = group("muzari").items[0];
@@ -61,6 +62,7 @@ export function Starter() {
     if (correct) return;
     select(value);
     const ok = step.correct === value;
+    if (!pick) recordAttempt("practice:starter", ok);
     update({
       attempts: progress.attempts + 1,
       correct: progress.correct + Number(ok),
@@ -76,6 +78,7 @@ export function Starter() {
       done && !progress.lessons.includes("baslangic")
         ? [...progress.lessons, "baslangic"]
         : progress.lessons;
+    if (done) recordStudy("dersler/baslangic");
     update({ starterStep: index + 1, lessons });
   }
   return (

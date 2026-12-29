@@ -26,6 +26,7 @@ import {
 import { Heading, Segments } from "./ui";
 import { Filter, Grid } from "./sarf";
 import { useStudy } from "./progress";
+import { recordAttempt } from "./learning";
 import {
   dueIds,
   formatReviewDate,
@@ -73,6 +74,8 @@ export type Round = {
   errors: number;
   answered?: boolean;
   wrongAnswer?: string;
+  missedSlots?: number[];
+  mismatch?: [number, number];
   matchType: string;
   placed: Record<number, number>;
   questions: {
@@ -157,37 +160,96 @@ export function refreshQuestions(round: Round): Round {
   return { ...round, questions, questionVersion, wrongAnswer };
 }
 
+function readings(items: Form[]) {
+  return [
+    ...new Set(
+      items.map(
+        (item) =>
+          features(item).filter(Boolean).join(" · ") ||
+          grammarLabel(item.label),
+      ),
+    ),
+  ].join(" veya ");
+}
+
+function Contrast({
+  selected,
+  expected,
+}: {
+  selected: Form[];
+  expected: Form[];
+}) {
+  return (
+    <div className="mt-1 text-sm leading-relaxed">
+      <p>
+        <strong>Seçimin</strong> · {readings(selected)}
+      </p>
+      <p>
+        <strong>Aranan</strong> · {readings(expected)}
+      </p>
+      {selected.length > 1 && (
+        <p>Seçtiğin karşılık birden fazla çekimde kullanılır.</p>
+      )}
+    </div>
+  );
+}
+
+function SpellingClue({ chosen, form }: { chosen: Form; form: Form }) {
+  const letters = (item: Form) => item.arabic.match(/\p{L}\p{M}*/gu) ?? [];
+  const a = letters(chosen);
+  const b = letters(form);
+  const last = a.at(-1) !== b.at(-1);
+  const position = last ? -1 : a.findIndex((letter, i) => letter !== b[i]);
+  if (!a.at(position) || !b.at(position) || a.at(position) === b.at(position))
+    return null;
+  return (
+    <p>
+      {last ? "Son" : `${position + 1}.`} harfe ve harekesine dikkat et. İlk
+      örnekte{" "}
+      <bdi lang="ar" dir="rtl">
+        {a.at(position)}
+      </bdi>
+      , sorudaki örnekte{" "}
+      <bdi lang="ar" dir="rtl">
+        {b.at(position)}
+      </bdi>{" "}
+      var.
+    </p>
+  );
+}
+
 function Correction({
   form,
   wrong,
   arabic,
+  answered,
 }: {
   form: Form;
   wrong: string;
   arabic: boolean;
+  answered: boolean;
 }) {
-  const alternatives = group(form.category, form.voice, form.verb).items.filter(
+  const { items } = group(form.category, form.voice, form.verb);
+  const alternatives = items.filter(
     (f) => f[arabic ? "meaning" : "arabic"] === wrong,
   );
+  // A shared Arabic spelling can represent different persons in the same tense.
+  const expected = arabic
+    ? items.filter((f) => f.arabic === form.arabic)
+    : [form];
   const chosen =
     alternatives.find((f) => f.gender === form.gender) ?? alternatives[0];
   if (!chosen) return null;
-  const expected = features(form);
-  const difference = features(chosen).findIndex(
-    (value, i) => value && expected[i] && value !== expected[i],
-  );
+  if (!answered)
+    return <Contrast selected={alternatives} expected={expected} />;
   return (
     <section
       className="w-full rounded-xl border border-[var(--edge)] p-3 text-sm"
       aria-label="Cevap karşılaştırması"
     >
       <h3>İki çekimi karşılaştır</h3>
-      {difference >= 0 && (
-        <p>
-          İlk örnek {features(chosen)[difference]?.toLocaleLowerCase("tr")},
-          aranan çekim {expected[difference]?.toLocaleLowerCase("tr")}.
-        </p>
-      )}
+      <Contrast selected={alternatives} expected={expected} />
+      <SpellingClue chosen={chosen} form={form} />
       {[chosen, form].map((item, i) => (
         <div key={item.id} className="mt-3">
           <strong>
@@ -195,7 +257,9 @@ function Correction({
               ? alternatives.length > 1
                 ? "Seçimine bir örnek"
                 : "Senin seçimin"
-              : "Sorudaki çekim"}
+              : expected.length > 1
+                ? "Sorudaki çekime bir örnek"
+                : "Sorudaki çekim"}
           </strong>
           <div lang="ar" dir="rtl">
             {item.arabic}
@@ -324,6 +388,26 @@ export function Practice({
           <ChevronRight size={18} />
         </a>
         <div className="card rows">
+          <a href="#plan" className="muRow">
+            <div className="tile">
+              <CalendarClock />
+            </div>
+            <div className="flex-1">
+              <h3>Günlük çalışma</h3>
+              <p>Bugünün çalışma planını gör.</p>
+            </div>
+            <ChevronRight />
+          </a>
+          <a href="#ibare-pratik" className="muRow">
+            <div className="tile">
+              <BookOpenText />
+            </div>
+            <div className="flex-1">
+              <h3>İ‘rab, terkip ve mahfuzat</h3>
+              <p>İbarelerde cümle yapısı ve ezber çalış.</p>
+            </div>
+            <ChevronRight />
+          </a>
           {modes.map(({ id, name, desc }, i) => {
             const Icon = icons[i];
             let description = desc;
@@ -631,6 +715,8 @@ export function Practice({
   const cardId = reviewId(q?.formId ?? order[cursor]);
   function answer(option: string) {
     const ok = option === q.answer;
+    if (!answered && round?.wrongAnswer === undefined)
+      recordAttempt(`form:${form.category}:${form.voice}:${form.verb}`, ok);
     let ids = progress.review;
     if (ok && review) ids = ids.filter((id) => id !== cardId);
     if (!ok && !ids.includes(cardId)) ids = [...ids, cardId];
@@ -641,16 +727,30 @@ export function Practice({
     );
   }
   const five = order.slice(cursor, cursor + 5);
+  // Store positions so a change in the pronoun ID offset preserves first tries.
+  function firstTry(id: number, ok: boolean) {
+    const slot = order.indexOf(id);
+    const missed = round!.missedSlots ?? [];
+    if (missed.includes(slot)) return missed;
+    recordAttempt(`practice:${mode}`, ok);
+    return ok ? missed : [...missed, slot];
+  }
   function pair(right: number) {
     if (choice === undefined) return;
+    const missedSlots = firstTry(choice, choice === right);
     if (choice !== right) {
-      score(false);
+      score(false, {
+        missedSlots,
+        mismatch: [order.indexOf(choice), order.indexOf(right)],
+      });
       choose(undefined);
       return;
     }
     const next = { ...placed, [right]: right };
     const advance = five.every((i) => i in next);
     score(true, {
+      mismatch: undefined,
+      missedSlots,
       placed: next,
       cursor: advance ? cursor + 5 : cursor,
       answers: advance
@@ -672,9 +772,16 @@ export function Practice({
     const ok =
       target.arabic === chosen.arabic ||
       (target.broken && chosen.broken && target.gender === chosen.gender);
-    score(ok, ok ? { placed: { ...placed, [target.id]: picked } } : {});
+    score(ok, {
+      missedSlots: firstTry(target.id, ok),
+      mismatch: ok
+        ? undefined
+        : [order.indexOf(picked), order.indexOf(target.id)],
+      placed: ok ? { ...placed, [target.id]: picked } : placed,
+    });
     choose(undefined);
   }
+  const [left, right] = round.mismatch?.map((slot) => order[slot]) ?? [];
   return (
     <>
       {heading}
@@ -691,12 +798,45 @@ export function Practice({
         {feedback ||
           (answered
             ? "Doğru!"
-            : round.wrongAnswer
+            : round.wrongAnswer || round.mismatch
               ? "Tekrar dene."
               : matching
                 ? "Önce sîgayı, sonra karşılığını seç."
                 : "")}
       </div>
+      {!quiz && left !== undefined && right !== undefined && (
+        <section
+          className="card mb-3 text-center text-sm"
+          aria-label="Eşleşme açıklaması"
+          aria-live="polite"
+        >
+          {matching ? (
+            [left, right].map((id, i) => (
+              <p key={id}>
+                {i === 0 ? "Seçtiğin sîga" : "İşaretlediğin karşılığın sîgası"}{" "}
+                ·{" "}
+                <bdi lang="ar" dir="rtl">
+                  {entries[id].arabic}
+                </bdi>{" "}
+                <strong>{entries[id].label}</strong> · {entries[id].meaning}
+              </p>
+            ))
+          ) : (
+            <>
+              <bdi lang="ar" dir="rtl">
+                {all[left].arabic}
+              </bdi>{" "}
+              <strong>{grammarLabel(all[right].label)}</strong> hücresine uymaz.
+              <Contrast
+                selected={order
+                  .map((id) => all[id])
+                  .filter((item) => item.arabic === all[left].arabic)}
+                expected={[all[right]]}
+              />
+            </>
+          )}
+        </section>
+      )}
       {quiz ? (
         <div className="card quiz">
           <p>
@@ -708,10 +848,16 @@ export function Practice({
             {q.prompt}
           </h2>
           {!answered && round.wrongAnswer && (
-            <p className="text-sm text-amber-900" aria-live="polite">
+            <div className="text-sm text-amber-900" aria-live="polite">
               <strong>İpucu</strong> · {hint(form)}{" "}
               {!review && "Yanlışlarım listene eklendi."}
-            </p>
+              <Correction
+                form={form}
+                wrong={round.wrongAnswer}
+                arabic={q.arabic}
+                answered={false}
+              />
+            </div>
           )}
           {q.options.map((option) => (
             <button
@@ -738,6 +884,7 @@ export function Practice({
                   form={form}
                   wrong={round.wrongAnswer}
                   arabic={q.arabic}
+                  answered
                 />
               )}
               <p className="rounded-xl bg-emerald-50 p-3 text-sm text-emerald-950">

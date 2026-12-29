@@ -47,10 +47,10 @@ test("Hakkında sayfası kaynakları, içerik notunu ve sürüm geçmişini gös
     ).toBe(true);
   }
   await page.getByText(/Sürüm geçmişi/).click();
-  await expect(page.locator("main ol li").first()).toContainText("2.9.1");
+  await expect(page.locator("main ol li").first()).toContainText("2.12");
   await expect(page.locator("main ol li").last()).toContainText("2.1–2.3");
   const params = await draft(page);
-  expect(params.get("body")).toContain("Emsile 2.9.1");
+  expect(params.get("body")).toContain("Emsile 2.12");
   await page.evaluate(() => document.fonts.ready);
   expect(
     await page.evaluate(

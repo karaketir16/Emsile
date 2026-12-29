@@ -6,6 +6,12 @@ Mobil öncelikli Arapça sarf çalışma uygulaması.
 
 ## Web uygulaması
 
+[Günlük çalışma](https://karaketir16.github.io/Emsile/#plan) ekranında Temel, Sarf veya İbare rotasını seçebilirsiniz. Üç adımlı plan yaklaşık 10 dakika için hazırlanmıştır. Son yedi günün soru sayıları ve her konudaki son 20 sorunun ilk denemeleri gösterilir. Önceki sürümlerde tutulan toplam puanlar korunur. Yeni konu istatistikleri V2.11 ile başlar.
+
+[İ‘rab, terkip ve mahfuzat](https://karaketir16.github.io/Emsile/#ibare-pratik) bölümünde her pasajın bir i‘rab ve bir terkip sorusu bulunur. Terkipte kelimeleri hangi sırayla seçtiğiniz önemli değildir. Tahlili açtıktan sonra **Soruya dön** ile çözümünüze ulaşabilirsiniz. Mahfuzatta önce metni okuyun, kelimeleri aşamalı olarak gizleyin ve her bölümde eksik kelimeyi hatırlamayı deneyin.
+
+[Yedekleme](https://karaketir16.github.io/Emsile/#yedek) sayfası kalıcı ilerlemeyi, kayıtlı çekim turunu, çalışma geçmişini, tekrar takvimlerini, defteri ve tercihleri JSON dosyasına aktarır. Dosya kişisel notları da içerir. Geri yükleme, önizleme ve onaydan sonra bu tarayıcıdaki kayıtların yerini alır. Geçici metin, ibare ve mahfuzat turları yedeğe dahil edilmez. Metin çalışmasında aynı cihazda açık turu yenileme veya tahlilden dönüş sonrasında sürdürebilirsiniz. Başka bir metin turu başlatmanız öncekinin yerini alır.
+
 [Hakkında ve Kaynaklar](https://karaketir16.github.io/Emsile/#hakkinda) sayfasında ders notunu ve Binâ metnini PDF olarak açabilir, içerik hakkında bilgi edinebilir ve sürüm geçmişini okuyabilirsiniz. Kelime veya terkip tahlilindeki **Hata bildir** bağlantısı GitHub’da ilgili pasajı içeren bir taslak açar. Kişisel notlar taslağa eklenmez. Bildirim yalnızca gönderdiğinizde herkese açık hâle gelir.
 
 React ve Next.js sürümü `react/` dizininde. [Binâ’nın 35 babını](https://karaketir16.github.io/Emsile/#bablar) karşılaştırabilir ve [100 fiillik katalogda](https://karaketir16.github.io/Emsile/#fiiller) kök, anlam, bab veya fiil türüne göre arama yapabilirsiniz. Her fiilde malum mâzi ve muzâri tabloları bulunur. Özel çekimli yedi örnekte ilgili kuralı tablonun yanında okuyabilirsiniz.

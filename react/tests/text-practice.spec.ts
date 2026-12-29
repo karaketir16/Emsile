@@ -64,6 +64,7 @@ test("Pasajdan vezin, kök ve anlam soruları", async ({ page }) => {
   await page.getByRole("button", { name: /Kök bulma/ }).click();
   await expect(page.getByText("Bu kelimenin kökü hangisi?")).toBeVisible();
   await page.reload();
+  await page.getByRole("button", { name: "Turu bırak" }).click();
   await page.getByRole("button", { name: /Anlam/ }).click();
   await expect(
     page.getByText("Bu kelimenin ibaredeki anlamı hangisi?"),

@@ -5,6 +5,18 @@ import styles from "./about.module.css";
 
 const releases = [
   [
+    "2.12",
+    "61 pasaj için i‘rab, terkip ve kademeli mahfuzat çalışmaları eklendi.",
+  ],
+  [
+    "2.11",
+    "Günlük çalışma rotası, haftalık hareket ve konu bazlı gelişim haritası eklendi.",
+  ],
+  [
+    "2.10",
+    "Metin turuna dönüş, yanlış cevap açıklamaları ve dosyadan yedekleme desteği eklendi.",
+  ],
+  [
     "2.9.1",
     "Kaynak metinler, hata bildirimi ve sürüm geçmişi bir araya getirildi.",
   ],

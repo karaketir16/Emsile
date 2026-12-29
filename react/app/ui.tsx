@@ -1,5 +1,6 @@
 import { ArrowLeft, Bookmark, Check } from "lucide-react";
 import { useStudy } from "./progress";
+import { recordStudy } from "./learning";
 import type { ReactNode } from "react";
 export function Heading({
   back = "ana",
@@ -85,13 +86,20 @@ export function Complete({
     <button
       className="primary"
       disabled={done}
-      onClick={() =>
+      onClick={() => {
+        recordStudy(
+          lesson
+            ? lesson.includes("/")
+              ? lesson
+              : "dersler/" + lesson
+            : "ibare/" + passage,
+        );
         update(
           lesson
             ? { lessons: [...lessons, lesson] }
             : { read: [...read, passage!] },
-        )
-      }
+        );
+      }}
     >
       <Check size={17} />
       {done ? "Tamamlandı" : lesson ? "Dersi tamamla" : "Okudum"}

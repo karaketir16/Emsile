@@ -114,6 +114,13 @@ export function Preferences() {
               <p role="status">{status}</p>
             </div>
           </div>
+          <a
+            className="outline mt-5"
+            href="#yedek"
+            onClick={() => modal.current?.close()}
+          >
+            Yedekle ve geri yükle
+          </a>
         </div>
       </dialog>
     </>

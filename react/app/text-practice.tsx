@@ -1,5 +1,15 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, BookOpen, Check, Delete } from "lucide-react";
+import { recordAttempt } from "./learning";
+import {
+  modeKeys,
+  readRound,
+  saveRound,
+  textRoundHref,
+  type Mode,
+  type ResponseState,
+  type Round,
+} from "./text-round";
 import { passages } from "./data";
 import { savedWords } from "./notebook";
 import { StudyText } from "./study-text";
@@ -21,8 +31,6 @@ const modes = {
   pattern: ["Vezin bulma", "Bu kelimenin vezni hangisi?"],
   gloss: ["Anlam", "Bu kelimenin ibaredeki anlamı hangisi?"],
 };
-type Mode = keyof typeof modes;
-const modeKeys = Object.keys(modes) as Mode[];
 type Word = {
   id: string;
   arabic: string;
@@ -225,15 +233,18 @@ function makeQuestion(word: Word, mode: Mode, all: Word[]): Question {
 
 function Vowels({
   word,
+  response,
+  change,
   onGuess,
 }: {
   word: Word;
-  onGuess: (value: string) => void;
+  response: ResponseState;
+  change: (patch: ResponseState) => void;
+  onGuess: (value: string, active?: number) => void;
 }) {
   const letters = Array.from(bare(word.arabic));
   const letterGroup = useRef<HTMLDivElement>(null);
-  const [active, select] = useState(0);
-  const [placed, put] = useState(() => letters.map(() => ""));
+  const { active = 0, placed = letters.map(() => "") } = response;
   const composed = letters.map((c, i) => c + placed[i]).join("");
   function place(mark: string) {
     const copy = placed.slice();
@@ -244,9 +255,12 @@ function Vowels({
         : mark + current;
     } else {
       copy[active] = (mark && current.includes("ّ") ? "ّ" : "") + mark;
-      if (mark) select(Math.min(active + 1, letters.length - 1));
     }
-    put(copy);
+    change({
+      placed: copy,
+      active:
+        mark && mark !== "ّ" ? Math.min(active + 1, letters.length - 1) : active,
+    });
   }
   return (
     <>
@@ -269,7 +283,7 @@ function Vowels({
             lang="ar"
             aria-label={i + 1 + ". harf " + c}
             aria-pressed={i === active}
-            onClick={() => select(i)}
+            onClick={() => change({ active: i })}
           >
             {c + placed[i]}
           </button>
@@ -294,10 +308,9 @@ function Vowels({
           onClick={() => {
             const index = mismatch(word.arabic, composed);
             if (index >= 0) {
-              select(index);
               letterGroup.current?.querySelectorAll("button")[index]?.focus();
             }
-            onGuess(composed);
+            onGuess(composed, index >= 0 ? index : active);
           }}
         >
           Kontrol et
@@ -308,67 +321,136 @@ function Vowels({
   );
 }
 
-function hint(word: Word, mode: Mode, guess: string) {
+function hint(word: Word, mode: Mode, guess: string, book: Word[][]) {
   if (mode === "vowels") {
     const index = mismatch(word.arabic, guess);
+    const group = (value: string) =>
+      spelling(value).match(/\P{M}\p{M}*/gu)?.[index] ?? "";
+    const expected = group(word.arabic),
+      typed = group(guess);
+    const why =
+      expected.includes("ّ") !== typed.includes("ّ")
+        ? expected.includes("ّ")
+          ? "Bu ünsüz çift okunur. Önce şeddeyi ekle."
+          : "Bu ünsüz tek okunur. Şeddeyi kaldır."
+        : expected.includes("ْ")
+          ? "Bu harften sonra kısa ünlü okunmaz. Cezmi dene."
+          : /[ًٌٍ]/u.test(expected)
+            ? "Sondaki n sesini tenvinle göster."
+            : /[ًٌٍ]/u.test(typed)
+              ? "Tenvin fazladan bir n sesi verir. Tek harekeyi dene."
+              : /[َُِ]/u.test(expected)
+                ? "Burada kısa " +
+                  (expected.includes("َ")
+                    ? "a"
+                    : expected.includes("ُ")
+                      ? "u"
+                      : "i") +
+                  " sesi okunur. Buna karşılık gelen harekeyi seç."
+                : "Bu harfin üzerinde ayrıca kısa ünlü işareti bulunmaz.";
     return (
       index +
       1 +
       ". harfin (" +
       bare(word.arabic)[index] +
-      ") harekesini kontrol et."
+      ") okunuşuna dikkat et. " +
+      why
     );
   }
-  if (mode === "root") return "İlk kök harfi " + word.root![0] + ".";
-  if (
-    mode === "pattern" &&
-    bare(word.pattern!) === "فعل" &&
-    bare(word.arabic).length === 3
-  )
+  if (mode === "root") {
+    const root = word.root!.split(" "),
+      selected = guess.split(" ");
+    const i = root.findIndex((c, k) => selected[k] !== c);
+    if (i < 0)
+      return "Seçtiğin kökte fazladan harf var. Kalıba ait ek harfleri ayır.";
+    const clue =
+      root.indexOf(root[i]) < i
+        ? "Aynı kök harfi tekrar ediyor. Şedde iki ünsüzü gösterebilir."
+        : bare(word.arabic).includes(root[i])
+          ? "Kalıptaki ek harfleri ayırıp asıl harflerin sırasını koru."
+          : "Kök harfi yazıda değişmiş veya düşmüş olabilir. Kelimenin başka çekimlerini düşün.";
     return (
-      "Ortadaki " +
-      bare(word.arabic)[1] +
-      " harfinin harekesini vezindeki ع harfine taşı."
+      i +
+      1 +
+      ". kök harfini karşılaştır. " +
+      clue +
+      (word.pattern ? " Vezin " + word.pattern + "." : "")
     );
-  if (mode === "pattern")
+  }
+  if (mode === "pattern") {
+    const pattern = word.pattern!;
+    if (bare(pattern) === "فعل" && bare(word.arabic).length === 3)
+      return (
+        "Bu üçlü kalıpları ortadaki hareke ayırır. " +
+        bare(word.arabic)[1] +
+        " harfinin harekesini vezindeki ع harfine taşı."
+      );
+    if (bare(pattern) === bare(guess))
+      return "Harfler aynı, harekeler farklı. Kök harflerinin harekelerini ف ع ل üzerine sırayla taşı.";
     return (
-      "Veznin başlangıcı " +
-      Array.from(word.pattern!).slice(0, 2).join("") +
-      "…"
+      "Kök harflerinin yerine ف ع ل koyarken kalıbın ek harflerini ve şeddeyi koru. " +
+      (word.root
+        ? "Kök " + word.root + "."
+        : "Önce kelimenin başındaki ekleri karşılaştır.")
     );
-  return word.kind
-    ? "Kelime türü: " + word.kind + "."
-    : "Kelimenin öncesini ve sonrasını birlikte oku.";
+  }
+  const context = book[word.passage - 1];
+  const neighbor = context[word.position - 1] ?? context[word.position + 1];
+  const other = book
+    .flat()
+    .find(
+      (w) => w.gloss === guess && spelling(w.arabic) !== spelling(word.arabic),
+    );
+  const clue = neighbor
+    ? (neighbor.position < word.position ? "Öncesindeki " : "Sonrasındaki ") +
+      neighbor.arabic +
+      " burada “" +
+      neighbor.gloss +
+      "” anlamında. İkisini birlikte oku."
+    : "Kelimenin cümledeki görevini düşün.";
+  return (
+    (other
+      ? "Seçtiğin anlam " +
+        other.passage +
+        ". pasajda " +
+        other.arabic +
+        " için kullanılıyor. "
+      : word.kind
+        ? "Seçtiğin anlamı kelimenin göreviyle karşılaştır (" +
+          word.kind +
+          "). "
+        : "") + clue
+  );
 }
 
 function Exercise({
   question,
-  context,
+  book,
   last,
   onNext,
+  response,
+  change,
   onScore,
 }: {
   question: Question;
-  context: Word[];
+  book: Word[][];
   last: boolean;
   onNext: () => void;
+  response: ResponseState;
+  change: (patch: ResponseState) => void;
   onScore: (ok: boolean) => Card;
 }) {
   const { mode, word, choices } = question;
-  const [wrong, setWrong] = useState("");
-  const [attempt, setAttempt] = useState<Card>();
-  const [done, finish] = useState<Card>();
-  const [shown, reveal] = useState(false);
+  const context = book[word.passage - 1];
+  const { wrong, card: attempt } = response;
+  const done = response.done && attempt;
+  const shown = response.done === "shown";
   const correct = answer(word, mode);
-  function guess(value: string) {
+  function guess(value: string, active?: number) {
     if (done) return;
     const ok = spelling(value) === spelling(correct);
-    const card = onScore(ok);
-    if (ok) finish(card);
-    else {
-      setAttempt(card);
-      setWrong(value);
-    }
+    const card = attempt ?? onScore(ok);
+    change(ok ? { card, done: "correct" } : { card, wrong: value, active });
   }
   const vowels = mode === "vowels";
   return (
@@ -441,11 +523,17 @@ function Exercise({
         <>
           {wrong && (
             <p className={styles.hint} role="status">
-              Tekrar dene. <StudyText>{hint(word, mode, wrong)}</StudyText>
+              Tekrar dene.{" "}
+              <StudyText>{hint(word, mode, wrong, book)}</StudyText>
             </p>
           )}
           {vowels ? (
-            <Vowels word={word} onGuess={guess} />
+            <Vowels
+              response={response}
+              change={change}
+              word={word}
+              onGuess={guess}
+            />
           ) : (
             <div className={styles.choices}>
               {choices.map((value) => (
@@ -466,8 +554,7 @@ function Exercise({
             <button
               className="nextLink"
               onClick={() => {
-                reveal(true);
-                finish(attempt);
+                change({ done: "shown" });
               }}
             >
               Cevabı göster
@@ -486,9 +573,9 @@ export function TextPractice({ source }: { source?: string }) {
   const [reload, retry] = useState(0);
   const [cards, setCards] = useState(loadCards);
   const [warning, warn] = useState(false);
-  const [round, start] = useState<Question[]>([]);
-  const [step, setStep] = useState(0);
-  const [missed, miss] = useState<string[]>([]);
+  const [state, setState] = useState<Round<Question>>();
+  const focused = modeKeys.find((m) => source === "mod-" + m);
+  const origin = source || "all";
   useEffect(() => {
     const controller = new AbortController();
     fetch("/Emsile/passages/words.json", { signal: controller.signal })
@@ -499,21 +586,53 @@ export function TextPractice({ source }: { source?: string }) {
       .then((data: Word[][]) => {
         if (!Array.isArray(data) || data.length !== passages.length)
           throw Error();
-        setBook(
-          data.map((words, i) =>
-            words.map((word, position) => ({
-              ...word,
-              passage: i + 1,
-              position,
-            })),
-          ),
+        const loaded = data.map((words, i) =>
+          words.map((word, position) => ({
+            ...word,
+            passage: i + 1,
+            position,
+          })),
         );
+        if (controller.signal.aborted) return;
+        setBook(loaded);
+        const saved = readRound();
+        if (saved?.source !== origin) return;
+        const { response, step, missed } = saved;
+        const all = loaded.flat();
+        const questions: Question[] = [];
+        for (const { id, mode, choices, solution } of saved.questions) {
+          const word = all.find((w) => w.id === id);
+          if (
+            !word ||
+            !eligible(word, mode) ||
+            answer(word, mode) !== solution ||
+            (focused && mode !== focused) ||
+            (Number(origin) > 0 && word.passage !== Number(origin))
+          )
+            return;
+          questions.push({ word, mode, choices });
+        }
+        const { word, mode, choices } = questions[step];
+        const count = bare(word.arabic).length;
+        if (
+          (response.active ?? 0) >= count ||
+          (response.placed && response.placed.length !== count)
+        )
+          return;
+        if (
+          response.wrong &&
+          (mode === "vowels"
+            ? bare(response.wrong) !== bare(word.arabic)
+            : !choices.includes(response.wrong))
+        )
+          return;
+        setState({ questions, step, missed, response });
       })
       .catch(() => {
         if (!controller.signal.aborted) setError(true);
       });
     return () => controller.abort();
-  }, [reload]);
+  }, [reload, origin, focused]);
   const review = source === "tekrar";
   const notebook = source === "defter";
   const page = Number(source);
@@ -548,14 +667,39 @@ export function TextPractice({ source }: { source?: string }) {
       </>
     );
   const all = book.flat();
-  function begin(questions: Question[]) {
-    setStep(0);
-    miss([]);
-    start(questions);
+  function persist(next?: Round<Question>) {
+    setState(next);
+    if (
+      !saveRound(
+        next && next.step < next.questions.length
+          ? {
+              ...next,
+              version: 1,
+              source: origin,
+              questions: next.questions.map(({ word, mode, choices }) => ({
+                id: word.id,
+                mode,
+                choices,
+                solution: answer(word, mode),
+              })),
+            }
+          : undefined,
+      )
+    )
+      warn(true);
   }
-  if (round.length) {
+  function begin(questions: Question[]) {
+    persist(
+      questions.length
+        ? { questions, step: 0, missed: [], response: {} }
+        : undefined,
+    );
+  }
+  if (state) {
+    const { questions: round, step, missed, response } = state;
     const current = round[step];
-    if (!current)
+    if (!current) {
+      const errors = missed.map((i) => round[i]);
       return (
         <>
           {heading}
@@ -563,11 +707,35 @@ export function TextPractice({ source }: { source?: string }) {
             <h2>
               İlk denemede {round.length - missed.length} / {round.length} doğru
             </h2>
-            <p>
-              {missed.length
-                ? "Zorlandığın kelimeleri yarın tekrar çalışabilirsin."
-                : "Kelimelerini tekrar takvimine ekledik."}
-            </p>
+            {errors.length ? (
+              <>
+                <h3>Tekrar çalışılacak kelimeler</h3>
+                <ul className={styles.recap}>
+                  {errors.map(({ word, mode }) => (
+                    <li key={cardKey(word.id, mode)}>
+                      <bdi lang="ar">{word.arabic}</bdi> · {modes[mode][0]} ·{" "}
+                      <StudyText>
+                        {mode === "vowels" ? word.gloss : answer(word, mode)}
+                      </StudyText>
+                    </li>
+                  ))}
+                </ul>
+                <button
+                  className="primary"
+                  onClick={() =>
+                    begin(
+                      errors.map(({ word, mode }) =>
+                        makeQuestion(word, mode, all),
+                      ),
+                    )
+                  }
+                >
+                  Yanlışları tekrar çalış ({errors.length})
+                </button>
+              </>
+            ) : (
+              <p>Kelimelerini tekrar takvimine ekledik.</p>
+            )}
             <button className="primary" onClick={() => begin([])}>
               Yeni çalışma
             </button>
@@ -579,9 +747,10 @@ export function TextPractice({ source }: { source?: string }) {
           </section>
         </>
       );
+    }
     function score(ok: boolean) {
       const key = cardKey(current.word.id, current.mode);
-      if (!ok && !missed.includes(key)) miss([...missed, key]);
+      recordAttempt("word:" + current.mode, ok);
       update({
         attempts: progress.attempts + 1,
         correct: progress.correct + Number(ok),
@@ -610,19 +779,39 @@ export function TextPractice({ source }: { source?: string }) {
           </span>
         </div>
         <progress value={step + 1} max={round.length} />
-        {warning && <p role="alert">Tarayıcı tekrar planını kaydedemedi.</p>}
+        {warning && (
+          <p role="alert">Tarayıcı turu veya tekrar planını kaydedemedi.</p>
+        )}
         <Exercise
           key={step}
           question={current}
           last={step + 1 === round.length}
-          context={book[current.word.passage - 1]}
-          onNext={() => setStep(step + 1)}
+          book={book}
+          response={response}
+          change={(patch) =>
+            persist({
+              ...state,
+              response: { ...response, ...patch },
+              missed:
+                patch.wrong && !response.wrong ? [...missed, step] : missed,
+            })
+          }
+          onNext={() => persist({ ...state, step: step + 1, response: {} })}
           onScore={score}
         />
+        <div className={styles.actions}>
+          <button className="outline" onClick={() => begin(round)}>
+            Turu baştan çöz
+          </button>
+          <button className="nextLink" onClick={() => begin([])}>
+            Turu bırak
+          </button>
+        </div>
       </>
     );
   }
   const saved = new Set(notebook ? savedWords().map((w) => w.id) : []);
+  const resume = textRoundHref();
   const pool = single
     ? book[page - 1]
     : notebook
@@ -642,6 +831,15 @@ export function TextPractice({ source }: { source?: string }) {
     <>
       {heading}
       <section className={"card " + styles.setup}>
+        {resume && resume !== (source ? "#metin/" + source : "#metin") && (
+          <div className="coverageHint">
+            Yarım kalan bir metin turun var. Yeni bir tur başlatırsan öncekinin
+            yerini alır.{" "}
+            <a href={resume} className="underline">
+              Tura dön
+            </a>
+          </div>
+        )}
         <label>
           Çalışma kaynağı
           <select
@@ -706,10 +904,13 @@ export function TextPractice({ source }: { source?: string }) {
         ) : (
           <>
             <p>
-              Bir alıştırma seç. Her turda en fazla beş kelime çalışacaksın.
+              {focused
+                ? modes[focused][0] + " çalışmasına başla."
+                : "Bir alıştırma seç."}{" "}
+              Her turda en fazla beş kelime çalışacaksın.
             </p>
             <div className={styles.modes}>
-              {modeKeys.map((mode) => {
+              {(focused ? [focused] : modeKeys).map((mode) => {
                 const candidates = pool.filter((w) => eligible(w, mode));
                 return (
                   <button
@@ -736,7 +937,12 @@ export function TextPractice({ source }: { source?: string }) {
                 );
               })}
             </div>
-            {!single && !notebook && (
+            {focused && (
+              <a href="#metin" className="nextLink">
+                Tüm alıştırmalar
+              </a>
+            )}
+            {!focused && !single && !notebook && (
               <button
                 className="outline"
                 onClick={() =>

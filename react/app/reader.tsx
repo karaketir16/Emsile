@@ -25,6 +25,7 @@ import { useStudy } from "./progress";
 import { WordTools, PassageNote, useNotebook } from "./notebook";
 import { ReadingControls } from "./reading-controls";
 import { Report } from "./about";
+import { textRoundHref } from "./text-round";
 import notebookStyles from "./notebook.module.css";
 import styles from "./reader.module.css";
 
@@ -87,9 +88,11 @@ function studySpelling(word: string) {
 export function Reader({
   index,
   tokenId,
+  origin,
 }: {
   index: number;
   tokenId?: string;
+  origin?: string;
 }) {
   const {
     progress: { read },
@@ -110,6 +113,9 @@ export function Reader({
             Hakkında ve Kaynaklar
           </a>
         </p>
+        <a href="#ibare-pratik" className="outline mb-5">
+          İ‘rab, terkip ve mahfuzat <ArrowRight size={16} />
+        </a>
         <div className="card rows">
           {book.sections.map((s) => (
             <div key={s.id} className="chapter">
@@ -202,7 +208,13 @@ export function Reader({
           </button>
         </div>
       </div>
-      <Text key={index} index={index} tokenId={tokenId} settings={settings} />
+      <Text
+        key={index}
+        index={index}
+        tokenId={tokenId}
+        origin={origin}
+        settings={settings}
+      />
       <div className="actions">
         {index > 0 && (
           <a className="nextLink" href={"#ibare/" + index}>
@@ -220,13 +232,20 @@ export function Reader({
     </>
   );
 }
+function groupsFor(content: Passage, id: string) {
+  return (content.phrases ?? [])
+    .filter((g) => g.tokenIds.includes(id))
+    .sort((a, b) => a.tokenIds.length - b.tokenIds.length);
+}
 function Text({
   index,
   tokenId,
+  origin,
   settings,
 }: {
   index: number;
   tokenId?: string;
+  origin?: string;
   settings: typeof defaults;
 }) {
   const { vowels, gloss, translation, scale } = settings;
@@ -253,10 +272,14 @@ function Text({
   useEffect(() => {
     if (!content) return;
     const match = content.tokens.findIndex((t) => t.id === tokenId);
-    setLayer(null);
+    const layerIndex =
+      origin && tokenId
+        ? groupsFor(content, tokenId).findIndex((g) => g.id === origin)
+        : -1;
+    setLayer(layerIndex < 0 ? null : layerIndex);
     select(match >= 0 ? match : 0);
     setOpen(match >= 0);
-  }, [content, tokenId]);
+  }, [content, tokenId, origin]);
   useEffect(() => {
     if (detailsBox.current) detailsBox.current.scrollTop = 0;
   }, [selected]);
@@ -318,11 +341,18 @@ function Text({
     );
   if (!content) return <p role="status">Pasaj yükleniyor…</p>;
   const token = content.tokens[selected];
+  const drill =
+    origin === "irab"
+      ? "irab"
+      : origin?.startsWith("p" + (index + 1) + "_g")
+        ? "terkip"
+        : undefined;
+  const resumeText = drill
+    ? "#ibare-pratik/" + drill + "/" + (index + 1)
+    : textRoundHref();
   const analysis = token.analysis;
   const links = wordLinks(token);
-  const groups = (content.phrases ?? [])
-    .filter((g) => g.tokenIds.includes(token.id))
-    .sort((a, b) => a.tokenIds.length - b.tokenIds.length);
+  const groups = groupsFor(content, token.id);
   const phrase = layer === null ? undefined : groups[layer];
   const source = sourcePage(index + 1);
   function changeLayer(next: number | null) {
@@ -542,6 +572,12 @@ function Text({
             </div>
           )}
           <div ref={detailsBox} className={styles.details} aria-live="polite">
+            {resumeText && (
+              <a href={resumeText} className="nextLink">
+                <ArrowLeft size={16} />
+                {drill ? "Soruya dön" : "Tura dön"}
+              </a>
+            )}
             {phrase && layer !== null ? (
               <section className={styles.group} aria-label="Terkip tahlili">
                 {groups.length > 1 && (
@@ -597,6 +633,9 @@ function Text({
       </div>
       <div className="actions">
         <Complete passage={index + 1} />
+        <a className="outline" href={"#ibare-pratik/sec/" + (index + 1)}>
+          İ‘rab, terkip ve mahfuzat
+        </a>
         <a className="outline" href={"#metin/" + (index + 1)}>
           Bu pasajı çalış <ArrowRight size={16} />
         </a>

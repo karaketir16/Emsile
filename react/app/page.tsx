@@ -40,6 +40,10 @@ import { Reader } from "./reader";
 import { Practice, finished, refreshQuestions } from "./practice";
 import { ContentStatus } from "./content-status";
 import { About } from "./about";
+import { Backup } from "./backup";
+import { Plan, PlanLink } from "./plan";
+import { PassagePractice } from "./passage-practice";
+import { textRoundHref } from "./text-round";
 import { Preferences } from "./preferences";
 import { Notebook } from "./notebook";
 import { TextPractice, dueWordCount } from "./text-practice";
@@ -161,6 +165,7 @@ function Home() {
   const scheduled = nextReviewDate(p.schedule);
   const i = day % entries.length;
   const word = entries[i];
+  const resumeText = day ? textRoundHref() : undefined;
   return (
     <>
       <section className="hero">
@@ -195,6 +200,14 @@ function Home() {
           )}
         </div>
       </section>
+      <PlanLink />
+      {resumeText && (
+        <a className="reviewLink" href={resumeText}>
+          <NotebookPen size={20} />
+          Metin turuna devam et
+          <ArrowRight className="ml-auto" size={17} />
+        </a>
+      )}
       <div className="studyShortcuts">
         <a href="#bablar">
           <Layers />
@@ -309,11 +322,16 @@ function Home() {
           </span>
         </a>
       </div>
-      <a href="#hakkinda" className="nextLink mt-6">
-        <BookOpenText size={18} />
-        Hakkında ve Kaynaklar
-        <ArrowRight size={16} />
-      </a>
+      <div className="actions">
+        <a href="#hakkinda" className="nextLink">
+          <BookOpenText size={18} />
+          Hakkında ve Kaynaklar
+          <ArrowRight size={16} />
+        </a>
+        <a href="#yedek" className="nextLink">
+          Yedekleme <ArrowRight size={16} />
+        </a>
+      </div>
     </>
   );
 }
@@ -323,10 +341,13 @@ export default function Page() {
   const [page, id, sub, cell, verb] = route.split("/");
   const section =
     (
-      { bablar: "dersler", fiiller: "cekimler", metin: "pratik" } as Record<
-        string,
-        string
-      >
+      {
+        bablar: "dersler",
+        fiiller: "cekimler",
+        metin: "pratik",
+        "ibare-pratik": "pratik",
+        plan: "ana",
+      } as Record<string, string>
     )[page] ?? page;
   return (
     <Study.Provider value={session}>
@@ -376,7 +397,13 @@ export default function Page() {
             saklanacak.
           </p>
         )}
-        {page === "hakkinda" ? (
+        {page === "plan" ? (
+          <Plan />
+        ) : page === "yedek" ? (
+          <Backup />
+        ) : page === "ibare-pratik" ? (
+          <PassagePractice key={route} mode={id} number={Number(sub)} />
+        ) : page === "hakkinda" ? (
           <About />
         ) : page === "fiiller" ? (
           <VerbList key={id} bab={Number(id)} />
@@ -391,7 +418,7 @@ export default function Page() {
         ) : page === "cekimler" ? (
           <Tables id={id} voice={sub} cell={Number(cell)} verb={verb} />
         ) : page === "ibare" ? (
-          <Reader index={Number(id) - 1} tokenId={sub} />
+          <Reader index={Number(id) - 1} tokenId={sub} origin={cell} />
         ) : page === "pratik" ? (
           <Practice
             key={route}
@@ -405,6 +432,20 @@ export default function Page() {
         ) : (
           <Home />
         )}
+        {[
+          "dersler",
+          "bablar",
+          "metin",
+          "ibare",
+          "ibare-pratik",
+          "pratik",
+        ].includes(page) &&
+          id && (
+            <a href="#plan" className="nextLink">
+              <CalendarCheck size={17} />
+              Günlük planım
+            </a>
+          )}
         <ContentStatus route={route} />
       </main>
     </Study.Provider>
